@@ -78,6 +78,13 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
+## Spiral Spring — first expedition candidate
+
+[PLATFORMER-001 — The Relay Gardens](platformer/ROADMAP.md): ten original two-district
+routes, three required coils per route, patrols, checkpoints, secrets and local progress.
+Early platform-only adoption of accepted A2-002A; full ARCADE2 handoff remains held.
+Package/browser CI and owner review pending; dedicated polish deferred.
+
 ## Game 1 — Strike Pixel
 
 [Game roadmap](strikepixel/ROADMAP.md) · [Architecture](strikepixel/docs/ARCHITECTURE.md)

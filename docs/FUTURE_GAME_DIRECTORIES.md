@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet now retains six playable previews; 33 rows remain unimplemented.
+The cabinet retains six prior previews plus the Spiral Spring implementation candidate; 32 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -36,7 +36,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 25 | [`star-rail/`](../star-rail/README.md) | Astrolance (working title) | Star Wars: The Arcade Game | Unimplemented concept |
 | 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge (working title) | Star Trek: Bridge Commander | Unimplemented concept |
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
-| 28 | [`platformer/`](../platformer/README.md) | Spiral Spring (working title) | Super Mario Bros. 3 | Unimplemented concept |
+| 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 implementation candidate; [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters (working title) | Mario Kart | Unimplemented concept |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay (working title) | MechWarrior | Unimplemented concept |
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |

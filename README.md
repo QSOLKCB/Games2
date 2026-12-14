@@ -10,7 +10,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 
 **Insert cartridge. Press start. Own the game.**
 
-## Longer runs in all six previews
+## Campaigns in the cartridge cabinet
 
 | Game | Campaign |
 | --- | --- |
@@ -20,6 +20,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Neon Apex](neon-apex/README.md) | Ten courses totalling 46.92 km |
 | [Starward Signal](starward-signal/README.md) | Ten charts with 3–12 relays each |
 | [Orbital Pinball](pinball/README.md) | Ten layouts with 3–5 beacons and targets from 2,000 to 15,000 |
+| [Spiral Spring](platformer/README.md) | Ten two-district routes with relay coils, patrols, checkpoints and hidden gems |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -137,8 +138,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 unimplemented concepts after owner-qualified ARCADE2 handoff. Six playable
-previews are retained; the planned full catalogue is 39 titles, not 39 releases.
+33 original backlog concepts. Spiral Spring is the first early platform-only
+implementation candidate; the planned full catalogue remains 39 titles, not 39 releases.
 No new game is authorised or published by the schedule alone.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.

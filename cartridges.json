@@ -72,6 +72,18 @@
       "artwork": "cabinet/assets/pinball.svg",
       "releaseLabel": "PINBALL-002 · Playable preview",
       "order": 3
+    },
+    {
+      "slug": "platformer",
+      "title": "Spiral Spring",
+      "subtitle": "The Relay Gardens",
+      "description": "Leap across ten mechanical garden routes and twenty districts, collect three relay coils per route, evade patrols and discover hidden gems. Two checkpoints, local campaign progress and three lives per route.",
+      "genre": "Side-scrolling platformer",
+      "status": "playable",
+      "directory": "platformer",
+      "artwork": "cabinet/assets/platformer.svg",
+      "releaseLabel": "PLATFORMER-001 · Playable preview",
+      "order": 30
     }
   ]
 }
