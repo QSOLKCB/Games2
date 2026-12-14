@@ -13,3 +13,11 @@ test('invalid input and stage rejected before mutation',()=>{for(const i of [-1,
 test('combat gates block travel until all enemies defeated',()=>{const s=newRun();for(let i=0;i<500&&s.phase==='playing';i++)step(s,{right:true,guard:true});assert.ok(s.body.x<=STAGES[0].rooms[0].gate);assert.equal(s.room,0);assert.equal(s.defeated,0);});
 test('dodge held does not retrigger and neutral movement stops',()=>{const s=newRun();for(let i=0;i<90;i++)step(s,{dodge:true});assert.equal(s.dodge,0);assert.equal(s.dodgeCooldown,0);const x=s.body.x;step(s,{});assert.equal(s.body.x,x);step(s,{dodge:true});assert.ok(s.dodgeCooldown>0);});
 test('heavy kick breaks shield and timed guard prevents damage',()=>{const s=newRun();const e=s.foes[0];e.type='G';e.hp=4;e.x=s.body.x+30;e.y=s.body.y;e.wait=100;step(s,{light:true});assert.equal(e.hp,4);s.cooldown=0;step(s,{heavy:true});assert.equal(e.hp,1);e.stun=0;e.windup=1;e.face=-1;const hp=s.hp;step(s,{guard:true});assert.equal(s.hp,hp);assert.equal(e.stun,35);});
+test('unprotected enemy hit can end the run; terminal state cannot change',()=>{
+ const s=newRun(),e=s.foes[0];s.hp=1;e.x=s.body.x+24;e.y=s.body.y;e.windup=1;e.face=-1;step(s,{});
+ assert.equal(s.phase,'lost');assert.equal(s.hp,0);const before=structuredClone(s);step(s,{heavy:true});assert.deepEqual(s,before);
+});
+test('optional relic is collected once and healing stays bounded',()=>{
+ const s=newRun();const room=STAGES[0].rooms[1];s.room=1;s.foes=[];s.body={...s.body,x:room.cache.x,y:room.cache.y};s.hp=11;
+ step(s,{});assert.equal(s.relics,1);assert.equal(s.hp,12);const score=s.score;step(s,{});assert.equal(s.relics,1);assert.equal(s.score,score);
+});
