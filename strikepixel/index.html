@@ -37,7 +37,13 @@
           <h1 id="briefing-title">MAKE EVERY<br><span>PIXEL COUNT.</span></h1>
           <p class="intro">Warm concrete. Cold aim. Outplay the relay crew in a compact arena built for cover, movement and a well-timed shot.</p>
           <div class="match-facts"><span><b>3</b> WEAPONS</span><span><b>3</b> OFFLINE BOTS</span><span><b>0</b> ACCOUNTS</span></div>
-          <div class="match-selectors"><label>Match<select id="match-length"><option value="quick">Quick skirmish · 3 points / 2 min</option><option value="arena" selected>Arena match · 8 points / 3 min</option></select></label><label>Crew<select id="difficulty"><option value="casual">Casual · room to learn</option><option value="standard">Standard · stay moving</option></select></label></div>
+          <div class="match-selectors"><label>Match<select id="match-length"><option value="quick">Quick skirmish · 3 points / 2 min</option><option value="arena" selected>Arena match · 8 points / 3 min</option><option value="league">Yard league · 10 rounds</option><option value="marathon">Marathon · 25 points / 5 min</option></select></label><label>Crew<select id="difficulty"><option value="casual">Casual · room to learn</option><option value="standard">Standard · stay moving</option></select></label></div>
+          <div class="tour" id="league" hidden>
+            <label for="stage-choice">Yard league <span id="progress"></span></label>
+            <select id="stage-choice"></select>
+            <div id="objective" role="status"></div>
+            <button id="advance" class="primary" type="button" hidden>Next round</button>
+          </div>
           <button id="start" class="primary" disabled>ENTER THE YARD <span aria-hidden="true">↗</span></button>
           <p id="boot-message" class="boot-message" role="status">Preparing the arena…</p>
           <p class="capture-help">WASD move · Click the arena to capture your mouse · Esc pauses<br>Mouse capture unavailable? Drag to look and press F to fire.</p>

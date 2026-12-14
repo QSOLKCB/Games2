@@ -11,17 +11,45 @@ export const HZ = 60;
 export const DASH_RECHARGE = 62;
 const bounds = {minX: 0, maxX: EXIT, minY: -1, maxY: 1};
 
-function patrol(sector) {
-  return ROUTE[sector].posts.map((x, i) => {
-    const boss = sector === 2, guard = boss || i === 1;
+// A line is a formation, in approach order. S = scout, G = guard,
+// R = fast runner, B = warden. A medical bay follows each warden.
+const rooms = ['Conduit','Mill','Transit','Foundry','Kiln','Casting','Conveyor','Furnace','Shunt','Turbine','Vault','Crown'];
+function route(name, tint, formations) {
+  let gate = 0;
+  const lines = formations.split(' ').map((types, i) => {
+    const posts = [...types].map((_, j) => gate + 215 + j * 112);
+    gate = posts.at(-1) + 92;
+    return {name: rooms[i], gate, posts, types};
+  });
+  return {name, tint, lines, exit: gate + 70};
+}
+export const STAGES = [
+  {name: 'Freight lift', lines: ROUTE, exit: EXIT},
+  route('The rolling mill', '#e8783521', 'SS SG GS SSG B'),
+  route('Switchyard', '#66baff22', 'RS GG SRG RRS SG B'),
+  route('Twin furnaces', '#eb432c24', 'G GS B SSR RG GR SB'),
+  route('Coolant canal', '#34c7ba22', 'SRR SSG RG GSG B RR GB'),
+  route('Redline', '#ea476924', 'RRS GRS RRR RB GS RRG SG RB'),
+  route('Night shift', '#5042bf33', 'GG SGR B SRSG GGS RB RGS SSG GB'),
+  route('Iron orchard', '#a3b34826', 'SGG SRR GRG SB GG RSG B SRRG GGS RB'),
+  route('Pressure core', '#f553342b', 'RRG GSG RB GRGR RGS GB SSR GGR RRR B SGB'),
+  route('Crown assembly', '#e2b53824', 'RSG GGR B RRRR SGRG GB RGS GRSG RB GGG SRRG BB'),
+];
+
+function patrol(stage, sector) {
+  const line = STAGES[stage].lines[sector];
+  return line.posts.map((x, i) => {
+    const type = line.types?.[i] ?? (sector === 2 ? 'B' : i === 1 ? 'G' : 'S');
+    const boss = type === 'B', guard = boss || type === 'G', runner = type === 'R';
     const hp = boss ? 9 : guard ? 4 : 3;
-    return {x, hp, maxHP: hp, guard, boss, face: -1, wind: 0, rest: 25 + 32*i, stun: 0, flash: 0};
+    return {x, hp, maxHP: hp, guard, boss, runner, face: -1, wind: 0, rest: 25 + 32*i, stun: 0, flash: 0};
   });
 }
 
-export function newRun() {
-  return {phase: 'playing', tick: 0, body: createBody2D({x: 32}), face: 1,
-    hp: 8, sector: 0, foes: patrol(0), score: 0, combo: 0, comboTime: 0,
+export function newRun(stage = 0) {
+  if (!Number.isInteger(stage) || !STAGES[stage]) throw new RangeError('Unknown route');
+  return {stage, phase: 'playing', tick: 0, body: createBody2D({x: 32}), face: 1,
+    hp: 8, sector: 0, foes: patrol(stage, 0), score: 0, combo: 0, comboTime: 0,
     dash: 0, dashFace: 1, dashHeld: false, cooldown: 0, riposte: 0, impact: null,
     cut: 0, recovery: 0, guardAge: 0, invulnerable: 0, notice: '', noticeTime: 0, event: ''};
 }
@@ -83,7 +111,7 @@ function updateFoe(s, foe) {
   }
   foe.face = Math.sign(gap) || foe.face;
   if (foe.rest) foe.rest--;
-  if (distance > 32 && distance < 200) foe.x += foe.face;
+  if (distance > 32 && distance < (foe.runner ? 270 : 200)) foe.x += foe.face * (foe.runner ? 2 : 1);
   if (distance <= 46 && !foe.rest) foe.wind = foe.boss ? 19 : 26;
 }
 
@@ -103,7 +131,8 @@ export function step(s, {left = false, right = false, attack = false, guard = fa
   }
   s.dashHeld = Boolean(dash);
   s.guardAge = guard && !s.dash ? Math.min(99, s.guardAge + 1) : 0;
-  const gate = s.foes.some(foe => foe.hp) ? ROUTE[s.sector].gate : EXIT;
+  const {lines, exit} = STAGES[s.stage];
+  const gate = s.foes.some(foe => foe.hp) ? lines[s.sector].gate : exit;
   const speed = s.dash ? 9 : guard ? 1 : 3;
   s.body = stepBody2D(s.body, {x: s.dash ? s.dashFace : axis},
     {profile: 'shmup', bounds: {...bounds, maxX: gate}, motor: {speed}});
@@ -113,12 +142,13 @@ export function step(s, {left = false, right = false, attack = false, guard = fa
     updateFoe(s, foe);
     if (s.phase === 'lost') return;
   }
-  if (!s.foes.some(foe => foe.hp) && s.body.x >= ROUTE[s.sector].gate) {
-    if (s.sector < ROUTE.length - 1) {
-      s.foes = patrol(++s.sector);
-      s.hp = Math.min(8, s.hp + 1);
-      signal(s, 'gate', 'Line open');
-    } else if (s.body.x >= EXIT) {
+  if (!s.foes.some(foe => foe.hp) && s.body.x >= lines[s.sector].gate) {
+    if (s.sector < lines.length - 1) {
+      const repair = s.foes.some(foe => foe.boss);
+      s.foes = patrol(s.stage, ++s.sector);
+      s.hp = repair ? 8 : Math.min(8, s.hp + 1);
+      signal(s, 'gate', repair ? 'Bay reached · full repair' : 'Line open');
+    } else if (s.body.x >= exit) {
       s.phase = 'won';
       s.score += 300 + s.hp * 25;
       signal(s, 'gate', 'Lift reached');

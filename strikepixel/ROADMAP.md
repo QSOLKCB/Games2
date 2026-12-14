@@ -1,5 +1,9 @@
 # Strike Pixel roadmap — 20 November 2026 update
 
+## Campaign expansion for review
+
+Ten league fixtures plus a 25-point marathon. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
+
 **Status:** SP-001 merged in PR #2 and remains the accepted playable baseline.
 SP-002A (CAD graphics, PR #5) is **open and not considered merged**.
 SP-002B (balance, feel, accessibility, sound, menus, offline and performance

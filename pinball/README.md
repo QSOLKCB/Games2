@@ -1,5 +1,11 @@
 # Orbital Pinball
 
+## Campaign play
+
+Each layout has its own gravity, beacon arrangement, target and best score. The first time you reach the goal you can take **Next** immediately or keep playing with your remaining balls. Completing every beacon in a bank still awards 750 points. Asterion keeps your earlier record.
+
+Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
+
 Power up the Asterion Relay table. Each ball can light three numbered bumpers. A full bank awards 750 extra points and relights the targets. The run ends after its third drain.
 
 ## Play
@@ -19,7 +25,7 @@ A/D or the arrows operate the left and right flippers. Hold Space to charge the 
 
 Release the plunger in the marked 42–62% band and carry the ball out of the shooter lane for a 250-point skill shot. One early drain per run can be saved during the first five seconds of a launch. Tap N to nudge a ball back towards the middle. The nudge recharges in two seconds.
 
-The table stores the best completed score on this browser when local storage is available. Sound enables an original orbital bell sequence and mechanical cues. Reduced motion removes the ball trail and expanding bumper rings while keeping the numbered lamps visible.
+The table records scores when you qualify, advance or finish a run on this browser when local storage is available. Sound enables an original orbital bell sequence and mechanical cues. Reduced motion removes the ball trail and expanding bumper rings while keeping the numbered lamps visible.
 
 ## Engine and verification
 
@@ -35,4 +41,4 @@ node scripts/browser-site.mjs
 
 The browser suite uses the repository's external Playwright tooling. See the [development checks](../docs/DEPLOYMENT.md) and [milestones](ROADMAP.md).
 
-One table with a local personal best. Same-runtime replay is covered by tests. Physical controllers, cross-browser numerical identity and sustained hardware frame rates have not been measured.
+Ten layouts with separate local personal bests. Same-runtime replay is covered by tests. Physical controllers, cross-browser numerical identity and sustained hardware frame rates have not been measured.

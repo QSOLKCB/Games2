@@ -1,5 +1,7 @@
 # Circuit Vice — NC agent and gameplay contract
 
+The campaign is a later preview enhancement. Keep the isolated menu in `src/tour.js` consistent with the other standalone packages. Run [campaign checks](../tests/campaigns.test.mjs) and the packaged browser checks when changing progression.
+
 Follow the [Games2 root agent policy](../AGENTS.md), the
 [mandatory development sequence](../docs/DEVELOPMENT_PROCESS.md) and
 [NC-001/002 release gates](ROADMAP.md).

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import {FixedClock} from '../vendor/vanillajs/modules/time/index.js';
-import {HZ, DASH_RECHARGE, newRun, step} from './world.js';
+import {createTour} from './tour.js';
+import {STAGES, HZ, DASH_RECHARGE, newRun, step} from './world.js';
 import {FoundryAudio} from './synth.js';
 import {draw} from './view.js';
 import {registerOffline} from './offline.js';
@@ -52,7 +53,16 @@ function press(id, action) {
   if (state.phase !== 'playing' || sources.has(id)) return;
   sources.set(id, action); taps.add(action);
 }
+const updateTour = createTour('cyber-ninja', STAGES, level =>
+  level.lines.length+' lines · '+level.lines.reduce((n,line)=>n+line.posts.length,0)+' foes', (stage, play) => {
+    if (play) begin(stage);
+    else { prepare(stage); changePhase('ready'); }
+  });
+function prepare(stage) {
+  state = newRun(stage);
+}
 function changePhase(phase) {
+  updateTour(state.stage, phase, phase === 'won');
   state.phase = phase;
   if (phase !== 'playing') synth.quiet();
   clearControls(); previous = null; clock.setPaused(phase !== 'playing'); dirty = true;
@@ -62,15 +72,15 @@ function changePhase(phase) {
   document.documentElement.dataset.phase = phase;
   if (phase === 'playing') field.focus({preventScroll: true});
 }
-function begin() {
-  synth.quiet(); state = newRun(); clock.reset(); changePhase('playing'); synth.cue('start');
+function begin(stage = state.stage) {
+  synth.quiet(); prepare(stage); clock.reset(); changePhase('playing'); synth.cue('start');
 }
 function togglePause() {
   if (state.phase === 'playing') changePhase('paused');
   else if (state.phase === 'paused') changePhase('playing');
 }
-start.addEventListener('click', begin);
-restart.addEventListener('click', begin);
+start.addEventListener('click', () => begin());
+restart.addEventListener('click', () => begin());
 pause.addEventListener('click', togglePause);
 window.addEventListener('blur', () => { if (state.phase === 'playing') changePhase('paused'); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && state.phase === 'playing') changePhase('paused'); });
@@ -107,7 +117,7 @@ function ui() {
   const status = state.riposte ? 'Riposte ready' : energy === DASH_RECHARGE ? 'Ready' : 'Charging';
   if (meter.value !== energy) meter.value = energy;
   if (instrument.textContent !== status) instrument.textContent = status;
-  const values = [state.hp + ' / 8', (state.sector + 1) + ' / 3', String(state.score).padStart(6, '0')];
+  const values = [state.hp + ' / 8', (state.sector + 1) + ' / ' + STAGES[state.stage].lines.length, String(state.score).padStart(6, '0')];
   values.forEach((value, i) => { if (stats[i].textContent !== value) stats[i].textContent = value; });
   const info = PHRASES[state.phase] ?? (state.noticeTime ? state.notice : state.foes.some(foe => foe.hp) ? 'Clear the wardens' : 'Move right to the lift');
   if (message.textContent !== info) message.textContent = info;

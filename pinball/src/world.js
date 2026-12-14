@@ -27,10 +27,28 @@ export function flipper(side, lift) {
   return [PIVOTS[side], FLIP_Y, PIVOTS[side] + direction * LENGTH * Math.cos(angle), FLIP_Y + LENGTH * Math.sin(angle)];
 }
 
-export function newRun() {
-  return {phase: 'playing', tick: 0, ball: {x: 331, y: 455, vx: 0, vy: 0},
+function table(name, goal, gravity, positions) {
+  const bumpers = positions.map(([x,y,r],i)=>({x,y,r,label:['I','II','III','IV','V'][i]}));
+  return {name,goal,gravity,bumpers};
+}
+export const STAGES = [
+  {name:'Asterion', goal:2000, gravity:.033, bumpers:BUMPERS},
+  table('Gemini', 3500, .032, [[90,110,21],[222,110,21],[90,220,21],[222,220,21]]),
+  table('Slingshot', 4500, .034, [[80,103,22],[161,174,26],[240,244,22]]),
+  table('North star', 5500, .031, [[160,86,20],[76,163,22],[244,163,22],[160,244,23]]),
+  table('Sapphire', 7000, .036, [[109,102,22],[212,102,22],[160,175,18],[104,244,22],[216,244,22]]),
+  table('Moonrise', 8000, .030, [[72,125,18],[106,217,22],[192,250,21],[248,151,26]]),
+  table('Solar wind', 9000, .035, [[83,118,21],[166,91,19],[241,156,21],[142,198,23],[205,263,19]]),
+  table('Eclipse', 10500, .036, [[160,111,29],[72,192,22],[245,192,22],[160,255,20]]),
+  table('Zenith', 12000, .032, [[80,100,19],[231,90,20],[158,175,25],[75,245,20],[236,235,22]]),
+  table('Supernova', 15000, .037, [[97,102,24],[223,114,24],[162,177,19],[89,252,21],[229,245,21]]),
+];
+
+export function newRun(stage = 0) {
+  if (!Number.isInteger(stage) || !STAGES[stage]) throw new RangeError('Unknown table');
+  return {stage, phase: 'playing', tick: 0, ball: {x: 331, y: 455, vx: 0, vy: 0},
     serving: true, charge: 0, charging: false, inShooter: true,
-    stock: 3, score: 0, bank: 0, banks: 0, lifts: [0, 0], lastHits: [-100, -100, -100],
+    stock: 3, score: 0, bank: 0, banks: 0, lifts: [0, 0], lastHits: STAGES[stage].bumpers.map(() => -100),
     saveAvailable: true, saveTicks: 0, armedShot: false, skills: 0,
     nudgeWait: 0, nudgeHeld: false, nudges: 0, launches: 0, flips: 0, event: '', notice: 'Hold launch, then release', noticeTime: 240};
 }
@@ -77,7 +95,7 @@ function bumper(s, post, i) {
   s.score += 100;
   s.bank |= 1 << i;
   signal(s, 'bumper', 'Beacon ' + post.label);
-  if (s.bank === 7) {
+  if (s.bank === (1 << STAGES[s.stage].bumpers.length) - 1) {
     s.bank = 0;
     s.banks++;
     s.score += 750;
@@ -132,7 +150,7 @@ export function step(s, {left = false, right = false, launch = false, nudge = fa
   const b = s.ball;
   for (let n = 0; n < SUBSTEPS; n++) {
     if (!s.serving) {
-      b.vy += .033 * DT;
+      b.vy += STAGES[s.stage].gravity * DT;
       b.x += b.vx * DT;
       b.y += b.vy * DT;
       for (const rail of RAILS) capsule(b, rail, 2);
@@ -146,6 +164,7 @@ export function step(s, {left = false, right = false, launch = false, nudge = fa
         s.armedShot = false;
       }
       if (!s.inShooter) capsule(b, [309, 29, 309, 112], 1);
+      const BUMPERS = STAGES[s.stage].bumpers;
       for (let i = 0; i < BUMPERS.length; i++) bumper(s, BUMPERS[i], i);
     }
     for (let i = 0; i < 2; i++) {

@@ -1,5 +1,9 @@
 # Orbital Pinball roadmap
 
+## Campaign expansion for review
+
+Ten layouts with 3–5 beacons and targets from 2,000 to 15,000. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
+
 ## Implementation → Polish → Release Review
 
 | Pass | State | Scope and evidence |

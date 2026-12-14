@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 import {FixedClock} from '../vendor/vanillajs/modules/time/index.js';
 import {createSound2D} from '../vendor/vanillajs/modules/audio2d/index.js';
-import {ViceMission} from './world.js';
+import {createTour} from './tour.js';
+import {STAGES,ViceMission} from './world.js';
 import {ViceView} from './view.js';
 import {registerOffline} from './offline.js';
 const $=id=>document.getElementById(id);
@@ -139,6 +140,7 @@ export function startGame(){
   clock.setPaused(true);let state=world.snapshot(),lastTime=null,frameCount=0;
   document.documentElement.dataset.ready='true';
   function readout(){
+    $('district').textContent=' / DISTRICT '+String(state.stage+9).padStart(2,'0');
     $('health').textContent=state.player.hp+' / 100';
     $('ammo').textContent=state.player.ammo+' / '+state.player.reserve;
     $('score').textContent=String(state.score);
@@ -146,19 +148,23 @@ export function startGame(){
     $('captured').textContent=String(state.counters.captures);
     $('rescued').textContent=state.civilian.state==='rescued'?'SAFE':state.civilian.state==='lost'?'LOST':'AWAITING';
     $('relay').textContent=state.switch.disabled?'OFFLINE':'ACTIVE';
-    $('boss').textContent=state.exitOpen?'DEFEATED':'AT LARGE';
     $('mission-status').textContent=state.phase==='playing'?'MISSION LIVE':state.phase.toUpperCase();
     $('weapon-status').textContent=state.player.reload>0?'RELOADING '+(state.player.reload/60).toFixed(1)+'s':
       state.player.ammo===0?'EMPTY · R':state.player.cooldown>0?'RECOVERING':'READY';
     $('stun-status').textContent=state.player.stunCooldown>0?
       (state.player.stunCooldown/60).toFixed(1)+'s':'READY';
     const boss=state.enemies.find(e=>e.kind==='boss');
-    $('boss').textContent=state.exitOpen?'DEFEATED':'ACTIVE '+Math.ceil(boss.hp/boss.maxHp*100)+'%';
+    $('boss').textContent=!boss.hp||boss.captured?'DEFEATED':'ACTIVE '+Math.ceil(boss.hp/boss.maxHp*100)+'%';
     const event=state.events.at(-1);
     $('notice').textContent=event&&state.tick-event.tick<50&&event.type!=='shot'?
       event.type.replaceAll('-',' ').toUpperCase():'RESPOND · RESCUE · CONTAIN';
   }
+  const updateTour=createTour('narc',STAGES,level=>level.blocks.length+' block'+(level.blocks.length===1?'':'s')+' · '+level.blocks[0].brief,(stage,play)=>{
+    reset(stage);
+    if(play)begin();
+  });
   function panel(message='',reveal=true){
+    updateTour(state.stage,state.phase,state.phase==='victory');
     $('panel').hidden=!reveal;
     if(reveal){
       $('panel-title').textContent=state.phase==='victory'?'DISTRICT SECURED':
@@ -168,7 +174,7 @@ export function startGame(){
         state.counters.rescues+' rescues · '+state.counters.eliminations+' eliminations':
         state.phase==='defeat'?(state.endReason??'Response terminated')+
           ' · Score '+state.score+' · '+state.counters.captures+' arrests':
-        'The grid is live. Rescue the operator, disable the relay and stop the sentinel.');
+        'Follow each street directive. Use E at operators and grid switches. Clear the final exit to secure the district.');
       $('start').textContent=state.phase==='paused'?'RESUME MISSION':'DEPLOY / PLAY';
       $('start').hidden=['defeat','victory'].includes(state.phase);
       $('restart').hidden=state.phase==='ready';
@@ -183,11 +189,12 @@ export function startGame(){
     cancelHeld();state=world.start();clock.setPaused(false);lastTime=null;
     panel('',false);void audio.unlock().catch(()=>{});$('game').focus({preventScroll:true});readout();
   }
-  function reset(){
+  function reset(stage){
     cancelHeld();clock.reset();lastTime=null;audio.pause();audio.resetCursor();
-    state=world.reset();clock.setPaused(true);panel();readout();$('start').focus();
+    state=world.reset(stage);clock.setPaused(true);panel();readout();$('start').focus();
   }
   const onKeyDown=e=>{
+    if(e.target.closest?.('select'))return;
     const key=e.key.toLowerCase();
     if(['arrowup','arrowdown','arrowleft','arrowright',' ','shift'].includes(key))e.preventDefault();
     if((key==='escape'||key==='p')&&!e.repeat){
@@ -209,7 +216,7 @@ export function startGame(){
   $('game').addEventListener('pointerdown',e=>{if(state.phase==='playing'&&e.button===0){keys.add('mouse');}});
   window.addEventListener('pointerup',()=>keys.delete('mouse'));
   $('start').addEventListener('click',begin);
-  $('restart').addEventListener('click',reset);
+  $('restart').addEventListener('click',()=>reset(state.stage));
   $('sound').addEventListener('click',()=>{audio.setMuted(!audio.muted);$('sound').textContent=audio.muted?'SOUND OFF':'SOUND ON';});
   $('music').addEventListener('click',()=>{audio.setMusic(!audio.musicOn);
     $('music').textContent=audio.musicOn?'MUSIC ON':'MUSIC OFF';});

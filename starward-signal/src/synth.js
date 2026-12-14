@@ -32,7 +32,7 @@ export class ArrayAudio {
     if(!this.enabled)return;
     if(s.event)this.cue(s.event);
     if(s.phase!=='playing' || s.tick%30)return;
-    const beat=Math.floor(s.tick/30),root=stationNotes[s.recovered];
+    const beat=Math.floor(s.tick/30),root=stationNotes[s.recovered%stationNotes.length];
     this.note(root*intervals[beat%6],'sine',.41,.023,1.006);
     if(beat%4===0)this.note(root*.5,'triangle',.63,.021);
     if(s.shielding)this.note(root*2,'sine',.17,.015,.8);

@@ -8,5 +8,5 @@ export const game = {
   modules: {
     'modules/time/index.js': '60c1532aaaac36beceb3e81f1a935c59478976b2'
   },
-  files: ['index.html', 'style.css', 'src/app.js', 'src/world.js', 'src/view.js', 'src/synth.js', 'src/record.js', 'src/offline.js', 'LICENSE', 'NOTICE'],
+  files: ['index.html', 'style.css', 'src/app.js', 'src/tour.js', 'src/world.js', 'src/view.js', 'src/synth.js', 'src/record.js', 'src/offline.js', 'LICENSE', 'NOTICE'],
 };

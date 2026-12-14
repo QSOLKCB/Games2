@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b1525">
-<title>Circuit Vice — District 09 | Games2</title>
+<title>Circuit Vice — Districts 09–18 | Games2</title>
 <link rel="stylesheet" href="./style.css"></head><body>
-<header><a id="cabinet-return" href="../">← GAMES2 ARCADE</a><div class="brand">CIRCUIT <strong>VICE</strong><span> / DISTRICT 09</span></div><div class="sound-controls"><button id="sound" type="button" aria-label="Toggle all sound">SOUND ON</button><button id="music" type="button" aria-label="Toggle soundtrack">MUSIC ON</button></div></header>
+<header><a id="cabinet-return" href="../">← GAMES2 ARCADE</a><div class="brand">CIRCUIT <strong>VICE</strong><span id="district"> / DISTRICT 09</span></div><div class="sound-controls"><button id="sound" type="button" aria-label="Toggle all sound">SOUND ON</button><button id="music" type="button" aria-label="Toggle soundtrack">MUSIC ON</button></div></header>
 <main>
 <section class="topbar" aria-label="Mission status">
   <div>HEALTH <b id="health">100 / 100</b></div><div>AMMO <b id="ammo">18 / 90</b></div>
@@ -14,7 +14,13 @@
 <section id="panel" class="panel" role="dialog" aria-labelledby="panel-title">
   <div class="eyebrow">Q S O L  //  RESPONSE DIVISION</div><h1 id="panel-title">CIRCUIT VICE</h1>
   <p id="panel-message">The grid is live. Rescue the operator, disable the relay and stop the sentinel.</p>
-  <div class="actions"><button type="button" id="start">DEPLOY / PLAY</button><button type="button" id="restart" hidden>RESTART MISSION</button></div>
+  <div class="tour">
+  <label for="stage-choice">Districts <span id="progress"></span></label>
+  <select id="stage-choice"></select>
+  <div id="objective" role="status"></div>
+  <button id="advance" type="button" hidden>Next stage</button>
+</div>
+<div class="actions"><button type="button" id="start">DEPLOY / PLAY</button><button type="button" id="restart" hidden>RESTART MISSION</button></div>
   <p class="instructions">WASD / ARROWS MOVE · F / CLICK FIRE · J STUN · E INTERACT / ARREST<br>SHIFT DODGE · R RELOAD · P / ESC PAUSE · M MUTE · N MUSIC</p>
 </section></div>
 <section class="objectives" aria-label="Mission objectives"><div>STATUS <b id="mission-status">READY</b></div>
@@ -25,7 +31,7 @@
 <details><summary>Controls, mission and accessibility</summary><p>Walk up/down/left/right with WASD or arrow keys. Fire with F or left mouse click.
 Use J to stun and E near a stunned opponent to arrest. Use E by the stranded operator to rescue them,
 or by the relay switch to shut down the electrified lane. Shift dodges; R reloads; P or Escape pauses;
-M toggles sound; N toggles the original procedural soundtrack. Enemies telegraph attacks so you can dodge before their strikes land. Once the sentinel is defeated, reach the east evac gate. Survive before the timer expires.
+M toggles sound; N toggles the original procedural soundtrack. Enemies telegraph attacks so you can dodge before their strikes land. Follow the street directive and leave via the indicated gate. Required rescues expire after two minutes. Each new block restores up to 35 health and resets the clock.
 All mission art and sounds are original local procedural work. No accounts, telemetry or network multiplayer.</p></details>
 </main><footer>NC-002 ARCADE POLISH PREVIEW · APACHE-2.0 · ORIGINAL GAME / NO COMMERCIAL IP</footer>
 <script type="module" src="./start.js"></script></body></html>

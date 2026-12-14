@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import {HALF_ROAD, ROAD, SPLITS, SECTORS} from './world.js';
+import {HALF_ROAD, STAGES} from './world.js';
 
 const W=720,H=400,SKY=155,FOCAL=295;
 const palette=[
@@ -42,7 +42,7 @@ function roadway(s) {
   let bend=0,slope=0,previous=0;
   for(let i=0;i<=68;i++){
     const z=2.7*Math.pow(103,i/68), span=z-previous;
-    const k=ROAD.sample(Math.max(0,s.distance-4.6+previous+span/2));
+    const k=STAGES[s.stage].road.sample(Math.max(0,s.distance-4.6+previous+span/2));
     bend+=slope*span+k*span*span/2;slope+=k*span;
     const scale=FOCAL/z;
     rows.push({z,scale,y:SKY+670/z,x:W/2+(bend-s.car.offset*.78)*scale});
@@ -107,15 +107,15 @@ function gantry(c,p,name){
   c.fillStyle='#322b42';c.fillRect(p.x-half,p.y-h,half*2,p.scale*.64);
   if(p.scale>3)label(c,name,p.x,p.y-h+p.scale*.46,Math.max(5,p.scale*.4),'#ffdfa7','center');
 }
-function landmark(c,p,d,t){
+function landmark(c,p,d,t,splits){
   const x=p.x+(d%160?-1:1)*9*p.scale,y=p.y,k=p.scale;
-  if(d<600){
+  if(d<splits[0]){
     line(c,'#56465b',Math.max(1,k*.19),x,y,x,y-4.4*k);
     for(let i=0;i<3;i++){
       const a=t+i*Math.PI*2/3;
       line(c,'#ffe4b0',Math.max(1,k*.16),x,y-4.4*k,x+Math.cos(a)*2*k,y-4.4*k+Math.sin(a)*2*k);
     }
-  }else if(d<1200){
+  }else if(d<splits[1]){
     shape(c,'#84525d',x-2*k,y,x-1.6*k,y-2.5*k,x-.4*k,y-3.2*k,x+1.6*k,y-3*k,x+2.5*k,y);
     line(c,'#d4967a',Math.max(1,k*.19),x-1.55*k,y-2.5*k,x+1.7*k,y-2.3*k);
   }else{
@@ -128,15 +128,16 @@ function landmark(c,p,d,t){
   }
 }
 export function draw(c,s,reduced=false) {
-  c.save();c.scale(c.canvas.width/W,c.canvas.height/H);backdrop(c,s.sector);
+  const {splits,sectors}=STAGES[s.stage];
+  c.save();c.scale(c.canvas.width/W,c.canvas.height/H);backdrop(c,(s.stage+s.sector)%3);
   const rows=roadway(s);
   for(let i=rows.length-2;i>=0;i--)section(c,rows[i],rows[i+1],s);
   const objects=[];
   for(let d=Math.ceil((s.distance-1)/20)*20;d<s.distance+265;d+=20){
     const z=d-s.distance+4.6;
-    objects.push({z,paint:p=>{marker(c,p,-1);marker(c,p,1);if(d%80===0)landmark(c,p,d,reduced?0:s.tick*.018);}});
+    objects.push({z,paint:p=>{marker(c,p,-1);marker(c,p,1);if(d%80===0)landmark(c,p,d,reduced?0:s.tick*.018,splits);}});
   }
-  for(const [i,d] of SPLITS.entries())objects.push({z:d-s.distance+4.6,paint:p=>gantry(c,p,i===2?'FINISH':'CHECKPOINT')});
+  for(const [i,d] of splits.entries())objects.push({z:d-s.distance+4.6,paint:p=>gantry(c,p,i===2?'FINISH':'CHECKPOINT')});
   for(const r of s.rivals)objects.push({z:r.distance-s.distance+4.6,
     paint:p=>coupe(c,p.x+r.offset*p.scale,p.y,p.scale*.021,r.color)});
   objects.push({z:4.6,paint:p=>coupe(c,p.x+s.car.offset*p.scale,p.y,p.scale*.026,s.flash?'#ffe0a0':'#ffad65',s.car.steering,s.burst>0,s.braking)});
@@ -148,6 +149,6 @@ export function draw(c,s,reduced=false) {
     }
   }
   c.fillStyle='#29273b';c.fillRect(14,14,172,25);
-  label(c,'0'+(s.sector+1)+'  /  '+SECTORS[s.sector].toUpperCase(),24,31,12,'#ffdeaa');
+  label(c,'0'+(s.sector+1)+'  /  '+sectors[s.sector].toUpperCase(),24,31,12,'#ffdeaa');
   c.restore();
 }

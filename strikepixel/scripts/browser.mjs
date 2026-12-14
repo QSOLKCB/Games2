@@ -129,6 +129,20 @@ try{
     assert.equal((await inspect(page)).counters.shots,1);assert.equal((await state(page)).score.player,1);
     assert.equal(await page.locator('#offline-status').getAttribute('data-state'),'ready');assert.match(await page.locator('#offline-status').textContent(),/Running the installed offline package/);await context.setOffline(false);
   });
+  await check('league progress resumes in the final fixture and marathon keeps its own limits',async()=>{
+    await page.evaluate(()=>localStorage.setItem('games2.strikepixel.cleared.v1','9'));
+    await page.goto(url);await ready(page);
+    await page.locator('#match-length').selectOption('league');
+    await page.locator('#advance').click();await run(page,80);
+    assert.equal((await state(page)).scoreLimit,20);
+    assert.equal((await state(page)).phase,'playing');
+    await page.keyboard.press('Escape');await resume(page);
+    assert.equal((await state(page)).scoreLimit,20);
+    await page.goto(url);await ready(page);
+    await page.locator('#match-length').selectOption('marathon');await resume(page);
+    assert.equal((await state(page)).scoreLimit,25);
+    assert.ok((await state(page)).timeRemaining>299);
+  });
   assert.deepEqual(errors,[],'no unhandled page errors');await context.close();
   await check('rejected saved settings, denied capture, audio failure and storage failure remain usable',async()=>{
     const c=await browser.newContext(),p=await c.newPage();await p.addInitScript(()=>{

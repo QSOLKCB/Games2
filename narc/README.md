@@ -1,4 +1,10 @@
-# Circuit Vice — District 09 (NC-002 Arcade Polish)
+# Circuit Vice — Districts 09–18
+
+## Campaign play
+
+District 09 is the original mission. Follow the directive at the top of the screen in later districts. Required rescues expire at two minutes. A sweep requires every suspect to be captured or defeated. Follow the arrow to the east or west gate. Each new block refreshes the three-minute clock, restores up to 35 health and replenishes supplies. Score and mission counters carry through the district. Failure restarts that district.
+
+Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
 
 **Original QSOL-IMC offline arcade action game. NC-001 merged as PR #7; NC-002 is a separate gameplay and presentation polish PR awaiting review.**
 Not affiliated with commercial NARC; the original idea was a mechanics reference.
@@ -27,7 +33,7 @@ Browser verification uses a separately provisioned Playwright (CI handles it).
 
 ## Mission
 
-Enter an original retro-future response district. Find the operator, disable the
+Start in District 09. Find the operator, disable the
 electrified lane switch, disarm or defeat suspects, then neutralize the reactor
 sentinel and reach the east evacuation gate before the timer runs out.
 

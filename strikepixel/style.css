@@ -15,3 +15,8 @@ main{max-width:1900px;margin:auto;padding:24px 3vw 0}.arena{position:relative;mi
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 /* Event feedback follows verified combat events, never button presses alone. */
 .hit-marker.active,#damage-vignette.active{opacity:1}
+
+#league:not([hidden]){display:grid;gap:5px;margin:8px 0;font-size:.86rem;color:#c9f4de}
+#league select{padding:6px;color:inherit;background:#132d38;width:100%}
+#league .primary{margin:0;padding:10px}
+.overlay,.end-overlay{overflow:auto;align-items:safe center}

@@ -1,5 +1,9 @@
 # Blade Circuit roadmap
 
+## Campaign expansion for review
+
+Ten routes with 78 defended lines. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
+
 ## Implementation → Polish → Release Review
 
 | Pass | State | Scope and evidence |

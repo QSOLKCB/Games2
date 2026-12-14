@@ -41,5 +41,10 @@ export async function play(options){
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await page.clock.runFor(22500);assert.equal((await page.evaluate(()=>neonApex.inspect())).phase,'lost');
     assert.deepEqual(await page.evaluate(()=>window.lastSounds()),['quiet','loss']);
+    assert.equal(await page.locator('#stage-choice option:enabled').count(),2);
+    await page.locator('#advance').click();await page.clock.runFor(100);
+    assert.equal((await page.evaluate(()=>neonApex.inspect())).stage,1);
+    assert.equal(await page.locator('#best').textContent(),'—');
+    assert.match(await page.locator('#splits').textContent(),/Harbour/);
   });
 }

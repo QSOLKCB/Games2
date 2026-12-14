@@ -70,5 +70,15 @@ export async function play(options) {
     const tapped = await page.evaluate(()=>bladeCircuit.inspect());
     assert.ok(tapped.tick >= 4, 'simulation advanced after restart');
     assert.ok(tapped.cooldown > 0 && tapped.body.x > 32, 'touch dash reached the game');
+    await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+    await context.setOffline(true);
+    await page.reload();await page.locator('html[data-ready="true"]').waitFor();
+    assert.equal(await page.locator('#stage-choice option:enabled').count(),2);
+    await page.locator('#advance').click();
+    await page.clock.runFor(160);
+    const next=await page.evaluate(()=>bladeCircuit.inspect());
+    assert.equal(next.stage,1);assert.ok(next.tick>0);
+    await page.locator('#restart').click();
+    assert.equal((await page.evaluate(()=>bladeCircuit.inspect())).stage,1);
   } finally { await context.close(); }
 }

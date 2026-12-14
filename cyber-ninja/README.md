@@ -1,6 +1,12 @@
 # Blade Circuit
 
-Cross the Glassline Foundry as a repair chassis carrying a glass cutter. The exit lift is beyond three defended gates. Defeat each group, then travel right past its gate. The last warden wears reinforced armor.
+## Campaign play
+
+Clear each line, then move right to open the next gate. Runners marked **»** close the gap twice as fast. Ordinary gates repair one point. Passing a warden before the final line restores your hull in full. Crown Assembly ends with two wardens together.
+
+Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
+
+Cross the Glassline Foundry as a repair chassis carrying a glass cutter. The opening lift is beyond three defended gates. Defeat each group, then travel right past its gate. The last warden wears reinforced armor.
 
 ## Play
 
@@ -35,4 +41,4 @@ node scripts/browser-site.mjs
 
 The browser suite uses the repository's external Playwright tooling. See the [development checks](../docs/DEPLOYMENT.md) and [milestones](ROADMAP.md).
 
-One authored route. Keyboard and on-screen controls. Physical controllers and sustained hardware frame rates have not been measured.
+Ten authored routes. Keyboard and on-screen controls. Physical controllers and sustained hardware frame rates have not been measured.

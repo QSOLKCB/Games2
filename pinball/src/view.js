@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import {WIDTH, HEIGHT, RADIUS, RAILS, BUMPERS, flipper, skillCharge} from './world.js';
+import {WIDTH, HEIGHT, RADIUS, RAILS, STAGES, flipper, skillCharge} from './world.js';
 
 const cream='#f6dba5', gold='#f1b45f', teal='#73cdb7', blue='#568c99';
 function circle(c,x,y,r,color,fill=true,width=1) {
@@ -24,8 +24,6 @@ function table(c){
   circle(c,122,235,37,'#496c71');circle(c,118,228,32,'#6d8c83');circle(c,107,221,9,'#5d7b78');
   c.save();c.translate(122,235);c.rotate(-.45);c.beginPath();c.ellipse(0,0,57,8,0,0,Math.PI);
   c.strokeStyle=gold;c.lineWidth=4;c.stroke();c.restore();
-  word(c,'A S T E R I O N',161,299,cream,16);
-  word(c,'R E L A Y',161,316,teal,11);
   for(const [cx,cy,size] of [[60,220,7],[249,163,6],[105,80,4]]){
     line(c,[cx-size,cy,cx+size,cy],'#8ab5a7',1);line(c,[cx,cy-size,cx,cy+size],'#8ab5a7',1);
   }
@@ -54,7 +52,11 @@ function paintedTable(c) {
 }
 export function draw(c,s,reduced=false){
   c.save();c.scale(c.canvas.width/WIDTH,c.canvas.height/HEIGHT);
+  const BUMPERS=STAGES[s.stage].bumpers;
   paintedTable(c); c.lineCap="round";
+  const {name,goal}=STAGES[s.stage];
+  word(c,name.toUpperCase().split('').join(' '),161,299,cream,14);
+  word(c,s.score>=goal?'CLEARED':'GOAL  /  '+goal,161,316,teal,11);
   for(let i=0;i<BUMPERS.length;i++){
     const p=BUMPERS[i],lit=Boolean(s.bank & (1<<i)),fresh=s.tick-s.lastHits[i]<15;
     circle(c,p.x,p.y+3,p.r+3,'#0c222d');circle(c,p.x,p.y,p.r+1,cream);
@@ -63,8 +65,8 @@ export function draw(c,s,reduced=false){
     if(fresh && !reduced)circle(c,p.x,p.y,p.r+2+(s.tick-s.lastHits[i])*.48,teal,false,1);
     word(c,p.label,p.x,p.y+4,cream,12);
   }
-  for (let i=0;i<3;i++) {
-    const x=134+i*24;
+  for (let i=0;i<BUMPERS.length;i++) {
+    const x=158+(i-(BUMPERS.length-1)/2)*24;
     circle(c,x,339,6,s.bank&(1<<i)?gold:'#38565e');circle(c,x,339,6,cream,false);
   }
   for(let i=0;i<2;i++){

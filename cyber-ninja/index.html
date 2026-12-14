@@ -14,6 +14,12 @@
 <div class="instrument"><div><strong>Slip drive</strong><span id="instrument-value">Ready</span></div><meter id="meter" aria-label="Slip drive recharge" min="0" max="62" value="62"></meter></div>
 <p id="message" role="status">Ready to play</p>
 <p id="instructions">Break the wardens’ line and reach the freight lift. Hold Cut for a three-strike chain. Guard just before impact, then cut for a riposte. Slip dash through a strike while the drive is charged.</p>
+<div class="tour">
+  <label for="stage-choice">Foundry <span id="progress"></span></label>
+  <select id="stage-choice"></select>
+  <div id="objective" role="status"></div>
+  <button id="advance" type="button" hidden>Next stage</button>
+</div>
 <div class="actions"><button type="button" id="start">Enter foundry</button><button type="button" id="pause" disabled>Pause</button><button type="button" id="restart" hidden>Restart</button></div>
 <h3>Run controls</h3><div class="controls"><button type="button" data-control="left"><b>Left</b><kbd>A / ←</kbd></button>
 <button type="button" data-control="right"><b>Right</b><kbd>D / →</kbd></button>

@@ -1,5 +1,9 @@
 # Neon Apex roadmap
 
+## Campaign expansion for review
+
+Ten courses totalling 46.92 km. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
+
 ## Implementation → Polish → Release Review
 
 | Pass | State | Evidence and scope |
