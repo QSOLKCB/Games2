@@ -1,21 +1,4 @@
-# Shadow Raiders (working title)
-
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
-
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
-
-**Catalogue origin:** Shadow Warriors — reference to a genre or mechanic **only**, not a licence or authorization to reproduce any commercial game, trademark, story, assets, maps, ROM or soundtrack. This concept will use an original QSOL-IMC identity.
-
-## Concept
-
-A kinetic side-scrolling martial arts action game with original stage and character designs.
-
-**Candidate VANILLAJS modules to evaluate:** `combat2d, sprite2d, motion2d, sensing`. Names reflect modules present in VANILLAJS main as inspected on 20 November 2026; they are *not* a tested dependency closure or a source pin for a game. Before implementation select an immutable commit, check `MODULES.json`, audit dependencies, tests and licensing, and make a self-contained offline package.
-
-## First playable slice
-
-A complete traversal-and-combat sequence with varied enemies.
-
-**Controls, art, audio, game rules and release details are provisional.** No placeholder game should be registered as playable in `cartridges.json`.
-
-[Project roadmap](ROADMAP.md) · [Agent constraints](AGENTS.md) · [Games2 master roadmap](../ROADMAP.md) · [Original ideas](../docs/GAME_IDEAS.md)
+# Shadow Raiders — The Obsidian Regent
+SHADOW_RAIDERS-001 implementation candidate. Ten original martial-arts raids through 71 districts and 156 adversaries. Clear every formation, evade telegraphed attacks, break shields with heavy kicks, time guards for counters and recover optional relics. Health is restored between districts, with larger recovery after wardens. Campaign saves completed raids only.
+WASD/arrows move in two dimensions; J/Space strike, K heavy kick, L guard, Shift dodge, P/Esc pause. Standard controller and touch controls. Original procedural artwork and opt-in synthesized effects, no external assets or runtime dependencies.
+Run `node shadow-raiders/scripts/build.mjs`, `node shadow-raiders/scripts/verify.mjs`, `node scripts/build-site.mjs`, `node scripts/site-server.mjs` from root; open /Games2/shadow-raiders/. See [roadmap](ROADMAP.md) and [provenance](PROVENANCE.md). Initial release not approved.
