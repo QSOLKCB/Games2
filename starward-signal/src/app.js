@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import {FixedClock} from '../vendor/vanillajs/modules/time/index.js';
-import {HZ, newRun, step, target, position, range, SCAN_RANGE, CAPACITY, tunePhase, TUNE_PERIOD, inBand} from './world.js';
+import {createTour} from './tour.js';
+import {STAGES, HZ, newRun, step, target, position, range, SCAN_RANGE, CAPACITY, tunePhase, TUNE_PERIOD, inBand} from './world.js';
 import {ArrayAudio} from './synth.js';
 import {draw} from './view.js';
 import {registerOffline} from './offline.js';
@@ -50,7 +51,16 @@ function press(id, action) {
   if (state.phase !== 'playing' || sources.has(id)) return;
   sources.set(id, action); taps.add(action);
 }
+const updateTour = createTour('starward-signal', STAGES, level =>
+  level.relays.length+' relays · '+level.seconds+' s', (stage, play) => {
+    if (play) begin(stage);
+    else { prepare(stage); changePhase('ready'); }
+  });
+function prepare(stage) {
+  state = newRun(stage);
+}
 function changePhase(phase) {
+  updateTour(state.stage, phase, phase === 'won');
   state.phase = phase;
   if (phase !== 'playing') synth.quiet();
   clearControls(); previous = null; clock.setPaused(phase !== 'playing'); dirty = true;
@@ -60,15 +70,15 @@ function changePhase(phase) {
   document.documentElement.dataset.phase = phase;
   if (phase === 'playing') field.focus({preventScroll: true});
 }
-function begin() {
-  synth.quiet(); state = newRun(); clock.reset(); changePhase('playing'); synth.cue('start');
+function begin(stage = state.stage) {
+  synth.quiet(); prepare(stage); clock.reset(); changePhase('playing'); synth.cue('start');
 }
 function togglePause() {
   if (state.phase === 'playing') changePhase('paused');
   else if (state.phase === 'paused') changePhase('playing');
 }
-start.addEventListener('click', begin);
-restart.addEventListener('click', begin);
+start.addEventListener('click', () => begin());
+restart.addEventListener('click', () => begin());
 pause.addEventListener('click', togglePause);
 window.addEventListener('blur', () => { if (state.phase === 'playing') changePhase('paused'); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && state.phase === 'playing') changePhase('paused'); });
@@ -101,7 +111,7 @@ for (const button of controls) {
 
 const tuning=document.querySelector('#tuning'),bearing=document.querySelector('#bearing'),needle=document.querySelector('#needle');
 function ui() {
-  const relay=target(state),distance=range(position(state),relay),home=state.recovered===3;
+  const relay=target(state),distance=range(position(state),relay),home=state.recovered===STAGES[state.stage].relays.length;
   // The indicator previews the next simulation tick, when a new command will be sampled.
   const phase=tunePhase(state.tick+1,state.recovered),lock=inBand(phase);
   reserve.value=state.battery;show(power,Math.round(state.battery*100/CAPACITY)+'%');
@@ -109,9 +119,9 @@ function ui() {
   show(bearing,relay.name+' · '+Math.round(distance)+' chart units');
   show(tuning,home?'Port approach':state.shielding?'Deflector up':state.exhausted?'Release deflector':
     distance>SCAN_RANGE?'Find relay range':state.cooldown?'Pulse recharging':lock?'LOCK · pulse now':'Tuning · pulse for one echo');
-  const values = [state.hull+' / 5', state.recovered+' / 3', Math.ceil(state.time/HZ)+' s'];
+  const values = [state.hull+' / 5', state.recovered+' / '+STAGES[state.stage].relays.length, Math.ceil(state.time/HZ)+' s'];
   values.forEach((value, i) => { if (stats[i].textContent !== value) stats[i].textContent = value; });
-  const info = state.phase === 'lost' ? (state.hull ? 'Carrier signal lost' : 'Hull offline') : PHRASES[state.phase] ?? (state.noticeTime ? state.notice : target(state).name+' · '+(state.recovered===3?'return to port':state.echoes+' / 2 echoes'));
+  const info = state.phase === 'lost' ? (state.hull ? 'Carrier signal lost' : 'Hull offline') : PHRASES[state.phase] ?? (state.noticeTime ? state.notice : target(state).name+' · '+(state.recovered===STAGES[state.stage].relays.length?'return to port':state.echoes+' / '+(relay.need??2)+' echoes'));
   if (message.textContent !== info) message.textContent = info;
 }
 const PHRASES = {ready:'Cutter standing by at Port Lumen', paused:'Flight paused', won:'Docked · all transmissions delivered'};

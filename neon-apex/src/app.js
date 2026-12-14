@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import {FixedClock} from '../vendor/vanillajs/modules/time/index.js';
-import {HZ, newRun, step, SPLITS, BOOST_COST} from './world.js';
+import {createTour} from './tour.js';
+import {STAGES, HZ, newRun, step, BOOST_COST} from './world.js';
 import {CoastAudio} from './synth.js';
 import {draw} from './view.js';
 import {registerOffline} from './offline.js';
@@ -50,7 +51,17 @@ function press(id, action) {
   if (state.phase !== 'playing' || sources.has(id)) return;
   sources.set(id, action); taps.add(action);
 }
+const updateTour = createTour('neon-apex', STAGES, level =>
+  (level.road.length/1000).toFixed(2)+' km · +'+level.bonus+' s per gate', (stage, play) => {
+    if (play) begin(stage);
+    else { prepare(stage); changePhase('ready'); }
+  });
+function prepare(stage) {
+  state = newRun(stage);
+  previewCourse();
+}
 function changePhase(phase) {
+  updateTour(state.stage, phase, phase === 'won');
   state.phase = phase;
   if(phase==='won')record(state.tick);
   if (phase !== 'playing') synth.quiet();
@@ -61,15 +72,15 @@ function changePhase(phase) {
   document.documentElement.dataset.phase = phase;
   if (phase === 'playing') field.focus({preventScroll: true});
 }
-function begin() {
-  synth.quiet(); state = newRun(); clock.reset(); changePhase('playing'); synth.cue('start');
+function begin(stage = state.stage) {
+  synth.quiet(); prepare(stage); clock.reset(); changePhase('playing'); synth.cue('start');
 }
 function togglePause() {
   if (state.phase === 'playing') changePhase('paused');
   else if (state.phase === 'paused') changePhase('playing');
 }
-start.addEventListener('click', begin);
-restart.addEventListener('click', begin);
+start.addEventListener('click', () => begin());
+restart.addEventListener('click', () => begin());
 pause.addEventListener('click', togglePause);
 window.addEventListener('blur', () => { if (state.phase === 'playing') changePhase('paused'); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && state.phase === 'playing') changePhase('paused'); });
@@ -102,19 +113,25 @@ for (const button of controls) {
 
 const tow=document.querySelector('#tow'), bestNode=document.querySelector('#best');
 const splitNodes=[...document.querySelectorAll('#splits li span')];
-const recordKey='games2.neon-apex.coast.best-ticks.v1';
+const recordKey=()=> 'games2.neon-apex.'+(state.stage || 'coast')+'.best-ticks.v1';
 function readBest(){
   try{
-    const n=Number(localStorage.getItem(recordKey));
-    return Number.isSafeInteger(n) && n>0 && n<=47*HZ ? n : null;
+    const n=Number(localStorage.getItem(recordKey()));
+    return Number.isSafeInteger(n) && n>0 && n<=(STAGES[state.stage].start+2*STAGES[state.stage].bonus)*HZ ? n : null;
   }catch{return null;}
 }
 let best=readBest();
+function previewCourse() {
+  best=readBest();
+  const course=STAGES[state.stage];
+  splitNodes.forEach((node,i)=>{node.parentNode.firstChild.nodeValue=course.sectors[i]+' ';});
+  document.querySelector('header p').textContent=course.name+' GP';
+}
 const elapsed=ticks=>(ticks/HZ).toFixed(2)+' s';
 function record(ticks){
   const previous=readBest();
   best=Math.min(ticks,previous??Infinity,best??Infinity);
-  try{localStorage.setItem(recordKey,String(best));}catch{}
+  try{localStorage.setItem(recordKey(),String(best));}catch{}
 }
 function ui() {
   reserve.value=state.charge;show(power,state.charge+' / 100');
@@ -124,7 +141,7 @@ function ui() {
   show(bestNode,best===null?'—':elapsed(best));
   const values = [Math.round(state.car.speed*3.6) + ' km/h', (state.time/HZ).toFixed(1)+' s', state.place+' / 4'];
   values.forEach((value, i) => { if (stats[i].textContent !== value) stats[i].textContent = value; });
-  const info = state.phase === 'won' ? 'Finish · place '+state.place+' of 4 · '+(state.tick/HZ).toFixed(2)+' s' : PHRASES[state.phase] ?? (state.noticeTime ? state.notice : 'Next gate · '+SPLITS[state.sector]+' m');
+  const info = state.phase === 'won' ? 'Finish · place '+state.place+' of 4 · '+(state.tick/HZ).toFixed(2)+' s' : PHRASES[state.phase] ?? (state.noticeTime ? state.notice : 'Next gate · '+STAGES[state.stage].splits[state.sector]+' m');
   if (message.textContent !== info) message.textContent = info;
 }
 const PHRASES = {ready:'On the starting grid', paused:'Race paused', lost:'Out of time · restart the race'};

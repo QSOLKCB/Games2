@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import {ROUTE, EXIT} from './world.js';
+import {STAGES} from './world.js';
 
 const W = 640, H = 320, floor = 246;
 const ink = '#15272e', mint = '#a6fbd6', red = '#ff704f', cream = '#ffdeb5';
@@ -92,18 +92,21 @@ function background(c,cam) {
   c.drawImage(backdrop,0,0);
 }
 export function draw(c,s,reduced=false) {
+  const {lines:ROUTE,exit:EXIT,tint}=STAGES[s.stage];
   const cam=Math.max(0,Math.min(EXIT-W+75,s.body.x-190));
   c.save();c.scale(c.canvas.width/W,c.canvas.height/H);
   background(c,cam);
+  if(tint){c.fillStyle=tint;c.fillRect(0,0,W,H);}
   for(const [i,sector] of ROUTE.entries()){
     const x=sector.gate-cam;
     if(x < -90 || x > W+25)continue;
     c.fillStyle='#334749';c.fillRect(x,71,13,175);c.fillRect(x-33,71,54,19);
-    label(c,'0'+(i+1),x-24,85,cream,11);
+    label(c,String(i+1).padStart(2,'0'),x-24,85,cream,11);
     if(i===s.sector && s.foes.some(f=>f.hp))for(let y=98;y<240;y+=11){c.fillStyle=red;c.fillRect(x+4,y,4,6);}
   }
   for(const f of s.foes)if(f.hp){
     machine(c,f.x-cam,f.face,f,s,reduced);
+    if(f.runner)label(c,'>>',f.x-cam-8,151,mint,10);
     const x=f.x-cam-14, y=f.boss?134:159;
     c.fillStyle=ink;c.fillRect(x,y,28,3);c.fillStyle=red;c.fillRect(x,y,28*f.hp/f.maxHP,3);
   }
@@ -119,7 +122,7 @@ export function draw(c,s,reduced=false) {
     }
   }
   c.fillStyle=ink;c.fillRect(16,15,143,27);
-  label(c,'LINE 0'+(s.sector+1)+' / '+ROUTE[s.sector].name.toUpperCase(),24,32,cream,10);
-  if(!s.foes.some(f=>f.hp))label(c,'EXIT  >>',Math.min(W-82,Math.max(25,EXIT-cam-35)),216,mint,14);
+  label(c,'LINE '+String(s.sector+1).padStart(2,'0')+' / '+ROUTE[s.sector].name.toUpperCase(),24,32,cream,10);
+  if(!s.foes.some(f=>f.hp))label(c,s.sector+1===ROUTE.length?'EXIT  >>':'NEXT  >>',Math.min(W-82,Math.max(25,EXIT-cam-35)),216,mint,14);
   c.restore();
 }

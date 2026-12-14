@@ -11,5 +11,5 @@ export const game = {
     'modules/math/index.js': '45e5fc4d6c6daa472a89fa59c80e6fd70b2c1455',
     'modules/road-arcade/index.js': '48dea1329eabcfe5a24f7931ca3c1c26a83ac231'
   },
-  files: ['index.html', 'style.css', 'src/app.js', 'src/world.js', 'src/view.js', 'src/synth.js', 'src/offline.js', 'LICENSE', 'NOTICE'],
+  files: ['index.html', 'style.css', 'src/app.js', 'src/tour.js', 'src/world.js', 'src/view.js', 'src/synth.js', 'src/offline.js', 'LICENSE', 'NOTICE'],
 };

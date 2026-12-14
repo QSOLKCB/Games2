@@ -1,5 +1,11 @@
 # Strike Pixel
 
+## Campaign play
+
+Choose **Yard league** in the Match menu. Win each fixture to unlock the next. Draws and losses leave it available to retry. The round changes the seed, clock and score goal while keeping your selected crew difficulty. All fixtures use Sunrelay Yard. **Marathon** is a separate match with a 25-point target and a five-minute limit.
+
+Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
+
 **SP-001: playable preview, merged in PR #2. Unreleased.**
 
 **Implementation → Polish → Release Review:** SP-001 implementation is complete;

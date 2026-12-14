@@ -3,7 +3,7 @@
 import {createProjection25D,projectPoint25D,projectScene25D}
  from '../vendor/vanillajs/modules/projection25d/index.js';
 import {rasterViceSprites} from './art.js';
-import {STREET_PROPS,streetPropBounds,ENEMY_BALANCE} from './world.js';
+import {STAGES,STREET_PROPS,streetPropBounds,ENEMY_BALANCE} from './world.js';
 import {vicePose} from './animation.js';
 export const SCREEN=Object.freeze({width:960,height:540});
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
@@ -26,8 +26,8 @@ function text(c,value,x,y,size=16,color='#f7f4e6',align='left'){
 }
 function disc(c,x,y,r,color){c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();}
 /** Ground patches use the exact same padded bounds as movement obstruction. */
-export function projectedStreetFootprints(projection){
-  return STREET_PROPS.map(prop=>{
+export function projectedStreetFootprints(projection,props=STREET_PROPS){
+  return props.map(prop=>{
     const bounds=streetPropBounds(prop);
     const min=projectPoint25D(projection,[bounds.minX/32,0,bounds.minY/32]);
     const max=projectPoint25D(projection,[bounds.maxX/32,0,bounds.maxY/32]);
@@ -48,18 +48,19 @@ export class ViceView{
     const c=this.ctx,w=960,h=540,t=state.tick,cam=clamp(state.player.body.x-265,0,360);
     // Reuse immutable VANILLAJS camera and static-geometry projections while
     // the player/camera are stationary, without caching any authoritative state.
-    if(!this.sceneCache||this.sceneCache.cam!==cam){
+    const district=STAGES[state.stage??0],plan=district.blocks[state.block??0];
+    if(!this.sceneCache||this.sceneCache.cam!==cam||this.sceneCache.plan!==plan){
       const projector=createProjection25D({viewport:[960,540],origin:[(cam+480)/32,9.3],
         pixelsPerUnit:32,heightRise:.85,heightShear:.08,shadowDirection:[.55,.3]});
-      this.sceneCache={cam,projector,
+      this.sceneCache={plan,cam,projector,
         buildings:projectScene25D(projector,stages),
-        footprints:projectedStreetFootprints(projector)};
+        footprints:projectedStreetFootprints(projector,plan.props)};
       this.projectorBuilds++;
     }
     const {projector,buildings,footprints}=this.sceneCache;
     const point=(x,y,elevation=0)=>projectPoint25D(projector,[x/32,elevation,y/32]);
     const gradient=c.createLinearGradient(0,0,0,520);
-    gradient.addColorStop(0,'#07101c');gradient.addColorStop(.52,'#18304b');gradient.addColorStop(1,'#39616b');
+    gradient.addColorStop(0,'#07101c');gradient.addColorStop(.52,['#18304b','#663b56','#275159','#855043'][state.stage%4]??'#18304b');gradient.addColorStop(1,'#39616b');
     c.fillStyle=gradient;c.fillRect(0,0,w,h);
     // Original procedural skyline: visually continuous, modest geometry budget.
     for(let i=0;i<37;i++){
@@ -193,17 +194,20 @@ export class ViceView{
           ['shot','stun'].includes(e.type)?Math.max(3,r*.7):r,0,Math.PI*2);c.stroke();
       }
     }
-    const exit=anchor(1260,355);
+    const exit=anchor(plan.exit,355);
     c.fillStyle=state.exitOpen?'rgba(81,251,193,.2)':'rgba(255,92,133,.12)';
     c.fillRect(exit[0],190,43,230);stroke(c,exit[0],190,exit[0],420,state.exitOpen?'#6fffd0':'#fd648a',4);
     if(exit[0]>-80&&exit[0]<1040)text(c,state.exitOpen?'EVAC READY':'GATE LOCKED',exit[0]-18,180,14,
       state.exitOpen?'#9affdf':'#ffb2cd');
     // Compact overlay for diegetic objective direction.
     c.fillStyle='rgba(5,17,29,.78)';c.fillRect(18,18,440,52);
-    text(c,'DISTRICT 09  /  NIGHT RESPONSE',32,40,17,'#f5f2e9');
-    const directive=state.civilian.state==='waiting'?'RESCUE THE OPERATOR':
-      !state.switch.disabled?'DISABLE THE LIVE GRID':
-      !state.exitOpen?'STOP THE REACTOR SENTINEL':'REACH THE EVAC GATE →';
+    text(c,'DISTRICT '+String(9+(state.stage??0)).padStart(2,'0')+'  /  '+plan.name.toUpperCase()+'  '+((state.block??0)+1)+'/'+district.blocks.length,32,40,17,'#f5f2e9');
+    const toward=x=>x<state.player.body.x?' ←':' →';
+    const remaining=state.enemies.filter(e=>!e.captured&&e.hp>0&&(plan.sweep||e.kind==='boss'));
+    const directive=plan.rescue&&state.civilian.state==='waiting'?'E · RESCUE OPERATOR'+toward(state.civilian.x):
+      plan.grid&&!state.switch.disabled?'E · DISABLE GRID'+toward(state.switch.x):
+      remaining.length?(plan.sweep?'CLEAR STREET · '+remaining.length+' LEFT':'STOP THE SENTINEL')+toward(remaining[0].x):
+      'REACH THE EVAC GATE'+toward(plan.exit);
     text(c,directive,32,59,13,'#7af7dc');
     this.lastFrame={camera:cam,actors:actors.length,bullets:state.bullets.length,
       footprintCount:footprints.length,projectorBuilds:this.projectorBuilds,

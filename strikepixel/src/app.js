@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+import {createTour} from './tour.js';
+import {ROUNDS,matchOptions} from './league.js';
 import {StrikeMatch,ARENA,WEAPON_NAMES} from './world.js';
 import {ArenaRenderer} from './render.js';
 import {StrikeAudio} from './audio.js';
@@ -21,7 +23,22 @@ export async function startGame(){
     $('sensitivity').value=settings.sensitivity;$('sensitivity-value').textContent=settings.sensitivity.toFixed(1)+'×';
   }
   showSettings();
-  const options=()=>({difficulty:settings.difficulty,scoreLimit:settings.match==='quick'?3:8,durationTicks:settings.match==='quick'?7200:10800});
+  let round=0;
+  const options=()=>matchOptions(settings,round);
+  const updateTour=createTour('strikepixel',ROUNDS,level=>
+    'Win · '+level.scoreLimit+' points / '+level.durationTicks/60+' s',(index,play)=>{
+      round=index;
+      if(play)begin();
+      else briefing();
+    });
+  function showLeague(){
+    const league=$('league');
+    league.hidden=settings.match!=='league';
+    if(league.hidden)return;
+    const ended=state.phase==='ended';
+    $(ended?'restart':'start').before(league);
+    updateTour(round,state.phase,ended&&state.outcome==='victory');
+  }
   let match=new StrikeMatch(options()),state=match.snapshot(),weapon=0,yaw=state.player.yaw,pitch=state.player.pitch;
   let previousTime=null,stopped=false,contextLost=false,hitUntil=0,hurtUntil=0,noticeUntil=0;
   const actions=new Actions(),pad=new FlightGamepad(),padButtons=new Set();
@@ -43,6 +60,7 @@ export async function startGame(){
   function syncPhase(){
     const playing=state.phase==='playing',paused=state.phase==='paused',ended=state.phase==='ended';
     document.body.dataset.phase=state.phase;
+    showLeague();
     $('briefing').hidden=playing||ended;$('hud').hidden=state.phase==='ready';$('end-screen').hidden=!ended;
     $('pause').disabled=!playing;$('match-length').disabled=paused;$('difficulty').disabled=paused;
     $('briefing-title').innerHTML=paused?'TAKE A<br><span>BREATHER.</span>':'MAKE EVERY<br><span>PIXEL COUNT.</span>';
@@ -60,7 +78,7 @@ export async function startGame(){
     state=match.pause();clock.setPaused(true);cancelInput();void audio.suspend();syncPhase();
     $('boot-message').textContent=reason;$('start').focus({preventScroll:true});
   }
-  function end(){clock.setPaused(true);cancelInput();void audio.suspend();syncPhase();$('restart').focus({preventScroll:true});}
+  function end(){clock.setPaused(true);cancelInput();void audio.suspend();syncPhase();$(settings.match==='league'&&!$('advance').hidden?'advance':'restart').focus({preventScroll:true});}
   function activateAudio(){void audio.enable().catch(()=>{$('settings-status').textContent='Audio is unavailable. The match remains playable without sound.';});}
   function begin(){
     if(contextLost||stopped)return;
@@ -110,7 +128,7 @@ export async function startGame(){
   }
   function updateHud(){
     $('score-player').textContent=state.score.player;$('score-bots').textContent=state.score.bots;
-    $('match-goal').textContent='FIRST TO '+state.scoreLimit;
+    $('match-goal').textContent=(settings.match==='league'?'R'+(round+1)+' / ':'')+'FIRST TO '+state.scoreLimit;
     const remaining=Math.ceil(state.timeRemaining);$('timer').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');
     $('health').textContent=Math.ceil(state.player.health);$('armour').textContent=Math.ceil(state.player.armour);
     $('health-fill').style.width=(100*state.player.health/state.player.maxHealth)+'%';$('ammo').textContent=state.player.ammo;$('reserve').textContent=state.player.reserve;
@@ -131,7 +149,8 @@ export async function startGame(){
     if(!stopped)requestAnimationFrame(frame);
   }
   $('start').addEventListener('click',begin);$('restart').addEventListener('click',begin);
-  $('back').addEventListener('click',()=>{cancelInput();match=new StrikeMatch(options());state=match.snapshot();yaw=state.player.yaw;pitch=state.player.pitch;weapon=0;syncPhase();$('boot-message').textContent='Ready for another run.';$('start').focus();});
+  $('back').addEventListener('click',briefing);
+  function briefing(){cancelInput();match=new StrikeMatch(options());state=match.snapshot();yaw=state.player.yaw;pitch=state.player.pitch;weapon=0;syncPhase();$('boot-message').textContent='Ready for another run.';$('start').focus();}
   $('pause').addEventListener('click',()=>pause());
   $('cabinet-return').addEventListener('click',()=>pause('Returning to the arcade.'));
   window.addEventListener('blur',()=>pause('Focus lost. Resume when ready.'));
@@ -157,7 +176,7 @@ export async function startGame(){
     try{
       const next=validateSettings({kind:SETTINGS_KEY,sensitivity:Number($('sensitivity').value),invertY:$('invert-y').checked,
         music:$('music').checked,effects:$('effects').checked,difficulty:$('difficulty').value,match:$('match-length').value});
-      settings=next;showSettings();audio.setMusic(settings.music);audio.setEffects(settings.effects);
+      settings=next;showSettings();if(id==='match-length')showLeague();audio.setMusic(settings.music);audio.setEffects(settings.effects);
       try{localStorage.setItem(SETTINGS_KEY,JSON.stringify(settings));storageAvailable=true;$('settings-status').textContent='Field settings saved on this device.';}
       catch{storageAvailable=false;$('settings-status').textContent='Settings work for this visit; browser storage is unavailable.';}
     }catch{showSettings();$('settings-status').textContent='Invalid setting rejected. Your previous settings remain active.';}

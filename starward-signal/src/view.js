@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import {PORT,RELAYS,WIDTH,HEIGHT,SCAN_RANGE,position,target,inBand,tunePhase,range} from './world.js';
+import {PORT,STAGES,WIDTH,HEIGHT,SCAN_RANGE,position,target,inBand,tunePhase,range} from './world.js';
 
 const W=720,H=400,sea='#102935',foam='#a8e5d2',ivory='#ffe5a4',amber='#ffa575';
 const clip=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
@@ -61,7 +61,7 @@ function relay(c,x,y,relay,active,done,echoes){
   path(c,'#233f48',0,-18,10,0,-22,18,10,0,22);path(c,col,2,-18,10,0,-22,18,10,0,22,-18,10);
   ring(c,0,0,5,col,1,true);path(c,col,2,-22,-4,-29,-12,-30,-23);path(c,col,2,22,-4,29,-12,30,-23);
   label(c,relay.mark+' / '+relay.name.toUpperCase(),0,40,col,10,'center');
-  if(active)for(let i=0;i<2;i++)ring(c,-5+i*10,29,2.6,col,1,i<echoes);
+  if(active)for(let i=0;i<(relay.need??2);i++)ring(c,(relay.need===3?-10:-5)+i*10,29,2.6,col,1,i<echoes);
   c.restore();
 }
 function ship(c,x,y,heading,thrust,hit){
@@ -72,6 +72,7 @@ function ship(c,x,y,heading,thrust,hit){
   path(c,'#548b8d',0,11,0,-6,-4,-1,0,-6,4);c.restore();
 }
 export function draw(c,s,reduced=false) {
+  const RELAYS=STAGES[s.stage].relays;
   const player=position(s),ox=clip(player.x-W/2,0,WIDTH-W),oy=clip(player.y-H/2,0,HEIGHT-H);
   c.save();c.scale(c.canvas.width/W,c.canvas.height/H);field(c,ox,oy,reduced);
   c.save();c.translate(-ox,-oy);
@@ -110,14 +111,14 @@ export function draw(c,s,reduced=false) {
   }
   c.fillStyle='#102834';c.fillRect(12,12,196,43);label(c,'BEARING / '+t.name.toUpperCase(),21,29,ivory);
   const near=range(player,t)<=SCAN_RANGE,locked=inBand(tunePhase(s.tick+1,s.recovered));
-  label(c,s.recovered===3?'RETURN TO PORT':!near?Math.round(range(player,t))+' UNITS':
+  label(c,s.recovered===RELAYS.length?'RETURN TO PORT':!near?Math.round(range(player,t))+' UNITS':
     s.shielding?'DEFLECTOR UP':s.cooldown?'PULSE RECHARGING':locked?'LOCK / PULSE NOW':'RELAY IN RANGE',21,45,foam);
   const mx=W-122,my=14,mw=108,mh=60;
   c.fillStyle='#0e2630';c.fillRect(mx,my,mw,mh);c.strokeStyle='#688b8b';c.strokeRect(mx,my,mw,mh);
   const chart=p=>[mx+4+p.x/WIDTH*(mw-8),my+4+p.y/HEIGHT*(mh-8)];
   const dot=(p,col,r)=>ring(c,...chart(p),r,col,1,true);
   const stations=[PORT,...RELAYS,PORT];
-  for(let i=0;i<4;i++)path(c,i<s.recovered?'#8fbbac':'#3f6266',1,...chart(stations[i]),...chart(stations[i+1]));
+  for(let i=0;i<stations.length-1;i++)path(c,i<s.recovered?'#8fbbac':'#3f6266',1,...chart(stations[i]),...chart(stations[i+1]));
   ring(c,...chart(t),4.8,ivory);
   dot(PORT,foam,2.3);RELAYS.forEach((r,i)=>dot(r,i===s.recovered?ivory:'#6a8785',2.4));dot(player,'#fff4d7',3);
   c.restore();

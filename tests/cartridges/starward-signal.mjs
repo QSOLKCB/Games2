@@ -23,6 +23,9 @@ export async function play(options){
     if(!measured){await measureDraw(page,'starward-signal',options.artifacts,{ping:true,up:true});measured=true;}
   });
   await timedPlay(options,'starward-signal',async page=>{
+    // Simulate a denied write at the end of the flight. The next chart must
+    // still be playable for the current visit.
+    await page.evaluate(()=>{Storage.prototype.setItem=()=>{throw new Error('storage unavailable');};});
     await watchSound(page,'ArrayAudio');
     const held=new Set();
     for(let i=0;i<220;i++){
@@ -36,6 +39,11 @@ export async function play(options){
     const flight=await page.evaluate(()=>starwardSignal.inspect());
     assert.equal(flight.phase,'won');assert.equal(flight.recovered,3);assert.ok(flight.cleared>0);
     assert.deepEqual(await page.evaluate(()=>window.lastSounds()),['quiet','dock']);
+    assert.match(await page.locator('#progress').textContent(),/session only/);
+    await page.locator('#advance').click();
+    await page.clock.runFor(120);
+    assert.equal((await page.evaluate(()=>starwardSignal.inspect())).stage,1);
+    assert.equal(await page.locator('#stat1').textContent(),'0 / 4');
     await page.locator('#restart').click();await page.setViewportSize({width:320,height:720});
     const pad=page.locator('[data-control="shield"]');await pad.scrollIntoViewIfNeeded();
     const bounds=await pad.boundingBox(),touch=await page.context().newCDPSession(page);

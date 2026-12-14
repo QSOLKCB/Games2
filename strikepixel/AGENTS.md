@@ -1,5 +1,7 @@
 # Strike Pixel — local agent rules
 
+The campaign is a later preview enhancement. Keep the isolated menu in `src/tour.js` consistent with the other standalone packages. Run [campaign checks](../tests/campaigns.test.mjs) and the packaged browser checks when changing progression.
+
 Read [Games2 root AGENTS.md](../AGENTS.md) first; it remains authoritative for repository policy.
 
 This directory owns the **Strike Pixel game**. It does not own VANILLAJS physics/math modules, other Games2 games or their documentation.

@@ -12,6 +12,12 @@
 <div class="ticker"><span aria-hidden="true">◆</span><p id="message" role="status">Ready</p></div>
 </section><section class="deck" aria-label="Race controls">
 <h2>Race controls</h2><p class="intro">Beat the clock to each timing gate. Tuck in behind a rival to fill the turbo. Hold throttle and tap Boost to spend 35 charge.</p>
+<div class="tour">
+  <label for="stage-choice">Grand tour <span id="progress"></span></label>
+  <select id="stage-choice"></select>
+  <div id="objective" role="status"></div>
+  <button id="advance" type="button" hidden>Next stage</button>
+</div>
 <div class="actions"><button id="start" type="button">Start race</button><button id="pause" disabled type="button">Pause</button><button id="restart" hidden type="button">Restart</button></div>
 <div class="controls" aria-label="On-screen controls"><button type="button" data-control="left"><b>Left</b><kbd>A / ←</kbd></button>
 <button type="button" data-control="right"><b>Right</b><kbd>D / →</kbd></button>

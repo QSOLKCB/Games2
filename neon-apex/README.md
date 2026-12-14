@@ -1,5 +1,11 @@
 # Neon Apex
 
+## Campaign play
+
+Finish before the clock expires to advance in any position. Each preview shows the course distance and the bonus seconds for each intermediate gate. Later courses link longer bends and faster rivals. Each course keeps its own best time. Saffron Coast retains your previous record.
+
+Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
+
 **Saffron Coast GP.** Race three independent rivals through the salt flats, the switchbacks and the sunset viaduct. Each checkpoint extends the clock. Crossing the finish locks your place and time.
 
 ## Play

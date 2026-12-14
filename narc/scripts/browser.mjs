@@ -227,6 +227,18 @@ try{
     assert.equal((await inspect(p)).state.phase,'playing');
     await context.setOffline(false);
   });
+  await check('invalid district progress is ignored and a saved district resumes at its first block',async()=>{
+    await p.evaluate(()=>localStorage.setItem('games2.narc.cleared.v1','11'));
+    await p.reload();await p.locator('html[data-ready="true"]').waitFor();
+    assert.equal(await p.locator('#stage-choice option:enabled').count(),1);
+    await p.evaluate(()=>localStorage.setItem('games2.narc.cleared.v1','9'));
+    await p.reload();await p.locator('html[data-ready="true"]').waitFor();
+    await p.locator('#advance').click();await p.waitForFunction(()=>circuitVice.inspect().state.tick>5);
+    const {state}=await inspect(p);
+    assert.equal(state.stage,9);assert.equal(state.block,0);
+    await p.keyboard.press('Escape');await p.locator('#restart').click();
+    assert.equal((await inspect(p)).state.stage,9);
+  });
   await check('no browser exceptions and responsive mission viewport',async()=>{
     assert.deepEqual(errors,[]);
     await p.setViewportSize({width:390,height:840});

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import {FixedClock} from '../vendor/vanillajs/modules/time/index.js';
-import {HZ, skillCharge, newRun, step} from './world.js';
+import {createTour} from './tour.js';
+import {STAGES, HZ, skillCharge, newRun, step} from './world.js';
 import {RelayAudio} from './synth.js';
 import {loadBest, recordBest} from './record.js';
 import {draw} from './view.js';
@@ -53,10 +54,24 @@ function press(id, action) {
   if (state.phase !== 'playing' || sources.has(id)) return;
   sources.set(id, action); taps.add(action);
 }
+const updateTour = createTour('pinball', STAGES, level =>
+  level.goal+' points · '+level.bumpers.length+' beacons', (stage, play) => {
+    if (state.phase === 'playing' || state.phase === 'paused') {
+      recordBest(best, state.score, undefined, state.stage);
+    }
+    if (play) begin(stage);
+    else { prepare(stage); changePhase('ready'); }
+  });
+function prepare(stage) {
+  state = newRun(stage);
+  best = loadBest(undefined, stage);
+  document.querySelector('header p').textContent = STAGES[stage].name + ' Relay';
+}
 function changePhase(phase) {
+  updateTour(state.stage, phase, state.score >= STAGES[state.stage].goal);
   state.phase = phase;
   if (phase !== 'playing') synth.quiet();
-  if (phase === 'over') best = recordBest(best, state.score);
+  if (phase === 'over') best = recordBest(best, state.score, undefined, state.stage);
   clearControls(); previous = null; clock.setPaused(phase !== 'playing'); dirty = true;
   start.hidden = phase !== 'ready'; restart.hidden = phase === 'ready';
   pause.disabled = !['playing', 'paused'].includes(phase);
@@ -64,15 +79,15 @@ function changePhase(phase) {
   document.documentElement.dataset.phase = phase;
   if (phase === 'playing') field.focus({preventScroll: true});
 }
-function begin() {
-  synth.quiet(); state = newRun(); clock.reset(); changePhase('playing'); synth.cue('start');
+function begin(stage = state.stage) {
+  synth.quiet(); prepare(stage); clock.reset(); changePhase('playing'); synth.cue('start');
 }
 function togglePause() {
   if (state.phase === 'playing') changePhase('paused');
   else if (state.phase === 'paused') changePhase('playing');
 }
-start.addEventListener('click', begin);
-restart.addEventListener('click', begin);
+start.addEventListener('click', () => begin());
+restart.addEventListener('click', () => begin());
 pause.addEventListener('click', togglePause);
 window.addEventListener('blur', () => { if (state.phase === 'playing') changePhase('paused'); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && state.phase === 'playing') changePhase('paused'); });
@@ -116,7 +131,7 @@ function ui() {
   if (bestNode.textContent !== bestText) bestNode.textContent = bestText;
   const values = [String(state.score).padStart(6, '0'), Math.min(3, 4 - state.stock) + ' / 3', String(state.banks)];
   values.forEach((value, i) => { if (stats[i].textContent !== value) stats[i].textContent = value; });
-  const info = PHRASES[state.phase] ?? (state.noticeTime ? state.notice : state.serving ? 'Hold launch, then release' : 'Light the three beacons');
+  const info = PHRASES[state.phase] ?? (state.noticeTime ? state.notice : state.serving ? 'Hold launch, then release' : 'Light every beacon');
   if (message.textContent !== info) message.textContent = info;
 }
 const PHRASES = {ready: 'Table on standby', paused: 'Table paused', over: 'Flight complete · final score locked'};
@@ -128,7 +143,13 @@ function frame(now) {
       for (const action of sources.values()) input[action] = true;
       for (const action of taps) input[action] = true;
       taps.clear();
+      const goal = STAGES[state.stage].goal;
+      const previousScore = state.score;
       step(state, input);
+      if (previousScore < goal && state.score >= goal) {
+        best = recordBest(best, state.score, undefined, state.stage);
+        updateTour(state.stage, state.phase, true);
+      }
       synth.tick(state);
       if (state.phase !== 'playing') changePhase(state.phase);
     });

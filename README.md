@@ -10,6 +10,27 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 
 **Insert cartridge. Press start. Own the game.**
 
+## Longer runs in all six previews
+
+| Game | Campaign |
+| --- | --- |
+| [Strike Pixel](strikepixel/README.md) | Ten league fixtures plus a 25-point marathon |
+| [Circuit Vice](narc/README.md) | Ten districts with 40 linked street sections |
+| [Blade Circuit](cyber-ninja/README.md) | Ten routes with 78 defended lines |
+| [Neon Apex](neon-apex/README.md) | Ten courses totalling 46.92 km |
+| [Starward Signal](starward-signal/README.md) | Ten charts with 3–12 relays each |
+| [Orbital Pinball](pinball/README.md) | Ten layouts with 3–5 beacons and targets from 2,000 to 15,000 |
+
+Play the opening stage for a quick run. Choose **Next** after clearing it, or
+**Continue** on a later visit. In Strike Pixel, select **Yard league** under
+**Match** first. Unlocked stages can be replayed in any order. The browser
+stores the number cleared per game under `games2.<slug>.cleared.v1`. Clearing
+site data removes progress. If storage is unavailable, progress lasts until
+you leave the page. There are no mid-stage saves.
+
+Run `bun test tests/campaigns.test.mjs` for the campaign checks. The full
+repository suite also runs these checks with the existing Node test runner.
+
 **Strike Pixel SP-001 merged in PR #2** as a playable preview. The Cartridge
 Cabinet **merged in PR #3**, adding an original arcade launcher and a verified collection build for
 GitHub Pages. Concept cartridges are clearly labelled coming soon and cannot

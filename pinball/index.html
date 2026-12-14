@@ -13,7 +13,13 @@
 <div><dt>Relays</dt><dd id="stat2">0</dd></div></dl>
 <div class="instrument"><div><strong>Launch charge</strong><span id="instrument-value">0%</span></div><div class="gauge"><meter id="meter" aria-label="Plunger charge" min="0" max="100" value="0"></meter><span class="skill-zone" aria-hidden="true"></span></div><div class="log"><span>Personal best</span><output id="best" aria-live="off">0</output></div></div>
 <p id="message" role="status">Ready to play</p>
-<p id="instructions">Hold Launch to compress the plunger, then release. Release at 42–62% for a skill shot. Complete the three beacons for a relay bonus. Nudge a trapped ball free.</p>
+<p id="instructions">Hold Launch to compress the plunger, then release. Release at 42–62% for a skill shot. Complete all beacons for a relay bonus. Nudge a trapped ball free.</p>
+<div class="tour">
+  <label for="stage-choice">Orbit cup <span id="progress"></span></label>
+  <select id="stage-choice"></select>
+  <div id="objective" role="status"></div>
+  <button id="advance" type="button" hidden>Next stage</button>
+</div>
 <div class="actions"><button type="button" id="start">Power table</button><button type="button" id="pause" disabled>Pause</button><button type="button" id="restart" hidden>Restart</button></div>
 <h3>Table controls</h3><div class="controls"><button type="button" data-control="left"><b>Left flip</b><kbd>A / ←</kbd></button>
 <button type="button" data-control="right"><b>Right flip</b><kbd>D / →</kbd></button>

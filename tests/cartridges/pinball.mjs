@@ -80,5 +80,11 @@ export async function play(options) {
     const tapped = await page.evaluate(()=>orbitalPinball.inspect());
     assert.ok(tapped.tick >= 4, 'simulation advanced after restart');
     assert.equal(tapped.launches, 1, 'touch launch reached the game');
+    await page.evaluate(()=>localStorage.setItem('games2.pinball.cleared.v1','9'));
+    await page.reload();await page.locator('html[data-ready="true"]').waitFor();
+    await page.locator('#advance').click();await page.clock.runFor(100);
+    const cup=await page.evaluate(()=>orbitalPinball.inspect());
+    assert.equal(cup.stage,9);assert.equal(cup.lastHits.length,5);
+    assert.equal(Number(await page.locator('#best').textContent()),0);
   } finally { await context.close(); }
 }
