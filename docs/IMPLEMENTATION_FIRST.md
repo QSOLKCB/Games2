@@ -44,7 +44,9 @@ See [integration contract](ENGINE_INTEGRATION.md).
 
 Owner requested the next title after PR #20: PLATFORMER-001 is an early
 platform-only candidate using accepted A2-002A mechanics. The full ARCADE2
-handoff remains held; 32 further concepts remain after this candidate.
+handoff remains held. PLATFORMER-001 merged (#21); the owner selected Shadow Raiders
+next. SHADOW_RAIDERS-001 uses existing Games2/VANILLAJS mechanics without importing
+unqualified ARCADE2 lab source. 31 further concepts remain after this candidate.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.

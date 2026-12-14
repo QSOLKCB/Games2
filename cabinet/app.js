@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['shadow-raiders', ['Obsidian raids', '10 raids', 'Clear 71 districts using strikes, heavy kicks, guards and dodges.', 'Five adversary classes and optional relics']],
   ['platformer', ['Relay gardens', '10 routes', 'Collect three coils, leap chasms and evade patrols across two districts.', 'Checkpoint flags and hidden gems']],
   ['strikepixel', ['Yard league', '10 fixtures', 'Win the league one match at a time. The final goes to 20 points.', 'Quick, arena and marathon matches']],
   ['narc', ['City campaign', '10 districts', '40 streets · 212 sectors. Link signals, rescue operators and find the exit.', 'Up to seven streets per district']],

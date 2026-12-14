@@ -34,7 +34,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "pinball",
   "rail-enforcers",
   "scenario-foundry",
-  "shadow-raiders",
   "space-arena",
   "squadcommand",
   "star-command-rts",

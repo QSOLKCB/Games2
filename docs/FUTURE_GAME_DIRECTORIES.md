@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains six prior previews plus the Spiral Spring implementation candidate; 32 rows remain unimplemented.
+The cabinet retains seven prior previews plus the Shadow Raiders implementation candidate; 31 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -13,7 +13,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 2 | [`cyber-fps/`](../cyber-fps/README.md) | Corporate dystopia FPS | Syndicate (2012) | Unimplemented concept |
 | 3 | [`narc/`](../narc/README.md) | Circuit Vice (working title) | NARC | NC-001 and NC-002 merged (#7 and #8) |
 | 4 | [`cyber-ninja/`](../cyber-ninja/README.md) | Blade Circuit (working title) | Ninja Warriors | [Implementation and polish milestones](../cyber-ninja/ROADMAP.md) |
-| 5 | [`shadow-raiders/`](../shadow-raiders/README.md) | Shadow Raiders (working title) | Shadow Warriors | Unimplemented concept |
+| 5 | [`shadow-raiders/`](../shadow-raiders/README.md) | Shadow Raiders | Shadow Warriors | SHADOW_RAIDERS-001 implementation candidate; [roadmap](../shadow-raiders/ROADMAP.md) |
 | 6 | [`urban-vigilante/`](../urban-vigilante/README.md) | City Reckoning (working title) | The Punisher | Unimplemented concept |
 | 7 | [`rail-enforcers/`](../rail-enforcers/README.md) | Signal Response (working title) | Lethal Enforcers | Unimplemented concept |
 | 8 | [`bubble-rescue/`](../bubble-rescue/README.md) | Cloudbound Rescue (working title) | Snow Brothers / Bubble Bobble | Unimplemented concept |
@@ -36,7 +36,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 25 | [`star-rail/`](../star-rail/README.md) | Astrolance (working title) | Star Wars: The Arcade Game | Unimplemented concept |
 | 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge (working title) | Star Trek: Bridge Commander | Unimplemented concept |
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
-| 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 implementation candidate; [roadmap](../platformer/ROADMAP.md) |
+| 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters (working title) | Mario Kart | Unimplemented concept |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay (working title) | MechWarrior | Unimplemented concept |
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
