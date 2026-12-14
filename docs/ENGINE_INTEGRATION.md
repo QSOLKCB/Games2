@@ -38,6 +38,16 @@ These are **reference URLs**, not remote runtime imports.
 
 The first documentation PR adds **no vendored engine code**, package lock, game runtime or installation requirement. The next implementation PR must make the dependency selection inspectable.
 
+## ARCADE2 gameplay handoff
+
+[ARCADE2](https://github.com/QSOLKCB/ARCADE2) is a separate comparative gameplay
+lab, not a replacement engine or a source of production game content. For the
+[implementation-first portfolio](IMPLEMENTATION_FIRST.md), consume only
+owner-qualified immutable mechanisms after the relevant source, licence,
+closure and consuming-game audit. The same local provenance and verification
+requirements apply as for VANILLAJS. Keep ARCADE2, VANILLAJS and Games2 changes
+in separate reviewed PRs. No automatic transfer or moving runtime imports.
+
 ## Numerical, replay and source evidence boundaries
 
 - Describe right-handed +Y-up / −Z-forward conventions, metre-scale Float64 FPS simulation, kinematic AABB limits and any movement approximations in a consuming game.

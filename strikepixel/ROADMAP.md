@@ -5,18 +5,19 @@
 Ten league fixtures plus a 25-point marathon. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
 
 **Status:** SP-001 merged in PR #2 and remains the accepted playable baseline.
-SP-002A (CAD graphics, PR #5) is **open and not considered merged**.
+SP-002A (CAD graphics, PR #5) is **merged**.
 SP-002B (balance, feel, accessibility, sound, menus, offline and performance
 verification) remains to be completed. Initial release awaits the full
 dedicated polish pass, successful CI/packaged browser checks, deployment
-verification and owner review. **Next new game: `narc/` / Circuit Vice,
-only after Strike Pixel's polish and release review.**
+verification and owner review. Circuit Vice and four other previews are already playable. The
+[implementation-first portfolio](../docs/IMPLEMENTATION_FIRST.md) defers remaining
+SP-002B polish to the collection campaign without waiving its release gate.
 
 ## Modern VANILLAJS adoption — compatibility-gated
 
 | Phase | Status | Practical outcome |
 | --- | --- | --- |
-| SP-002A: Original procedural CAD art | Open PR #5; verification/owner review pending | Rounded bot silhouettes, generated weapon pieces, pickup and projectile forms, industrial skyline; separate exact-source pin to VANILLAJS CAD-003 |
+| SP-002A: Original procedural CAD art | Merged PR #5; release review pending | Rounded bot silhouettes, generated weapon pieces, pickup and projectile forms, industrial skyline; separate exact-source pin to VANILLAJS CAD-003 |
 | SP-002B: Complete playable polish | Planned | Fair bot tuning, recoil/hit response, soundtrack, controls/gamepad/cancellation, HUD/accessibility, performance and actual offline/browser gameplay |
 | SP-002C: Optional further polish | Owner decision | Address review defects or justified additional improvements, not a preapproved release |
 | SP-003: Creator data and mods | Deferred | Review Creator-Interop-001, bounded data-only authored maps/weapon packs, safe imports, versioned offline export and provenance |
@@ -68,8 +69,8 @@ release review. This game follows the [repository policy](https://github.com/QSO
 | 3 — Release Review | Initial release; carries forward SP-005 release QA | **Pending polish, verification and owner approval** | Owner plays the deployed preview through the Games2 Cartridge Cabinet and reviews all six release conditions below; this is an approval gate, not automatically another implementation PR |
 
 The Cabinet infrastructure merged in PR #3. It is not a game polish pass or a
-release approval. The second Games2 game begins after Strike Pixel's initial
-polish review unless the owner explicitly changes priorities.
+release approval. The owner-directed implementation-first schedule allows the next new game before
+Strike Pixel's remaining polish and release review.
 
 ## SP-002 polish scope
 

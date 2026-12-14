@@ -2,7 +2,9 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-All references to existing games denote genre inspiration, never copying rights.
+The cabinet now retains six playable previews; 33 rows remain unimplemented.
+Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
+36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 
 | # | Directory | Original working identity | Catalogue source | Current status |
@@ -44,17 +46,13 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol (working title) | SWAT 4 | Unimplemented concept |
 | 36 | [`boomer/`](../boomer/README.md) | Rift Blast (working title) | QwakeTF / boomer shooters | Unimplemented concept |
 
-## Selected release sequence
+## Proposed implementation-first sequence
 
-1. Complete Strike Pixel SP-002 graphics, gameplay and presentation polish;
-   verify source and actual packaged browser play; pass owner release review.
-2. Implement the original NARC-inspired **Circuit Vice** as NC-001 (one game PR).
-3. Polish Circuit Vice as NC-002 (separate PR), then owner release review.
-4. Choose the next title from these original concepts based on gameplay scope,
-   genre diversity and tested engine reuse (initial candidates:
-   `cyber-ninja/`, `immersive-fps/`, `pinball/`, `star-command-rts/`).
-5. Assess proven reusable systems with VANILLAJS after three finished Games2
-   titles, or earlier with specific owner authorization.
+See [The Cartridge Expedition](IMPLEMENTATION_FIRST.md) for the complete proposed
+33-title queue, held pending owner-qualified ARCADE2 handoff. Implement one
+title per PR before the collection polish campaign; preserve the separate
+per-game polish and release-review gates. Existing previews and earlier merged
+polish remain intact. No automatic implementation or upstream promotion.
 
 The cabinet registry
 remains an explicit publication allowlist. New directories are neither auto-built

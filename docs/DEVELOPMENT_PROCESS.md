@@ -7,8 +7,11 @@ before starting work.
 
 **Implementation → Polish → Release Review**
 
-The first two stages are separate development PRs. The third is an owner approval
-gate, not automatically another implementation PR. Infrastructure work, including
+The first two stages are separate development PRs for each game. The third is an owner approval
+gate, not automatically another implementation PR. Under the
+[implementation-first portfolio schedule](IMPLEMENTATION_FIRST.md), remaining
+games receive their implementation PRs before the collection polish campaign.
+Pending polish does not block the next implementation; it still blocks initial release. Infrastructure work, including
 the Cartridge Cabinet, does not count as either game development pass.
 
 ## Pass 1 — Implementation
@@ -25,7 +28,8 @@ the Cartridge Cabinet, does not count as either game development pass.
 ## Pass 2 — Polish
 
 After the implementation PR is merged, perform a dedicated pass on **the same
-game** and submit a separate polish PR, followed by owner review. Plan and address
+game** during the collection polish campaign (or earlier by owner direction)
+and submit a separate polish PR, followed by owner review. Plan and address
 each area below, recording improvements, executed checks and remaining limitations:
 
 - Gameplay feel and difficulty balancing.
@@ -80,7 +84,7 @@ Every game's own `ROADMAP.md` must visibly show this progression from the start:
 | Stage | Status to maintain | Evidence to link |
 | --- | --- | --- |
 | Pass 1 — Implementation | Planned, in progress, under review or merged | Implementation PR, playable scope, tests and provenance |
-| Pass 2 — Polish | Planned until implementation merges; then in progress, under review or merged | Separate polish PR, improvements, regressions and browser results |
+| Pass 2 — Polish | Planned/deferred until scheduled after implementation merge; then in progress, under review or merged | Separate polish PR, improvements, regressions and browser results |
 | Pass 3 — Release Review | Pending, corrections required or owner authorised | Both merged PRs, passing checks, working deployed preview, limitations and owner decision |
 
 Keep milestone identifiers game-specific. Link the progression from the game's
@@ -96,20 +100,16 @@ merges, when the draft can be retargeted and its checks rerun on the accepted co
 
 ## Current application
 
-| Work | Status / next action |
-| --- | --- |
-| Strike Pixel SP-001 | Implementation complete; [PR #2](https://github.com/QSOLKCB/Games2/pull/2) merged |
-| Games2 Cabinet | Infrastructure complete; [PR #3](https://github.com/QSOLKCB/Games2/pull/3) merged; does not substitute for game polish |
-| Strike Pixel SP-002 | Dedicated gameplay and presentation polish; next game PR, not started |
-| Strike Pixel initial release | Pending polish, verification, working deployed preview and owner approval |
-| Second Games2 game | Begins after Strike Pixel's initial polish review, unless the owner explicitly changes priorities |
-
-See the [Games2 roadmap](../ROADMAP.md) and
-[Strike Pixel progression](../strikepixel/ROADMAP.md).
+Six playable previews are retained, with PRs #18–#19 expanding campaigns and
+improving cabinet progress/offline updates. Strike Pixel's remaining dedicated
+polish and each title's release review stay pending where not evidenced.
+The 33 remaining concept titles are scheduled for implementation first, held
+until owner-qualified ARCADE2 handoff. See the [portfolio schedule](IMPLEMENTATION_FIRST.md)
+and [Games2 roadmap](../ROADMAP.md).
 
 All [game concepts](GAME_IDEAS.md), [donor references](DONOR_CATALOGUE.md) and
 [VANILLAJS integration rules](ENGINE_INTEGRATION.md) remain in force. The initial
 release process does not change the separate upstream review/approval boundary or
 automatically count a preview as a completed game.
 
-**Build once. Polish properly. Test the real game. Then move on.**
+**Implement the catalogue. Polish the collection. Test the real games. Release only with owner approval.**
