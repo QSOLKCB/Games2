@@ -1,4 +1,4 @@
 # Spiral Spring — The Relay Gardens
-PLATFORMER-001 candidate. Ten original traversal routes: collect two gold relay coils, jump chasms, discover optional gems and reach the gate. Three lives per route; checkpoints preserve collected items. Campaign unlocks use Games2 local progress. No mid-stage save.
+PLATFORMER-001 candidate. Ten original routes across twenty districts: collect three gold relay coils per route, jump chasms, evade or stomp patrols, discover optional gems and reach the gate. Three lives and two checkpoints per route; checkpoints preserve collected items. Campaign unlocks use Games2 local progress. No mid-stage save.
 A/D or arrows move; hold Space/W/Up for height; P/Esc pause; standard controller stick/D-pad and south button; touch controls. Opt-in synthesized sound, native canvas, no remote runtime dependencies.
 From root: `node platformer/scripts/build.mjs`, `node platformer/scripts/verify.mjs`, `node scripts/build-site.mjs`, `node scripts/site-server.mjs`; open /Games2/platformer/. See [roadmap](ROADMAP.md), [provenance](PROVENANCE.md) and [root policy](../AGENTS.md). No release or completed browser verification implied.

@@ -42,6 +42,10 @@ See [integration contract](ENGINE_INTEGRATION.md).
 
 ## Phase 1 — implementation queue (proposed order)
 
+Owner requested the next title after PR #20: PLATFORMER-001 is an early
+platform-only candidate using accepted A2-002A mechanics. The full ARCADE2
+handoff remains held; 32 further concepts remain after this candidate.
+
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.
 Within a group the owner may reorder titles; merge each implementation before
