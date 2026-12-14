@@ -15,6 +15,11 @@ export function createTour(slug, stages, describe, choose) {
     return 0;
   }
   let cleared = read();
+  // Cabinet campaign links open the next unlocked stage at its briefing.
+  // The ordinary Play link and direct URLs keep the original entry point.
+  if(location.hash==='#campaign' && cleared>0 && cleared<stages.length){
+    queueMicrotask(()=>choose(cleared,false));
+  }
   stages.forEach(({name}, i) => picker.add(new Option((i + 1) + ' · ' + name, String(i))));
   picker.addEventListener('change', () => {
     if (!picker.disabled && picker.selectedIndex >= 0 && picker.selectedIndex <= cleared) {

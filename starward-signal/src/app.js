@@ -146,7 +146,7 @@ function frame(now) {
 }
 window.starwardSignal = Object.freeze({inspect: () => structuredClone(state)});
 changePhase('ready');
-registerOffline({onStatus: ({state, message}) => {
+registerOffline({canReload:()=>state.phase==='ready',onStatus: ({state, message}) => {
   const node = document.querySelector('#offline');
   node.textContent = message; node.dataset.state = state;
 }});

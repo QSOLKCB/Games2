@@ -2,11 +2,15 @@
 
 ## Campaign play
 
-District 09 is the original mission. Follow the directive at the top of the screen in later districts. Required rescues expire at two minutes. A sweep requires every suspect to be captured or defeated. Follow the arrow to the east or west gate. Each new block refreshes the three-minute clock, restores up to 35 health and replenishes supplies. Score and mission counters carry through the district. Failure restarts that district.
+Ten districts contain 40 streets with 212 sectors in total. Each street spans four to six sectors. The opening stretch of District 09 still starts at Night Response. Later stretches run through the tram loop, quay, night market, power plaza, viaduct and factory row in different orders.
+
+Read the direction arrow and the street strip at the top of the screen. The white marker tracks your position. Visit each amber signal box and press **E** nearby to link it. A link turns green, scores 150 and restores up to 25 health once. The last sector holds the sentinel. If the gate is locked, check the directive for missed objectives.
+
+Required rescues expire at two minutes. A sweep requires every suspect to be captured or defeated. Follow the arrow to the east or west gate. Each new block refreshes the three-minute clock, restores up to 35 health and replenishes supplies. Score and mission counters carry through the district. Failure restarts that district.
 
 Choose **Continue** to start the next unlocked stage or use the selector to replay a cleared one. Progress stays in this browser. Storage failures leave unlocks available for the current page session. Mid-stage state is not saved.
 
-**Original QSOL-IMC offline arcade action game. NC-001 merged as PR #7; NC-002 is a separate gameplay and presentation polish PR awaiting review.**
+**Original QSOL-IMC offline arcade action game.**
 Not affiliated with commercial NARC; the original idea was a mechanics reference.
 No third-party arcade sprites, source, ROM, samples, characters or commercial maps.
 
@@ -14,7 +18,6 @@ No third-party arcade sprites, source, ROM, samples, characters or commercial ma
 
 Open Circuit Vice from the Games2 Cartridge Cabinet or directly at
 `/Games2/narc/` when the verified main-branch Pages deployment is available.
-The NC-002 PR itself is not production-deployed.
 From the source checkout, build and verify with:
 
 ```sh
@@ -33,9 +36,9 @@ Browser verification uses a separately provisioned Playwright (CI handles it).
 
 ## Mission
 
-Start in District 09. Find the operator, disable the
-electrified lane switch, disarm or defeat suspects, then neutralize the reactor
-sentinel and reach the east evacuation gate before the timer runs out.
+Start in District 09. Rescue the operator and disable the grid for bonus points.
+Link the signals at Tram Loop and Night Market, stop the sentinel at Quay 7
+and reach the east evacuation gate before the timer runs out.
 
 Capture stunned suspects for a higher score; defeated enemies count differently.
 Rescue and relay shutdown provide significant bonuses. Losing the civilian after

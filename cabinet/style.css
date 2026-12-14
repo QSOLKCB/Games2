@@ -195,3 +195,22 @@ h1 span{color:var(--lime)}
   .cartridge{grid-template-columns:1fr 83px;gap:0 8px;padding:10px 9px 12px}.cartridge-art{flex-basis:25%}.cartridge-copy{padding:8px 7px}.cartridge-copy strong{font-size:20px}.cartridge-genre,.cartridge-subtitle{font-size:6px}.cartridge-bottom{font-size:9px}
   .rack-heading h2{font-size:13px}.rack-heading p{font-size:7px}.play-link[aria-disabled]{font-size:8px}.cabinet-status-bar{font-size:10px}.site-footer>div{font-size:10px;gap:11px}
 }
+
+/* Campaign scorecard and matching cartridge spines */
+#campaign-count{font:700 14px var(--mono);color:var(--lime)}
+.campaign{margin:16px 0 0;padding:14px;border-radius:7px;background:#1d2c24;color:var(--cream);box-shadow:inset 0 2px 3px #07140c77}
+.campaign-head,.cartridge-top.campaign-badge{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.campaign h3{margin:0;font:800 15px var(--body);letter-spacing:.01em}
+#campaign-total{font:11px var(--mono);color:var(--lime)}
+#campaign-track{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:12px 0}
+#campaign-track span{height:7px;background:#506156;border-radius:1px}
+#campaign-track .cleared{background:var(--lime)}
+#campaign-track .current{background:var(--orange)}
+#campaign-detail{color:#e0e6d9;font-size:12px;line-height:1.5;margin:0 0 12px}
+#campaign-link{display:flex;align-items:center;justify-content:space-between;gap:4px;min-height:44px;padding:8px 12px;border-radius:4px;text-decoration:none;background:var(--lime);color:var(--ink);text-transform:uppercase;font:800 13px var(--body);letter-spacing:.03em}
+#campaign-link:after{content:"→";font-size:19px}
+#campaign-link:hover{background:#eaffae}
+#campaign-link:not([href]){opacity:.6}
+.cartridge-top.campaign-badge{font:700 11px var(--mono);letter-spacing:.02em;color:var(--lime);text-transform:uppercase}
+.campaign-badge span{color:var(--cream)}
+@media(max-width:780px){.campaign{padding:11px}#campaign-link{font-size:12px}}

@@ -3,7 +3,7 @@
 import {createProjection25D,projectPoint25D,projectScene25D}
  from '../vendor/vanillajs/modules/projection25d/index.js';
 import {rasterViceSprites} from './art.js';
-import {STAGES,STREET_PROPS,streetPropBounds,ENEMY_BALANCE} from './world.js';
+import {SECTOR_WIDTH,STAGES,STREET_PROPS,streetPropBounds,ENEMY_BALANCE} from './world.js';
 import {vicePose} from './animation.js';
 export const SCREEN=Object.freeze({width:960,height:540});
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
@@ -14,6 +14,24 @@ const stages=[
  {id:'dock-tower',x:28.1,z:4.0,width:4.0,depth:2.6,height:3.0},
  {id:'reactor-site',x:35.7,z:4.6,width:4.3,depth:2.0,height:3.5}
 ];
+// Project just the frontages that can enter this view. Signage follows
+// the itinerary, including when the route is played in reverse.
+const signs={
+  T:['TICKETS','TRAM LOOP','PLATFORM 4','TRANSIT','LAST STOP'],
+  Q:['FREIGHT','QUAY 7','CUSTOMS','FERRIES','PIER 07'],
+  M:['NOODLES','NIGHT MARKET','RECORDS','LANTERNS','ARCADE'],
+  P:['HIGH VOLT','POWER PLAZA','CONTROL','SUBSTATION','CELL 03'],
+  V:['ARCH 01','VIADUCT','EXPRESS','JUNCTION','ARCH 05'],
+  F:['MILL 08','FACTORY ROW','FOUNDRY','ASSEMBLY','DEPOT']
+};
+function frontage(plan,cam){
+  return plan.sectors.flatMap(({code},i)=>{
+    const offset=i*SECTOR_WIDTH;
+    if(offset+SECTOR_WIDTH<cam||offset>cam+SCREEN.width)return [];
+    return stages.map((b,j)=>({...b,id:'sector-'+i+'-'+j,x:b.x+offset/32,
+      height:b.height+(code?(code.charCodeAt(0)+j*3)%5*.28:0)}));
+  });
+}
 function polygon(c,points,color){c.fillStyle=color;c.beginPath();for(let i=0;i<points.length;i++){
   const [x,y]=points[i];if(!i)c.moveTo(x,y);else c.lineTo(x,y);
 }c.closePath();c.fill();}
@@ -45,15 +63,17 @@ export class ViceView{
   }
   draw(state){
     if(!state?.player)throw TypeError('Circuit Vice snapshot required');
-    const c=this.ctx,w=960,h=540,t=state.tick,cam=clamp(state.player.body.x-265,0,360);
+    const c=this.ctx,w=960,h=540,t=state.tick;
     // Reuse immutable VANILLAJS camera and static-geometry projections while
     // the player/camera are stationary, without caching any authoritative state.
     const district=STAGES[state.stage??0],plan=district.blocks[state.block??0];
+    const px=state.player.body.x,cam=clamp(px-380,0,plan.width-w);
+    const sectorIndex=Math.floor(px/SECTOR_WIDTH),sector=plan.sectors[sectorIndex];
     if(!this.sceneCache||this.sceneCache.cam!==cam||this.sceneCache.plan!==plan){
       const projector=createProjection25D({viewport:[960,540],origin:[(cam+480)/32,9.3],
         pixelsPerUnit:32,heightRise:.85,heightShear:.08,shadowDirection:[.55,.3]});
       this.sceneCache={plan,cam,projector,
-        buildings:projectScene25D(projector,stages),
+        buildings:projectScene25D(projector,frontage(plan,cam)),
         footprints:projectedStreetFootprints(projector,plan.props)};
       this.projectorBuilds++;
     }
@@ -88,9 +108,17 @@ export class ViceView{
     for(const obj of buildings.solids){
       polygon(c,obj.sideX,'#1b384b');polygon(c,obj.sideZ,'#315164');
       polygon(c,obj.roof,'#486879');
-      const top=obj.roof[0];const label={'ion-shop':'ION//TIDE','grid-bay':'GRID 18',
-        'repair-yard':'REPAIR / 09','dock-tower':'ORBITAL TAXIS','reactor-site':'REACTOR'}[obj.id];
-      if(top&&top[0]>-120&&top[0]<w+120)text(c,label,top[0]+11,top[1]+32,12,'#a0f5eb');
+      const [,i,j]=obj.id.split('-'),{code,colour}=plan.sectors[i];
+      const label=(signs[code]??['ION//TIDE','GRID 18','REPAIR / 09','ORBITAL TAXIS','REACTOR'])[j];
+      const [x,y]=obj.roof[0];
+      if(x<-180||x>w)continue;
+      c.fillStyle='#081a29';c.fillRect(x+6,y+15,stages[j].width*32-12,24);
+      text(c,label,x+11,y+32,12,colour);
+      if(code==='M'){
+        for(let k=0;k<8;k++){
+          c.fillStyle=k%2?colour:'#8c3b69';c.fillRect(x+7+k*14,y+42,14,12);
+        }
+      }else stroke(c,x+6,y+42,x+stages[j].width*32-6,y+42,colour,2);
     }
     const hz=state.hazard;
     if(!state.switch.disabled){
@@ -124,6 +152,18 @@ export class ViceView{
     disc(c,relayPoint[0],relayPoint[1]-21,6,relay.disabled?'#8badae':'#fff7c2');
     text(c,relay.disabled?'GRID OFFLINE':relayNear?'[E] DISABLE GRID':'GRID RELAY',
       relayPoint[0],relayPoint[1]-49,13,relay.disabled?'#9cb7bc':'#fff3ae','center');
+    for(const s of state.signals){
+      const [x,y]=point(s.x,s.y);
+      if(x<-90||x>w+90)continue;
+      const near=Math.hypot(px-s.x,state.player.body.y-s.y)<=60;
+      const colour=s.online?'#7af7dc':'#ffce71';
+      disc(c,x,y,23,'rgba(3,20,31,.7)');
+      c.fillStyle='#072137';c.fillRect(x-18,y-43,36,42);
+      c.strokeStyle=colour;c.lineWidth=3;c.strokeRect(x-18,y-43,36,42);
+      c.fillStyle=colour;
+      for(let bar=0;bar<3;bar++)c.fillRect(x-11+bar*8,y-18-bar*6,5,9+bar*6);
+      text(c,s.online?'ONLINE':near?'[E] LINK SIGNAL':'SIGNAL BOX',x,y-57,14,colour,'center');
+    }
     const anchor=(x,y)=>point(x,y);
     const drawSprite=(name,x,y,pose,size=54,face=1,opacity=1)=>{
       const frames=this.assets[name],asset=frames[pose.frame%frames.length],p=anchor(x,y);
@@ -186,7 +226,7 @@ export class ViceView{
     for(const e of recent){
       const p=anchor(e.x,e.y-26),age=t-e.tick,r=4+age*.8;
       if(['impact','hurt','rescue','capture','down','victory','switch',
-        'shot','stun','threat','strike'].includes(e.type)){
+        'shot','stun','threat','strike','signal-online'].includes(e.type)){
         c.strokeStyle=['hurt','down','threat','strike'].includes(e.type)?'#ff6b9a':
           e.type==='shot'?'#ffe8a6':'#79ffdc';
         c.lineWidth=['stun','shot'].includes(e.type)?3:2;
@@ -204,12 +244,30 @@ export class ViceView{
     text(c,'DISTRICT '+String(9+(state.stage??0)).padStart(2,'0')+'  /  '+plan.name.toUpperCase()+'  '+((state.block??0)+1)+'/'+district.blocks.length,32,40,17,'#f5f2e9');
     const toward=x=>x<state.player.body.x?' ←':' →';
     const remaining=state.enemies.filter(e=>!e.captured&&e.hp>0&&(plan.sweep||e.kind==='boss'));
-    const directive=plan.rescue&&state.civilian.state==='waiting'?'E · RESCUE OPERATOR'+toward(state.civilian.x):
-      plan.grid&&!state.switch.disabled?'E · DISABLE GRID'+toward(state.switch.x):
+    const outstanding=state.signals.filter(s=>!s.online);
+    const tasks=outstanding.map(s=>({x:s.x,action:'LINK SIGNAL · '+s.name.toUpperCase()}));
+    if(plan.rescue&&state.civilian.state==='waiting')tasks.push({x:state.civilian.x,action:'RESCUE OPERATOR'});
+    if(plan.grid&&!state.switch.disabled)tasks.push({x:state.switch.x,action:'DISABLE GRID'});
+    const nearest=(a,b)=>Math.abs(px-a.x)-Math.abs(px-b.x);
+    const task=tasks.sort(nearest)[0];
+    remaining.sort(nearest);
+    const directive=task?'E · '+task.action+toward(task.x):
       remaining.length?(plan.sweep?'CLEAR STREET · '+remaining.length+' LEFT':'STOP THE SENTINEL')+toward(remaining[0].x):
       'REACH THE EVAC GATE'+toward(plan.exit);
     text(c,directive,32,59,13,'#7af7dc');
-    this.lastFrame={camera:cam,actors:actors.length,bullets:state.bullets.length,
+    // Street strip shows remaining links and the evacuation side on return legs.
+    c.fillStyle='rgba(5,17,29,.88)';c.fillRect(498,18,444,52);
+    text(c,(sectorIndex+1)+'/'+plan.sectors.length+'  '+sector.name.toUpperCase(),512,40,15,sector.colour);
+    text(c,'SIGNALS  '+(state.signals.length-outstanding.length)+'/'+state.signals.length,927,40,13,'#fff','right');
+    const map=x=>512+x/plan.width*416;
+    plan.sectors.forEach(({colour},i)=>{
+      c.fillStyle=i===sectorIndex?colour:'#53647c';
+      c.fillRect(map(i*SECTOR_WIDTH),53,416/plan.sectors.length-4,5);
+    });
+    for(const s of state.signals)disc(c,map(s.x),55,5,s.online?'#7af7dc':'#ffb851');
+    c.fillStyle=state.exitOpen?'#7af7dc':'#ff679b';c.fillRect(map(plan.exit)-2,48,4,15);
+    polygon(c,[[map(px),55],[map(px)-6,45],[map(px)+6,45]],'#fff');
+    this.lastFrame={camera:cam,sector:sector.name,streetWidth:plan.width,signalsLeft:outstanding.length,actors:actors.length,bullets:state.bullets.length,
       footprintCount:footprints.length,projectorBuilds:this.projectorBuilds,
       reducedMotion:this.reducedMotion,animationStates,
       relay:{x:relay.x,y:relay.y,near:relayNear,disabled:relay.disabled}};

@@ -47,6 +47,10 @@ test('build is deterministic, preserves notices and excludes tooling or unlisted
   const paths=JSON.parse(manifest).files.map(file=>file.path);
   for(const path of ['LICENSE','NOTICE','README.md','docs/PLAYER.md','vendor/vanillajs/LICENSE','vendor/vanillajs/NOTICE','vendor/vanillajs/MODULES.json','vendor/vanillajs/provenance.json'])assert.ok(paths.includes(path));
   assert.ok(paths.every(path=>!path.includes('node_modules')&&!path.startsWith('scripts/')&&!path.startsWith('browser-artifacts/')&&!path.startsWith('.')));
+  const worker=join(root,'scripts/service-worker.template.js'),template=await readFile(worker,'utf8');
+  await writeFile(worker,template+'\n// New worker logic\n');
+  assert.notEqual((await build({root})).version,first.version,'worker-only changes use a separate cache');
+  await writeFile(worker,template);
   await writeFile(join(root,'style.css'),'body { color: green; }');
   assert.notEqual((await build({root})).version,first.version,'changed delivered bytes change offline identity');
 });
@@ -78,12 +82,12 @@ test('HTML cannot hide runtime dependencies in unquoted or inline scripts',async
   await assert.rejects(verifySource(root),/inline scripts/);
 });
 test('offline registration recognises an installed package without needing an uncached manifest',async()=>{
-  const scope='http://127.0.0.1:8123/play/strikepixel/',active={scope,active:{state:'activated',scriptURL:scope+'service-worker.js'}};
+  const scope='http://127.0.0.1:8123/play/strikepixel/',active={scope,addEventListener(){},active:{state:'activated',scriptURL:scope+'service-worker.js'}};
   const source=(await readFile(join(ROOT,'src/offline.js'),'utf8'))
     .replace('export async function registerOffline','async function registerOffline')
     .replace('import.meta.url',JSON.stringify(scope+'src/offline.js'))+'\nglobalThis.registerOffline=registerOffline;';
   for(const [registration,expected]of [[active,'ready'],[{...active,scope:'http://127.0.0.1:8123/other/'},'unavailable'],[null,'unavailable']]){
-    const reports=[],context={URL,location:new URL(scope),navigator:{serviceWorker:{getRegistration:async()=>registration,register:async()=>{throw Error('registration must not be attempted offline');}}},fetch:async()=>{throw Error('network disabled');}};
+    const reports=[],context={URL,window:{addEventListener(){},setInterval(){}},document:{addEventListener(){}},location:new URL(scope),navigator:{serviceWorker:{addEventListener(){},getRegistration:async()=>registration,register:async()=>{throw Error('registration must not be attempted offline');}}},fetch:async()=>{throw Error('network disabled');}};
     vm.runInNewContext(source,context);
     const result=await context.registerOffline({onStatus:report=>reports.push(report)});
     assert.equal(reports.at(-1).state,expected);
@@ -102,7 +106,9 @@ async function workerHarness(root,{corrupt=null}={}){
     };},
     async keys(){return [...stores.keys()];},async delete(name){return stores.delete(name);}
   };
-  const context={self:{registration:{scope},addEventListener:(event,handler)=>handlers.set(event,handler)},caches,crypto:webcrypto,URL,Response,
+  const lifecycle=[];
+  const context={self:{registration:{scope},skipWaiting:async()=>lifecycle.push('skip'),
+    clients:{claim:async()=>lifecycle.push('claim')},addEventListener:(event,handler)=>handlers.set(event,handler)},caches,crypto:webcrypto,URL,Response,
     fetch:async request=>{
       if(offline)throw Error('network disabled');fetches++;
       const url=typeof request==='string'?request:request.url;
@@ -113,14 +119,16 @@ async function workerHarness(root,{corrupt=null}={}){
   vm.runInNewContext(await readFile(join(root,'dist/service-worker.js'),'utf8'),context);
   const event=name=>{let pending;handlers.get(name)({waitUntil:promise=>{pending=promise;}});return pending;};
   const request=path=>{let response;handlers.get('fetch')({request:new Request(new URL(path,scope)),respondWith:promise=>{response=promise;}});return response;};
-  return {scope,stores,event,request,setOffline:value=>{offline=value;},fetches:()=>fetches};
+  return {scope,stores,event,request,lifecycle,setOffline:value=>{offline=value;},fetches:()=>fetches};
 }
 test('worker serves verified offline bytes and rejects cache corruption while disconnected',async t=>{
   const root=await fixture(t);await build({root});const worker=await workerHarness(root);
   await worker.event('install');
   worker.stores.set('unrelated-game-cache',new Map());
   worker.stores.set('qsol.strikepixel:'+worker.scope+':old-version',new Map());
+  assert.deepEqual(worker.lifecycle,['skip']);
   await worker.event('activate');
+  assert.deepEqual(worker.lifecycle,['skip','claim']);
   assert.equal(worker.stores.has('unrelated-game-cache'),true,'activation preserves other games and scopes');
   assert.equal(worker.stores.has('qsol.strikepixel:'+worker.scope+':old-version'),false,'activation removes only obsolete game cache versions');
   worker.setOffline(true);
@@ -136,5 +144,6 @@ test('worker serves verified offline bytes and rejects cache corruption while di
 test('one bad precache member rejects the entire installation and removes its partial cache',async t=>{
   const root=await fixture(t);await build({root});const worker=await workerHarness(root,{corrupt:'src/game.js'});
   await assert.rejects(worker.event('install'),/integrity failure/);
+  assert.deepEqual(worker.lifecycle,[]);
   assert.equal(worker.stores.size,0,'partial offline installation cannot be activated');
 });

@@ -46,7 +46,8 @@ export async function publicFiles(root=ROOT){
 export async function records(root,paths){
   return Promise.all(paths.map(async path=>{const bytes=await readFile(join(root,path));return {path,bytes:bytes.length,sha256:hash(bytes)};}));
 }
-export function packageVersion(files){return hash(JSON.stringify(files));}
+// A worker-only change must never install into the currently active cache.
+export function packageVersion(files,template){return hash(JSON.stringify([hash(template),files]));}
 export function renderWorker(template,files,version){
   assert.equal(template.split('__PACKAGE_VERSION__').length,2,'one worker version slot');
   assert.equal(template.split('__PACKAGE_FILES__').length,2,'one worker inventory slot');

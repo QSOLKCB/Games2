@@ -159,7 +159,7 @@ export function startGame(){
     $('notice').textContent=event&&state.tick-event.tick<50&&event.type!=='shot'?
       event.type.replaceAll('-',' ').toUpperCase():'RESPOND · RESCUE · CONTAIN';
   }
-  const updateTour=createTour('narc',STAGES,level=>level.blocks.length+' block'+(level.blocks.length===1?'':'s')+' · '+level.blocks[0].brief,(stage,play)=>{
+  const updateTour=createTour('narc',STAGES,level=>level.blocks.length+' block'+(level.blocks.length===1?'':'s')+' · '+level.blocks[state.block].brief,(stage,play)=>{
     reset(stage);
     if(play)begin();
   });
@@ -174,7 +174,7 @@ export function startGame(){
         state.counters.rescues+' rescues · '+state.counters.eliminations+' eliminations':
         state.phase==='defeat'?(state.endReason??'Response terminated')+
           ' · Score '+state.score+' · '+state.counters.captures+' arrests':
-        'Follow each street directive. Use E at operators and grid switches. Clear the final exit to secure the district.');
+        'Follow each street directive. Use E at operators, grid switches and signal boxes. Each signal restores up to 25 health. Clear the final exit to secure the district.');
       $('start').textContent=state.phase==='paused'?'RESUME MISSION':'DEPLOY / PLAY';
       $('start').hidden=['defeat','victory'].includes(state.phase);
       $('restart').hidden=state.phase==='ready';
@@ -251,5 +251,5 @@ export function startGame(){
   const inspector=()=>structuredClone({state,graphics:view.lastFrame,clock:{ticks:clock.ticks},
     audio:{enabled:audio.context!==null,muted:audio.muted,musicOn:audio.musicOn}});
   Object.defineProperty(window,'circuitVice',{value:Object.freeze({inspect:inspector}),configurable:false});
-  void registerOffline({onStatus:status=>{$('offline').textContent=status.message;}}).catch(()=>{});
+  void registerOffline({canReload:()=>state.phase==='ready',onStatus:status=>{$('offline').textContent=status.message;}}).catch(()=>{});
 }

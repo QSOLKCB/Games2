@@ -59,11 +59,13 @@ export async function verifySource(root=ROOT){
   return {receipt,paths};
 }
 export async function verifyPackage({root=ROOT,directory=join(root,'dist')}={}){
-  const {paths}=await verifySource(root),assets=await records(root,paths),version=packageVersion(assets);
+  const {paths}=await verifySource(root),assets=await records(root,paths);
+  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8');
+  const version=packageVersion(assets,template);
   const manifest=JSON.parse(await readFile(join(directory,'manifest.json'),'utf8'));
   assert.equal(manifest.schemaVersion,1);assert.equal(manifest.game,'strikepixel');
   assert.equal(manifest.engineCommit,ENGINE_COMMIT);assert.equal(manifest.version,version);
-  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8'),worker=renderWorker(template,assets,version);
+  const worker=renderWorker(template,assets,version);
   const expected=[...assets,{path:'service-worker.js',bytes:Buffer.byteLength(worker),sha256:hash(worker)}].sort((a,b)=>a.path.localeCompare(b.path));
   assert.deepEqual(manifest.files,expected,'package matches current allowed source bytes');
   assert.deepEqual(await walk(directory),[...expected.map(file=>file.path),'manifest.json'].sort(),'package has no extra or missing files');

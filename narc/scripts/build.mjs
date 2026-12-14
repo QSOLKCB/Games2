@@ -6,8 +6,10 @@ import {ROOT,ENGINE_COMMIT,hash,records,packageVersion,renderWorker} from './pac
 import {verifySource,verifyPackage} from './verify.mjs';
 
 export async function build({root=ROOT}={}){
-  const {paths}=await verifySource(root),assets=await records(root,paths),version=packageVersion(assets);
-  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8'),worker=renderWorker(template,assets,version);
+  const {paths}=await verifySource(root),assets=await records(root,paths);
+  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8');
+  const version=packageVersion(assets,template);
+  const worker=renderWorker(template,assets,version);
   const out=join(root,'dist');await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
   for(const path of paths){await mkdir(dirname(join(out,path)),{recursive:true});await copyFile(join(root,path),join(out,path));}
   await writeFile(join(out,'service-worker.js'),worker);

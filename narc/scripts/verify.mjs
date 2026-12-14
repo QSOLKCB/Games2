@@ -41,13 +41,14 @@ export async function verifySource(root=ROOT){
   return {receipt,paths};
 }
 export async function verifyPackage({root=ROOT,directory=join(root,'dist')}={}){
-  const {paths}=await verifySource(root),assets=await records(root,paths),version=packageVersion(assets);
+  const {paths}=await verifySource(root),assets=await records(root,paths);
+  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8');
+  const version=packageVersion(assets,template);
   const manifest=JSON.parse(await readFile(join(directory,'manifest.json'),'utf8'));
   assert.deepEqual(Object.keys(manifest).sort(),['engineCommit','files','game','schemaVersion','version']);
   assert.equal(manifest.schemaVersion,1);assert.equal(manifest.game,'narc');
   assert.equal(manifest.engineCommit,ENGINE_COMMIT);assert.equal(manifest.version,version);
-  const template=await readFile(join(root,'scripts/service-worker.template.js'),'utf8'),
-    service=renderWorker(template,assets,version);
+  const service=renderWorker(template,assets,version);
   const expected=[...assets,{path:'service-worker.js',bytes:Buffer.byteLength(service),sha256:hash(service)}].sort((a,b)=>a.path.localeCompare(b.path));
   assert.deepEqual(manifest.files,expected,'manifest must reflect current audited source bytes');
   assert.deepEqual(await walk(directory),[...expected.map(f=>f.path),'manifest.json'].sort(),'no extra or missing files');

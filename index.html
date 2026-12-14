@@ -23,11 +23,11 @@
     <main>
       <section class="intro" aria-labelledby="page-title">
         <div><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> QSOL-IMC / INDEPENDENT BY DESIGN</p><h1 id="page-title">Pick a cartridge.<br class="mobile-break"> <span>Press play.</span></h1></div>
-        <p class="intro-note">Small worlds. Big ideas.<br>Original games, built to be yours.</p>
+        <p class="intro-note"><strong id="campaign-count">Campaigns</strong><br>Pick up where you left off.</p>
       </section>
 
       <section id="cabinet" class="cabinet" data-state="loading" aria-label="Games2 cartridge arcade">
-        <div class="cabinet-marquee"><span class="marquee-name">GAMES2 <span>ARCADE</span></span><span class="marquee-center">BUILT TO PLAY. FREE TO EXPLORE.</span><span class="power-label"><span class="live-dot" aria-hidden="true"></span> POWER ON</span></div>
+        <div class="cabinet-marquee"><span class="marquee-name">GAMES2 <span>ARCADE</span></span><span class="marquee-center">CAMPAIGN EDITION</span><span class="power-label"><span class="live-dot" aria-hidden="true"></span> POWER ON</span></div>
         <div class="cabinet-body">
           <div class="display-column">
             <div class="monitor-bezel">
@@ -55,6 +55,12 @@
             <p id="selected-subtitle" class="game-subtitle">ORIGINAL GAMES. YOUR ARCADE.</p>
             <p id="selected-genre" class="genre-label">BROWSER GAMES</p>
             <p id="selected-description" class="game-description">Loading the local cartridge catalogue…</p>
+            <section id="campaign" class="campaign" aria-labelledby="campaign-name" hidden>
+              <div class="campaign-head"><h3 id="campaign-name"></h3><span id="campaign-total"></span></div>
+              <div id="campaign-track" aria-hidden="true"></div>
+              <p id="campaign-detail"></p>
+              <a id="campaign-link"></a>
+            </section>
             <ul id="game-features" class="game-features" aria-label="Cartridge details"></ul>
             <div class="dossier-footer"><span class="tiny-emblem" aria-hidden="true">G2</span><p>No accounts. No microtransactions.<br>Just you and the game.</p></div>
           </div>
@@ -67,7 +73,7 @@
       <section class="rack-section" aria-labelledby="rack-title">
         <div class="rack-heading"><div><span class="section-number" aria-hidden="true">02</span><h2 id="rack-title">The cartridge rack</h2></div><p id="rack-summary">CHOOSE · INSERT · PLAY</p></div>
         <div id="cartridge-rack" class="cartridge-rack" aria-label="Choose a cartridge" tabindex="-1"></div>
-        <p class="rack-note"><span aria-hidden="true">↳</span> Choose a cartridge to load it into the cabinet. Concept cartridges are ideas, not playable games.</p>
+        <p class="rack-note"><span aria-hidden="true">↳</span> Select a cartridge, then choose its campaign or press Play for a regular session. Each stage unlocks the next.</p>
       </section>
 
       <noscript><p class="noscript-note">The cabinet needs JavaScript to validate and load its cartridges. You can <a href="./docs/GAME_IDEAS.md">read the local game ideas catalogue</a> without it.</p></noscript>

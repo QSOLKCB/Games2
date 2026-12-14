@@ -18,6 +18,13 @@ test('all standalone copies of the campaign menu stay identical', async () => {
   assert.equal(new Set(copies).size,1);
 });
 
+test('all cartridges use the same safe update and reload policy',async()=>{
+  const sources=await Promise.all(['cyber-ninja','starward-signal','neon-apex','pinball','narc','strikepixel']
+    .map(async slug=>(await readFile(new URL('../'+slug+'/src/offline.js',import.meta.url),'utf8'))
+      .replace("manifest.game!=='"+slug+"'","manifest.game!=='game'")));
+  assert.equal(new Set(sources).size,1);
+});
+
 test('bad indices are rejected before starting a run',()=>{
   const mission=new ViceMission();
   for(const bad of [-1,10,1.5,'1',NaN,null]){
@@ -90,19 +97,20 @@ test('all ten score targets are reachable with launches, flippers and nudges',()
   assert.equal(loadBest(storage,1),3500);
 });
 
-test('all districts support an input-only clear with mandatory rescues and return gates',()=>{
-  const mission=new ViceMission();
-  for(const [stage,level] of districts.entries()){
+for(const [stage,level] of districts.entries()){
+  test('Circuit Vice input-only clear through every block of '+level.name,()=>{
+    const mission=new ViceMission();
     mission.reset(stage);
     let s=mission.start();
     const visited=new Set();
-    while(s.phase==='playing'&&s.tick<6000){
+    while(s.phase==='playing'&&s.tick<level.blocks.length*3600){
       visited.add(s.block);
       const plan=level.blocks[s.block];
       const {x,y}=s.player.body;
-      const stops=[plan.grid&&!s.switch.disabled&&s.switch,plan.rescue&&s.civilian.state==='waiting'&&s.civilian]
+      const stops=[plan.grid&&!s.switch.disabled&&s.switch,plan.rescue&&s.civilian.state==='waiting'&&s.civilian,
+        ...s.signals.filter(signal=>!signal.online)]
         .filter(Boolean).sort((a,b)=>a.x-b.x);
-      const target=stops[0]??{x:s.exitOpen?plan.exit:1250,y:335};
+      const target=stops[0]??{x:s.exitOpen?plan.exit:plan.width-70,y:335};
       const dy=(Math.abs(x-target.x)<28?target.y:335)-y;
       const ahead=s.enemies.filter(e=>e.hp&&!e.captured&&e.x>x&&e.x-x<370&&Math.abs(e.y-335)<60);
       const moveX=ahead.length&&ahead[0].x-x<164?0:Math.sign(target.x-x);
@@ -112,8 +120,8 @@ test('all districts support an input-only clear with mandatory rescues and retur
     assert.equal(visited.size,level.blocks.length);
     assert.ok(s.counters.rescues>=level.blocks.filter(b=>b.rescue).length);
     assert.deepEqual(mission.step(),s);
-  }
-});
+  });
+}
 
 test('each league fixture and marathon respects match bounds and preserves crew selection',()=>{
   for(const [round,fixture] of ROUNDS.entries()){

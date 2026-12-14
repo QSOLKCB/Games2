@@ -6,6 +6,7 @@ import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {join,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {verifySite} from './verify-site.mjs';
+import {verifyUpdates} from '../tests/updates.mjs';
 import {serveSite} from './site-server.mjs';
 const root=resolve(fileURLToPath(new URL('../',import.meta.url))),require=createRequire(import.meta.url);
 const {chromium}=require('playwright'),verified=await verifySite();
@@ -47,6 +48,7 @@ try{
     await p.reload();await cabinet(p);await select(p,'test-concept');
     assert.match(await p.locator('#selected-status').textContent(),/COMING SOON/);
     assert.equal(await p.locator('#play-link').getAttribute('href'),null);
+    assert.equal(await p.locator('#campaign-link').getAttribute('href'),null);
     await p.unroute('**/cartridges.json');await p.reload();await cabinet(p);
     await p.locator('[data-slug="strikepixel"]').focus();await p.keyboard.press('Enter');await cabinet(p);
     assert.equal(await p.locator('#play-link').getAttribute('href'),'./strikepixel/');await p.screenshot({path:join(artifacts,'cabinet-desktop.png'),fullPage:true});
@@ -130,6 +132,32 @@ try{
     const {play}=await import('../tests/cartridges/'+slug+'.mjs');
     await check(slug+' cabinet launch, play, recovery and offline restart',()=>play({browser,url,artifacts}));
   }
+  await check('campaign buttons open saved briefings for all six cartridges',async()=>{
+    const c=await browser.newContext({reducedMotion:'reduce'}),page=await c.newPage();
+    const errors=[];page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(url);await cabinet(page);
+    assert.equal(await page.locator('#campaign-link').textContent(),'Start campaign');
+    assert.equal(await page.locator('#campaign-count').textContent(),'6 campaigns · 60 stages');
+    await page.evaluate(slugs=>{
+      for(const slug of slugs)localStorage.setItem('games2.'+slug+'.cleared.v1','3');
+    },verified.games);
+    for(const slug of verified.games){
+      await page.goto(url);await cabinet(page);await select(page,slug);
+      const link=page.locator('#campaign-link');
+      assert.equal(await link.getAttribute('href'),'./'+slug+'/#campaign');
+      assert.equal(await link.textContent(),'Continue · Stage 4');
+      assert.equal(await page.locator('#campaign-track .cleared').count(),3);
+      await link.click();await page.waitForURL(new URL(slug+'/#campaign',url).href);await game(page);
+      assert.equal(await page.locator('#stage-choice').inputValue(),'3',slug);
+      if(slug==='strikepixel')assert.equal(await page.locator('#match-length').inputValue(),'league');
+    }
+    await page.evaluate(()=>localStorage.setItem('games2.strikepixel.cleared.v1','10'));
+    await page.goto(url);await cabinet(page);
+    assert.equal(await page.locator('#campaign-link').textContent(),'Replay campaign');
+    assert.deepEqual(errors,[]);await c.close();
+  });
+  await check('failed update preserves cache, reconnect refreshes menus and protects paused runs',
+    ()=>verifyUpdates(browser,root));
   const report={result:'PASS',siteVersion:verified.version,games:verified.games,browser:browser.version(),prefix:'/Games2/',checks,elapsedSeconds:(Date.now()-started)/1000,
     limitations:['Local hosted-prefix check; no production deployment performed.','Software-rendered headless Chromium; touch and narrow screens are emulated, not physical device tests.','Cabinet is online navigation; only the game has an offline worker.']};
   await writeFile(join(artifacts,'browser.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

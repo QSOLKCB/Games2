@@ -22,6 +22,7 @@ export async function startGame(){
     $('music').checked=settings.music;$('effects').checked=settings.effects;$('invert-y').checked=settings.invertY;
     $('sensitivity').value=settings.sensitivity;$('sensitivity-value').textContent=settings.sensitivity.toFixed(1)+'×';
   }
+  if(location.hash==='#campaign')settings.match='league';
   showSettings();
   let round=0;
   const options=()=>matchOptions(settings,round);
@@ -186,7 +187,7 @@ export async function startGame(){
     audio:audio.snapshot(),graphics:renderer.snapshot(),settings,storageAvailable,pointerLocked:mouse.locked,controllerArmed:pad.armed})}),configurable:false,writable:false});
   syncPhase();$('start').disabled=false;$('boot-message').textContent='Ready. Three weapons, one yard, your move.';
   document.documentElement.dataset.ready='true';
-  void registerOffline({onStatus:({state:status,message})=>{$('offline-status').dataset.state=status;$('offline-status').textContent=message;}});
+  void registerOffline({canReload:()=>state.phase==='ready',onStatus:({state:status,message})=>{$('offline-status').dataset.state=status;$('offline-status').textContent=message;}});
   void findCabinet($('cabinet-return'));
   requestAnimationFrame(frame);
 }

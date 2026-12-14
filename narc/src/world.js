@@ -3,7 +3,7 @@
 // Rendering and audio NEVER change this simulation state.
 import {createBody2D,stepBody2D} from '../vendor/vanillajs/modules/motion2d/index.js';
 import {sweepContact2D} from '../vendor/vanillajs/modules/combat2d/index.js';
-export const RATE=60,WIDTH=1320,TIME_LIMIT=10800,HAZARD_LIMIT=7200;
+export const RATE=60,SECTOR_WIDTH=1320,TIME_LIMIT=10800,HAZARD_LIMIT=7200;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const danger={minX:779,maxX:834,minY:280,maxY:390};
@@ -40,14 +40,12 @@ function district(name, operator, relay, bays, formation, objective, west=false)
   }));
   enemies.push({...enemyDefinitions.at(-1),id:enemies.length+1,x:1180,y:333});
   const rescue=objective.includes('R'),grid=objective.includes('G'),sweep=objective.includes('S');
-  const brief=[rescue&&'Rescue',grid&&'Grid',sweep?'Clear all':'Sentinel',west?'West exit':'East exit']
-    .filter(Boolean).join(' · ');
-  return {name,operator,relay,props,enemies,rescue,grid,sweep,brief,exit:west?60:1260,
+  return {name,operator,relay,props,enemies,rescue,grid,sweep,exit:west?60:1260,
     hazard:{...danger,minX:relay[0]+35,maxX:relay[0]+90}};
 }
 const streets=[
   {name:'Night response',operator:[593,295],relay:[744,354],props:STREET_PROPS,
-    enemies:enemyDefinitions,brief:'Sentinel · East exit',exit:1260,hazard:danger},
+    enemies:enemyDefinitions,exit:1260,hazard:danger},
   district('Dockside',[410,291],[800,360],[-260,560,-905],[300,450,-600,770,-945,1060],'R'),
   district('Substation',[730,390],[420,283],[255,-600,911],[-275,389,550,-742,840,-1020],'G'),
   district('Signal hill',[885,283],[520,389],[-355,705,-1030],[235,-434,557,679,-803,925,1040],'RG'),
@@ -64,11 +62,48 @@ const routes=[
   [0], [2,1], [1,3,2], [4,-2,3], [5,-1,3,4], [3,6,-4,5],
   [7,-3,5,1,6], [6,2,-5,4,7], [-7,5,-6,3,1,8], [8,-4,7,-3,6,-5,9],
 ];
-export const STAGES=routes.map(route=>{
-  const blocks=route.map(id=>{
+// Each letter picks a neighbourhood with its own loading bays, patrol and
+// signal box. Negative bay coordinates use the north kerb. Keep a walkable
+// lane down the centre, and leave room to approach each box from either side.
+const neighbourhoods={
+  T:{name:'Tram loop',colour:'#efa97a',bays:[-175,455,1020],posts:[220,-370,820,1110],signal:[670,293]},
+  Q:{name:'Quay 7',colour:'#70ddfa',bays:[260,-490,-880,1110],posts:[140,330,-570,960,-1190],signal:[720,385]},
+  M:{name:'Night market',colour:'#ff90b4',bays:[-130,-350,750,-1120],posts:[240,410,690,-940,1140],signal:[565,382]},
+  P:{name:'Power plaza',colour:'#cda8ff',bays:[240,550,-960],posts:[-175,400,-650,860,1150],signal:[780,290]},
+  V:{name:'Viaduct',colour:'#94edbb',bays:[-300,600,-850,1030],posts:[170,-390,620,1070],signal:[470,285]},
+  F:{name:'Factory row',colour:'#ffc06e',bays:[180,-450,740,-1050],posts:[-140,360,640,900,-1120],signal:[580,382]},
+};
+const itineraries=['TMQ','QVT','PFTM','VMQP','QTMP','FPVTM','VMFQT','MTQFP','QPFMV','PVQFT'];
+function expandStreet(street,layout,reverse){
+  const enemies=street.enemies.slice(0,-1),props=[...street.props],signals=[];
+  const sectors=[{name:street.name,colour:'#83eadd'}];
+  for(const code of layout){
+    const offset=SECTOR_WIDTH*sectors.length;
+    const {name,colour,bays,posts,signal}=neighbourhoods[code];
+    sectors.push({name,colour,code});
+    for(const bay of bays)props.push({x:offset+Math.abs(bay),y:bay<0?263:368,w:56,h:34});
+    for(const [i,x] of posts.entries()){
+      enemies.push({id:enemies.length+1,kind:x<0?'shooter':'striker',
+        x:offset+Math.abs(x),y:[333,347,321][i%3],hp:38});
+    }
+    // The last neighbourhood houses the sentinel instead of a signal.
+    if(sectors.length<=layout.length)signals.push({name,x:offset+signal[0],y:signal[1]});
+  }
+  const width=sectors.length*SECTOR_WIDTH;
+  enemies.push({...street.enemies.at(-1),id:enemies.length+1,x:width-130});
+  const west=(street.exit===60)!==reverse,grid=!!street.grid||reverse;
+  const brief=[sectors.length+' sectors',street.rescue&&'Rescue',grid&&'Grid',
+    signals.length+' signals',street.sweep?'Clear all':'Sentinel',west?'West exit':'East exit']
+    .filter(Boolean).join(' · ');
+  return {...street,brief,grid,props,sectors,signals,width,enemies,exit:west?60:width-60};
+}
+
+export const STAGES=routes.map((route,stage)=>{
+  const blocks=route.map((id,block)=>{
     const street=streets[Math.abs(id)];
-    if(id>=0)return street;
-    return {...street,grid:true,exit:street.exit===60?1260:60};
+    const layout=itineraries[Math.abs(id)];
+    const start=(stage+block)%layout.length;
+    return expandStreet(street,layout.slice(start)+layout.slice(0,start),id<0);
   });
   return {name:blocks.at(-1).name,blocks};
 });
@@ -119,12 +154,13 @@ export class ViceMission {
     const hp=block?Math.min(100,this.player.hp+35):100;
     this.player={body:createBody2D({x:75,y:345}),face:1,hp,ammo:18,reserve:90,
       cooldown:0,stunCooldown:0,reload:0,dodge:0,dodgeCooldown:0,invulnerable:0,shots:0,hits:0};
+    this.signals=plan.signals.map(signal=>({...signal,online:false}));
     this.enemies=plan.enemies.map(e=>({...e,maxHp:e.hp,stunned:0,
-      cooldown:20+e.id*14,captured:false,face:-1,windup:0,moving:false}));
+      cooldown:34+((e.id-1)%7)*14,captured:false,face:-1,windup:0,moving:false}));
     this.civilian={x:plan.operator[0],y:plan.operator[1],state:'waiting'};
     this.switch={x:plan.relay[0],y:plan.relay[1],disabled:false};this.bullets=[];
     this.last={stun:false,interact:false,dodge:false,reload:false};
-    if(block)this.#event('next-block',75,345);
+    if(block){this.events=[];this.#event('next-block',75,345);}
   }
   start(){if(this.phase==='ready'||this.phase==='paused')this.phase='playing';return this.snapshot();}
   pause(){if(this.phase==='playing')this.phase='paused';return this.snapshot();}
@@ -162,6 +198,14 @@ export class ViceMission {
     if(!this.switch.disabled&&distance(position,this.switch)<63){
       this.switch.disabled=true;this.score+=100;this.#event('switch',this.switch.x,this.switch.y);return;
     }
+    const signal=this.signals.find(s=>!s.online&&distance(position,s)<=60);
+    if(signal){
+      signal.online=true;
+      this.score+=150;
+      p.hp=Math.min(100,p.hp+25);
+      this.#event('signal-online',signal.x,signal.y);
+      return;
+    }
     const e=this.enemies.filter(e=>alive(e)&&e.stunned>0&&distance(position,e)<54)
       .sort((a,b)=>distance(position,a)-distance(position,b)||a.id-b.id)[0];
     if(e){e.captured=true;e.stunned=0;this.counters.captures++;this.score+=125;
@@ -186,7 +230,7 @@ export class ViceMission {
       // telegraph, but a player who moves out of range can still evade.
       if(e.windup===0){
         if(e.kind!=='boss'&&this.tick%2===0){
-          const x=clamp(e.x+mx*(e.kind==='shooter'?2:3),25,WIDTH-45);
+          const x=clamp(e.x+mx*(e.kind==='shooter'?2:3),25,this.plan.width-45);
           const y=clamp(e.y+my*2,245,423);
           if(!obstruction(x,e.y,this.plan.props))e.x=x;
           if(!obstruction(e.x,y,this.plan.props))e.y=y;
@@ -247,7 +291,7 @@ export class ViceMission {
         continue;
       }
       b.x+=b.vx;b.y+=b.vy;b.ttl--;
-      if(b.ttl>0&&b.x>5&&b.x<WIDTH-5&&b.y>=230&&b.y<=435)survivors.push(b);
+      if(b.ttl>0&&b.x>5&&b.x<this.plan.width-5&&b.y>=230&&b.y<=435)survivors.push(b);
     }
     this.bullets=survivors;
   }
@@ -265,7 +309,7 @@ export class ViceMission {
     if(c.reload&&!this.last.reload&&p.reload===0){this.#reload();if(p.reload>0)p.reloadPending=true;}
     if(p.reload>0&&p.reloadPending!==true)p.reloadPending=true;
     const speed=p.dodge>0?11:5;
-    p.body=stepBody2D(p.body,{x:c.moveX,y:c.moveY},{profile:'shmup',motor:{speed},bounds:{minX:20,minY:245,maxX:WIDTH-18,maxY:423},blockedAt:(x,y)=>obstruction(x,y,this.plan.props)});
+    p.body=stepBody2D(p.body,{x:c.moveX,y:c.moveY},{profile:'shmup',motor:{speed},bounds:{minX:20,minY:245,maxX:this.plan.width-18,maxY:423},blockedAt:(x,y)=>obstruction(x,y,this.plan.props)});
     if(c.interact&&!this.last.interact)this.#interact();
     if(c.fire)this.#fire(false);
     if(c.stun&&!this.last.stun)this.#fire(true);
@@ -293,7 +337,7 @@ export class ViceMission {
   }
   exitOpen(){
     const plan=this.plan;
-    return (!plan.rescue||this.civilian.state==='rescued')&&(!plan.grid||this.switch.disabled)&&
+    return this.signals.every(s=>s.online)&&(!plan.rescue||this.civilian.state==='rescued')&&(!plan.grid||this.switch.disabled)&&
       !this.enemies.some(e=>alive(e)&&(plan.sweep||e.kind==='boss'));
   }
   snapshot(){
@@ -301,7 +345,7 @@ export class ViceMission {
     return structuredClone({stage:this.stage,block:this.block,phase:this.phase,tick:this.tick,
       remaining:Math.ceil((TIME_LIMIT-this.tick+this.blockStart)/RATE),
       score:this.score,endReason:this.endReason,player:{...this.player,body:{...this.player.body}},
-      enemies:this.enemies,civilian:this.civilian,switch:this.switch,bullets:this.bullets,
+      signals:this.signals,enemies:this.enemies,civilian:this.civilian,switch:this.switch,bullets:this.bullets,
       counters:this.counters,events:this.events.slice(-20),hazard:plan.hazard,
       exitOpen:this.exitOpen()});
   }
