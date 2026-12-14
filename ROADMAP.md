@@ -78,12 +78,19 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Spiral Spring — first expedition candidate
+## Shadow Raiders — second expedition candidate
+
+[SHADOW_RAIDERS-001 — The Obsidian Regent](shadow-raiders/ROADMAP.md): ten original
+martial arts raids across 71 districts, five enemy classes, light and heavy attacks,
+guard/counter and dodge, relics and saved campaign progression. Package/browser CI
+and owner review pending; dedicated polish deferred. No new ARCADE2 source imported.
+
+## Spiral Spring — first expedition implementation (merged PR #21)
 
 [PLATFORMER-001 — The Relay Gardens](platformer/ROADMAP.md): ten original two-district
 routes, three required coils per route, patrols, checkpoints, secrets and local progress.
 Early platform-only adoption of accepted A2-002A; full ARCADE2 handoff remains held.
-Package/browser CI and owner review pending; dedicated polish deferred.
+Merged PR #21; owner reported no issues. Dedicated polish and initial release remain pending.
 
 ## Game 1 — Strike Pixel
 

@@ -84,6 +84,18 @@
       "artwork": "cabinet/assets/platformer.svg",
       "releaseLabel": "PLATFORMER-001 · Playable preview",
       "order": 30
+    },
+    {
+      "slug": "shadow-raiders",
+      "title": "Shadow Raiders",
+      "subtitle": "The Obsidian Regent",
+      "description": "Ten original martial arts raids across 71 districts. Break shields, time guards, dodge telegraphed attacks and defeat five enemy classes. Recover optional relics and unlock the next raid.",
+      "genre": "Side-scrolling martial arts",
+      "status": "playable",
+      "directory": "shadow-raiders",
+      "artwork": "cabinet/assets/shadow-raiders.svg",
+      "releaseLabel": "SHADOW_RAIDERS-001 · Playable preview",
+      "order": 31
     }
   ]
 }
