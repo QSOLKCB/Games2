@@ -3,6 +3,9 @@
 Strike Pixel and Circuit Vice are the first two cartridges. The
 [portfolio register](docs/FUTURE_GAME_DIRECTORIES.md) links each subsequent
 implementation candidate and its separate polish and release-review gates.
+[G2-PORTFOLIO-002 — The Cartridge Expedition](docs/IMPLEMENTATION_FIRST.md)
+proposes implementation-first scheduling after owner-qualified ARCADE2 handoff:
+33 remaining concepts, then a dedicated collection polish campaign.
 
 The [original Games2 README dated 16 November 2026](docs/ORIGINAL_README_2026-11-16.md)
 remains preserved verbatim, and [every historical game idea](docs/GAME_IDEAS.md)
@@ -22,7 +25,9 @@ planning state; it does not reinterpret game previews as releases.
 | NC-001 — Circuit Vice implementation | **Merged PR #7; playable preview, not a release** | Original 2.5D run-and-gun + arrest/rescue mission; fixed-step VANILLAJS, new self-contained game PR |
 | NC-002 — Circuit Vice polish | **Merged PR #8 in collection v1.0.0** | Separate original-game polish PR and complete gameplay/browser/offline evidence |
 | Circuit Vice release review | **Not eligible** | Owner tests published preview and authorises release |
-| G2-GAME-003 | **Backlog** | See the portfolio register for selected implementation candidates, including `cyber-ninja/`, `pinball/`, `immersive-fps/` |
+| Blade Circuit, Orbital Pinball, Neon Apex, Starward Signal | **Playable previews** | Implementation and polish PRs #9–#17 merged; individual release reviews remain pending |
+| G2-CAMPAIGNS | **Merged PRs #18–#19** | Six expanded campaigns, cabinet progress and automatic offline update improvements |
+| G2-PORTFOLIO-002 | **Proposed; held for owner-qualified ARCADE2 handoff** | 33 remaining implementation PRs, followed by collection polish and individual release review |
 | G2-UPSTREAM-001 | **Not started** | After three completed games or explicit earlier owner approval, evaluate reusable components in independent VANILLAJS PRs |
 
 PRs #5 through #8 were merged. NC-002 is the separate Circuit Vice game-polish
@@ -44,6 +49,8 @@ production deployment verification and explicit owner authorisation.
    published cabinet preview playable, limitations recorded and explicit owner
    sign-off. An unmerged PR, scaffold or engine lab is not a completed game.
 
+For the remaining catalogue, stage 2 is scheduled after the implementation queue,
+not between every pair of new games. Stage 3 still requires both merged passes.
 Fix critical defects immediately. The owner can require extra polish; two
 passes are minimum practice, not an automatic release guarantee.
 
@@ -106,10 +113,10 @@ racing, voxel/survival, RTS, defence, investigation, mechs and space.
 Earlier Skynet/NFS II/Risk/Cannon Fodder/SWAT/boomer-shooter proposals are
 also retained as their own directory plans.
 
-**Suggested next decision after Circuit Vice:** one of a ninja brawler
-(`cyber-ninja/`), pinball (`pinball/`), systems-oriented immersive FPS
-(`immersive-fps/`) or the first RTS (`star-command-rts/`).
-This order is indicative, not an unapproved implementation queue.
+**Next decision:** accept the ARCADE2 handoff and select the first remaining
+cartridge from the proposed action, strategy and other systems waves in
+[The Cartridge Expedition](docs/IMPLEMENTATION_FIRST.md). Existing previews
+remain available. The queue is not automatic implementation authorisation.
 
 ## Neon Apex
 

@@ -90,7 +90,7 @@ offline cache. No npm installation is needed to build or play.
 ## Monorepo rules
 
 - **Generally one new game per implementation PR.** Technical exceptions require a stated reason.
-- **Two planned development passes before initial release review.** Merge the implementation PR, then complete a separate polish PR and owner review. Release review is an approval gate, not automatically a third implementation PR. See the [mandatory process and release conditions](docs/DEVELOPMENT_PROCESS.md).
+- **Implementation-first portfolio.** After owner-qualified ARCADE2 handoff, implement the remaining games one PR per title, then polish the collection. Separate polish remains mandatory before each game's initial release review; pending polish does not block the next implementation. Release review is an approval gate, not automatically a third implementation PR. See the [mandatory process and release conditions](docs/DEVELOPMENT_PROCESS.md).
 - **One directory per game.** Each game owns `README.md`, `AGENTS.md` and `ROADMAP.md`, plus its code and assets. Every game roadmap visibly tracks **Implementation → Polish → Release Review**.
 - **No erased ideas.** Preserve the full [ideas catalogue](docs/GAME_IDEAS.md) and all [donor references](docs/DONOR_CATALOGUE.md). New proposals are additive.
 - **Original works only.** Historic and commercial games are inspiration, not permission to copy copyrighted characters, levels, ROMs, music, art or code.
@@ -135,6 +135,11 @@ can be opened directly offline.
 [Fly Starward Signal](starward-signal/README.md) for controls and the Pelagic Array mission.
 
 ## Future games
+
+The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
+33 unimplemented concepts after owner-qualified ARCADE2 handoff. Six playable
+previews are retained; the planned full catalogue is 39 titles, not 39 releases.
+No new game is authorised or published by the schedule alone.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.
 

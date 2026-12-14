@@ -8,6 +8,8 @@ Every new game follows **Implementation → Polish → Release Review** under th
 [mandatory two-pass policy](DEVELOPMENT_PROCESS.md). A playable preview may enter
 the cabinet after its implementation is approved. Initial release requires the
 separate polish PR and owner release gate; infrastructure work is not game polish.
+Under the [implementation-first schedule](IMPLEMENTATION_FIRST.md), the next
+implementation can proceed without waiting for the previous title's polish.
 
 ## 1. Build an independent game
 
@@ -168,9 +170,10 @@ The current repository already uses GitHub Actions as its Pages source and a
 restore those restrictions. Do not automatically alter settings or deploy a PR
 to work around a failure.
 
-## 6. Polish the same game, then request release review
+## 6. Record deferred polish; complete it before release review
 
-After the implementation PR merges, deliver a separate polish PR covering all
+After the implementation PR merges, record pending polish in its roadmap. During
+the collection polish campaign (or earlier by owner direction), deliver a separate polish PR covering all
 [required polish areas](DEVELOPMENT_PROCESS.md#pass-2--polish), with regression
 tests and actual browser gameplay. Obtain owner review and merge authorisation,
 then verify the updated deployed preview, return navigation and offline package.
@@ -183,6 +186,6 @@ the game for corrections; critical defects can be fixed immediately, and further
 polish may be approved. Later enhancement/bug-fix PRs do not repeat the entire
 two-pass process.
 
-Strike Pixel SP-001 and cabinet infrastructure have merged in PRs #2 and #3.
-SP-002 is the next game PR for dedicated Strike Pixel polish. Start a second game
-after Strike Pixel's initial polish review unless the owner changes priorities.
+Strike Pixel's remaining SP-002B polish stays tracked; it no longer blocks new
+implementations under the portfolio schedule. The next title requires owner
+selection and the applicable qualified donor handoff.

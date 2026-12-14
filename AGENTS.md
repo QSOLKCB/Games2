@@ -6,18 +6,22 @@ Read this file before creating, editing or reviewing a game. Also read the targe
 
 - Games2 owns **actual original games** under one root directory per game, e.g. `strikepixel/`. Do not put new game implementation in the repository root.
 - [VANILLAJS](https://github.com/QSOLKCB/VANILLAJS) owns reusable engine systems, physics, Game Labs, mod tooling and tutorials. A game may consume a **reviewed, immutable engine revision**; it must not make VANILLAJS import code back from Games2.
-- Default to **one new game per implementation PR**. Follow the mandatory two-pass process below; state any justified technical exception to PR scope explicitly.
+- Default to **one new game per implementation PR**. Follow the implementation-first portfolio schedule below; state any justified technical exception to PR scope explicitly.
 - Every game directory requires `README.md`, `ROADMAP.md` and `AGENTS.md` before implementation.
 - Preserve [all ideas](docs/GAME_IDEAS.md) and the [complete donor catalogue](docs/DONOR_CATALOGUE.md). Do not silently drop or rename proposals.
 - Changes to VANILLAJS require a **separate VANILLAJS PR** and owner review. Never silently modify both repositories.
 
-## Mandatory two-pass development policy
+## Implementation-first portfolio; mandatory two-pass release policy
 
 Every new game must plan **Implementation → Polish → Release Review** before its
-initial release. Read [the development process](docs/DEVELOPMENT_PROCESS.md).
+initial release. Read [the development process](docs/DEVELOPMENT_PROCESS.md) and
+[the implementation-first schedule](docs/IMPLEMENTATION_FIRST.md). For the remaining
+catalogue, complete implementation PRs first and defer dedicated polish to the
+collection campaign. One game's pending polish does not block the next game's
+implementation. ARCADE2 handoff and each new title still require owner direction.
 
 1. **Pass 1 — Implementation:** one original game in its own directory, a complete playable vertical slice, automated tests, actual browser verification, documentation and provenance; submit one focused implementation PR.
-2. **Pass 2 — Polish:** after that implementation PR merges, improve the same game in a separate polish PR, followed by owner review. Address gameplay/difficulty, graphics/animation/effects, soundtrack/audio feedback, controls/input, menus/HUD/accessibility, performance/rendering work, bugs/recovery, offline packaging/deployment, regression tests and actual browser gameplay. Avoid unrelated games or excessive unfinished features.
+2. **Pass 2 — Polish:** after that implementation PR merges, improve the same game in a separate polish PR during the collection campaign (or earlier with owner approval), followed by owner review. Address gameplay/difficulty, graphics/animation/effects, soundtrack/audio feedback, controls/input, menus/HUD/accessibility, performance/rendering work, bugs/recovery, offline packaging/deployment, regression tests and actual browser gameplay. Avoid unrelated games or excessive unfinished features.
 3. **Pass 3 — Release Review:** an owner approval gate, **not automatically a third implementation PR**. Both PRs must be merged, required tests/CI must pass, the deployed preview must work, limitations must be documented, and the owner must test through the Cartridge Cabinet and explicitly authorise release.
 
 - For the owner's paired Blade Circuit, Orbital Pinball, Neon Apex and Starward Signal PRs, proposed polish
@@ -74,4 +78,4 @@ slice in PR #2 and cabinet infrastructure in PR #3. None creates a versioned gam
 
 **Correctness outranks speed. Build independent games, then upstream reusable systems through review.**
 
-**Build once. Polish properly. Test the real game. Then move on.**
+**Implement the catalogue. Polish the collection. Test the real games. Release only with owner approval.**
