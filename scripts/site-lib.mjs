@@ -43,7 +43,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "survival-frontier",
   "tacticalresponse",
   "tower-defence",
-  "urban-vigilante",
   "voxel-sandbox",
   "wing-squadron",
   "worldconquest"
