@@ -2,7 +2,7 @@
 
 ## Campaign expansion for review
 
-Ten districts with 40 linked street sections. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
+Ten districts with 40 linked streets and 212 sectors, including signal objectives and a route display. See [campaign checks](../tests/campaigns.test.mjs) and [play instructions](README.md). Owner playtesting for pacing and difficulty is pending. Existing release gates remain in force.
 
 **NC-001 implementation merged in PR #7. NC-002 Arcade Polish is a distinct
 gameplay/presentation PR in review.** This game has an original fixed-step

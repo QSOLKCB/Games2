@@ -113,8 +113,9 @@ For browser-cached offline play, first open the package over HTTPS or a loopback
 HTTP address and wait for **Offline installation complete**. Reload or reopen the
 game once so the installed worker controls the page before disconnecting. An
 interrupted installation is not a completed offline copy. Clearing browser site
-data removes the installation. An available update waits for existing game tabs
-to close.
+data removes the installation and campaign progress. Verified updates can refresh
+the start menu automatically. During a match or pause, finish the run and reopen
+the game to use the new version.
 
 Do not double-click `index.html` to use a `file://` URL. Native module loading and
 service-worker installation need an HTTP origin. A local server supplies files;

@@ -85,6 +85,31 @@ try{
     assert.ok(evidence.disabledLabels.includes('GRID OFFLINE'));
     assert.equal(evidence.disabled.near,false);
   });
+  await check('long streets show signal prompts, sector signs and the far end of the route',async()=>{
+    const result=await p.evaluate(async()=>{
+      const {ViceView}=await import('./src/view.js');
+      const {STAGES}=await import('./src/world.js');
+      const canvas=document.createElement('canvas'),renderer=new ViceView(canvas);
+      const state=circuitVice.inspect().state,plan=STAGES[0].blocks[0];
+      const labels=[],draw=renderer.ctx.fillText.bind(renderer.ctx);
+      renderer.ctx.fillText=(value,...rest)=>{labels.push(value);draw(value,...rest);};
+      const signal=state.signals[0];
+      Object.assign(state.player.body,{x:signal.x,y:signal.y});
+      const middle=renderer.draw(state),linked=labels.splice(0);
+      signal.online=true;renderer.draw(state);
+      const online=labels.splice(0);
+      state.player.body.x=plan.exit;
+      const end=renderer.draw(state);
+      return {middle,linked,online,end,labels};
+    });
+    assert.equal(result.middle.sector,'Tram loop');
+    assert.ok(result.linked.includes('[E] LINK SIGNAL'));
+    assert.ok(result.online.includes('ONLINE'));
+    assert.equal(result.end.camera,result.end.streetWidth-960);
+    assert.equal(result.end.sector,'Quay 7');
+    assert.ok(result.labels.includes('GATE LOCKED'));
+    assert.ok(result.labels.some(s=>s.includes('NIGHT MARKET')&&s.includes('←')));
+  });
   await check('blur blocks held-key auto-repeat until actual release and new press',async()=>{
     await p.locator('#start').click();
     await p.waitForFunction(()=>circuitVice.inspect().state.tick>=5);

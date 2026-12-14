@@ -32,26 +32,32 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
     const index=await cache.match(INDEX);
     if(!index)throw Error('Offline entry point absent');
     await cache.put(ROOT,index);
+    // Only take over once the entire package has passed integrity checks.
+    await self.skipWaiting();
   }catch(error){await caches.delete(CACHE);throw error;}
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
   for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);
-  // No skipWaiting or clients.claim: existing clients finish on their current version.
+  // Each window decides whether its in-memory game can safely reload.
+  await self.clients.claim();
 })()));
 self.addEventListener('fetch',event=>{
   const request=event.request;
   if(request.method!=='GET'||request.headers.has('Range'))return;
-  const file=MEMBERS.get(request.url)||(request.url===ROOT?MEMBERS.get(INDEX):undefined);
+  // A campaign fragment selects a briefing in the page. The bytes are
+  // identical to the base document. Keep the exact path and query checks.
+  const key=request.url.split('#',1)[0];
+  const file=MEMBERS.get(key)||(key===ROOT?MEMBERS.get(INDEX):undefined);
   if(!file)return; // No remote URLs, query requests or user-authored data enter this cache.
   event.respondWith((async()=>{
-    const cache=await caches.open(CACHE),cached=await cache.match(request.url);
+    const cache=await caches.open(CACHE),cached=await cache.match(key);
     if(cached){
       try{return await verified(cached,file);}
-      catch{await cache.delete(request.url);}
+      catch{await cache.delete(key);}
     }
     try{
       const response=await verified(await fetch(request),file);
-      await cache.put(request.url,response.clone());return response;
+      await cache.put(key,response.clone());return response;
     }catch{return new Response('Strike Pixel: verified offline file unavailable. Reconnect and reload to repair the installation.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});}
   })());
 });

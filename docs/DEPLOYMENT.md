@@ -5,6 +5,22 @@ The cabinet is a static site built into `site/`. GitHub Pages serves that direct
 its own package and service-worker scope underneath the cabinet. There is no root
 service worker, npm runtime dependency, CDN, account service or production build server.
 
+## Automatic game updates
+
+The cabinet checks an existing game's exact worker scope on normal online
+launch. It waits up to six seconds for the update and falls back to opening
+the game if the network is slow or unavailable. Opening a game directly also
+checks for an update on registration, on reconnect, when the page becomes
+visible again, on history restoration and every 15 minutes while visible.
+
+A replacement worker verifies every package member before activating. A failed
+download discards the incomplete cache and leaves the working version installed.
+Activation removes older caches for that game and scope only. The first install
+leaves the page in place. On replacement, an idle start screen reloads once.
+Active and paused games keep their in-memory state. Reopening the game loads
+the new package. Older pages without the update listener can also use the new
+package on their next visit. No update requires clearing site data.
+
 ## Current settings and deployment status
 
 A read-only GitHub API audit on **2026-11-16** found:

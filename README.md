@@ -15,18 +15,23 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | Game | Campaign |
 | --- | --- |
 | [Strike Pixel](strikepixel/README.md) | Ten league fixtures plus a 25-point marathon |
-| [Circuit Vice](narc/README.md) | Ten districts with 40 linked street sections |
+| [Circuit Vice](narc/README.md) | Ten districts with 40 streets and 212 sectors |
 | [Blade Circuit](cyber-ninja/README.md) | Ten routes with 78 defended lines |
 | [Neon Apex](neon-apex/README.md) | Ten courses totalling 46.92 km |
 | [Starward Signal](starward-signal/README.md) | Ten charts with 3–12 relays each |
 | [Orbital Pinball](pinball/README.md) | Ten layouts with 3–5 beacons and targets from 2,000 to 15,000 |
 
-Play the opening stage for a quick run. Choose **Next** after clearing it, or
-**Continue** on a later visit. In Strike Pixel, select **Yard league** under
-**Match** first. Unlocked stages can be replayed in any order. The browser
+Select a cartridge to see its campaign and progress. **Start campaign** opens
+the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
+opens in **Yard league** automatically from this link. Choose **Play** for
+the ordinary game menu. Unlocked stages can be replayed in any order. The browser
 stores the number cleared per game under `games2.<slug>.cleared.v1`. Clearing
 site data removes progress. If storage is unavailable, progress lasts until
 you leave the page. There are no mid-stage saves.
+
+Installed games [check for updates](docs/DEPLOYMENT.md#automatic-game-updates)
+on launch and when you come back online. You can finish a run before reopening
+the game. Keep site data to preserve your progress.
 
 Run `bun test tests/campaigns.test.mjs` for the campaign checks. The full
 repository suite also runs these checks with the existing Node test runner.

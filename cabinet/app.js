@@ -16,6 +16,53 @@ let selectionToken = 0;
 let loadToken = 0;
 let insertionTimer = null;
 
+const campaignLink = byId('campaign-link');
+const campaigns = new Map([
+  ['strikepixel', ['Yard league', '10 fixtures', 'Win the league one match at a time. The final goes to 20 points.', 'Quick, arena and marathon matches']],
+  ['narc', ['City campaign', '10 districts', '40 streets · 212 sectors. Link signals, rescue operators and find the exit.', 'Up to seven streets per district']],
+  ['cyber-ninja', ['Foundry run', '10 routes', 'Break through 78 guarded lines to reach Crown Assembly.', 'Repair bays after warden fights']],
+  ['pinball', ['Orbit cup', '10 tables', 'Beat targets from 2,000 to 15,000 points across ten layouts.', 'Separate records for each table']],
+  ['neon-apex', ['Grand tour', '10 courses', 'Race 46.92 km from Saffron Coast to Last Light.', 'Separate records for each course']],
+  ['starward-signal', ['Expedition', '10 charts', 'Recover up to twelve signals in a single flight and return to port.', 'Deep signals need three echoes']],
+]);
+
+function campaignFor(cartridge) {
+  return launchPath(cartridge) && campaigns.get(cartridge.slug);
+}
+function cleared(slug) {
+  try {
+    const value = localStorage.getItem('games2.' + slug + '.cleared.v1');
+    if (/^(?:[1-9]|10)$/.test(value)) return Number(value);
+  } catch { /* Each game also supports session-only progress. */ }
+  return 0;
+}
+function renderCampaign() {
+  const campaign = selection && campaignFor(selection);
+  byId('campaign').hidden = !campaign;
+  campaignLink.removeAttribute('href');
+  if (!campaign) return;
+  const [name, length, detail] = campaign;
+  const count = cleared(selection.slug);
+  byId('campaign-name').textContent = name;
+  byId('campaign-total').textContent = count + ' / 10 cleared';
+  byId('campaign-detail').textContent = length + ' · ' + detail;
+  byId('campaign-track').replaceChildren(...Array.from({length:10}, (_, i) => {
+    const segment = document.createElement('span');
+    segment.className = i < count ? 'cleared' : i === count ? 'current' : '';
+    return segment;
+  }));
+  campaignLink.textContent = count === 10 ? 'Replay campaign' : count ? 'Continue · Stage ' + (count + 1) : 'Start campaign';
+  if (cabinet.dataset.state === 'ready') campaignLink.href = launchPath(selection) + '#campaign';
+}
+function refreshProgress() {
+  renderCampaign();
+  for (const badge of rack.querySelectorAll('[data-progress]')) {
+    badge.textContent = cleared(badge.dataset.progress) + '/10';
+  }
+}
+window.addEventListener('pageshow', refreshProgress);
+window.addEventListener('storage', refreshProgress);
+
 const statusNames = {
   concept: 'COMING SOON · CONCEPT',
   development: 'COMING SOON · IN DEVELOPMENT',
@@ -61,8 +108,9 @@ function showArtwork(cartridge, token) {
 function renderFeatures(cartridge) {
   const features = byId('game-features');
   features.replaceChildren();
-  const labels = cartridge.slug === 'strikepixel' && launchPath(cartridge)
-    ? ['3 weapons / 3 offline bots', 'Short arcade matches', 'Original procedural audio']
+  const campaign = campaignFor(cartridge);
+  const labels = campaign
+    ? [campaign[3]]
     : launchPath(cartridge)
       ? ['Independent browser game', 'Open a separate game page']
       : ['An idea for a future game', 'No game build available yet'];
@@ -83,11 +131,12 @@ function settleSelection(cartridge, token) {
   cabinet.dataset.state = destination ? 'ready' : 'concept';
   if (destination) {
     play.href = destination;
+    renderCampaign();
     play.removeAttribute('aria-disabled');
     play.removeAttribute('tabindex');
     byId('play-label').textContent = 'PLAY CARTRIDGE';
     byId('slot-caption').textContent = 'CARTRIDGE SEATED / READY';
-    live.textContent = `${cartridge.title} is ready. Press Play cartridge to open it.`;
+    live.textContent = `${cartridge.title} is ready. Choose a campaign or press Play cartridge.`;
   } else {
     lockLaunch('NOT PLAYABLE YET');
     byId('slot-caption').textContent = 'CONCEPT LOADED / NO GAME BUILD';
@@ -114,6 +163,7 @@ function choose(cartridge, index, { animate = true } = {}) {
   byId('slot-caption').textContent = 'INSERTING CARTRIDGE…';
   live.textContent = `Inserting ${cartridge.title}…`;
   renderFeatures(cartridge);
+  renderCampaign();
   showArtwork(cartridge, token);
   if (animate && !reducedMotion.matches) insertionTimer = window.setTimeout(() => settleSelection(cartridge, token), 360);
   else settleSelection(cartridge, token);
@@ -131,6 +181,14 @@ function makeCartridge(cartridge, index) {
   top.className = 'cartridge-top';
   top.setAttribute('aria-hidden', 'true');
   top.textContent = `GAMES2 / ${String(index + 1).padStart(2, '0')}`;
+  const campaign = campaignFor(cartridge);
+  if (campaign) {
+    top.classList.add('campaign-badge');
+    const count = document.createElement('span');
+    count.dataset.progress = cartridge.slug;
+    count.textContent = cleared(cartridge.slug) + '/10';
+    top.replaceChildren(campaign[1], count);
+  }
   const label = document.createElement('span');
   label.className = 'cartridge-label';
   const labelArt = document.createElement('span');
@@ -177,6 +235,8 @@ async function loadCatalogue(recoverFocus = false) {
   ++selectionToken;
   window.clearTimeout(insertionTimer);
   selection = null;
+  renderCampaign();
+  byId('campaign-count').textContent = 'Campaigns';
   cabinet.dataset.state = 'loading';
   error.hidden = true;
   rack.replaceChildren();
@@ -192,6 +252,8 @@ async function loadCatalogue(recoverFocus = false) {
     cartridges = [...registry.cartridges].sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
     if (cartridges.length === 0) throw new Error('The catalogue contains no cartridges.');
     cartridges.forEach((cartridge, index) => rack.append(makeCartridge(cartridge, index)));
+    const count = cartridges.filter(campaignFor).length;
+    byId('campaign-count').textContent = count + ' campaigns · ' + (count * 10) + ' stages';
     const playable = cartridges.filter((cartridge) => launchPath(cartridge)).length;
     const concepts = cartridges.filter((cartridge) => cartridge.status === 'concept').length;
     const developing = cartridges.length - playable - concepts;
@@ -225,9 +287,55 @@ async function loadCatalogue(recoverFocus = false) {
   }
 }
 
-play.addEventListener('click', (event) => {
-  if (cabinet.dataset.state !== 'ready' || !selection || !launchPath(selection)) event.preventDefault();
-});
+// Upgrade an existing cartridge before navigation, including pre-campaign
+// installations whose already-cached page has no controllerchange listener.
+async function updateInstalled(destination) {
+  const scope = new URL(destination, document.baseURI);
+  const registration = await navigator.serviceWorker.getRegistration(scope.href);
+  if (registration?.scope !== scope.href ||
+      registration.active?.scriptURL !== new URL('service-worker.js', scope).href) return;
+  if (!registration.installing) await registration.update();
+  const worker = registration.installing || registration.waiting || registration.active;
+  if (!worker || ['activated', 'redundant'].includes(worker.state)) return;
+  await new Promise(resolve => {
+    function changed() {
+      if (worker.state === 'activated' || worker.state === 'redundant') {
+        worker.removeEventListener('statechange', changed);
+        resolve();
+      }
+    }
+    worker.addEventListener('statechange', changed);
+    changed();
+  });
+}
+
+let launchToken = 0;
+async function launch(event) {
+  const destination = selection && launchPath(selection);
+  if (cabinet.dataset.state !== 'ready' || !destination) {
+    event.preventDefault();
+    return;
+  }
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+      !navigator.onLine || !('serviceWorker' in navigator)) return;
+  event.preventDefault();
+  const target = event.currentTarget.href;
+  const token = ++launchToken, selected = selectionToken;
+  live.textContent = 'Checking for updates…';
+  let timeout;
+  try {
+    await Promise.race([updateInstalled(destination),
+      new Promise(resolve => { timeout = window.setTimeout(resolve, 6000); })]);
+  } catch { /* A failed check must not block an installed game. */ }
+  finally { window.clearTimeout(timeout); }
+  if (token === launchToken && selected === selectionToken && cabinet.dataset.state === 'ready') {
+    live.textContent = 'Opening ' + selection.title + '…';
+    location.assign(target);
+  }
+}
+window.addEventListener('pagehide', () => { launchToken++; });
+play.addEventListener('click', launch);
+campaignLink.addEventListener('click', launch);
 byId('retry-registry').addEventListener('click', () => loadCatalogue(true));
 reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches && selection && insertionTimer !== null) {

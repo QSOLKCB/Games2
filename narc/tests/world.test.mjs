@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {ViceMission,RATE,TIME_LIMIT,HAZARD_LIMIT,STREET_PROPS,streetPropBounds,
+import {ViceMission,STAGES,SECTOR_WIDTH,RATE,TIME_LIMIT,HAZARD_LIMIT,STREET_PROPS,streetPropBounds,
   ENEMY_BALANCE,unobstructedEnemyLane} from '../src/world.js';
 import {vicePose} from '../src/animation.js';
 import {createBody2D} from '../vendor/vanillajs/modules/motion2d/index.js';
@@ -57,12 +57,55 @@ test('the operator and electric grid switch are distinct rescue and hazard objec
   snap=game.step({interact:true});assert.equal(snap.switch.disabled,true);assert.equal(snap.score,400);
   assert.equal(snap.counters.rescues,1);
 });
+test('all forty streets have distinct intermediate links, reachable lanes and a far sentinel',()=>{
+  const streets=STAGES.flatMap(d=>d.blocks);
+  assert.equal(streets.length,40);
+  assert.equal(streets.reduce((n,s)=>n+s.sectors.length,0),212);
+  for(const s of streets){
+    assert.ok(s.sectors.length>=4&&s.sectors.length<=6);
+    assert.equal(s.width,s.sectors.length*SECTOR_WIDTH);
+    assert.equal(s.signals.length,s.sectors.length-2);
+    assert.equal(s.enemies.at(-1).x,s.width-130);
+    assert.ok([60,s.width-60].includes(s.exit));
+    const bounds=s.props.map(streetPropBounds);
+    assert.ok(bounds.every(b=>b.maxY<335||b.minY>335));
+    s.signals.forEach(({x,y},i)=>{
+      assert.equal(Math.floor(x/SECTOR_WIDTH),i+1);
+      assert.ok(Math.abs(y-335)<=60);
+      assert.ok(bounds.every(b=>x<b.minX||x>b.maxX||y<b.minY||y>b.maxY));
+    });
+  }
+});
+test('a signal awards its bonus once, only within range, and caps recovery at full health',()=>{
+  const game=new ViceMission();game.start();
+  game.player.hp=60;
+  const [a,b]=game.signals;
+  const use=(s,dx=0)=>{
+    game.player.body=createBody2D({x:s.x+dx,y:s.y});
+    const state=game.step({interact:true});game.step();
+    return [state.score,state.player.hp];
+  };
+  assert.deepEqual(use(a,61),[0,60]);
+  assert.deepEqual(use(a,60),[150,85]);
+  assert.deepEqual(use(a),[150,85]);
+  assert.deepEqual(use(b),[300,100]);
+});
 test('timed rescue deadline, boss victory and player failure have explicit outcomes',()=>{
   const deadline=new ViceMission();deadline.start();deadline.tick=HAZARD_LIMIT-1;
   assert.equal(deadline.step({}).civilian.state,'lost');
   const winning=new ViceMission();winning.start();
   winning.enemies.at(-1).hp=0;
   winning.player.body=createBody2D({x:1261,y:345});
+  assert.equal(winning.step().exitOpen,false,'missing signals keep the extended street locked');
+  for(const signal of winning.signals){
+    winning.player.body=createBody2D({x:signal.x,y:signal.y});
+    winning.step({interact:true});
+    winning.step();
+  }
+  assert.equal(winning.exitOpen(),true);
+  winning.player.body=createBody2D({x:1261,y:345});
+  assert.equal(winning.step().phase,'playing','the old exit cannot end the longer street');
+  winning.player.body=createBody2D({x:winning.plan.exit+1,y:345});
   const won=winning.step({});
   assert.equal(won.exitOpen,true);assert.equal(won.phase,'victory');assert.equal(won.endReason,'District secured');
   assert.equal(winning.step({moveX:1}).tick,won.tick,'ended missions cannot advance');
