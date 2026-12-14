@@ -32,7 +32,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "need4speed2",
   "ninja-combat",
   "pinball",
-  "platformer",
   "rail-enforcers",
   "scenario-foundry",
   "shadow-raiders",

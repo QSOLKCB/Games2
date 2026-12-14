@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['platformer', ['Relay gardens', '10 routes', 'Collect two coils, leap chasms and reach the gate in every route.', 'Checkpoint flags and hidden gems']],
   ['strikepixel', ['Yard league', '10 fixtures', 'Win the league one match at a time. The final goes to 20 points.', 'Quick, arena and marathon matches']],
   ['narc', ['City campaign', '10 districts', '40 streets · 212 sectors. Link signals, rescue operators and find the exit.', 'Up to seven streets per district']],
   ['cyber-ninja', ['Foundry run', '10 routes', 'Break through 78 guarded lines to reach Crown Assembly.', 'Repair bays after warden fights']],
