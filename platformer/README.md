@@ -1,21 +1,4 @@
-# Spiral Spring (working title)
-
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
-
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
-
-**Catalogue origin:** Super Mario Bros. 3 — reference to a genre or mechanic **only**, not a licence or authorization to reproduce any commercial game, trademark, story, assets, maps, ROM or soundtrack. This concept will use an original QSOL-IMC identity.
-
-## Concept
-
-An original agile side-scrolling platform game with themed obstacles and abilities.
-
-**Candidate VANILLAJS modules to evaluate:** `motion2d, tilemap, sprite2d, chip-audio`. Names reflect modules present in VANILLAJS main as inspected on 20 November 2026; they are *not* a tested dependency closure or a source pin for a game. Before implementation select an immutable commit, check `MODULES.json`, audit dependencies, tests and licensing, and make a self-contained offline package.
-
-## First playable slice
-
-A self-contained level with checkpoint, secrets and goal.
-
-**Controls, art, audio, game rules and release details are provisional.** No placeholder game should be registered as playable in `cartridges.json`.
-
-[Project roadmap](ROADMAP.md) · [Agent constraints](AGENTS.md) · [Games2 master roadmap](../ROADMAP.md) · [Original ideas](../docs/GAME_IDEAS.md)
+# Spiral Spring — The Relay Gardens
+PLATFORMER-001 candidate. Ten original traversal routes: collect two gold relay coils, jump chasms, discover optional gems and reach the gate. Three lives per route; checkpoints preserve collected items. Campaign unlocks use Games2 local progress. No mid-stage save.
+A/D or arrows move; hold Space/W/Up for height; P/Esc pause; standard controller stick/D-pad and south button; touch controls. Opt-in synthesized sound, native canvas, no remote runtime dependencies.
+From root: `node platformer/scripts/build.mjs`, `node platformer/scripts/verify.mjs`, `node scripts/build-site.mjs`, `node scripts/site-server.mjs`; open /Games2/platformer/. See [roadmap](ROADMAP.md), [provenance](PROVENANCE.md) and [root policy](../AGENTS.md). No release or completed browser verification implied.

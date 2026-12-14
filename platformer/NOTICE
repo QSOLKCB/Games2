@@ -1,0 +1,1 @@
+Spiral Spring — QSOL-IMC, Apache-2.0. VANILLAJS motion2d and time modules unmodified at d6da91b91374d28bdd7c201d214f5618b247904c. Jump grace, buffering, variable height and swept AABB adapted from ARCADE2 platform/sim.js at 85699bf76a8789fce12ada9ccf016d72011db5e2 (Apache-2.0); no lab levels or assets copied.
