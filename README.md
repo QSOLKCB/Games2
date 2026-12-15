@@ -41,6 +41,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Scenario Foundry](scenario-foundry/README.md) | Stamp seals, defend colour plates and deliver mail across ten harbour charts, then design and playtest your own scenarios |
 | [Worldlines](worldconquest/README.md) | Negotiate trade pacts, build markets and check contest odds as the Wind League pursues ten island charters |
 | [Cipher Atlas](future-detective/README.md) | Ride night trams across Vela, test witness accounts and reconstruct the missing hour in ten cases |
+| [Circuit Critters](kart-racer/README.md) | Race six animal drivers on ten two-lap tracks and chase the Orchard and Lantern Cups |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -158,8 +159,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Worldlines (#21–#40)
-merged. Cipher Atlas is the twenty-first implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Cipher Atlas (#21–#41)
+merged. Circuit Critters is the twenty-second implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

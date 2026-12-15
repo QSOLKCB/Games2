@@ -26,6 +26,7 @@ const campaigns = new Map([
   ['scenario-foundry', ['The Tide Press', '10 charts', 'Restore the harbour atlas and deliver the last letters.', 'Three printers · ink trails · scenario editor']],
   ['worldconquest', ['The Meridian Compact', '10 charts', 'Lead the Wind League from Saltwind Sound to the council.', 'Trade pacts · contest odds · skirmishes']],
   ['future-detective', ['The Missing Hour', '10 cases', 'Trace a lost hour through the floating city of Vela.', 'Six stations · eight couriers · timeline puzzles']],
+  ['kart-racer', ['The Ribbon Rally', '10 tracks', 'Race two laps from Clover Common to Starlight Summit.', 'Six drivers · drift bursts · two cups']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

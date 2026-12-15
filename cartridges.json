@@ -324,6 +324,18 @@
       "artwork": "cabinet/assets/future-detective.svg",
       "releaseLabel": "FUTURE_DETECTIVE-001 · Playable preview",
       "order": 50
+    },
+    {
+      "slug": "kart-racer",
+      "title": "Circuit Critters",
+      "subtitle": "The Ribbon Rally",
+      "description": "Pick an animal driver and drift through ten two-lap tracks. Dodge mud, collect boxes and time a burst of speed to reach the podium. Take on the Orchard and Lantern Cups over five races each.",
+      "genre": "Kart racing",
+      "status": "playable",
+      "directory": "kart-racer",
+      "artwork": "cabinet/assets/kart-racer.svg",
+      "releaseLabel": "KART_RACER-001 · Playable preview",
+      "order": 51
     }
   ]
 }
