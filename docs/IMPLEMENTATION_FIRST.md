@@ -93,11 +93,19 @@ and chip audio. The [automatic deployment](https://github.com/QSOLKCB/Games2/act
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/124ac3f48b5ce91404d1e18990670f6e8e882011).
 Chromium played the deployed preview online and offline.
 
-[Worldlines](../worldconquest/README.md) is the twentieth implementation
-candidate. Its ten charts combine territorial contests, trade pacts and
-storms that close ferry routes. The [source record](../worldconquest/PROVENANCE.md)
-covers VANILLAJS time and chip audio, the map checks and the comparison
-with ARCADE2 and 4XGAMES. Thirteen concepts remain.
+[Worldlines](../worldconquest/README.md) merged in #40. Its ten charts
+combine territorial contests, trade pacts and storms that close ferry
+routes. The [source record](../worldconquest/PROVENANCE.md) covers
+VANILLAJS time and chip audio, the map checks and the comparison with
+ARCADE2 and 4XGAMES. The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49566973186)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/1532fae737d1b932c83873893373130eecfe85bf).
+Chromium played the deployed preview online and offline.
+
+[Cipher Atlas](../future-detective/README.md) is the twenty-first
+implementation candidate and the final game of Batch III. Ten cases
+combine rail travel, witness checks and timeline reconstruction. The
+[source record](../future-detective/PROVENANCE.md) covers VANILLAJS time
+and chip audio. Twelve concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

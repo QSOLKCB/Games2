@@ -312,6 +312,18 @@
       "artwork": "cabinet/assets/worldconquest.svg",
       "releaseLabel": "WORLDCONQUEST-001 · Playable preview",
       "order": 49
+    },
+    {
+      "slug": "future-detective",
+      "title": "Cipher Atlas",
+      "subtitle": "The Missing Hour",
+      "description": "The clocks of Vela have skipped an hour. Ride the night trams, search six stations and check each witness tip against the evidence. Identify the courier and put events in order before the last tram leaves.",
+      "genre": "Deduction mystery",
+      "status": "playable",
+      "directory": "future-detective",
+      "artwork": "cabinet/assets/future-detective.svg",
+      "releaseLabel": "FUTURE_DETECTIVE-001 · Playable preview",
+      "order": 50
     }
   ]
 }
