@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#203239"/><stop offset="1" stop-color="#748363"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#sky)"/><circle cx="493" cy="94" r="57" fill="#d4d4b0"/>
+<path d="M-60 255L75 120 177 255 277 153 366 255 458 124 590 255 680 172V360H0Z" fill="#42564b"/>
+<path d="M0 250H640V360H0Z" fill="#59624a"/><path d="M100 249V133H123V249M519 249V133H542V249M111 133L142 106H500L531 133Z" fill="#77856e"/>
+<path d="M0 285L216 245H441L640 320V360H0Z" fill="#91927a"/><path d="M45 310L223 267M325 280L508 338" stroke="#c5c2a6" stroke-width="3"/>
+<path d="M468 210L489 172H519L538 211 527 259 550 300H520L504 263 490 300H458L480 257Z" fill="#b5a998"/>
+<circle cx="504" cy="169" r="18" fill="#42444b"/><path d="M493 165H515" stroke="#f3ce90" stroke-width="5"/><ellipse cx="504" cy="232" rx="40" ry="78" fill="none" stroke="#f4cb83" stroke-width="3"/>
+<path d="M218 225L241 205 262 220 253 251 274 296H249L238 265 218 296H195L215 250Z" fill="#d8b879"/>
+<circle cx="243" cy="203" r="15" fill="#424a42"/><path d="M247 201H256" stroke="#f7e3b0" stroke-width="4"/><path d="M256 223L286 240 325 214" fill="none" stroke="#eadcc0" stroke-width="7" stroke-linecap="round"/>
+<path d="M148 237L169 217 191 237 182 264 201 307H179L166 279 150 307H126L145 264Z" fill="#87c2a8"/><circle cx="169" cy="212" r="14" fill="#394f4c"/><path d="M180 244L201 218 211 188" stroke="#c2d5cd" stroke-width="6"/><rect x="201" y="177" width="22" height="15" fill="#b6d3c5"/>
+<path d="M342 197L362 227 342 255 322 227Z" fill="#ffe0a0" stroke="#f6f0c7" stroke-width="3"/><path d="M342 202V250" stroke="#fff3c9" stroke-width="3"/>
+<text x="30" y="64" fill="#f0d49b" font-family="serif" font-weight="bold" font-size="55">RELIC ROAD</text><text x="33" y="96" fill="#dce2c6" font-size="20" font-family="monospace">THE CROWN OF ECHOES</text>
+</svg>

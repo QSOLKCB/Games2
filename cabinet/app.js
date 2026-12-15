@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['fantasy-brawler', ['Crown of Echoes', '10 trials', 'Recover 68 seals and defeat 20 Colossi across the pilgrimage.', 'Solo or two-player local co-op · rune magic and revives']],
   ['stealth-dancer', ['Quiet transmission', '10 missions', 'Download 65 relays across night rooftops.', 'Mote decoys, trip beams and stealth or combat routes']],
   ['urban-vigilante', ['Last broadcast', '10 missions', 'Secure 75 streets and rescue civilians at 48 shelters.', 'Limited arc pulses, destructible barriers and supplies']],
   ['shadow-raiders', ['Obsidian raids', '10 raids', 'Clear 71 districts using strikes, heavy kicks, guards and dodges.', 'Five adversary classes and optional relics']],
