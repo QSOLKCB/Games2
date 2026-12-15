@@ -179,7 +179,20 @@ async function devices(options){
     await page.locator('#help').click();
     assert.equal((await at()).phase,'paused');
     await page.locator('#close').click();
-    await page.locator('#restart').click();
+    // Space on a focused native button commits on release. The press
+    // must not survive cancellation while the game is already paused.
+    const restart=page.locator('#restart');
+    for(const kind of ['gamepaddisconnected','blur','pagehide']){
+      await restart.focus();
+      await page.keyboard.down('Space');
+      await event(kind);
+      await page.keyboard.up('Space');
+      await frames(100);
+      assert.equal((await at()).phase,'paused',kind);
+      assert.equal((await at()).turn,'1',kind);
+    }
+    await restart.focus();await page.keyboard.press('Space');
+    assert.equal((await at()).phase,'playing');
     assert.equal((await at()).tick,'0');
     await page.locator('#sound').click();
     await page.locator('#sound[aria-pressed=true]').waitFor();

@@ -13,9 +13,9 @@ const menu=['enter','back',null,'retry',null,null,null,null,null,'enter',
 export function attach(act,phase){
   const pointers=new Map(),held=new Set(),queue=[];
   const guide=document.querySelector('dialog');
-  let armed=false,last=[],device='';
+  let armed=false,last=[],device='',spaceButton=null;
   function clear(){
-    armed=false;last=[];held.clear();pointers.clear();queue.length=0;
+    armed=false;last=[];spaceButton=null;held.clear();pointers.clear();queue.length=0;
   }
   function cancel(){clear();act('suspend');}
   for(const type of ['blur','pagehide','gamepaddisconnected'])window.addEventListener(type,cancel);
@@ -29,6 +29,9 @@ export function attach(act,phase){
     else act(op);
   }
   window.addEventListener('keydown',e=>{
+    // Native buttons dispatch a click on Space release, even if the
+    // simulation was already paused when the input was cancelled.
+    if(e.code==='Space'&&!e.repeat)spaceButton=e.target.closest?.('button');
     if(!Object.hasOwn(keys,e.code)||e.isComposing||e.metaKey||e.altKey||e.ctrlKey||
       guide.open||e.target.matches?.('select,option,input,textarea'))return;
     if(e.target.matches?.('button,a')&&['Enter','Space'].includes(e.code)){
@@ -42,7 +45,13 @@ export function attach(act,phase){
     if(phase()!=='playing'&&(op==='up'||op==='down'))act(op==='up'?'previous':'following');
     else send(op);
   });
-  window.addEventListener('keyup',e=>held.delete(e.code));
+  window.addEventListener('keyup',e=>{
+    held.delete(e.code);
+    if(e.code!=='Space')return;
+    const button=e.target.closest?.('button');
+    if(button&&button!==spaceButton)e.preventDefault();
+    spaceButton=null;
+  });
   window.addEventListener('pointerdown',e=>{
     const node=e.target.closest?.('button,#sky');
     if(!node||e.button!==0||node.disabled)return;
