@@ -21,7 +21,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "coverfire",
   "cyber-fps",
   "cyber-ninja",
-  "fantasy-brawler",
   "future-detective",
   "futureshock",
   "immersive-fps",

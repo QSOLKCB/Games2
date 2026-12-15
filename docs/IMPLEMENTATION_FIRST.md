@@ -47,9 +47,10 @@ platform-only candidate using accepted A2-002A mechanics. The full ARCADE2
 handoff remains held. PLATFORMER-001 merged (#21); the owner selected Shadow Raiders
 next. SHADOW_RAIDERS-001 uses existing Games2/VANILLAJS mechanics without importing
 unqualified ARCADE2 lab source. SHADOW_RAIDERS-001 merged (#22); City Reckoning used existing Games2/VANILLAJS
-mechanics and merged (#23). Moonline is the fourth candidate, with original 2D
-stealth and companion rules and no new ARCADE2 imports. 29 further concepts
-remain after this candidate.
+mechanics and merged (#23). Moonline merged (#24) with original 2D
+stealth and companion rules. Relic Road is the fifth candidate with original
+mythic melee, local co-op and no new ARCADE2 imports. 28 further concepts remain
+after this candidate.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.

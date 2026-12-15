@@ -120,6 +120,18 @@
       "artwork": "cabinet/assets/stealth-dancer.svg",
       "releaseLabel": "STEALTH_DANCER-001 · Playable preview",
       "order": 33
+    },
+    {
+      "slug": "fantasy-brawler",
+      "title": "Relic Road",
+      "subtitle": "The Crown of Echoes",
+      "description": "Ten mythic trials through 68 arenas: recover the seals, defeat 160 guardians including 20 Colossi, master ward-breaking rune magic and fight solo or together in two-player local co-op.",
+      "genre": "Fantasy co-op brawler",
+      "status": "playable",
+      "directory": "fantasy-brawler",
+      "artwork": "cabinet/assets/fantasy-brawler.svg",
+      "releaseLabel": "FANTASY_BRAWLER-001 · Playable preview",
+      "order": 34
     }
   ]
 }
