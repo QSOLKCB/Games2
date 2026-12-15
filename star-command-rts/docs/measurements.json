@@ -1,0 +1,1378 @@
+{
+  "implementation": "538b8fec8dddebc44880335549df8d9a84724dae",
+  "package": {
+    "slug": "star-command-rts",
+    "version": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13",
+    "manifestSHA256": "7b82d39f987a94125d32e11c795dc67ab87d2dc80244d97ecf711e66a6381552",
+    "packageSHA256": "ab286f6723507eb584fc341183e525fe1ad8236f6c059d6f4a00de9806fa008b",
+    "files": 24
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "rate": 15,
+      "caps": {
+        "units": 32,
+        "buildings": 10,
+        "queue": 5,
+        "shots": 192,
+        "effects": 96
+      },
+      "battles": {
+        "options": {
+          "doctrine": "tide",
+          "mode": "skirmish",
+          "foes": 3,
+          "stock": 520,
+          "level": "ace"
+        },
+        "matches": [
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 1248,
+            "phase": "lost",
+            "samples": 75,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 10,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1120,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 17
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 1120,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 17
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 1309,
+            "phase": "lost",
+            "samples": 131,
+            "peaks": {
+              "liveUnits": 64,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 11,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 1099,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 14,
+              "effects": 14
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 1099,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 14,
+              "effects": 14
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 2361,
+            "phase": "lost",
+            "samples": 402,
+            "peaks": {
+              "liveUnits": 67,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 13,
+              "effects": 21
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1549,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 55,
+              "reservedPerSide": 25,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 15
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 1471,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 54,
+              "reservedPerSide": 25,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 13,
+              "effects": 15
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 2417,
+            "phase": "lost",
+            "samples": 70,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 14,
+              "effects": 18
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 1565,
+            "phase": "lost",
+            "samples": 150,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 1571,
+            "phase": "lost",
+            "samples": 314,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 13,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 2555,
+            "phase": "lost",
+            "samples": 155,
+            "peaks": {
+              "liveUnits": 64,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 15,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1880,
+            "phase": "lost",
+            "samples": 342,
+            "peaks": {
+              "liveUnits": 67,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 17,
+              "effects": 17
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 2467,
+            "phase": "lost",
+            "samples": 372,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 17,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 2425,
+            "phase": "lost",
+            "samples": 92,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 21,
+              "effects": 19
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 2662,
+            "phase": "lost",
+            "samples": 153,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 16,
+              "effects": 17
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 2552,
+            "phase": "lost",
+            "samples": 123,
+            "peaks": {
+              "liveUnits": 63,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 18,
+              "effects": 18
+            }
+          }
+        ],
+        "wallMs": 2007.50058,
+        "stepMs": {
+          "minimumLiveUnits": 60,
+          "samples": 2379,
+          "median": 0.07740100000000893,
+          "p95": 0.22520099999997,
+          "p99": 0.34976099999994403,
+          "max": 0.5408909999999878
+        },
+        "processBytes": {
+          "before": {
+            "rss": 52875264,
+            "heapUsed": 4915496
+          },
+          "sampledPeak": {
+            "rss": 86282240,
+            "heapUsed": 19639176
+          },
+          "after": {
+            "rss": 83369984,
+            "heapUsed": 16076208
+          },
+          "samplePeriodTicks": 64
+        }
+      },
+      "stability": {
+        "cycles": 1000,
+        "matchedReplays": 1000,
+        "won": 201,
+        "lost": 799,
+        "ticksPerPass": 1452554,
+        "peaks": {
+          "liveUnits": 51,
+          "reservedPerSide": 32,
+          "buildingsPerSide": 4,
+          "queue": 5,
+          "shots": 17,
+          "effects": 23
+        },
+        "traceSHA256": "a176a61856a559ce6ec393ff5442a3e27711011e690dc64ed0bf885bde55da7e",
+        "wallMs": 48607.964845,
+        "processBytes": {
+          "before": {
+            "rss": 83632128,
+            "heapUsed": 16083584
+          },
+          "after": {
+            "rss": 149090304,
+            "heapUsed": 52941728
+          }
+        }
+      },
+      "processMaxRSSKiB": 145596
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "rate": 15,
+      "caps": {
+        "units": 32,
+        "buildings": 10,
+        "queue": 5,
+        "shots": 192,
+        "effects": 96
+      },
+      "battles": {
+        "options": {
+          "doctrine": "tide",
+          "mode": "skirmish",
+          "foes": 3,
+          "stock": 520,
+          "level": "ace"
+        },
+        "matches": [
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 1248,
+            "phase": "lost",
+            "samples": 75,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 10,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1120,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 17
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 1120,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 17
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 1309,
+            "phase": "lost",
+            "samples": 131,
+            "peaks": {
+              "liveUnits": 64,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 11,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 1099,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 14,
+              "effects": 14
+            }
+          },
+          {
+            "map": "Kiln Basin",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 1099,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 48,
+              "reservedPerSide": 18,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 14,
+              "effects": 14
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 2361,
+            "phase": "lost",
+            "samples": 402,
+            "peaks": {
+              "liveUnits": 67,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 13,
+              "effects": 21
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1549,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 55,
+              "reservedPerSide": 25,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 15
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 1471,
+            "phase": "lost",
+            "samples": 0,
+            "peaks": {
+              "liveUnits": 54,
+              "reservedPerSide": 25,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 13,
+              "effects": 15
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 2417,
+            "phase": "lost",
+            "samples": 70,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 14,
+              "effects": 18
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 1565,
+            "phase": "lost",
+            "samples": 150,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 12,
+              "effects": 16
+            }
+          },
+          {
+            "map": "Glass Choir",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 1571,
+            "phase": "lost",
+            "samples": 314,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 13,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 3,
+            "targetWorkers": 6,
+            "ticks": 2555,
+            "phase": "lost",
+            "samples": 155,
+            "peaks": {
+              "liveUnits": 64,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 15,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 4,
+            "targetWorkers": 6,
+            "ticks": 1880,
+            "phase": "lost",
+            "samples": 342,
+            "peaks": {
+              "liveUnits": 67,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 17,
+              "effects": 17
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 5,
+            "targetWorkers": 6,
+            "ticks": 2467,
+            "phase": "lost",
+            "samples": 372,
+            "peaks": {
+              "liveUnits": 66,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 17,
+              "effects": 18
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 3,
+            "targetWorkers": 8,
+            "ticks": 2425,
+            "phase": "lost",
+            "samples": 92,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 4,
+              "queue": 1,
+              "shots": 21,
+              "effects": 19
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 4,
+            "targetWorkers": 8,
+            "ticks": 2662,
+            "phase": "lost",
+            "samples": 153,
+            "peaks": {
+              "liveUnits": 62,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 5,
+              "queue": 1,
+              "shots": 16,
+              "effects": 17
+            }
+          },
+          {
+            "map": "The Dawn Array",
+            "targetFoundries": 5,
+            "targetWorkers": 8,
+            "ticks": 2552,
+            "phase": "lost",
+            "samples": 123,
+            "peaks": {
+              "liveUnits": 63,
+              "reservedPerSide": 32,
+              "buildingsPerSide": 6,
+              "queue": 1,
+              "shots": 18,
+              "effects": 18
+            }
+          }
+        ],
+        "wallMs": 2591.4533899999997,
+        "stepMs": {
+          "minimumLiveUnits": 60,
+          "samples": 2379,
+          "median": 0.06831099999999424,
+          "p95": 0.2304910000000291,
+          "p99": 0.7190719999998691,
+          "max": 1.659103000000016
+        },
+        "processBytes": {
+          "before": {
+            "rss": 36302848,
+            "heapUsed": 1652736
+          },
+          "sampledPeak": {
+            "rss": 83558400,
+            "heapUsed": 13851032
+          },
+          "after": {
+            "rss": 83025920,
+            "heapUsed": 13851032
+          },
+          "samplePeriodTicks": 64
+        }
+      },
+      "stability": {
+        "cycles": 1000,
+        "matchedReplays": 1000,
+        "won": 201,
+        "lost": 799,
+        "ticksPerPass": 1452554,
+        "peaks": {
+          "liveUnits": 51,
+          "reservedPerSide": 32,
+          "buildingsPerSide": 4,
+          "queue": 5,
+          "shots": 17,
+          "effects": 23
+        },
+        "traceSHA256": "a176a61856a559ce6ec393ff5442a3e27711011e690dc64ed0bf885bde55da7e",
+        "wallMs": 52996.648198,
+        "processBytes": {
+          "before": {
+            "rss": 83025920,
+            "heapUsed": 13851032
+          },
+          "after": {
+            "rss": 217391104,
+            "heapUsed": 42135786
+          }
+        }
+      },
+      "processMaxRSSKiB": 228488
+    }
+  ],
+  "tideDesktop": [
+    "Start 2026-12-15T10:41:25.048Z 156.0.8078.4",
+    "Stellar Command offline 1 won 660 20 146 1088 34 0 1",
+    "Stellar Command offline 2 won 532 5 1094 1024 0 0 0",
+    "Stellar Command offline 3 won 990 37 147 1792 86 2 10",
+    "Stellar Command offline 4 won 1376 47 296 2656 0 2 20",
+    "Stellar Command offline 5 won 1275 43 374 2432 45 2 17",
+    "Stellar Command offline 6 won 945 35 114 1728 116 2 8",
+    "Stellar Command offline 7 won 1004 5 2470 2400 0 0 0",
+    "Stellar Command offline 8 won 2781 100 247 4928 0 2 67",
+    "Stellar Command offline 9 won 1455 55 406 2816 96 2 18",
+    "Stellar Command offline 10 won 1275 48 221 2432 180 2 21",
+    "PASS 2026-12-15T10:42:48.968Z"
+  ],
+  "lumenAndSkirmish": [
+    {
+      "chromium": "156.0.8078.4",
+      "package": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13"
+    },
+    {
+      "mode": "campaign",
+      "stage": 1,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 645,
+      "orders": 16,
+      "bank": 100,
+      "delivered": 816,
+      "kills": 1,
+      "tier": 0,
+      "signal": 34,
+      "simulationPeakLiveUnits": 23
+    },
+    {
+      "mode": "campaign",
+      "stage": 2,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 650,
+      "orders": 5,
+      "bank": 1078,
+      "delivered": 1008,
+      "kills": 0,
+      "tier": 0,
+      "signal": 0,
+      "simulationPeakLiveUnits": 20
+    },
+    {
+      "mode": "campaign",
+      "stage": 3,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 960,
+      "orders": 30,
+      "bank": 97,
+      "delivered": 1320,
+      "kills": 9,
+      "tier": 1,
+      "signal": 87,
+      "simulationPeakLiveUnits": 20
+    },
+    {
+      "mode": "campaign",
+      "stage": 4,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1493,
+      "orders": 39,
+      "bank": 134,
+      "delivered": 2184,
+      "kills": 20,
+      "tier": 2,
+      "signal": 0,
+      "simulationPeakLiveUnits": 25
+    },
+    {
+      "mode": "campaign",
+      "stage": 5,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1290,
+      "orders": 39,
+      "bank": 38,
+      "delivered": 1848,
+      "kills": 21,
+      "tier": 2,
+      "signal": 44,
+      "simulationPeakLiveUnits": 25
+    },
+    {
+      "mode": "campaign",
+      "stage": 6,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1020,
+      "orders": 32,
+      "bank": 122,
+      "delivered": 1440,
+      "kills": 10,
+      "tier": 1,
+      "signal": 115,
+      "simulationPeakLiveUnits": 25
+    },
+    {
+      "mode": "campaign",
+      "stage": 7,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1273,
+      "orders": 5,
+      "bank": 2470,
+      "delivered": 2400,
+      "kills": 0,
+      "tier": 0,
+      "signal": 0,
+      "simulationPeakLiveUnits": 26
+    },
+    {
+      "mode": "campaign",
+      "stage": 8,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 3419,
+      "orders": 84,
+      "bank": 105,
+      "delivered": 4560,
+      "kills": 62,
+      "tier": 2,
+      "signal": 0,
+      "simulationPeakLiveUnits": 33
+    },
+    {
+      "mode": "campaign",
+      "stage": 9,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1575,
+      "orders": 52,
+      "bank": 18,
+      "delivered": 2304,
+      "kills": 19,
+      "tier": 2,
+      "signal": 96,
+      "simulationPeakLiveUnits": 34
+    },
+    {
+      "mode": "campaign",
+      "stage": 10,
+      "input": "touch",
+      "phase": "won",
+      "ticks": 1785,
+      "orders": 67,
+      "bank": 206,
+      "delivered": 3264,
+      "kills": 57,
+      "tier": 2,
+      "signal": 181,
+      "simulationPeakLiveUnits": 50
+    },
+    {
+      "doctrine": "lumen",
+      "setup": "selectOption",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "offlineWins": 10,
+      "gameplayEvents": {
+        "touch": 1189,
+        "otherPointers": 0,
+        "keys": 0
+      }
+    },
+    {
+      "mode": "skirmish",
+      "stage": 1,
+      "input": "keyboard/mouse",
+      "phase": "won",
+      "ticks": 1969,
+      "orders": 67,
+      "bank": 627,
+      "delivered": 3872,
+      "kills": 64,
+      "tier": 2,
+      "signal": 0,
+      "simulationPeakLiveUnits": 42
+    },
+    {
+      "mode": "skirmish",
+      "foes": 3,
+      "level": "ace",
+      "stock": 520,
+      "campaignSave": null,
+      "periodTicks": 60,
+      "sampledPeakPlayerUnits": 22,
+      "JSHeapUsedSize": {
+        "samples": 34,
+        "first": 6120552,
+        "peak": 12694276,
+        "last": 5936324
+      }
+    }
+  ],
+  "devices": [
+    "Start 2026-12-15T10:42:14.218Z 156.0.8078.4",
+    "Stellar Command keyboard, mouse, touch, cancellation, pad, speed, audio and 16 viewports passed",
+    "PASS 2026-12-15T10:42:23.450Z"
+  ],
+  "moduleAudioProbe": {
+    "chromium": "156.0.8078.4",
+    "result": {
+      "firstMission": {
+        "triggerMs": 87,
+        "peak": 0.04372314363718033,
+        "state": "running"
+      },
+      "lastMission": {
+        "triggerMs": 65.7000000178814,
+        "peak": 0.043791964650154114,
+        "state": "running"
+      },
+      "commands": {
+        "triggerMs": 13.800000011920929,
+        "peak": 0.09018684178590775,
+        "state": "running"
+      },
+      "pause": {
+        "triggerMs": 0,
+        "peak": 0,
+        "state": "running"
+      },
+      "result": {
+        "triggerMs": 5.5,
+        "peak": 0.0203857421875,
+        "state": "running"
+      },
+      "mute": {
+        "triggerMs": 0.10000002384185791,
+        "peak": 0,
+        "state": "running"
+      },
+      "sampleRate": 48000
+    },
+    "errors": []
+  },
+  "rollover": {
+    "baseline": "6080380d8f88a34312570fe659c95a9b7171ffcec01a8c5e52975b01b8853cda",
+    "candidate": "fe7253e4575c7765c27021d6312bf88b372dd946487d02843fac84c656006f5d",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "browser": "156.0.8078.4",
+    "result": "PASS"
+  },
+  "cacheRecovery": {
+    "version": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13",
+    "entries": 23,
+    "status": 503,
+    "removed": true,
+    "recovered": "4478b60d1bea64f6633898de48cc3528df037e9034ea81d4cd2e35c38bb947ec",
+    "play": {
+      "tick": 50,
+      "online": false
+    }
+  },
+  "storage": [
+    "PASS cabinet online and offline play, pause, restart and return",
+    "PASS nine malformed campaign values",
+    "PASS blocked storage, guide pause, temporary unlock and reload"
+  ],
+  "layout": {
+    "cases": 1256,
+    "issues": 0,
+    "states": [
+      "Quiet Orbit production",
+      "Dawn Array briefing"
+    ],
+    "fonts": [
+      "default",
+      "DejaVu Sans"
+    ],
+    "viewports": [
+      "1024x320",
+      "1024x360",
+      "1024x414",
+      "1024x428",
+      "1140x1080",
+      "1140x480",
+      "1140x540",
+      "1140x550",
+      "1140x551",
+      "1140x568",
+      "1140x575",
+      "1140x576",
+      "1140x620",
+      "1140x720",
+      "1140x760",
+      "1140x761",
+      "1140x810",
+      "1140x880",
+      "1140x962",
+      "1141x1080",
+      "1141x480",
+      "1141x540",
+      "1141x550",
+      "1141x551",
+      "1141x568",
+      "1141x575",
+      "1141x576",
+      "1141x620",
+      "1141x720",
+      "1141x760",
+      "1141x761",
+      "1141x810",
+      "1141x880",
+      "1141x962",
+      "1366x1080",
+      "1366x480",
+      "1366x540",
+      "1366x550",
+      "1366x551",
+      "1366x568",
+      "1366x575",
+      "1366x576",
+      "1366x620",
+      "1366x720",
+      "1366x760",
+      "1366x761",
+      "1366x810",
+      "1366x880",
+      "1366x962",
+      "1880x1080",
+      "1880x480",
+      "1880x540",
+      "1880x550",
+      "1880x551",
+      "1880x568",
+      "1880x575",
+      "1880x576",
+      "1880x620",
+      "1880x720",
+      "1880x760",
+      "1880x761",
+      "1880x810",
+      "1880x880",
+      "1880x962",
+      "320x1080",
+      "320x480",
+      "320x540",
+      "320x550",
+      "320x551",
+      "320x568",
+      "320x575",
+      "320x576",
+      "320x620",
+      "320x720",
+      "320x760",
+      "320x761",
+      "320x810",
+      "320x880",
+      "320x962",
+      "375x1080",
+      "375x480",
+      "375x540",
+      "375x550",
+      "375x551",
+      "375x568",
+      "375x575",
+      "375x576",
+      "375x620",
+      "375x720",
+      "375x760",
+      "375x761",
+      "375x810",
+      "375x880",
+      "375x962",
+      "390x1080",
+      "390x480",
+      "390x540",
+      "390x550",
+      "390x551",
+      "390x568",
+      "390x575",
+      "390x576",
+      "390x620",
+      "390x720",
+      "390x760",
+      "390x761",
+      "390x810",
+      "390x880",
+      "390x962",
+      "480x320",
+      "480x360",
+      "480x414",
+      "480x428",
+      "540x1080",
+      "540x480",
+      "540x540",
+      "540x550",
+      "540x551",
+      "540x568",
+      "540x575",
+      "540x576",
+      "540x620",
+      "540x720",
+      "540x760",
+      "540x761",
+      "540x810",
+      "540x880",
+      "540x962",
+      "541x1080",
+      "541x480",
+      "541x540",
+      "541x550",
+      "541x551",
+      "541x568",
+      "541x575",
+      "541x576",
+      "541x620",
+      "541x720",
+      "541x760",
+      "541x761",
+      "541x810",
+      "541x880",
+      "541x962",
+      "549x320",
+      "549x360",
+      "549x414",
+      "549x428",
+      "568x320",
+      "568x360",
+      "568x414",
+      "568x428",
+      "640x1080",
+      "640x320",
+      "640x360",
+      "640x414",
+      "640x428",
+      "640x480",
+      "640x540",
+      "640x550",
+      "640x551",
+      "640x568",
+      "640x575",
+      "640x576",
+      "640x620",
+      "640x720",
+      "640x760",
+      "640x761",
+      "640x810",
+      "640x880",
+      "640x962",
+      "680x320",
+      "680x360",
+      "680x414",
+      "680x428",
+      "681x320",
+      "681x360",
+      "681x414",
+      "681x428",
+      "740x1080",
+      "740x480",
+      "740x540",
+      "740x550",
+      "740x551",
+      "740x568",
+      "740x575",
+      "740x576",
+      "740x620",
+      "740x720",
+      "740x760",
+      "740x761",
+      "740x810",
+      "740x880",
+      "740x962",
+      "741x1080",
+      "741x480",
+      "741x540",
+      "741x550",
+      "741x551",
+      "741x568",
+      "741x575",
+      "741x576",
+      "741x620",
+      "741x720",
+      "741x760",
+      "741x761",
+      "741x810",
+      "741x880",
+      "741x962",
+      "751x320",
+      "751x360",
+      "751x414",
+      "751x428",
+      "760x1080",
+      "760x480",
+      "760x540",
+      "760x550",
+      "760x551",
+      "760x568",
+      "760x575",
+      "760x576",
+      "760x620",
+      "760x720",
+      "760x760",
+      "760x761",
+      "760x810",
+      "760x880",
+      "760x962",
+      "761x1080",
+      "761x480",
+      "761x540",
+      "761x550",
+      "761x551",
+      "761x568",
+      "761x575",
+      "761x576",
+      "761x620",
+      "761x720",
+      "761x760",
+      "761x761",
+      "761x810",
+      "761x880",
+      "761x962",
+      "768x1080",
+      "768x480",
+      "768x540",
+      "768x550",
+      "768x551",
+      "768x568",
+      "768x575",
+      "768x576",
+      "768x620",
+      "768x720",
+      "768x760",
+      "768x761",
+      "768x810",
+      "768x880",
+      "768x962",
+      "789x320",
+      "789x360",
+      "789x414",
+      "789x428",
+      "880x320",
+      "880x360",
+      "880x414",
+      "880x428",
+      "920x320",
+      "920x360",
+      "920x414",
+      "920x428",
+      "940x1080",
+      "940x480",
+      "940x540",
+      "940x550",
+      "940x551",
+      "940x568",
+      "940x575",
+      "940x576",
+      "940x620",
+      "940x720",
+      "940x760",
+      "940x761",
+      "940x810",
+      "940x880",
+      "940x962",
+      "970x1080",
+      "970x480",
+      "970x540",
+      "970x550",
+      "970x551",
+      "970x568",
+      "970x575",
+      "970x576",
+      "970x620",
+      "970x720",
+      "970x760",
+      "970x761",
+      "970x810",
+      "970x880",
+      "970x962",
+      "971x1080",
+      "971x480",
+      "971x540",
+      "971x550",
+      "971x551",
+      "971x568",
+      "971x575",
+      "971x576",
+      "971x620",
+      "971x720",
+      "971x760",
+      "971x761",
+      "971x810",
+      "971x880",
+      "971x962"
+    ]
+  }
+}

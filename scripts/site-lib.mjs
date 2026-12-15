@@ -28,7 +28,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "need4speed2",
   "pinball",
   "scenario-foundry",
-  "star-command-rts",
   "survival-frontier",
   "tacticalresponse",
   "voxel-sandbox",

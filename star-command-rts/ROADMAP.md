@@ -1,38 +1,22 @@
-# Stellar Command (working title) — roadmap
+# Stellar Command roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The owner selected Stellar Command for G2-EXPEDITION-II after [Signal Bastion #35](https://github.com/QSOLKCB/Games2/pull/35). The implementation starts from [accepted main](https://github.com/QSOLKCB/Games2/commit/b298db6672e4e5ceeae0f477441a3abf72e1bb74). The [original RTS concept](../docs/GAME_IDEAS.md) now spans the ten sectors of the Dawn Array.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Status | Evidence and remaining gate |
+| --- | --- | --- |
+| STAR_COMMAND_RTS-001 · Implementation | Candidate for owner review | [Play guide](README.md), [donor audit](PROVENANCE.md), [qualification](docs/QUALIFICATION.md), [implementation PR](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+STAR_COMMAND_RTS-001). Owner review of the game and registry addition precedes merge. |
+| STAR_COMMAND_RTS-002 · Dedicated polish | Deferred to the collection polish campaign after implementation merge | Separate PR, renewed gameplay, performance and installation checks, owner review and merge |
+| Initial release review | Pending | Both passes merged, required CI green, deployed preview verified, limitations documented, owner playthrough from the cabinet and explicit release approval |
 
-**Inspiration reference:** StarCraft RTS. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation scope
 
-## Implementation → Polish → Release Review
+Lead Tide Union or Lumen Pact in beacon races, freight contracts, research missions and sieges. Skirmishes support up to three rivals. Each side manages finite deposits, transport, construction, production and two research tiers. The six unit types share formation orders, reconnaissance and terrain rules. The original [pixel art](src/art.js), [cabinet illustration](../cabinet/assets/star-command-rts.svg) and [ten synthesized themes](src/sound.js) belong to Games2.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | STAR_COMMAND_RTS-001 | **Proposed backlog; not started** | A single skirmish with economy, unit orders, fog and win/loss. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | STAR_COMMAND_RTS-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+## Dedicated polish
 
-## Design and engineering scope
+- Observe first landings and late campaigns with both doctrines. Review the opening economy, beacon pacing, technology costs, AI responses, close siege outcomes and recovery when local deposits run out.
+- Test selection in crowds, path previews, fog readability, touch accuracy, controller menus, keyboard focus and non-colour cues. Review the lack of a text equivalent for the board. Tune effects, animation, music transitions and alerts on physical devices.
+- Measure large formations, repeated route changes, audio startup, sustained rendering and memory on target hardware. Record the device, build and unresolved limitations.
+- Repeat economy, pathfinding, replay, interruption and restart tests. Recheck campaign unlocks, offline recovery and earlier cartridge package identities. Verify the deployed preview after the approved merge.
 
-An original sci-fi resource and squad real-time strategy game.
-
-Provisional engine candidates: **navigation, tactics, sensing, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Repository roadmap](../ROADMAP.md) · [Implementation-first policy](../docs/IMPLEMENTATION_FIRST.md) · [Development process](../docs/DEVELOPMENT_PROCESS.md)

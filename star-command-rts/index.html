@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101426">
+  <title>Stellar Command · Games2</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg aria-hidden="true" viewBox="0 0 52 48"><path fill="#67f9e5" d="M24 1h4l6 16 17 6-17 6-6 18h-4l-6-18L1 23l17-6z"/><path fill="#12162b" d="m26 11 5 12-5 12-5-12z"/><path fill="#ffbf52" d="m43 3 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>Stellar <span>Command</span></h1>
+    <nav>
+      <button id="sound" title="Sound" aria-label="Sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3z"/><path id="waves" d="m17 10 5 5m0-5-5 5"/></svg><span>Sound</span></button>
+      <button id="help" title="Field manual" aria-label="Field manual"><svg viewBox="0 0 24 24"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zm9 2v15"/></svg><span>Manual</span></button>
+      <a href="../" aria-label="Cabinet" title="Cabinet"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7m-6-7h17"/></svg><span>Cabinet</span></a>
+    </nav>
+  </header>
+  <div id="system">
+    <div id="status">
+      <div class="region"><span id="sector"></span><b id="planet"></b></div>
+      <div id="meters">
+        <span title="Crystal in storage"><i class="gem"></i><b id="bank"></b></span>
+        <span title="Units including reservations"><svg viewBox="0 0 24 24"><path d="m2 17 10-12 10 12-10-5z"/></svg><b id="population"></b></span>
+        <span title="Research"><svg viewBox="0 0 24 24"><path d="M8 3h8M10 3v7L4 20h16l-6-10V3M7 15h10"/></svg><b id="tech"></b></span>
+        <b id="time"></b>
+      </div>
+    </div>
+    <section id="deck">
+      <div id="field">
+        <canvas width="1024" height="640" id="board" tabindex="0" aria-label="Sector grid. Drag a box around ships or press A to rally the fleet. E selects attack move. Arrows move the cursor and Enter confirms."></canvas>
+        <div id="curtain" hidden><strong>Simulation paused</strong><button id="resume">Resume</button></div>
+      </div>
+      <aside>
+        <div id="brief">
+          <div class="label">The Dawn Array <span id="progress"></span></div>
+          <h2 id="title"></h2>
+          <select id="stage-choice" aria-label="Sector"></select>
+          <p id="story"></p>
+          <div class="choices">
+            <label>Operation<select id="mode"><option value="campaign">Campaign</option><option value="skirmish">Skirmish</option></select></label>
+            <label>Doctrine<select id="doctrine"><option value="tide">Tide Union</option><option value="lumen">Lumen Pact</option></select></label>
+          </div>
+          <p id="bonus"></p>
+          <div id="setup" hidden>
+            <label>Rivals<select id="foes"><option>1</option><option>2</option><option>3</option></select></label>
+            <label>AI<select id="level"><option value="cadet">Cadet</option><option value="line" selected>Line</option><option value="ace">Ace</option></select></label>
+            <label>Crystal<select id="stock"><option>200</option><option selected>320</option><option>520</option></select></label>
+          </div>
+          <strong id="objective"></strong>
+          <button id="start" class="primary">Deploy</button>
+          <button id="advance" hidden></button>
+        </div>
+        <div id="control" hidden>
+          <div class="label" id="doctrine-name"></div>
+          <strong id="mission"></strong>
+          <div id="scores"></div>
+          <div class="line">
+            <button id="rally">Fleet <kbd>A</kbd></button>
+            <button id="workers">Miners <kbd>Q</kbd></button>
+            <button id="home">Nexus</button>
+            <button id="clear" title="Clear selection" aria-label="Clear selection">×</button>
+          </div>
+          <div id="selection">
+            <canvas id="portrait" width="64" height="64" aria-hidden="true"></canvas>
+            <div><b id="selected"></b><p id="detail"></p></div>
+          </div>
+          <div id="military" class="rack" hidden></div>
+          <div id="factory" class="rack" hidden></div>
+          <div id="jobs" hidden>
+            <div id="job"></div><div class="track"><i id="fill"></i></div>
+            <button id="cancel">Cancel last</button>
+          </div>
+          <div id="advice"></div>
+          <div class="label">Construction</div>
+          <div class="line" id="buildings"></div>
+        </div>
+      </aside>
+    </section>
+    <div id="bar">
+      <div id="message" role="status"></div>
+      <div class="line" id="buttons">
+        <button id="speed" title="Simulation speed (F)">1×</button>
+        <button id="pause">Pause</button>
+        <button id="restart">Restart</button>
+        <button id="back">Sectors</button>
+      </div>
+    </div>
+  </div>
+  <footer><span>Drag to select · Tap to order · Right-click to move</span><span id="offline">Checking installation</span></footer>
+</main>
+<dialog id="guide">
+  <form method="dialog"><button>Close</button></form>
+  <h2>Field manual</h2>
+  <p>Your teal Nexus is the heart of the colony. Defend it. Complete the sector objective or destroy every rival Nexus. In Skirmish only the last Nexus standing wins.</p>
+  <h3>First contact</h3>
+  <p>Select <b>Fleet</b>, then <b>Attack</b> and tap the glowing diamond. Hold a beacon uncontested for three seconds. It sends one signal per second and reveals nearby terrain. An enemy in the circle can interrupt the link. Science missions need both research tiers before signals count.</p>
+  <h3>Economy</h3>
+  <p>Harvesters automatically haul gold crystals to the Nexus. Select <b>Miners</b>, choose Harvest and tap a visible seam to redirect them. Lost cargo is gone. The Nexus trains workers, Rangers and Scouts. Recruit extra harvesters early. Up to five jobs can wait per building. Cancel last refunds the unfinished fraction.</p>
+  <p>Choose a structure, then a visible, empty 2×2 site near a finished base. The Foundry trains armored Crawlers, healing Menders and airborne Kites. The Archive unlocks Kites and extra sight at tier I, then adds 30% attack power at tier II. Spires defend a fixed area.</p>
+  <h3>Orders</h3>
+  <p>Tap a unit or drag a box. Shift adds to the group. Tap open ground to move or a visible enemy to engage. Attack advances while firing. Patrol returns along the route. Guard holds position. Ridges block sight and fire. Scouts see farther and Kites fly over obstacles. Corners marked HQ show the rival landing sites in fog.</p>
+  <p><b>Keyboard</b> · Arrows and Enter move the cursor and confirm. A fleet · Q miners · M move · E attack · T patrol · G guard · H harvest · B foundry · V archive · S spire · 1–4 produce · X cancel last · Esc clear · F speed · P pause · R restart.</p>
+  <p><b>Standard controller</b> · Stick or D-pad moves. A confirms, B clears, X selects the fleet and Y restarts. Bumpers highlight actions. Right trigger activates. Left trigger changes speed. Start pauses. Release controls after a disconnect.</p>
+</dialog>
+</body>
+</html>

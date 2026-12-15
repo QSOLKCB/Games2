@@ -20,6 +20,7 @@ const campaignLink = byId('campaign-link');
 const campaigns = new Map([
   ['star-rail', ['The Evacuation Arc', '10 sorties', 'Protect the evacuation lanes from Oris to Solace.', 'Branching routes · timed barriers · flagship duels']],
   ['tower-defence', ['The Lighthouse Chain', '10 islands', 'Keep the beacons lit from Sunwake Bay to Last Meridian.', 'Six towers · 80 waves · endless survival']],
+  ['star-command-rts', ['The Dawn Array', '10 sectors', 'Build a colony and race rival fleets to the uplinks.', 'Two doctrines · six unit types · skirmishes']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],
