@@ -1,0 +1,569 @@
+{
+  "baseline": "ad741acf5ecd7236afd9bf11cc0fbd13b21755ce8688dcfe749aa7a3595c2480",
+  "site": "b3c88bfcbdae75d0b854e38c70c096e3035552e65dda91ab821e25f79996ab9e",
+  "files": 704,
+  "added": {
+    "slug": "mech-sim",
+    "version": "b63b80c0376c1a3967967be033def07a10c180716d79f2638559c069e8e00bab",
+    "manifestSHA256": "8bb8d0375023c83f4957d71e6db1f745c1bec537a43fa90f61c1e7c4d531c0be",
+    "packageSHA256": "5651909d21f6cd4388f1a098aab5c9cbfd0aa23f264869288b910c13e15ae7d5",
+    "files": 23
+  },
+  "retained": [
+    {
+      "slug": "arena-fighter",
+      "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+      "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+      "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
+      "files": 22
+    },
+    {
+      "slug": "bridge-command",
+      "version": "ff6df6cd58d2e844f942b0d1412fa187916aba0efebaa44ce48a19865d6c9afb",
+      "manifestSHA256": "cd32684b55009d6988c7bf1d3d6f34ede57e0e54ec8425f586ec02e7471a69f5",
+      "packageSHA256": "c99c4f519e1cbfc1c454e00e2b7e7edc9828d60840a4686379b42615d0e73394",
+      "files": 21
+    },
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "combined-arms-rts",
+      "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
+      "manifestSHA256": "dc653e5ee75bae996fe411acf5d4d5a8c48b802e48864ea41f84c2a2674ddfb8",
+      "packageSHA256": "28bce8589da07a7330e43e7cf9170b57f4505fe78b0d4617352e3945bd3039ca",
+      "files": 24
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "future-detective",
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "manifestSHA256": "0949ac1e934b2197f251439d4219a2baf4033a1a4c68f913a78cd9298572d7c7",
+      "packageSHA256": "6d8b3f0267eeca1e681fa26d964690b89d7f00680df368b154916e7ff56aea03",
+      "files": 20
+    },
+    {
+      "slug": "kart-racer",
+      "version": "90b99a425a0f98eab69fc3f7e478b450f0114904babe9e2956c9738e4c71aa70",
+      "manifestSHA256": "6fcbb098241106af2c7b6c19c2809e253432688ee97c5337692eec470dde0676",
+      "packageSHA256": "97d26f1e5d59df3a6adf57e918d49e7e42431fc0da08a444fe5a1f5e0d17b940",
+      "files": 21
+    },
+    {
+      "slug": "mech-rts",
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "manifestSHA256": "bab2477ebd7b2d657c9c7b0a36d74e2ddb6424fe6e59d370a9bbe0fe29d4f978",
+      "packageSHA256": "ec61f01b6a475f8bd36470cfdd075e3628d542197f7aaedc698dc79154a6f9fb",
+      "files": 23
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "need4speed2",
+      "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+      "manifestSHA256": "339f84f3f7607b309204447c204be54f80a2c8ab785cbc49e1125cfd3793df2c",
+      "packageSHA256": "69b07c746ebbaa1d4c096b6d3e95f9b0ca028ddf796f59f88fe73fc9c4ccb13e",
+      "files": 25
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "scenario-foundry",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
+      "manifestSHA256": "b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369",
+      "packageSHA256": "c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153",
+      "files": 22
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "space-arena",
+      "version": "66f9c42ab49827e4dd52902c2f2ccabb2f0321ec8132ef52e2c27c70806d8baf",
+      "manifestSHA256": "29f1763ff65cd882b6b1ddf0353cef53afec9939767e737e429841aaa0be9d23",
+      "packageSHA256": "ed3cae79bc5997200261186a6ba29e814cc0c02d7a076858b6087614467955cc",
+      "files": 22
+    },
+    {
+      "slug": "squadcommand",
+      "version": "f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86",
+      "manifestSHA256": "20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda",
+      "packageSHA256": "fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074",
+      "files": 26
+    },
+    {
+      "slug": "star-command-rts",
+      "version": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13",
+      "manifestSHA256": "7b82d39f987a94125d32e11c795dc67ab87d2dc80244d97ecf711e66a6381552",
+      "packageSHA256": "ab286f6723507eb584fc341183e525fe1ad8236f6c059d6f4a00de9806fa008b",
+      "files": 24
+    },
+    {
+      "slug": "star-rail",
+      "version": "0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c",
+      "manifestSHA256": "5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd",
+      "packageSHA256": "1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46",
+      "files": 21
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "street-duel",
+      "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+      "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+      "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
+      "files": 25
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "tower-defence",
+      "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+      "manifestSHA256": "21f75486c377f7c747a6c6ed93c40957ece6ca6e45aa95fe33cf0cb7a1c55296",
+      "packageSHA256": "b31883eaf82c4bae57aede5b63d309b3da37494bd22081c227fe9f4d50ac9772",
+      "files": 22
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    },
+    {
+      "slug": "wing-squadron",
+      "version": "4d3dc7db971c033ca3346a4c2d0a7b9dbb926df72df8039c9c72d514031d906a",
+      "manifestSHA256": "1d5bb37c04db1fa05508d5852a6ea83a66e56c71a38962b12d46b43fa8bc91a3",
+      "packageSHA256": "7bdbe42705abe60e731c1909401019d8d1048f0222ab210b2733fdfdc278d0a5",
+      "files": 22
+    },
+    {
+      "slug": "worldconquest",
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "manifestSHA256": "68077770791d1c5b3bd11c8ef7c97d40b762a028d4f9c76da89aab350ab98d9f",
+      "packageSHA256": "93eea19dfcd5df6373f85c10ff01bf486f4c0a6abba09614235a06b41edb15cd",
+      "files": 21
+    }
+  ],
+  "campaign": [
+    {
+      "name": "Salt Pier",
+      "kit": 0,
+      "tick": 427,
+      "hull": 100,
+      "done": 2,
+      "score": 3553,
+      "kills": 1,
+      "inputSHA256": "208f5fb9a3e9e2c911f49abd7bec9dde5f8096da68d598447db3b132e7776202",
+      "stateSHA256": "7a44275d2c7dfd7d761186b6b5adc48563d1851d3f8d3bca86ade73df0861ba3"
+    },
+    {
+      "name": "Caisson Row",
+      "kit": 0,
+      "tick": 1064,
+      "hull": 98,
+      "done": 3,
+      "score": 4141,
+      "kills": 4,
+      "inputSHA256": "ffbfaa94ed0cbb8ea5072d9a1996f9cd41a2c42d51c5aae177a82a1a15a95554",
+      "stateSHA256": "3e2f5ac8aee5cd21535038d891fb3fe8c67ecb80cef7c4fb1e89f11ab44344ab"
+    },
+    {
+      "name": "Hot Stamp",
+      "kit": 0,
+      "tick": 777,
+      "hull": 98,
+      "done": 3,
+      "score": 4627,
+      "kills": 4,
+      "inputSHA256": "d90328d648670e510a6c459f0397dccea70df48256158731ce4cd38c2e445f03",
+      "stateSHA256": "0addee07acda3cca21f1094f4d3e321aec45459c1bddbce3ce103b9fbf55c013"
+    },
+    {
+      "name": "Noon Shadow",
+      "kit": 0,
+      "tick": 1069,
+      "hull": 99,
+      "done": 4,
+      "score": 5323,
+      "kills": 5,
+      "inputSHA256": "29bdb52713cbdf0d542691eb4c85c102d6b06bf04c2926da6373e24a50d39691",
+      "stateSHA256": "d14737d2b0ffb599ab983c6e97eafb1f18d55e31d7406bce92149eb5a862d7b7"
+    },
+    {
+      "name": "Quarry Choir",
+      "kit": 0,
+      "tick": 1001,
+      "hull": 74,
+      "done": 3,
+      "score": 4829,
+      "kills": 4,
+      "inputSHA256": "81fe540b07e157098c1b12ba8c8c11567977aaece3f2a47e8b629b0c88b1acc8",
+      "stateSHA256": "7e22aae39ff172a795f72302757d3baab50a6bb4d1747342f595c2d64dab860b"
+    },
+    {
+      "name": "Low Lanterns",
+      "kit": 0,
+      "tick": 1350,
+      "hull": 99,
+      "done": 4,
+      "score": 5702,
+      "kills": 7,
+      "inputSHA256": "1471fd26061022789ca23d97301e1c9f790b46436d1b87e6e3e1c97ab3e89387",
+      "stateSHA256": "9ad38ed0b548b47d58496c68fa028c1a0f6acaa3a9273b3ca7cf9b7c3d22dd01"
+    },
+    {
+      "name": "Cinder Orchard",
+      "kit": 0,
+      "tick": 1069,
+      "hull": 81,
+      "done": 4,
+      "score": 6273,
+      "kills": 7,
+      "inputSHA256": "30da9c29fc66926c2089dc50a55acdfc04dbc6b2aec4ad3722595724626d1f1b",
+      "stateSHA256": "7a0e80da02d1bcf9dde019e1ce7d6b0159400cba2f4765ec65ce6397a6fb506f"
+    },
+    {
+      "name": "Five Bells",
+      "kit": 0,
+      "tick": 1359,
+      "hull": 100,
+      "done": 5,
+      "score": 6501,
+      "kills": 7,
+      "inputSHA256": "356dba0e40efac9d7bce4d582bb546f3324034638306d23a43628ca05ca7c637",
+      "stateSHA256": "b708449510eb5f8895e894b10755b75b36708a56aa04dd43a741531c05cd3f1c"
+    },
+    {
+      "name": "Gale Engine",
+      "kit": 0,
+      "tick": 1576,
+      "hull": 80,
+      "done": 5,
+      "score": 7124,
+      "kills": 9,
+      "inputSHA256": "a7718049216b9f78ee7ce7ef8c424094737d97e35449ce597150da1a0af0393e",
+      "stateSHA256": "2bc553be31fc310c48dc4bcf8dae29e45de16cde43eb4208598bd033db6f58d3"
+    },
+    {
+      "name": "The Tidelock",
+      "kit": 0,
+      "tick": 1459,
+      "hull": 59,
+      "done": 5,
+      "score": 6928,
+      "kills": 8,
+      "inputSHA256": "b5e5c9ca7f9043eb76f6903213a473e36f3a411d3699421098209d88f558551e",
+      "stateSHA256": "fc8b588ca435cc0cf44a8180423c65851593f93f9001e923b58bc9dc98aad081"
+    }
+  ],
+  "alternates": [
+    [
+      {
+        "name": "Salt Pier",
+        "kit": 1,
+        "tick": 374,
+        "hull": 100,
+        "done": 2,
+        "score": 3606,
+        "kills": 1,
+        "inputSHA256": "49ceae9a5bea57a89eb0efbf23597002b8caf4e21e768a5febad543a8ab38e69",
+        "stateSHA256": "9759a8d6f351445f4b2e23b89ed64e29a41d75e34bf8f1344ebe6c87f6aacfd3"
+      },
+      {
+        "name": "Caisson Row",
+        "kit": 1,
+        "tick": 897,
+        "hull": 99,
+        "done": 3,
+        "score": 4416,
+        "kills": 4,
+        "inputSHA256": "9049827f278f2d0b992f1d8638f274abacbc2568c4fee16a48f5bfa3bc11bfc6",
+        "stateSHA256": "02129a97ba966d11b5a45e572d75a86cbdad63334a1fb3519efc4789664fc7a3"
+      },
+      {
+        "name": "Hot Stamp",
+        "kit": 1,
+        "tick": 679,
+        "hull": 97,
+        "done": 3,
+        "score": 4717,
+        "kills": 4,
+        "inputSHA256": "f2a42895379ffb2ce5c193533aac7414e29b004d4aa8385743045b02ecc9c57c",
+        "stateSHA256": "38c94f81aea18c73833aa62428a6648f2d5c6d17bfbe48dd6ee7ca9bcbf996c9"
+      },
+      {
+        "name": "Noon Shadow",
+        "kit": 1,
+        "tick": 958,
+        "hull": 90,
+        "done": 4,
+        "score": 5368,
+        "kills": 5,
+        "inputSHA256": "a4881a43eb2fad1e25365a1279da322f09681da3c7a1ee4913f57980fe2a6ea1",
+        "stateSHA256": "55c6b47bd7a1aa8e824c1181a5570b16d89f6b8c029b6a4b6570fca5071b47f4"
+      },
+      {
+        "name": "Quarry Choir",
+        "kit": 1,
+        "tick": 876,
+        "hull": 85,
+        "done": 3,
+        "score": 5217,
+        "kills": 5,
+        "inputSHA256": "7d3068579bd69c1f3b06370e170a30e3a8aa7e54677c4bdb54676ab05f44c53e",
+        "stateSHA256": "70890c29e7e1e2bc4fee7f52c5ee7ecae7e8faceb2c399b97e0922588dcf0004"
+      },
+      {
+        "name": "Low Lanterns",
+        "kit": 1,
+        "tick": 1153,
+        "hull": 99,
+        "done": 4,
+        "score": 5898,
+        "kills": 7,
+        "inputSHA256": "51622b7827545279340f0d7acabcbc4782fe30d3b5d2a3107dfcd4d44f861bee",
+        "stateSHA256": "89e390fa91178c18a46e20a3bc656f7369fd246bd96073ae2856835f727839da"
+      },
+      {
+        "name": "Cinder Orchard",
+        "kit": 1,
+        "tick": 884,
+        "hull": 94,
+        "done": 4,
+        "score": 6554,
+        "kills": 7,
+        "inputSHA256": "571a34316054b2f2e7b1d1f68fe5a75d98f616f469048c5219bc9928a1f6f019",
+        "stateSHA256": "86511b1fd20d4e4d9c3fb5141b735f0605152acd1f253e67989eab41185e722a"
+      },
+      {
+        "name": "Five Bells",
+        "kit": 1,
+        "tick": 1194,
+        "hull": 95,
+        "done": 5,
+        "score": 6633,
+        "kills": 7,
+        "inputSHA256": "95e52ff64986446b39548c49240ca1259a5d09cd355910e145845a9fa8b95863",
+        "stateSHA256": "415293a1cec74a6e017c09c092cefc169b057da1198d7f631c667c4ae22d8dc5"
+      },
+      {
+        "name": "Gale Engine",
+        "kit": 1,
+        "tick": 1458,
+        "hull": 75,
+        "done": 5,
+        "score": 7250,
+        "kills": 9,
+        "inputSHA256": "caeb19758eeb96cc4999fe70a4f4721189da4f9d5f31cdb5a4a54109ce1a233f",
+        "stateSHA256": "1b08646af020a7c06a2718702190af417cf9b05832282c2a1a010a20043ea142"
+      },
+      {
+        "name": "The Tidelock",
+        "kit": 1,
+        "tick": 1250,
+        "hull": 23,
+        "done": 5,
+        "score": 6507,
+        "kills": 6,
+        "inputSHA256": "fc937fe19cd7c6243ffa3bf96633ecefbfde85014c47b9fc4aecb72026fe633b",
+        "stateSHA256": "773d45458838dde5eda6ec69e7a280da18f9e33078810c29e4895f5ccef1461f"
+      }
+    ],
+    [
+      {
+        "name": "Salt Pier",
+        "kit": 2,
+        "tick": 502,
+        "hull": 100,
+        "done": 2,
+        "score": 3478,
+        "kills": 1,
+        "inputSHA256": "d4c6a63db5de41c791c9ba71a32acf016e5713d6f15d874b5f72f55891e891b1",
+        "stateSHA256": "227f68a3cb05bcb240764eccc180a7da63b48c76b9ff653f95090970e15c3aa9"
+      },
+      {
+        "name": "Caisson Row",
+        "kit": 2,
+        "tick": 1319,
+        "hull": 99,
+        "done": 3,
+        "score": 3892,
+        "kills": 4,
+        "inputSHA256": "ca347edd5ad89b398b1a6db20b3492011847e04b4371768c717aaaf95fded3b8",
+        "stateSHA256": "17cc16a18928910baf16a6095de9b5a26aa20f351a1d6bd8989514027919f020"
+      },
+      {
+        "name": "Hot Stamp",
+        "kit": 2,
+        "tick": 924,
+        "hull": 100,
+        "done": 3,
+        "score": 4496,
+        "kills": 4,
+        "inputSHA256": "422910ad11b4a1e8f512621cd3d87800aa1cec40affe9a1a6c012a3eb45e5b1d",
+        "stateSHA256": "fc4197cda4e1e49f9776b19d04f58c3463b94c6559ac3d3eba6e8382afb1be51"
+      },
+      {
+        "name": "Noon Shadow",
+        "kit": 2,
+        "tick": 1287,
+        "hull": 99,
+        "done": 4,
+        "score": 5106,
+        "kills": 5,
+        "inputSHA256": "3fa13e3fba51e8d8c65c6b47fe6da30d16050e42b2a2f6842987289075ad135d",
+        "stateSHA256": "9efdcebd983e3b5972b387f8ee77d4681c3920f23abf6413980b3cb161c2f986"
+      },
+      {
+        "name": "Quarry Choir",
+        "kit": 2,
+        "tick": 1149,
+        "hull": 84,
+        "done": 3,
+        "score": 5438,
+        "kills": 6,
+        "inputSHA256": "f11e44e4cd85cc312bc02967dd2ed22bce46f77a6c8e8b64e45dec8eaf2c2c78",
+        "stateSHA256": "d76f1277553c738599f76cffe8946a9c9aa83ae63f713123f9978caf898f0cda"
+      },
+      {
+        "name": "Low Lanterns",
+        "kit": 2,
+        "tick": 1616,
+        "hull": 100,
+        "done": 4,
+        "score": 5444,
+        "kills": 7,
+        "inputSHA256": "6337e2dcf0a6a82299fca4c1290b02e61068ef06b3da983a50aac2fb3b1ebd3c",
+        "stateSHA256": "fe4a21cba741916c694d791c3833fb7b534cdd366d72a44d7072913959f3a72e"
+      },
+      {
+        "name": "Cinder Orchard",
+        "kit": 2,
+        "tick": 1248,
+        "hull": 69,
+        "done": 4,
+        "score": 6014,
+        "kills": 7,
+        "inputSHA256": "0ff390d71162990a0d49dbf04d8fb30aed68bbefcdfb28fc7c53be140c83eb09",
+        "stateSHA256": "eeecaf928cd27087c770bd24dd85cfd76fe455a6a28ced783eaddb8d55a5e925"
+      },
+      {
+        "name": "Five Bells",
+        "kit": 2,
+        "tick": 1688,
+        "hull": 95,
+        "done": 5,
+        "score": 6127,
+        "kills": 7,
+        "inputSHA256": "26d8433873226eba1196b6f3fc6d16bc38f7c9f35287357e993465aaf44a9379",
+        "stateSHA256": "41772db432cbcb00e7026160cc5d3e2dd81a28cf71342ac338b0d881506efbec"
+      },
+      {
+        "name": "Gale Engine",
+        "kit": 2,
+        "tick": 1864,
+        "hull": 100,
+        "done": 5,
+        "score": 6976,
+        "kills": 9,
+        "inputSHA256": "024eeea13b74211509cb6e7fc50f5dcd05c5c400a40802b103bb1c4a3abee4a1",
+        "stateSHA256": "913c2cdb17ff0e009cec4b8f520328d461b6dc9ff5d2f7422b0f60ae740a3636"
+      },
+      {
+        "name": "The Tidelock",
+        "kit": 2,
+        "tick": 1826,
+        "hull": 25,
+        "done": 5,
+        "score": 6020,
+        "kills": 7,
+        "inputSHA256": "f5c3bbd144ef0bafef2a3b0f8b1dc3421990a0b54e90b6b29c786640bdc07448",
+        "stateSHA256": "a100b5de80bc4ba1cbe53df89cd6da33f2c528e73ecb4604fb0014d6a659031e"
+      }
+    ]
+  ]
+}
