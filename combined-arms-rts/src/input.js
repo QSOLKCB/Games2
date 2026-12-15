@@ -13,8 +13,9 @@ export const point=i=>({cell:i,x:col(i)*32+16,y:row(i)*32+16});
 
 export function attach(board,guide,act) {
   let drag=null,device='',armed=false,previous='',direction,delay=0;
+  function cancelDrag() { drag=null; }
   function cancel() {
-    drag=null;
+    cancelDrag();
     armed=false;
     previous='';
     direction=null;
@@ -102,5 +103,5 @@ export function attach(board,guide,act) {
     }
     direction=move;
   }
-  return {poll,cancel};
+  return {poll,cancel,cancelDrag};
 }

@@ -17,7 +17,7 @@ Protect your Works throughout the campaign. Losing it ends the shift. You can wi
 
 ## Orders and controls
 
-Click or tap a unit or building. Drag a box around units to select a group. Shift-click or Shift-drag adds to the selection. With units selected, tap open ground to move or a visible rival to engage. Right-click also issues an order. Use **Advance** on the marked enemy Works to approach it through fog. **×** clears the selection and pending order.
+Click or tap a unit or building. Drag a box around units to select a group. Shift-click or Shift-drag adds to the selection. With units selected, tap open ground to move or a visible rival to engage. Repeated clicks on stacked units cycle your team. Right-click issues an order and prioritizes a visible rival if units overlap. Use **Advance** on the marked enemy Works to approach it through fog. **×** clears the selection and pending order.
 
 | Action | Keyboard | Standard gamepad |
 | --- | --- | --- |

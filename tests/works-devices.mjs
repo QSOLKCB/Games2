@@ -253,6 +253,37 @@ async function orders({page, direct}) {
   assert.equal(await page.evaluate(k => localStorage.getItem(k), key), '2');
 }
 
+// Drive a newly trained Crawler onto a rival Rig in a Motor pool opening.
+// The upper sprite must remain selectable while right-click can still engage.
+async function mixedStack({page, direct}) {
+  await open(page, direct);
+  await page.selectOption('#mode', 'skirmish');
+  await page.selectOption('#opening', 'motor');
+  await page.selectOption('#stock', '420');
+  await page.selectOption('#style', 'builder');
+  await page.locator('#start').click();
+  const click = async (x, y, button = 'left') => {
+    const p = await point(page, x, y);
+    await page.mouse.click(p.x, p.y, {button});
+  };
+  const {accelerate, advance} = await import('./cartridges/combined-arms-rts.mjs');
+  await accelerate(page);
+  await click(8, 8);
+  await page.locator('#train-armor').click();
+  await page.keyboard.press('Escape');
+  await advance(page, 80);
+  await click(10, 9);
+  await page.keyboard.press('KeyM');
+  await click(30, 10);
+  await page.keyboard.press('Escape');
+  await advance(page, 250);
+  await page.keyboard.press('KeyA');
+  await click(30, 10, 'right');
+  assert.match(await page.locator('#message').innerText(), /^Engage/);
+  await click(30, 10);
+  assert.equal(await page.locator('#selected').innerText(), 'Crawler');
+}
+
 async function reachable(page, size, ids) {
   const missed = await page.evaluate(ids => {
     const issues = [];
@@ -407,6 +438,15 @@ async function controller({page, direct}) {
     assert.deepEqual(await hold(), paused);
   }
   assert.equal((await hold(9)).phase, 'playing');
+
+  // Clear is an ordinary command. A held stick should not block the
+  // next new Start edge unless an actual interruption occurred.
+  await hold();
+  assert.equal((await hold(2)).selected, 3);
+  await hold(-1, .8);
+  assert.equal((await hold(1, .8)).selected, 0);
+  await hold(-1, .8);
+  assert.equal((await hold(9, .8)).phase, 'paused', 'clear disarmed Start while moving');
 }
 
 async function sound({page, direct}) {
@@ -443,6 +483,7 @@ async function sound({page, direct}) {
 
 export async function worksDevices(options) {
   await controlled(options, desktop, {reducedMotion:'no-preference'});
+  await controlled(options, mixedStack);
   await controlled(options, orders);
   await controlled(options, touch, {hasTouch:true, isMobile:true, viewport:{width:375, height:568}});
   await controlled(options, controller);

@@ -28,8 +28,11 @@ export function atPoint(s,p) {
   // Last drawn is topmost. Repeated picks on coincident friendlies reach
   // every unit, including trucks sharing a loading bay.
   if(picks.length){
+    // An alternate click issues a command, so a friendly sprite cannot
+    // hide a visible rival at the same distance from the pointer.
+    if(p.alternate)return picks.find(u=>u.side)??picks[0];
     const friendly=picks.filter(u=>!u.side);
-    if(!friendly.length||p.alternate)return picks[0];
+    if(!friendly.length)return picks[0];
     const selected=s.selected.length===1?friendly.findIndex(u=>u.id===s.selected[0]):-1;
     return friendly[(selected+1)%friendly.length];
   }
