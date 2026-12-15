@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A pearl-white interceptor outruns two red rivals in the rings of Blue Meridian">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="space" x2=".6" y2="1">
+      <stop stop-color="#141637"/><stop offset=".36" stop-color="#412d7d"/>
+      <stop offset=".7" stop-color="#1b2157"/><stop offset="1" stop-color="#090e27"/>
+    </linearGradient>
+    <radialGradient id="world" cx=".28" cy=".15" r=".88">
+      <stop stop-color="#86e8fb"/><stop offset=".25" stop-color="#4b87ff"/>
+      <stop offset=".7" stop-color="#283487"/><stop offset="1" stop-color="#101638"/>
+    </radialGradient>
+    <linearGradient id="jets">
+      <stop stop-color="#35c8ff" stop-opacity="0"/><stop offset=".8" stop-color="#28ffef"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#e9fff8"/><stop offset=".27" stop-color="#30ffe7"/>
+      <stop offset=".6" stop-color="#008abc"/><stop offset="1" stop-color="#233577"/>
+    </linearGradient>
+    <linearGradient id="armor" x1=".25" y1="0" x2=".4" y2="1">
+      <stop stop-color="#fff"/><stop offset=".62" stop-color="#d1f5ff"/><stop offset="1" stop-color="#78adf7"/>
+    </linearGradient>
+    <g id="stars" fill="#e1f8ff">
+      <path d="M15 17h2v2h-2zm58 15h3v3h-3zm-43 52h2v2h-2zm71 24h3v3h-3zm58-72h2v2h-2zm24 91h2v2h-2zm55-107h2v2h-2zm41 43h2v2h-2z"/>
+      <path d="M128 6l1 6 5 1-5 1-1 6-1-6-5-1 5-1zm106 82 2 10 11 2-11 2-2 10-2-10-11-2 11-2z"/>
+    </g>
+    <clipPath id="planet"><circle r="164"/></clipPath>
+    <g id="dart" stroke="#190e3b" stroke-width="4" stroke-linejoin="round">
+      <path fill="#a52366" d="M-44-41 7-26 46 2 4 26-65 32-31 4Z"/>
+      <path fill="#ff436d" d="M-44-41 5-25 53-4-16 2ZM-56 28l26-21L43 3 8 19Z"/>
+      <path fill="#400f44" d="M-42-9 6-18 62-3-30 15Z"/>
+      <path fill="#ff754e" d="M-41-9 6-18 62-3-2 1Z"/>
+      <path fill="#fff9a1" stroke="none" d="m-11-11 17-4 20 7-32 3z"/>
+      <path stroke="#fdb999" d="M-40-39 7-24M-60 30 10 17"/>
+      <path stroke="#ff716a" stroke-width="7" d="M-41-1h19"/>
+      <path stroke="#fffad7" d="M-40-2h12"/>
+    </g>
+    <g id="engine" stroke-linejoin="round">
+      <path fill="#273675" d="M-116-26H1L65-6 26 21-116 24-125 8Z"/>
+      <path fill="#486dc9" d="M-105-22-23-32 53-8 9 10-108 18Z"/>
+      <path fill="url(#armor)" d="M-104-24-19-36 53-8 21-4-101-2Z"/>
+      <path fill="#1f3671" d="M-131-16-99-24-92 9-123 23Z"/>
+      <path fill="#83fffc" d="M-131-15-117-6-112 15-123 23-135 13Z"/>
+      <path stroke="#273675" d="M-70-28-62-3-58 15m7-44 8 25 7 18"/>
+      <path stroke="#44ffe7" d="M-22 4 8 3"/>
+      <path stroke="#fff" d="M-100-23-25-34"/>
+    </g>
+  </defs>
+  <path fill="url(#space)" d="M0 0h800v450H0z"/>
+  <path fill="#9158ce" opacity=".37" d="M0 206q24-40 72-41 18-47 63-29 57-53 106-53 26-40 82-25 82-44 90-58H0Z"/>
+  <path fill="#b977f0" opacity=".27" d="M0 158q39-35 87-38 40-32 110-46 14-31 64-25 46-37 95-49H218Q167 11 93 53 26 60 0 97Z"/>
+  <path fill="#f782dd" opacity=".26" d="M0 104 247 0h-29L0 91Zm16 68L449 0h-17Z"/>
+  <use href="#stars"/><use href="#stars" x="250" y="-12"/>
+  <use href="#stars" x="29" y="151"/><use href="#stars" x="450" y="192"/>
+  <use href="#stars" x="515" y="316"/><use href="#stars" x="88" y="308"/>
+  <g transform="translate(598 84) rotate(-14)">
+    <g fill="none" stroke="#88c8ff">
+      <ellipse rx="284" ry="57" stroke-width="14" opacity=".4"/>
+      <ellipse rx="299" ry="61" stroke-width="4"/>
+      <ellipse rx="314" ry="64" stroke-width="3" opacity=".6"/>
+    </g>
+    <circle r="166" fill="#c0edff"/>
+    <circle r="164" fill="url(#world)"/>
+    <g clip-path="url(#planet)">
+      <path d="M-200-48Q-50 44 203-39M-200 8Q-21 95 194 40M-195 62Q13 161 187 82" fill="none" stroke="#b4eaff" opacity=".18" stroke-width="18"/>
+      <path d="M-199 2Q12 76 201 11M-199 36Q12 108 201 43M-199 88Q12 158 201 103" fill="none" stroke="#c9f9ff" opacity=".36" stroke-width="4"/>
+      <path d="M13-165Q95 13-124 144L214 208 196-169Z" fill="#0b1035" opacity=".5"/>
+    </g>
+    <g fill="none">
+      <path d="M-284 0a284 57 0 0 0 568 0" stroke="#6c94e6" stroke-width="14"/>
+      <path d="M-299 0a299 61 0 0 0 598 0" stroke="#ccedff" stroke-width="4"/>
+      <path d="M-314 0a314 64 0 0 0 628 0" stroke="#88b0f7" stroke-width="3"/>
+    </g>
+  </g>
+  <g transform="translate(119 126) rotate(-10)">
+    <path fill="#fd78a9" d="M-32-6-216 0-32 10Z"/>
+    <use href="#dart"/>
+  </g>
+  <g transform="translate(637 354) rotate(-20) scale(.8)">
+    <path fill="#fd78a9" d="M-32-7-260 5-32 11Z"/>
+    <use href="#dart"/>
+  </g>
+  <g fill="#ff7598">
+    <path d="M214 105 341 71l4 4-8 6ZM32 295l166-62 4 4-4 5Zm634-13 136-58v12Zm-94 29 176-81-6 8Z"/>
+    <path fill="#ffead7" d="M260 95l81-22-8 5ZM112 270l87-36-4 6Zm599-7 89-38v5Z"/>
+  </g>
+  <g transform="translate(416 227) rotate(-22)" stroke="#101a45" stroke-width="5" stroke-linejoin="round">
+    <path fill="#4565b5" d="M-12 17-182-168-120-162 79-21 104 6Z"/>
+    <path fill="url(#armor)" d="M-117-115-182-168-120-162 66-29-24-25Z"/>
+    <path fill="#1bbbeb" d="M-119-111-151-139-93-133-52-103-70-101Z"/>
+    <path fill="#56fff1" stroke="none" d="m-150-140 58 5 11 8-56-4Z"/>
+    <path fill="url(#jets)" stroke="none" d="M-542-84-221-94-206-58Zm19 180 323-51 25 46Z"/>
+    <path fill="#1e345e" d="M-229-92-204-92-185-61-214-57Z"/>
+    <path fill="url(#armor)" d="M-214-103-114-115-30-53-207-58Z"/>
+    <path fill="#20356c" d="M-232-73-189-75-179-36-218-36Z"/>
+    <path fill="#72fff0" d="M-236-93-220-91-205-61-214-55-232-61Z"/>
+    <path fill="#334b98" d="M-165 0-207-131-158-122-52-16Z"/>
+    <path fill="#aeedff" d="m-192-119 31 5 50 48-58-17Z"/>
+    <use href="#engine" transform="translate(-57 -37)"/>
+    <path fill="#3b559c" d="M-140-22-52-57 93-28 258 6 83 58-134 36Z"/>
+    <path fill="url(#armor)" d="M-154-16-84-49 26-52 137-19 258 6 29 23-139 32Z"/>
+    <path fill="#284883" d="M-46-8 19-60Q46-76 90-56L158-16 31-6Z"/>
+    <path fill="url(#glass)" d="M-26-18 27-57Q45-68 80-54L135-21 49-12Z"/>
+    <path fill="none" stroke="#182955" d="M32-60 65-11"/>
+    <path fill="#e5ffff" stroke="none" d="m42-57 24 3 40 20-43-11ZM-21-27l45-28 5 7Z"/>
+    <path fill="#22467f" d="m-16 20 139-13 25 16-137 22Z"/>
+    <path fill="#73ffea" stroke="none" d="M22 23 129 13 104 23 8 31Z"/>
+    <path fill="#90b8ef" d="M156-13 258 6 138 20 127 7Z"/>
+    <path fill="#fff" stroke="none" d="M157-10 237 5 149 1Z"/>
+    <path fill="#4565b5" d="M47 6-198 128-127 154 118 36Z"/>
+    <path fill="url(#armor)" d="M28 7-198 128-126 142 123 21Z"/>
+    <path fill="#1bbbeb" d="m-95 74-42 23 59 17 43-20Z"/>
+    <path fill="#56fff1" stroke="none" d="m-98 80 65 16-17 8-61-16Z"/>
+    <path fill="#79a0da" d="M-82 26-185 10-155 72-71 76Z"/>
+    <use href="#engine" transform="translate(-56 68)"/>
+    <path fill="url(#jets)" stroke="none" d="M-567 106-183 55-170 89ZM-544-27-182-55-170-23Z"/>
+    <path fill="#b4ffff" stroke="none" d="M-449 94-183 64-178 74ZM-411-33-185-46-179-35Z"/>
+  </g>
+  <g fill="#0b0f2c">
+    <path d="M0 325l57 14 33 41-16 70H0Zm94 77 19-11 28 12-5 30-28 17Zm706-77-33 2-34 29-7 32-28 8-21 54h123Z"/>
+    <path d="m79 258 19 2 8 11-9 14-22-9zm647 11 12-9 11 10-2 16h-16zM318 26l25-4 6 17-10 7-22-5Z"/>
+  </g>
+  <path fill="#3c4280" d="M0 325l57 14 33 41-38-22-31 6Zm94 77 19-11 28 12-28 2zm706-77-33 2-34 29 47-14ZM79 258l19 2 8 11-14-6zm647 11 12-9 11 10-12-3zM318 26l25-4 6 17-12-9Z"/>
+</svg>

@@ -1,0 +1,9 @@
+Void Circuit
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Games2 owns the arena designs, spacecraft, rules, progression, art, interface,
+sound effects and soundtrack. The campaign selector, offline installer and
+packaging use Games2 at 93c34a70bc7ac278f32cedcb64eb18b3f77bfb62.
+VANILLAJS v3.1.0 d6da91b91374d28bdd7c201d214f5618b247904c provides
+motion2d, combat2d, time and chip-audio. The original modules, licence
+and notices are preserved under vendor/vanillajs/.

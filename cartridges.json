@@ -216,6 +216,18 @@
       "artwork": "cabinet/assets/squadcommand.svg",
       "releaseLabel": "SQUADCOMMAND-001 · Playable preview",
       "order": 41
+    },
+    {
+      "slug": "space-arena",
+      "title": "Void Circuit",
+      "subtitle": "Starfall Cup",
+      "description": "Pilot a drifting starfighter through ten orbital arenas. Bank pulses off wrecks, turn volleys back with a timed shield and steal gold shards under fire. Lock the relays and challenge three aces for the Starfall Cup.",
+      "genre": "Inertial space combat",
+      "status": "playable",
+      "directory": "space-arena",
+      "artwork": "cabinet/assets/space-arena.svg",
+      "releaseLabel": "SPACE_ARENA-001 · Playable preview",
+      "order": 42
     }
   ]
 }

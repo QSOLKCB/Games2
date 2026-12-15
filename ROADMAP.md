@@ -78,12 +78,19 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Section Nine — twelfth expedition implementation candidate
+## Void Circuit — thirteenth expedition implementation candidate
+
+[SPACE_ARENA-001 — Void Circuit](space-arena/ROADMAP.md) closes Batch I
+with the Starfall Cup. Fly ten local skirmishes with inertial thrust,
+rebounding pulses, shields, shard collection, relay captures and ace duels.
+Owner review is pending. Dedicated polish and release review remain separate.
+
+## Section Nine — twelfth expedition implementation (merged PR #32)
 
 [SQUADCOMMAND-001 — Section Nine](squadcommand/ROADMAP.md) continues Batch I
 after Rival Circuit. Direct four rescue bots across ten islands. Split the
 crew for linked switches, guide skiffs and defend buoys. Spend salvaged
-parts on individual refits. Owner review pending. Dedicated polish and
+parts on individual refits. Dedicated polish and
 release review remain separate.
 
 ## Rival Circuit — eleventh expedition implementation (merged PR #31)

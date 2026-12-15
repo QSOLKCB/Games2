@@ -32,6 +32,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Friction Arena](arena-fighter/README.md) | Ten Flywheel Cup rivals, ten playable fighters, local versus and frame-step training |
 | [Rival Circuit](street-duel/README.md) | Ten couriers and ten waterfront courts, directional combos, reflected rings, local versus and practice |
 | [Section Nine](squadcommand/README.md) | Ten island rescues with independent crew orders, linked switches, skiff escorts, defence and refits |
+| [Void Circuit](space-arena/README.md) | Ten orbital arenas with inertial flight, pulse reflections, shard collection, relay captures and three ace duels |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -149,14 +150,14 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Rival Circuit (#21–#31)
-merged. Section Nine is the twelfth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Section Nine (#21–#32)
+merged. Void Circuit is the thirteenth implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.
 
-It also preserves earlier proposed concepts such as a Skynet: Future Shock-style FPS, Need for Speed II-style racing, Risk-style territorial strategy, Cannon Fodder-style squad action, SWAT 4-style tactics and an original QwakeTF-based boomer shooter. **These are proposals, not implemented games.**
+It also preserves earlier proposed concepts such as a Skynet: Future Shock-style FPS, Need for Speed II-style racing, Risk-style territorial strategy, Cannon Fodder-style squad action, SWAT 4-style tactics and an original QwakeTF-based boomer shooter. The portfolio register tracks the original titles developed from these genre references.
 
 [Read the complete idea inventory](docs/GAME_IDEAS.md) · [Review source/donor references](docs/DONOR_CATALOGUE.md)
 

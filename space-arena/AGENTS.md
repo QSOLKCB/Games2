@@ -1,13 +1,10 @@
-# Void Circuit (working title) — agent rules
+# Void Circuit engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 rules](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [game guide](README.md), [roadmap](ROADMAP.md), [preserved ideas](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Subspace: Continuum` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep SPACE_ARENA-001 focused on Void Circuit. Reserve SPACE_ARENA-002 for the Grand Polish Campaign. Release needs explicit owner approval.
+- Preserve the 30 Hz fixed simulation, bounded integer movement, separate presentation, input cancellation, scoped offline worker and versioned campaign key.
+- Review [provenance](PROVENANCE.md) before changing the engine pin. Keep immutable VANILLAJS files unpatched. Engine changes need a separate review.
+- Maintain original game-owned arenas, visuals and music. No commercial source or assets, runtime services, telemetry, ads, network multiplayer or paid features.
+- Run the [qualification checks](docs/QUALIFICATION.md) on the actual package. Keep the ordinary-input campaign, device tests, recovery tests and earlier game identities intact.
+- No manual deployment, merge, tag or release without owner authorisation.

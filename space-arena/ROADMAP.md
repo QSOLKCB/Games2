@@ -1,38 +1,22 @@
-# Void Circuit (working title) — roadmap
+# Void Circuit roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+Void Circuit is the fourth and final game of G2-EXPEDITION-I. The original [catalogue](../docs/GAME_IDEAS.md) informs the genre. All ten arenas, rules, artwork and sound are original to Games2.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Stage | Status | Evidence and gates |
+| --- | --- | --- |
+| SPACE_ARENA-001 · Implementation | Candidate for owner review after [Section Nine #32](https://github.com/QSOLKCB/Games2/pull/32) | [Play guide](README.md), [engine audit](PROVENANCE.md), [qualification](docs/QUALIFICATION.md), [implementation review](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+SPACE_ARENA-001) |
+| SPACE_ARENA-002 · Dedicated polish | Deferred to the Grand Polish Campaign after implementation merge | Separate PR and owner review with gameplay, performance and regression evidence |
+| Initial release review | Pending | Both merges, passing required CI, verified deployed preview, recorded limitations, owner cabinet playthrough and explicit release approval |
 
-**Inspiration reference:** Subspace: Continuum. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation scope
 
-## Implementation → Polish → Release Review
+Offline inertial skirmishes, shields, collision and reflection, four rival classes, score chains, timed relays and shard recovery. Keyboard, mouse, touch and standard gamepad controls share the same 30 Hz simulation. Only campaign progress persists. Network multiplayer remains outside initial scope.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | SPACE_ARENA-001 | **Proposed backlog; not started** | One local skirmish with collisions, shields and score; multiplayer deferred. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | SPACE_ARENA-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+## Dedicated polish
 
-## Design and engineering scope
+- Observe first-time pilots, tune assist and duel pressure, and evaluate alternative controls, accessibility, legibility and pause recovery on physical devices.
+- Review sprite and HUD animation, telegraphs, particle density, soundtrack variation, feedback and sound levels.
+- Measure frame pacing, power use and responsiveness on hardware. Replay complete campaigns and repeat offline update, input, recovery, packaging and cabinet tests.
+- Record the accepted implementation and polish revisions, preview checks and remaining limitations before requesting owner release review.
 
-A fast top-down inertial spaceship arena, offline first.
-
-Provisional engine candidates: **orbital-physics, combat2d, motion2d, soundtrack**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Master roadmap](../ROADMAP.md) · [Development process](../docs/DEVELOPMENT_PROCESS.md) · [Implementation schedule](../docs/IMPLEMENTATION_FIRST.md)

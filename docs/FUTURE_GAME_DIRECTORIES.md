@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains seventeen prior previews and adds the Section Nine implementation candidate. 21 rows remain unimplemented.
+The cabinet retains eighteen prior previews and adds the Void Circuit implementation candidate. 20 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -32,7 +32,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 21 | [`mech-rts/`](../mech-rts/README.md) | Iron Citadel (working title) | Mech RTS with base-building | Unimplemented concept |
 | 22 | [`tower-defence/`](../tower-defence/README.md) | Signal Bastion (working title) | Tower defence | Unimplemented concept |
 | 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas (working title) | Carmen Sandiego-style investigation | Unimplemented concept |
-| 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit (working title) | Subspace: Continuum | Unimplemented concept |
+| 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 implementation candidate · [roadmap](../space-arena/ROADMAP.md) |
 | 25 | [`star-rail/`](../star-rail/README.md) | Astrolance (working title) | Star Wars: The Arcade Game | Unimplemented concept |
 | 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge (working title) | Star Trek: Bridge Commander | Unimplemented concept |
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
@@ -42,7 +42,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista (working title) | Need for Speed II | Unimplemented concept |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines (working title) | Risk | Unimplemented concept |
-| 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 implementation candidate · [roadmap](../squadcommand/ROADMAP.md) |
+| 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 merged in [#32](https://github.com/QSOLKCB/Games2/pull/32) · [roadmap](../squadcommand/ROADMAP.md) |
 | 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol (working title) | SWAT 4 | Unimplemented concept |
 | 36 | [`boomer/`](../boomer/README.md) | Rift Blast (working title) | QwakeTF / boomer shooters | Unimplemented concept |
 
