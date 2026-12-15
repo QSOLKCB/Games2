@@ -1,38 +1,22 @@
-# Forge Frontier (working title) — roadmap
+# Forge Frontier · Sunworks
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The [Games2 development process](../docs/DEVELOPMENT_PROCESS.md) keeps implementation, polish and owner release review separate. This is the second game of Expedition Omega Batch V. Its original [voxel sandbox concept](../docs/GAME_IDEAS.md) remains preserved.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Identifier | Status and evidence |
+| --- | --- | --- |
+| Implementation | VOXEL_SANDBOX-001 | [Implementation candidate](https://github.com/QSOLKCB/Games2/pull/47) · [guide](README.md), [qualification](docs/QUALIFICATION.md) and [source review](PROVENANCE.md) |
+| Polish | VOXEL_SANDBOX-002 | Deferred until the implementation merges and the collection campaign starts. Requires a separate PR and owner review. |
+| Release review | Initial release | Pending both merges, green CI, working deployed preview, documented limitations, cabinet playtest and explicit owner approval. |
 
-**Inspiration reference:** Minecraft-style sandbox. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation contract
 
-## Implementation → Polish → Release Review
+- Ten different power networks across seeded voxel islands. Charge limits work. A complete powered network with all required materials clears the chart.
+- A creative mode for building, excavation and local world editing. Three independent slots, bounded exports and validated imports keep creative changes separate from campaign progress.
+- Scoped offline package, original local art and audio, no multiplayer, external service or monetisation. See the [donor assessment](PROVENANCE.md) for terrain, cuboid-stream, creator-interop and world-vis.
+- The world holds at most 3,072 cells. Simulation runs at 20 Hz. Input cancellation, invalid imports, device disconnection, full storage, dense worlds, campaign replay and real browser play have [automated checks](docs/QUALIFICATION.md).
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | VOXEL_SANDBOX-001 | **Proposed backlog; not started** | A bounded editable block world with save/export/import safety. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | VOXEL_SANDBOX-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+## Later review
 
-## Design and engineering scope
+A dedicated polish pass should observe first-time players routing the unmarked links, assess colour and shape readability at small sizes, check touch target spacing and physical controllers, tune cues by ear and profile frame times on real devices. Review creative backups and guidance with owners. Recheck all progression, negative imports, packaging, offline installs, cabinet upgrades and deployment after any change.
 
-A creative block-world with independently designed materials and local-world editing.
-
-Provisional engine candidates: **terrain, cuboid-stream, creator-interop, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Agent rules](AGENTS.md) · [Portfolio](../ROADMAP.md)

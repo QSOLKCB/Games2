@@ -1,0 +1,21 @@
+Forge Frontier
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+The original worlds, materials, missions, rules, art, music and sounds
+belong to Games2. Campaign, installation, packaging, input, browser and
+test adapters use Titan Relay at Games2 revision
+2528a2875cfd2223ce300f262d321d5a255c9146. Audio adapts its playback,
+mix helpers and device tests with new music, wave tables and cues.
+
+The time, math, terrain and chip-audio modules are unmodified Apache-2.0
+sources from QSOLKCB/VANILLAJS v3.1.0 at
+d6da91b91374d28bdd7c201d214f5618b247904c.
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+The full licence and notices accompany them under vendor/vanillajs/.
+
+VANILLAJS terrain adapts QSOLKCB/Ski-Shooter site/src/world.js at
+9864a6cdd741a5cb9938d6de610711be7aaeedc9 under Apache-2.0.
+Ski-Shooter — UPDRAFT
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+That attribution covers original terrain code. Forge Frontier includes
+no Ski-Shooter game content, artwork or sounds.

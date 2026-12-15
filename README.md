@@ -46,6 +46,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Deepwatch Bridge](bridge-command/README.md) | Command four officers, intercept drifting ferries and protect civilian ships across ten sectors of the Lumen Sea |
 | [Solstice Wing](wing-squadron/README.md) | Fly with two wingmates, escort the seed ferry Lark and choose a Dawn or Dusk route in each of ten sorties |
 | [Titan Relay](mech-sim/README.md) | Pilot three walker frames across ten coastal districts, rescue stranded crews and restart the tide gates |
+| [Forge Frontier](voxel-sandbox/README.md) | Forge circuits across ten floating islands or build, save and exchange your own worlds in the creative workshop |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -163,8 +164,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Solstice Wing (#21–#45)
-merged. Titan Relay is the twenty-sixth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Titan Relay (#21–#46)
+merged. Forge Frontier is the twenty-seventh implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

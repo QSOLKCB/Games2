@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Titan Relay — twenty-sixth expedition implementation candidate
+## Forge Frontier — twenty-seventh expedition implementation candidate
 
-[MECH_SIM-001 — Titan Relay](mech-sim/ROADMAP.md) opens Batch V with
+[VOXEL_SANDBOX-001 — Forge Frontier](voxel-sandbox/ROADMAP.md) continues
+Batch V with the ten Sunworks charts. Mine ore, forge conductors and route
+power from the sun core to every receiver. Build freely in the creative
+workshop, save to three local slots or transfer world files. Dedicated
+polish and owner release review remain separate.
+
+## Titan Relay — twenty-sixth expedition implementation (merged PR #46)
+
+[MECH_SIM-001 — Titan Relay](mech-sim/ROADMAP.md) opened Batch V with
 ten districts of the Tidelock Array. Pilot Delta, Kite or Mesa across
 the flooded salt flats. Turn the cab independently of the legs, manage
 heat and charge, rescue crews and restore the tide gates. Dedicated polish
