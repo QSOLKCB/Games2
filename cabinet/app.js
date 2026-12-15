@@ -33,6 +33,7 @@ const campaigns = new Map([
   ['mech-sim', ['The Tidelock Array', '10 districts', 'Rescue crews and restore the tide gates before high water.', 'Three walker frames · cab swivel · heat management']],
   ['voxel-sandbox', ['Sunworks', '10 charts', 'Bring power to the islands from Honey Wharf to Crown of Day.', 'Four recipes · floating circuits · creative workshop']],
   ['survival-frontier', ['Drift Almanac', '10 routes', 'Find stranded travelers from Linden Cove to Vesper Sound.', 'Campcraft · changing weather · 30-day expedition']],
+  ['immersive-fps', ['The Listening Station', '10 decks', 'Recover stolen voices from Receiving Bell to The Listening Floor.', 'First-person dives · linked dials · machine encounters']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

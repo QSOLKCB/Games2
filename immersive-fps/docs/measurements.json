@@ -1,0 +1,1402 @@
+{
+  "implementation": "522c992843488473bcfa7e7025eb5c887246773a",
+  "package": {
+    "slug": "immersive-fps",
+    "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+    "manifestSHA256": "a4301069923ed31a8a138f3f4663adf8597d08993a13815d1cb373843bab2f72",
+    "packageSHA256": "ae6a11f3515751d7338e6ba2efa453ce5c760ab0cd10061608000c2f40d4d9b8",
+    "files": 21
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 1145390416,
+        "matched": 1000,
+        "won": 500,
+        "lost": 500,
+        "checkpoints": 22112,
+        "ticksPerPass": 489902,
+        "rejected": 10000,
+        "saves": 1000,
+        "blocked": 7215,
+        "damage": 2638,
+        "contacts": 10028,
+        "orders": 128102,
+        "tuned": 501,
+        "hullLosses": 53,
+        "tideLosses": 447,
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "controls": {
+          "up": 18812,
+          "down": 13844,
+          "left": 4027,
+          "right": 4482,
+          "port": 14087,
+          "starboard": 13721,
+          "use": 6483,
+          "fire": 7344,
+          "surge": 4456,
+          "mend": 4018,
+          "map": 3779,
+          "wait": 70078,
+          "idle": 324771
+        },
+        "peak": {
+          "tick": 824,
+          "turn": 230,
+          "score": 11348,
+          "kills": 7,
+          "enemies": 7,
+          "visible": 2,
+          "saveBytes": 142
+        },
+        "routes": [
+          {
+            "name": "Receiving Bell",
+            "tick": 76,
+            "score": 2214,
+            "hp": 91,
+            "turn": 26,
+            "chimes": 1,
+            "kills": 1,
+            "logs": 1,
+            "inputSHA256": "78e2b3ef5f7d82c0d7b26a7c1724dd68612eb26bfd85149f97aa1bd8a6fc35f8",
+            "stateSHA256": "e0e049be84b5dc97dd7efa38805e436d4a38e9c57176c26abb5e3066c249c8a6"
+          },
+          {
+            "name": "Brass Exchange",
+            "tick": 175,
+            "score": 3017,
+            "hp": 58,
+            "turn": 59,
+            "chimes": 2,
+            "kills": 1,
+            "logs": 1,
+            "inputSHA256": "0997cefb13cb1267149cbfe50c12724a15915bc6b63d74f3ff600ebcedf014c3",
+            "stateSHA256": "cbd59ff0c19054fffd9820bef046d161c6f277f6eb2f270539f30457b08e2275"
+          },
+          {
+            "name": "Condensers",
+            "tick": 235,
+            "score": 4155,
+            "hp": 100,
+            "turn": 79,
+            "chimes": 2,
+            "kills": 2,
+            "logs": 1,
+            "inputSHA256": "39333e55c0bf7da0b9391b8bcb70930da0559d74ab4a9fe59d062e124574be61",
+            "stateSHA256": "6ad10a744998da19a57b67eafbe6c77e26671aa3aa3c6a5dfa1d58f5e72edc00"
+          },
+          {
+            "name": "Night Dispatch",
+            "tick": 274,
+            "score": 5124,
+            "hp": 61,
+            "turn": 92,
+            "chimes": 3,
+            "kills": 4,
+            "logs": 1,
+            "inputSHA256": "7c955dde902527d3dc5f83e66a363aae337307e8be99438b8b5b2c1e06247ac7",
+            "stateSHA256": "eeadf7de2f138ea40075f3a3be61f320f59a2a41e8b86eba45e42f027dd6660c"
+          },
+          {
+            "name": "Milk Glass",
+            "tick": 271,
+            "score": 6315,
+            "hp": 100,
+            "turn": 91,
+            "chimes": 2,
+            "kills": 4,
+            "logs": 1,
+            "inputSHA256": "3cf6534260430d74543f7f7222c591af8cc05a2c93d2738c5c59e1a5f36d445f",
+            "stateSHA256": "5772b1d04e45a64cf560483c25d2abf6a90922f1753a6603dc2047cc8cf3a949"
+          },
+          {
+            "name": "The Dry Choir",
+            "tick": 331,
+            "score": 7171,
+            "hp": 64,
+            "turn": 111,
+            "chimes": 3,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "c3144ae222f15a3b56dbca8221d3a1af9ff1a23690118d79fd923b3bfbb3006a",
+            "stateSHA256": "8c3942280c4f88a5f9babbf84541a8fc193c4249a5116da1772e3c5e1f048931"
+          },
+          {
+            "name": "Leasehold",
+            "tick": 391,
+            "score": 7863,
+            "hp": 12,
+            "turn": 131,
+            "chimes": 3,
+            "kills": 3,
+            "logs": 1,
+            "inputSHA256": "28b981cd6dd8afe5d622119fe632e0f189ec8f2e5a4e6614e1f4ab7144c632bc",
+            "stateSHA256": "82ad5a02e2013c126e535cf309f5b6b43b83b724c76088dc1711182139f22ba9"
+          },
+          {
+            "name": "Salt Engine",
+            "tick": 439,
+            "score": 9047,
+            "hp": 48,
+            "turn": 147,
+            "chimes": 3,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "42a41c749a66447e30e9490c1487b62056d8c32d87f4c62533825a0bc1666f0c",
+            "stateSHA256": "a5a89928f7ce3a20e1fc1efb89dd51560de3aee7046491a8c4005fd800e69d74"
+          },
+          {
+            "name": "Double Entry",
+            "tick": 532,
+            "score": 10043,
+            "hp": 57,
+            "turn": 178,
+            "chimes": 4,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "b48716e734d1f439628657bfdbd725a9e357fde97f1a02118727f7faac3edc15",
+            "stateSHA256": "f103381e29be5fd29088d358ead6cc94c83034452ccf44872ade1d47b2ada4d1"
+          },
+          {
+            "name": "The Listening Floor",
+            "tick": 454,
+            "score": 11348,
+            "hp": 62,
+            "turn": 152,
+            "chimes": 4,
+            "kills": 7,
+            "logs": 1,
+            "inputSHA256": "86ff95454ca47cdd81b2b864af6e76e80b680e56a2c25bcbcda6a2b1ca52545f",
+            "stateSHA256": "5b2f333c8d0fd5ce237f59e541ef23942389aab10464714b3d6d57618fd16215"
+          }
+        ],
+        "commandSHA256": "a4597118b43fd9c57460e6b347a32952751f54373afbfc92c2205871c35037e2",
+        "stateSHA256": "a82d17daa27718825d2aef299d7e1e5a35c53ce27f62e823f1c26a01259f26b3",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 1,
+          "stepMs": {
+            "count": 142025,
+            "p50": 0.00012000000003808964,
+            "p95": 0.0008500000000140062,
+            "p99": 0.001599999999996271,
+            "max": 0.10873999999998318
+          },
+          "busyMs": {
+            "count": 2581,
+            "p50": 0.0009799999999984266,
+            "p95": 0.0028300000000172076,
+            "p99": 0.0040600000000097225,
+            "max": 0.017670000000009622
+          },
+          "restoreMs": {
+            "count": 1000,
+            "p50": 0.01858000000000004,
+            "p95": 0.09834999999998217,
+            "p99": 0.15803999999999974,
+            "max": 0.29801100000000247
+          }
+        },
+        "wallMs": 1458.011511,
+        "processBytes": {
+          "before": {
+            "rss": 47013888,
+            "heapUsed": 5357152
+          },
+          "sampledPeak": {
+            "rss": 78962688,
+            "heapUsed": 18675064
+          },
+          "after": {
+            "rss": 81010688,
+            "heapUsed": 15367664
+          },
+          "samplePeriodTicks": 512
+        }
+      },
+      "processMaxRSSKiB": 80924
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 1145390416,
+        "matched": 1000,
+        "won": 500,
+        "lost": 500,
+        "checkpoints": 22112,
+        "ticksPerPass": 489902,
+        "rejected": 10000,
+        "saves": 1000,
+        "blocked": 7215,
+        "damage": 2638,
+        "contacts": 10028,
+        "orders": 128102,
+        "tuned": 501,
+        "hullLosses": 53,
+        "tideLosses": 447,
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "controls": {
+          "up": 18812,
+          "down": 13844,
+          "left": 4027,
+          "right": 4482,
+          "port": 14087,
+          "starboard": 13721,
+          "use": 6483,
+          "fire": 7344,
+          "surge": 4456,
+          "mend": 4018,
+          "map": 3779,
+          "wait": 70078,
+          "idle": 324771
+        },
+        "peak": {
+          "tick": 824,
+          "turn": 230,
+          "score": 11348,
+          "kills": 7,
+          "enemies": 7,
+          "visible": 2,
+          "saveBytes": 142
+        },
+        "routes": [
+          {
+            "name": "Receiving Bell",
+            "tick": 76,
+            "score": 2214,
+            "hp": 91,
+            "turn": 26,
+            "chimes": 1,
+            "kills": 1,
+            "logs": 1,
+            "inputSHA256": "78e2b3ef5f7d82c0d7b26a7c1724dd68612eb26bfd85149f97aa1bd8a6fc35f8",
+            "stateSHA256": "e0e049be84b5dc97dd7efa38805e436d4a38e9c57176c26abb5e3066c249c8a6"
+          },
+          {
+            "name": "Brass Exchange",
+            "tick": 175,
+            "score": 3017,
+            "hp": 58,
+            "turn": 59,
+            "chimes": 2,
+            "kills": 1,
+            "logs": 1,
+            "inputSHA256": "0997cefb13cb1267149cbfe50c12724a15915bc6b63d74f3ff600ebcedf014c3",
+            "stateSHA256": "cbd59ff0c19054fffd9820bef046d161c6f277f6eb2f270539f30457b08e2275"
+          },
+          {
+            "name": "Condensers",
+            "tick": 235,
+            "score": 4155,
+            "hp": 100,
+            "turn": 79,
+            "chimes": 2,
+            "kills": 2,
+            "logs": 1,
+            "inputSHA256": "39333e55c0bf7da0b9391b8bcb70930da0559d74ab4a9fe59d062e124574be61",
+            "stateSHA256": "6ad10a744998da19a57b67eafbe6c77e26671aa3aa3c6a5dfa1d58f5e72edc00"
+          },
+          {
+            "name": "Night Dispatch",
+            "tick": 274,
+            "score": 5124,
+            "hp": 61,
+            "turn": 92,
+            "chimes": 3,
+            "kills": 4,
+            "logs": 1,
+            "inputSHA256": "7c955dde902527d3dc5f83e66a363aae337307e8be99438b8b5b2c1e06247ac7",
+            "stateSHA256": "eeadf7de2f138ea40075f3a3be61f320f59a2a41e8b86eba45e42f027dd6660c"
+          },
+          {
+            "name": "Milk Glass",
+            "tick": 271,
+            "score": 6315,
+            "hp": 100,
+            "turn": 91,
+            "chimes": 2,
+            "kills": 4,
+            "logs": 1,
+            "inputSHA256": "3cf6534260430d74543f7f7222c591af8cc05a2c93d2738c5c59e1a5f36d445f",
+            "stateSHA256": "5772b1d04e45a64cf560483c25d2abf6a90922f1753a6603dc2047cc8cf3a949"
+          },
+          {
+            "name": "The Dry Choir",
+            "tick": 331,
+            "score": 7171,
+            "hp": 64,
+            "turn": 111,
+            "chimes": 3,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "c3144ae222f15a3b56dbca8221d3a1af9ff1a23690118d79fd923b3bfbb3006a",
+            "stateSHA256": "8c3942280c4f88a5f9babbf84541a8fc193c4249a5116da1772e3c5e1f048931"
+          },
+          {
+            "name": "Leasehold",
+            "tick": 391,
+            "score": 7863,
+            "hp": 12,
+            "turn": 131,
+            "chimes": 3,
+            "kills": 3,
+            "logs": 1,
+            "inputSHA256": "28b981cd6dd8afe5d622119fe632e0f189ec8f2e5a4e6614e1f4ab7144c632bc",
+            "stateSHA256": "82ad5a02e2013c126e535cf309f5b6b43b83b724c76088dc1711182139f22ba9"
+          },
+          {
+            "name": "Salt Engine",
+            "tick": 439,
+            "score": 9047,
+            "hp": 48,
+            "turn": 147,
+            "chimes": 3,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "42a41c749a66447e30e9490c1487b62056d8c32d87f4c62533825a0bc1666f0c",
+            "stateSHA256": "a5a89928f7ce3a20e1fc1efb89dd51560de3aee7046491a8c4005fd800e69d74"
+          },
+          {
+            "name": "Double Entry",
+            "tick": 532,
+            "score": 10043,
+            "hp": 57,
+            "turn": 178,
+            "chimes": 4,
+            "kills": 5,
+            "logs": 1,
+            "inputSHA256": "b48716e734d1f439628657bfdbd725a9e357fde97f1a02118727f7faac3edc15",
+            "stateSHA256": "f103381e29be5fd29088d358ead6cc94c83034452ccf44872ade1d47b2ada4d1"
+          },
+          {
+            "name": "The Listening Floor",
+            "tick": 454,
+            "score": 11348,
+            "hp": 62,
+            "turn": 152,
+            "chimes": 4,
+            "kills": 7,
+            "logs": 1,
+            "inputSHA256": "86ff95454ca47cdd81b2b864af6e76e80b680e56a2c25bcbcda6a2b1ca52545f",
+            "stateSHA256": "5b2f333c8d0fd5ce237f59e541ef23942389aab10464714b3d6d57618fd16215"
+          }
+        ],
+        "commandSHA256": "a4597118b43fd9c57460e6b347a32952751f54373afbfc92c2205871c35037e2",
+        "stateSHA256": "a82d17daa27718825d2aef299d7e1e5a35c53ce27f62e823f1c26a01259f26b3",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 1,
+          "stepMs": {
+            "count": 142025,
+            "p50": 4.0000000012696546e-05,
+            "p95": 0.00068999999996322,
+            "p99": 0.0011100000000396903,
+            "max": 3.296824000000015
+          },
+          "busyMs": {
+            "count": 2581,
+            "p50": 0.0006599999999252759,
+            "p95": 0.0014700000000402724,
+            "p99": 0.0024600000000134514,
+            "max": 0.013950000000022555
+          },
+          "restoreMs": {
+            "count": 1000,
+            "p50": 0.009800000000012687,
+            "p95": 0.058400000000006,
+            "p99": 0.07551999999998316,
+            "max": 0.5377809999999954
+          }
+        },
+        "wallMs": 881.628598,
+        "processBytes": {
+          "before": {
+            "rss": 31653888,
+            "heapUsed": 1438720
+          },
+          "sampledPeak": {
+            "rss": 93880320,
+            "heapUsed": 8407040
+          },
+          "after": {
+            "rss": 72310784,
+            "heapUsed": 3735590
+          },
+          "samplePeriodTicks": 512
+        }
+      },
+      "processMaxRSSKiB": 91680
+    }
+  ],
+  "campaign": {
+    "mode": "keyboard",
+    "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+    "tour": [
+      [
+        "Receiving Bell",
+        91,
+        2214,
+        91,
+        26,
+        1,
+        1,
+        1
+      ],
+      [
+        "Brass Exchange",
+        209,
+        3017,
+        58,
+        59,
+        2,
+        1,
+        1
+      ],
+      [
+        "Condensers",
+        281,
+        4155,
+        100,
+        79,
+        2,
+        2,
+        1
+      ],
+      [
+        "Night Dispatch",
+        328,
+        5124,
+        61,
+        92,
+        3,
+        4,
+        1
+      ],
+      [
+        "Milk Glass",
+        325,
+        6315,
+        100,
+        91,
+        2,
+        4,
+        1
+      ],
+      [
+        "The Dry Choir",
+        397,
+        7171,
+        64,
+        111,
+        3,
+        5,
+        1
+      ],
+      [
+        "Leasehold",
+        469,
+        7863,
+        12,
+        131,
+        3,
+        3,
+        1
+      ],
+      [
+        "Salt Engine",
+        526,
+        9047,
+        48,
+        147,
+        3,
+        5,
+        1
+      ],
+      [
+        "Double Entry",
+        638,
+        10043,
+        57,
+        178,
+        4,
+        5,
+        1
+      ],
+      [
+        "The Listening Floor",
+        544,
+        11348,
+        62,
+        152,
+        4,
+        7,
+        1
+      ]
+    ],
+    "audit": {
+      "keys": 1085,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "touch": {
+    "mode": "touch",
+    "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+    "tour": [
+      [
+        "Receiving Bell",
+        91,
+        2214,
+        91,
+        26,
+        1,
+        1,
+        1
+      ],
+      [
+        "Brass Exchange",
+        209,
+        3017,
+        58,
+        59,
+        2,
+        1,
+        1
+      ],
+      [
+        "Condensers",
+        281,
+        4155,
+        100,
+        79,
+        2,
+        2,
+        1
+      ],
+      [
+        "Night Dispatch",
+        328,
+        5124,
+        61,
+        92,
+        3,
+        4,
+        1
+      ],
+      [
+        "Milk Glass",
+        325,
+        6315,
+        100,
+        91,
+        2,
+        4,
+        1
+      ],
+      [
+        "The Dry Choir",
+        397,
+        7171,
+        64,
+        111,
+        3,
+        5,
+        1
+      ],
+      [
+        "Leasehold",
+        469,
+        7863,
+        12,
+        131,
+        3,
+        3,
+        1
+      ],
+      [
+        "Salt Engine",
+        526,
+        9047,
+        48,
+        147,
+        3,
+        5,
+        1
+      ],
+      [
+        "Double Entry",
+        638,
+        10043,
+        57,
+        178,
+        4,
+        5,
+        1
+      ],
+      [
+        "The Listening Floor",
+        544,
+        11348,
+        62,
+        152,
+        4,
+        7,
+        1
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 1085,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "pad": {
+    "mode": "pad",
+    "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+    "tour": [
+      [
+        "Receiving Bell",
+        116,
+        2214,
+        91,
+        26,
+        1,
+        1,
+        1
+      ],
+      [
+        "Brass Exchange",
+        267,
+        3017,
+        58,
+        59,
+        2,
+        1,
+        1
+      ],
+      [
+        "Condensers",
+        358,
+        4155,
+        100,
+        79,
+        2,
+        2,
+        1
+      ],
+      [
+        "Night Dispatch",
+        417,
+        5124,
+        61,
+        92,
+        3,
+        4,
+        1
+      ],
+      [
+        "Milk Glass",
+        413,
+        6315,
+        100,
+        91,
+        2,
+        4,
+        1
+      ],
+      [
+        "The Dry Choir",
+        504,
+        7171,
+        64,
+        111,
+        3,
+        5,
+        1
+      ],
+      [
+        "Leasehold",
+        595,
+        7863,
+        12,
+        131,
+        3,
+        3,
+        1
+      ],
+      [
+        "Salt Engine",
+        668,
+        9047,
+        48,
+        147,
+        3,
+        5,
+        1
+      ],
+      [
+        "Double Entry",
+        809,
+        10043,
+        57,
+        178,
+        4,
+        5,
+        1
+      ],
+      [
+        "The Listening Floor",
+        691,
+        11348,
+        62,
+        152,
+        4,
+        7,
+        1
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "devices": [
+    "{\"version\":\"3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Chime Deep briefing, pickup, map, pulse, guide, pause, restart and results passed at 19 viewports",
+    "PASS devices"
+  ],
+  "lifecycle": [
+    "{\"version\":\"3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4\",\"mode\":\"lifecycle\",\"browser\":\"156.0.8078.4\"}",
+    "Offline loss, restart, Web Audio, picking, guide, blur, analog, held buttons, pagehide and reconnect passed 127",
+    "Offline touch cancellation, saved and restored after 12 beats, won after reload, overwrite, quota and invalid bookmark checks passed",
+    "PASS lifecycle"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "d19f8b0c6999cf1d040798e0d93d605423485f0987cd8ce63f702062891afdac",
+    "candidate": "81801473abaa80e8a36976abb54bd4a52bb9f875c7dc79a1218f7639ab2aee8f",
+    "installed": [
+      "arena-fighter",
+      "bridge-command",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "mech-sim",
+      "narc",
+      "need4speed2",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "survival-frontier",
+      "tower-defence",
+      "urban-vigilante",
+      "voxel-sandbox",
+      "wing-squadron",
+      "worldconquest"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bridge-command",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "immersive-fps",
+      "kart-racer",
+      "mech-rts",
+      "mech-sim",
+      "narc",
+      "need4speed2",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "survival-frontier",
+      "tower-defence",
+      "urban-vigilante",
+      "voxel-sandbox",
+      "wing-squadron",
+      "worldconquest"
+    ],
+    "result": "PASS",
+    "dive": {
+      "stage": "0",
+      "tick": "7",
+      "phase": "playing",
+      "turn": "3",
+      "x": "2",
+      "y": "3",
+      "dir": "1",
+      "hp": "100",
+      "score": "0",
+      "kills": "1",
+      "patches": "1",
+      "cells": "0",
+      "keys": "0",
+      "chimes": "0",
+      "quota": "1",
+      "tuned": "false",
+      "pitches": "0",
+      "logs": "0",
+      "map": "false",
+      "ready": "true"
+    }
+  },
+  "recovery": {
+    "picker": {
+      "blocked": [
+        0,
+        3
+      ],
+      "selected": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "missing-worker": {
+      "initialStatus": 404,
+      "played": {
+        "stage": "0",
+        "tick": "91",
+        "phase": "won",
+        "turn": "26",
+        "x": "11",
+        "y": "3",
+        "dir": "2",
+        "hp": "91",
+        "score": "2214",
+        "kills": "1",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "1",
+        "quota": "1",
+        "tuned": "true",
+        "pitches": "2",
+        "logs": "1",
+        "map": "false",
+        "ready": "true"
+      },
+      "next": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "cache": {
+      "entries": 20,
+      "corruptHash": "10dd3c888bdb5c075a126e1da24cb5bf4e66cfc7ceb0bc5973ee04a06e683e0b",
+      "misses": [
+        {
+          "path": "src/world.js",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        },
+        {
+          "path": "style.css",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        }
+      ],
+      "restored": [
+        {
+          "path": "src/world.js",
+          "cached": "63c8b68a0dcec2b84bce33984d2c1d51b2362fb140164605f46fa1ea3a249a1b",
+          "served": "63c8b68a0dcec2b84bce33984d2c1d51b2362fb140164605f46fa1ea3a249a1b"
+        },
+        {
+          "path": "style.css",
+          "cached": "14f76f5beaf9e7cb8800b6a39c5e893f2b778cb4cf8a3fac273dceeab54c0452",
+          "served": "14f76f5beaf9e7cb8800b6a39c5e893f2b778cb4cf8a3fac273dceeab54c0452"
+        }
+      ],
+      "played": {
+        "stage": "0",
+        "tick": "91",
+        "phase": "won",
+        "turn": "26",
+        "x": "11",
+        "y": "3",
+        "dir": "2",
+        "hp": "91",
+        "score": "2214",
+        "kills": "1",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "1",
+        "quota": "1",
+        "tuned": "true",
+        "pitches": "2",
+        "logs": "1",
+        "map": "false",
+        "ready": "true"
+      },
+      "best": "99999",
+      "savedProgressPreserved": true
+    },
+    "blocked": {
+      "played": {
+        "stage": "0",
+        "tick": "91",
+        "phase": "won",
+        "turn": "26",
+        "x": "11",
+        "y": "3",
+        "dir": "2",
+        "hp": "91",
+        "score": "2214",
+        "kills": "1",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "1",
+        "quota": "1",
+        "tuned": "true",
+        "pitches": "2",
+        "logs": "1",
+        "map": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "1",
+        "tuned": "false",
+        "pitches": "0",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 2214 · session only",
+      "restoredRecord": "No score · session only"
+    },
+    "quota": {
+      "played": {
+        "stage": "0",
+        "tick": "91",
+        "phase": "won",
+        "turn": "26",
+        "x": "11",
+        "y": "3",
+        "dir": "2",
+        "hp": "91",
+        "score": "2214",
+        "kills": "1",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "1",
+        "quota": "1",
+        "tuned": "true",
+        "pitches": "2",
+        "logs": "1",
+        "map": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "1",
+        "tuned": "false",
+        "pitches": "0",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 2214 · session only",
+      "restoredRecord": "No score"
+    },
+    "malformed": {
+      "malformed": [
+        "-1",
+        "0",
+        "3e0",
+        "3.0",
+        "11",
+        "Infinity",
+        " 5",
+        "09",
+        "{\"unlocked\":10}",
+        "1\n",
+        "+1",
+        ""
+      ],
+      "malformedBests": [
+        "0",
+        "01",
+        "-2",
+        "100000",
+        "Infinity",
+        " 1",
+        "1:1",
+        "1e0",
+        "1\n",
+        "+1",
+        "1.0",
+        ""
+      ],
+      "played": {
+        "stage": "0",
+        "tick": "91",
+        "phase": "won",
+        "turn": "26",
+        "x": "11",
+        "y": "3",
+        "dir": "2",
+        "hp": "91",
+        "score": "2214",
+        "kills": "1",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "1",
+        "quota": "1",
+        "tuned": "true",
+        "pitches": "2",
+        "logs": "1",
+        "map": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "briefing",
+        "turn": "0",
+        "x": "1",
+        "y": "3",
+        "dir": "1",
+        "hp": "100",
+        "score": "0",
+        "kills": "0",
+        "patches": "0",
+        "cells": "0",
+        "keys": "0",
+        "chimes": "0",
+        "quota": "2",
+        "tuned": "false",
+        "pitches": "00",
+        "logs": "0",
+        "map": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 2214",
+      "restoredRecord": "Best 2214"
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/main.js",
+    "vendor/vanillajs/modules/math/index.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/missions.js",
+    "dist/src/main.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ],
+  "renderer": {
+    "started": "2026-12-15T23:01:39.316Z",
+    "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+    "manifest": "a4301069923ed31a8a138f3f4663adf8597d08993a13815d1cb373843bab2f72",
+    "browser": "156.0.8078.4",
+    "method": "Standalone package, isolated 960x540 offscreen Canvas 2D (willReadFrequently), one synchronous draw and center-pixel read per simulation tick, full effects. Replay controls from tests/chime-plan.mjs. Separate initial deck call may use the already-cached first deck. Same-session PNG equality after route versus opening. Compare each final state with no-draw twin.",
+    "limits": "Diagnostic wall times on one headless host. Excludes input, DOM and display compositor, includes single pixel readback. No hardware, FPS or cross-platform claim.",
+    "initial": {
+      "count": 10,
+      "meanMs": 35.12,
+      "p50Ms": 37.4,
+      "p95Ms": 42.9,
+      "p99Ms": 42.9,
+      "maxMs": 42.9
+    },
+    "replay": {
+      "count": 3178,
+      "meanMs": 7.192,
+      "p50Ms": 7,
+      "p95Ms": 10.3,
+      "p99Ms": 11.5,
+      "maxMs": 18.2
+    },
+    "decks": [
+      {
+        "stage": 0,
+        "frames": 76,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 1,
+        "frames": 175,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 2,
+        "frames": 235,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 3,
+        "frames": 274,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 4,
+        "frames": 271,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 5,
+        "frames": 331,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 6,
+        "frames": 391,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 7,
+        "frames": 439,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 8,
+        "frames": 532,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      },
+      {
+        "stage": 9,
+        "frames": 454,
+        "phase": "won",
+        "unchanged": true,
+        "openingIdentical": true
+      }
+    ]
+  }
+}

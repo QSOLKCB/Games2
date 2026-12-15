@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Farland — twenty-eighth expedition implementation candidate
+## Chime Deep — twenty-ninth expedition implementation candidate
 
-[SURVIVAL_FRONTIER-001 — Farland](survival-frontier/ROADMAP.md) continues
+[IMMERSIVE_FPS-001 — Chime Deep](immersive-fps/ROADMAP.md) closes Batch V.
+Dive through ten decks of the Listening Station. Recover the voices of the
+night shift, pulse machines in time with their charges and tune linked
+dials to open pitch seals. Dedicated polish and owner release review
+remain separate.
+
+## Farland — twenty-eighth expedition implementation (merged PR #48)
+
+[SURVIVAL_FRONTIER-001 — Farland](survival-frontier/ROADMAP.md) continued
 Batch V with ten rescue routes in the Drift Almanac. Forage, cross channels,
 recover radio parts and bring stranded travelers to the ferry. A separate
 thirty-day expedition can resume from a local journal. Dedicated polish

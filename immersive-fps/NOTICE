@@ -1,0 +1,13 @@
+Chime Deep
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Games2 owns Chime Deep's station, puzzles, rules, artwork, music, instruments
+and cues. Campaign, storage, input, installation, packaging, browser and timing
+adapters build on Farland at Games2 revision
+e3ce4837b0663557ee8d52b8b7cccbf843accb0d. Audio adapts its playback,
+PCM handling and device tests.
+
+The time, math and chip-audio modules are unmodified Apache-2.0 sources
+from QSOLKCB/VANILLAJS v3.1.0 at d6da91b91374d28bdd7c201d214f5618b247904c.
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+The full licence and notices accompany them under vendor/vanillajs/.

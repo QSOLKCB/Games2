@@ -1,13 +1,11 @@
-# Immersive cyberpunk FPS — agent rules
+# Chime Deep — engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md),
+[portfolio schedule](../docs/IMPLEMENTATION_FIRST.md), [local roadmap](ROADMAP.md),
+[ideas catalogue](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `System Shock` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep IMMERSIVE_FPS-001 focused on this original industrial station and its cabinet integration. Preserve existing cartridge identities. Registration follows working standalone offline qualification.
+- Preserve the [engine pin and notices](PROVENANCE.md). No upstream edits, third-party runtime packages, copied commercial material, accounts, remote assets or telemetry.
+- Keep position and facing discrete, with a bounded fixed clock. Presentation, device and audio time cannot advance a beat. Preserve the charged lanes, the last-beat settlement order, the versioned bookmark reader and explicit input cancellation.
+- Recheck reachability from every reachable puzzle state whenever a deck changes. Replay actual commands with hazards enabled. Run [packaged tests](README.md#reproduce) and verify the cabinet.
+- IMMERSIVE_FPS-002 requires a separate PR and review. Owner approval of this preview or its deployment cannot authorise a release.

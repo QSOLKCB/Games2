@@ -156,10 +156,19 @@ math, time and chip audio. The
 [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49651912375)
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/1a194d6e595e46cfe03b3f74de8de48a842d4297).
 
-[Farland](../survival-frontier/README.md) is the twenty-eighth implementation
-candidate. Its ten rescue routes and separate thirty-day expedition combine
-foraging, campcraft and changing weather. The [source record](../survival-frontier/PROVENANCE.md)
-covers VANILLAJS navigation, math, time and chip audio. Five concepts remain.
+[Farland](../survival-frontier/README.md) merged in #48. Its ten rescue
+routes and separate thirty-day expedition combine foraging, campcraft and
+changing weather. The [source record](../survival-frontier/PROVENANCE.md)
+covers VANILLAJS navigation, math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49662596471)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/e3ce4837b0663557ee8d52b8b7cccbf843accb0d).
+Chromium verified the deployed game online and offline.
+
+[Chime Deep](../immersive-fps/README.md) is the twenty-ninth implementation
+candidate and closes Batch V. Its ten submerged decks combine first-person
+exploration, machines that act on each beat and linked pitch puzzles.
+The [source record](../immersive-fps/PROVENANCE.md) covers VANILLAJS math,
+time and chip audio. Four concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 
