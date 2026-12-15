@@ -1,15 +1,15 @@
 # G2-PORTFOLIO-002 — THE CARTRIDGE EXPEDITION
 
-Proposed owner-reviewed portfolio schedule; this document does not authorise a merge,
-release, deployment, unattended implementation queue or engine transfer.
+The schedule records the [owner's Omega direction](#g2-expedition-omega--the-final-marathon)
+for the remaining implementation PRs. The schedule alone grants no authority.
 
 ## Baseline and objective
 
-Games2 main `b6f20f534805d173f0ff9c06f3b31a0d5e9e6135` has six allowlisted playable previews:
+Games2 main `b6f20f534805d173f0ff9c06f3b31a0d5e9e6135` had six allowlisted playable previews:
 Strike Pixel, Circuit Vice, Blade Circuit, Orbital Pinball, Neon Apex and Starward
 Signal. PRs #18 and #19 expanded their campaigns and improved cabinet progress
 and offline updates. The remaining 33 concepts are preserved in the
-[portfolio register](FUTURE_GAME_DIRECTORIES.md). None is a playable cartridge yet.
+[portfolio register](FUTURE_GAME_DIRECTORIES.md). None was playable at that revision.
 
 Implement the remaining catalogue first, then polish the collection in a
 dedicated campaign. One focused implementation PR per title; no mandatory
@@ -67,17 +67,35 @@ with ten rail missions, rescues and four flagship encounters. It merged in #34.
 six tower families and endless survival. Its [donor assessment](../tower-defence/PROVENANCE.md)
 found no qualified ARCADE2 strategy modules to import.
 
-[Stellar Command](../star-command-rts/README.md) is the sixteenth candidate.
-Its ten sectors and skirmishes use the pinned VANILLAJS navigation, clock and
-chip audio modules. The [RTS donor review](../star-command-rts/PROVENANCE.md)
-found no qualified ARCADE2 RTS handoff. Games2 owns the economy, fog of war
-and rival AI. Seventeen further concepts remain. Each implementation needs
-owner review and merge.
+[Stellar Command](../star-command-rts/README.md) merged in #36 with two
+doctrines, ten sectors and skirmishes against up to three rival colonies.
+Its [donor review](../star-command-rts/PROVENANCE.md) found no qualified
+ARCADE2 RTS handoff.
 
-The groups are dependency-informed planning, not approval to begin work.
-Review each title's local roadmap and actual donor APIs before assigning scope.
-Within a group the owner may reorder titles; merge each implementation before
-branching the next from reviewed main unless a specific parallel plan is approved.
+[Frontline Works](../combined-arms-rts/README.md) is the seventeenth
+implementation candidate and the last game in Batch II. Ten districts
+connect ore transport, steel production, power, forward bases and rail service.
+The [donor assessment](../combined-arms-rts/PROVENANCE.md) records the
+VANILLAJS pins and ARCADE2 review. Sixteen concepts remain.
+
+### G2-EXPEDITION-OMEGA — The Final Marathon
+
+After [#36](https://github.com/QSOLKCB/Games2/pull/36), the owner authorised
+the remaining 17 implementation PRs in sequence through Batch VI, starting
+with Frontline Works. Each conditional implementation merge requires one
+game plus its integration, passing tests, packaged gameplay, offline installation,
+verified SHA-256 identities, unchanged prior packages and recorded evidence
+and limitations. Resolve substantive review findings. Recheck hosted CI on
+the exact PR head and mergeability against current main. Respect all required
+approvals and branch protections. Merge only the verified head.
+
+Verify the new main commit and tree, main CI, automatic Pages deployment
+and deployed preview before continuing. Record each batch and consolidate
+qualification at 39 playable previews. Omega excludes dedicated polish,
+tags, releases, manual deployment and changes to upstreams or workflows.
+
+The waves below group related work. Review each game's roadmap and donor
+APIs and branch from the accepted main revision.
 
 | Wave | Candidate directories (in suggested order) | Dependency / scope |
 | --- | --- | --- |
@@ -110,8 +128,8 @@ approval. Do not silently abandon it.
 - Verify the packaged game in an actual browser through the cabinet and direct
   URL, offline after installation, with no external runtime requests; verify
   the whole collection and record exact revision, commands, results and limitations.
-- Explicitly review the registry addition and obtain owner approval before merge.
-  A playable preview is not a release. Record pending polish and release review
+- Explicitly review the registry addition and confirm owner approval before
+  merge. For Omega, check the conditions above. Record pending polish and release review
   in the game's roadmap, with concrete deferred items and evidence links.
 
 ## Phase 2 — the collection polish campaign
@@ -147,7 +165,7 @@ the cartridge contract, relevant qualified donor source and previous merged PR.
 Implement only that title and required cabinet/CI integration. Record baseline
 HEAD, donor pins, acceptance scope, executed checks, screenshots/actual play
 evidence, limitations and the pending polish checklist. Open one PR against
-main, do not merge/tag/deploy, and report blockers. Do not begin the next game
-without owner direction.
+main and report blockers. Apply the Omega gate within its scope. Outside that
+scope, wait for owner direction before merging or starting another title.
 
 [Development process](DEVELOPMENT_PROCESS.md) · [Adding a cartridge](ADDING_A_CARTRIDGE.md)
