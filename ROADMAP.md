@@ -78,12 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Void Circuit — thirteenth expedition implementation candidate
+## Astrolance — fourteenth expedition implementation candidate
+
+[STAR_RAIL-001 — Astrolance](star-rail/ROADMAP.md) opens G2-EXPEDITION-II,
+The Strategic Frontier. Protect ten evacuation lanes through asteroid fields,
+orbital arrays and industrial trenches. Choose repair or overdrive at each
+fork, recover stranded pilots and defeat four command ships. The implementation
+awaits owner review. Dedicated polish and release review remain separate.
+
+## Void Circuit — thirteenth expedition implementation (merged PR #33)
 
 [SPACE_ARENA-001 — Void Circuit](space-arena/ROADMAP.md) closes Batch I
 with the Starfall Cup. Fly ten local skirmishes with inertial thrust,
 rebounding pulses, shields, shard collection, relay captures and ace duels.
-Owner review is pending. Dedicated polish and release review remain separate.
+Dedicated polish and release review remain separate.
 
 ## Section Nine — twelfth expedition implementation (merged PR #32)
 

@@ -29,7 +29,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "pinball",
   "scenario-foundry",
   "star-command-rts",
-  "star-rail",
   "survival-frontier",
   "tacticalresponse",
   "tower-defence",

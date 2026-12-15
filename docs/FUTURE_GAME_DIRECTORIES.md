@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains eighteen prior previews and adds the Void Circuit implementation candidate. 20 rows remain unimplemented.
+The cabinet retains nineteen prior previews and adds the Astrolance implementation candidate. 19 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -32,8 +32,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 21 | [`mech-rts/`](../mech-rts/README.md) | Iron Citadel (working title) | Mech RTS with base-building | Unimplemented concept |
 | 22 | [`tower-defence/`](../tower-defence/README.md) | Signal Bastion (working title) | Tower defence | Unimplemented concept |
 | 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas (working title) | Carmen Sandiego-style investigation | Unimplemented concept |
-| 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 implementation candidate · [roadmap](../space-arena/ROADMAP.md) |
-| 25 | [`star-rail/`](../star-rail/README.md) | Astrolance (working title) | Star Wars: The Arcade Game | Unimplemented concept |
+| 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 merged (#33) · [roadmap](../space-arena/ROADMAP.md) |
+| 25 | [`star-rail/`](../star-rail/README.md) | Astrolance | Star Wars: The Arcade Game | STAR_RAIL-001 implementation candidate · [roadmap](../star-rail/ROADMAP.md) |
 | 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge (working title) | Star Trek: Bridge Commander | Unimplemented concept |
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
