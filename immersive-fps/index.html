@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05171f">
+<title>Chime Deep · The Listening Station</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3">
+    <path d="M2 8v13q20 31 40 0V8M9 4v14q13 25 26 0V4M16 8v10q6 10 12 0V8M22 0v17"/>
+  </svg>
+  <h1>Chime Deep</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button><button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>The listening station</b>
+  <div><label for="stage-choice">Deck </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="First-person dive view. Tap to pulse straight ahead."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small><h2 id="name"></h2>
+        <p id="story"></p><p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="score"></p>
+      </div>
+      <div class="line">
+        <button id="start" class="gold">Dive in</button><button id="advance" hidden></button>
+        <button id="load">Load dive</button><button id="back" hidden>Decks</button>
+      </div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Pressure held</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="gold">Resume</button><button id="save">Save dive</button>
+        <button id="restart">Restart</button><button id="exit">Decks</button></div>
+    </section>
+    <p id="storage" role="status"></p>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <b id="time"></b><span id="vitals"></span>
+      <div id="bag"></div>
+      <strong id="goals"></strong><span id="links"></span>
+    </div>
+    <b id="hint"></b>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <button data-op="port" title="Q">Slide L</button>
+      <button data-op="up" title="W / ↑">Forward</button>
+      <button data-op="starboard" title="E">Slide R</button>
+      <button data-op="fire" class="gold" title="Space / X">Pulse</button>
+      <button data-op="left" title="A / ←">↶ Turn</button>
+      <button data-op="down" title="S / ↓">Back</button>
+      <button data-op="right" title="D / →">Turn ↷</button>
+      <button data-op="use" title="F">Use</button>
+      <button data-op="map" title="M">Map</button>
+      <button data-op="wait" title="T">Wait</button>
+      <button data-op="mend" title="C">Mend</button>
+      <button data-op="surge" title="B">Surge</button>
+    </div>
+    <p id="keys">WASD move and turn · Q/E slide · Space pulse · F use · M map · P pause</p>
+  </div>
+</section>
+<footer><span id="objective"></span><span id="offline" role="status">Checking offline copy</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Station handbook</small>
+  <h2 id="guide">Return the voices</h2>
+  <p>Walk over every gold chime on this deck. Match the chord, then stand on X and Use the lift before the last beat runs out. Side logs give 500 bonus points.</p>
+  <h3>Read the chart</h3>
+  <p>Tap Map to inspect the entire deck for free. The arrow points where you face. Bright floors mark visited tiles. Forward moves one tile. Turn rotates a quarter turn. Slide moves sideways.</p>
+  <p>Stand on a lettered dial and Use it. Each pitch cycles 0 → 1 → 2 → 0. If A→AB, turning A raises both A and B. Match the target digits in ABC order to open all D seals permanently. Pick up K to open tram doors L.</p>
+  <p>Walk over patches (+) or cells (P) to collect them. Use the valve V to clear all steam (~). Remaining in steam costs 12 hull per beat. Mend spends a patch to repair up to 40 hull.</p>
+  <h3>Listen for trouble</h3>
+  <p>Each move, turn, pulse or successful action costs a beat. Machines count down while lined up with you. Break the line to reset them. A choir in line makes other machines charge twice as fast.</p>
+  <p>Tap the scene or Pulse for one hit straight ahead. Surge spends a cell to hit the first machine in each clear lane for four. A warden takes six hits. You can always stop to think.</p>
+  <h3>Keyboard and controller</h3>
+  <p>WASD, arrows, D-pad or left stick move and turn. Q/E or bumpers slide. Space, X or right trigger pulse. F or A uses the floor device. M or left trigger shows the map. C or B mends, keyboard B or Y surges. T or Back waits.</p>
+  <p>P, Escape or Start pauses. Use the pause menu to save one dive locally. Choose Load dive from a briefing to resume it. Unlocks and best scores save separately. No account required.</p>
+  <p>In menus use Up / Down to change decks, Enter or A to start or continue and R or Y to retry. Controller B returns to the deck list from results or pause. Use the on-screen controls for sound, the guide and bookmarks.</p>
+</dialog>
+</body>
+</html>

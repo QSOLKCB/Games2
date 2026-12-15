@@ -408,6 +408,18 @@
       "artwork": "cabinet/assets/survival-frontier.svg",
       "releaseLabel": "SURVIVAL_FRONTIER-001 · Playable preview",
       "order": 57
+    },
+    {
+      "slug": "immersive-fps",
+      "title": "Chime Deep",
+      "subtitle": "The Listening Station",
+      "description": "The company sold the voices of the night shift. Dive through ten underwater decks to recover them. Read the station chart, silence machines with a resonator and tune linked dials to open the pitch seals.",
+      "genre": "First-person puzzle adventure",
+      "status": "playable",
+      "directory": "immersive-fps",
+      "artwork": "cabinet/assets/immersive-fps.svg",
+      "releaseLabel": "IMMERSIVE_FPS-001 · Playable preview",
+      "order": 58
     }
   ]
 }

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A brass-helmeted diver finds three glowing chimes by an underwater window as a red-eyed machine descends">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="water" x1="0" x2=".06" y2="1">
+      <stop stop-color="#d3ffed"/><stop offset=".16" stop-color="#54f4e6"/>
+      <stop offset=".52" stop-color="#087f9d"/><stop offset="1" stop-color="#112043"/>
+    </linearGradient>
+    <linearGradient id="shell" x1=".6" x2=".36" y2="1">
+      <stop stop-color="#f2ffcf"/><stop offset=".15" stop-color="#71fce9"/>
+      <stop offset=".5" stop-color="#147698"/><stop offset="1" stop-color="#141c3e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".72" x2=".24" y2=".91">
+      <stop stop-color="#fffda4"/><stop offset=".28" stop-color="#14ffed"/><stop offset=".57" stop-color="#087790"/>
+      <stop offset="1" stop-color="#071633"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" x2="1">
+      <stop stop-color="#642431"/><stop offset=".23" stop-color="#e35c23"/><stop offset=".56" stop-color="#ffb339"/>
+      <stop offset=".83" stop-color="#fff9a8"/><stop offset="1" stop-color="#d34c2c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fffda2"/><stop offset=".23" stop-color="#ffcb41" stop-opacity=".92"/>
+      <stop offset=".68" stop-color="#ffaa26" stop-opacity=".32"/><stop offset="1" stop-color="#ffc439" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="alarm">
+      <stop stop-color="#ffce95"/><stop offset=".21" stop-color="#f52f3d"/><stop offset="1" stop-color="#ee1138" stop-opacity="0"/>
+    </radialGradient>
+    <path id="fish" fill="currentColor" d="M-13 0q7-6 18 0l8-5-2 5 2 4-8-3Q-1 7-13 0Z"/>
+    <g id="jetty">
+      <path fill="#123556" d="M0 0h43l-4 172 19 41v102H-8v-97l13-45Z"/>
+      <path fill="#071932" d="M29 0h11v170l27 35v110H40L27 181Z"/>
+      <path fill="#228694" d="M-8 50h57v11H-8zm0 14h57v5H-8zm4 90h54v8H-4z"/>
+      <path fill="#ffb83a" d="M9 111h7v25H9zm9 0h6v25h-6z"/>
+    </g>
+    <g id="chime">
+      <path fill="#38162a" d="m-14-51 11-10h7l10 10v96L4 56h-8l-10-11Z"/>
+      <path fill="url(#amber)" d="m-11-50 11-9 11 9v94L0 55l-11-11Z"/>
+      <path d="M-7-35H8v67H-7Z" fill="#fffaa9"/>
+      <path d="M-1-36v68" fill="none" stroke="#fff" stroke-width="5"/>
+      <path d="M-9-43H9M-9 41H9" fill="none" stroke="#9b3a21" stroke-width="4"/>
+      <circle cy="65" r="4" fill="#fff7af"/>
+    </g>
+    <g id="arm">
+      <path fill="#121a36" stroke="#061020" stroke-width="4" d="m-31-33-54-40-35 45 8 53 14-52 14-11 46 69Z"/>
+      <path fill="url(#shell)" d="m-25-23-59-45-28 36 29-19 39 61Z"/>
+      <path fill="#ff4e46" d="m-40 15-54-3-5 18 36-7-25 32 36-17-19 35 40-21Z"/>
+    </g>
+  </defs>
+  <path fill="url(#water)" d="M0 0h800v450H0z"/>
+  <path fill="#e7ffe2" opacity=".29" d="m374 0-85 285L454 0zm87 0L344 249 496 0zm72 0L417 222 632 0zm114 0L491 217 698 0z"/>
+  <path fill="#127c91" d="m257 153 81-13 22 8 45-5 39 9 37-13 19 2 59-10-54 18-42 16-22-2-33 5-41-8-79 12Z"/>
+  <path fill="#0e5676" d="M277 122q37-63 124-28 65 22 103 4l17-26 5 16 36 2-47 21q-51 12-106 6l-9 27-28-24q-62 19-95 2Z"/>
+  <path fill="#3bb8bd" d="M290 118q11-30 87-25-57-16-87 25Z"/>
+  <circle cx="321" cy="113" r="2" fill="#92ffdf"/>
+  <g color="#064665">
+    <use href="#fish" x="453" y="154"/><use href="#fish" x="484" y="142"/><use href="#fish" x="415" y="170"/>
+    <use href="#fish" x="468" y="177"/><use href="#fish" x="497" y="165"/><use href="#fish" x="438" y="185"/>
+    <use href="#fish" x="532" y="153"/><use href="#fish" x="525" y="129"/>
+  </g>
+  <path fill="#0c4769" d="m0 350 179-79 152 62 59-32 183 49 152-80 75 55v125H0z"/>
+  <use href="#jetty" transform="translate(338 237) scale(.54)"/>
+  <use href="#jetty" transform="translate(574 206) scale(.69)"/>
+  <path fill="#13364d" d="m327 235 315 36-6 52-305-65Z"/>
+  <path d="m327 236 325 39-2 8-325-40Z" fill="#66f4d9"/>
+  <path d="M-48 364A460 466 0 0 1 858 377M22 348A407 413 0 0 1 834 373" fill="none" stroke="#071b2b" stroke-width="38"/>
+  <path d="M35 341A394 390 0 0 1 822 369" fill="none" stroke="#45ebeb" stroke-width="9"/>
+  <path fill="#050f24" d="M0 0h217L71 329l729 35v86H0zM800 0H628l69 379 103 11z"/>
+  <path fill="#0b3455" d="m292 330 508 35v16L267 347Zm501 103-216-76h32l191 44ZM395 450l87-107h24l-60 107z"/>
+  <path fill="#50ffde" d="m290 328 510 35v7l-511-36zm0 19 510 46v3Z"/>
+  <path fill="none" stroke="#4d2535" stroke-width="13" d="M740 0Q565 218 797 240M738 0Q665 256 799 301"/>
+  <!-- Archive mite. -->
+  <g transform="translate(662 124) rotate(15)">
+    <use href="#arm"/><use href="#arm" transform="scale(-1 1)"/>
+    <circle r="64" fill="#09152d"/>
+    <circle r="58" fill="url(#shell)"/>
+    <circle r="48" fill="#2b1225" stroke="#101021" stroke-width="5"/>
+    <circle r="43" fill="none" stroke="#ff4844" stroke-width="6"/>
+    <circle r="104" fill="url(#alarm)"/>
+    <circle r="26" fill="#ff4b38" stroke="#ffc485" stroke-width="3"/>
+    <circle r="14" fill="#fffee0"/><circle r="7" fill="#201832"/>
+    <path fill="#fff1d2" d="M-123 0-17-2v4ZM126 0 18 2v-4Z"/>
+  </g>
+  <!-- Personal memory chimes over the receiving coil. -->
+  <ellipse cx="481" cy="375" rx="100" ry="15" fill="#112536" stroke="#0c7b90" stroke-width="7"/>
+  <ellipse cx="481" cy="375" rx="69" ry="8" fill="#ffc44f"/>
+  <circle cx="480" cy="259" r="153" fill="url(#glow)"/>
+  <g transform="translate(481 248)">
+    <circle r="94" stroke="#ffd467" fill="none" stroke-width="2"/>
+    <path fill="none" d="M-44-41 0-93 44-41M-45 47l45 47 45-47" stroke="#fff8aa" stroke-width="3"/>
+    <use href="#chime" x="-41" y="4"/><use href="#chime" y="-18"/><use href="#chime" x="41" y="4"/>
+  </g>
+  <path fill="#fcffe3" d="m427 153 5 16 16 4-17 4-4 16-4-16-17-4 17-4zm109 118 6 19 22 4-22 6-6 24-4-24-22-6 22-4z"/>
+  <!-- Diver in profile. -->
+  <g stroke="#051425" stroke-width="7" stroke-linejoin="round">
+    <path fill="url(#shell)" d="M-6 462V216l37-66 101-31 51 147 88 45 93 161Z"/>
+    <path fill="#134d70" d="m146 450-12-125 77-45 131 45 51 134Z"/>
+    <path fill="url(#amber)" d="M127 247 301 232l37 65-8 36-84 19-107-56Z"/>
+    <path fill="url(#glass)" d="M248 54q140 20 113 146l-28 48-74 19-99-119Z"/>
+    <path fill="url(#shell)" d="M81 205Q36 87 174 46q113-37 163 53l-63-3-39 32 29 53 83 41-18 44-90 39-120-23Z"/>
+    <circle cx="157" cy="180" r="75" fill="url(#amber)"/>
+    <circle cx="157" cy="180" r="56" fill="#0e394e"/>
+    <circle cx="157" cy="180" r="38" fill="#0c1c37"/>
+    <path fill="url(#amber)" d="M9 311 92 269l115 46 53 101-18 45H31Z"/>
+    <path fill="#16385d" d="m38 328 51-26 94 42 30 79-42-33-68-18-74 14Z"/>
+  </g>
+  <path fill="#fff89f" d="M98 104q61-93 182-44L177 71Zm162 18q27-27 76-15l17 30-28-14-37 1-17 23ZM309 245l31-17-16 32-74 33Z"/>
+  <path fill="#07788f" d="m191 73 86-4 31 19-42-1-37 27Zm52 136 78 38-80 21-41-11Z"/>
+  <path fill="#071932" d="m249 235 63 13-64 16-19-12zM67 427l104 4 29 19H35Z"/>
+  <path d="M132 169v13q25 35 50 0v-13m-41-6v16q16 18 32 0v-16m-24 4v9q8 10 16 0v-9m-8-9v16" fill="none" stroke="#97fff6" stroke-width="5"/>
+  <path d="M160 220Q56 348-9 208" fill="none" stroke="#051425" stroke-width="32"/>
+  <path d="M160 220Q56 348-9 208" fill="none" stroke="#227799" stroke-width="13" stroke-dasharray="8 3"/>
+  <path fill="#53ffe4" d="m78 317 90 39 5 12-94-40Zm14 26 80 31 4 9-83-30Zm163-128 28 10-10 6-19-8Z"/>
+  <g fill="none" stroke="#ffe7a2" stroke-width="5"><path d="M297 137v30m14-41v33m14-20v30"/></g>
+  <path fill="#fff7ba" d="m332 95 7 18 21 4-20 4-7 21-5-20-26-5 26-4Z"/>
+</svg>
