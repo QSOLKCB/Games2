@@ -1,13 +1,11 @@
-# Stellar Command (working title) — agent rules
+# Stellar Command engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [expedition schedule](../docs/IMPLEMENTATION_FIRST.md), [play guide](README.md), [local roadmap](ROADMAP.md), [original ideas](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `StarCraft RTS` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep STAR_COMMAND_RTS-001 focused on this cartridge and its cabinet integration. STAR_COMMAND_RTS-002 requires a separate polish PR after implementation merge. Release review remains an owner gate.
+- Preserve the fixed 15 Hz simulation and the [declared bounds](src/rules.js). Keep presentation, audio and control devices independent of authoritative state. Replay identical commands at identical ticks, including production, exploration, damage and settlement.
+- Route player and AI commands through the same [validation and simulation](src/game.js). Reject invalid orders before mutation. Reconcile deposits, carried, delivered and lost cargo with spending, reservations and cancellation refunds. Never replace a rival economy with timed reinforcements or grant tactical knowledge outside its sight.
+- Preserve [spatial rules](src/spatial.js) for visibility, bounded searches, connected terrain, building footprints, docks and formation destinations. Recalculate affected routes after construction or destruction. Remove destroyed units from selection and targeting. Outcomes settle once.
+- Keep command cancellation, neutral controller recovery, reduced motion, the versioned progress key and per-game offline scope intact. Skirmish cannot advance the campaign.
+- Games2 owns the doctrines, maps, simulation, artwork, controls and score. Preserve the [immutable dependencies and notices](PROVENANCE.md). Review engine changes separately. No commercial game assets or code, remote runtime dependencies, accounts, advertising, payments or telemetry.
+- Repeat [qualification](docs/QUALIFICATION.md), including the [stability run](scripts/stability.mjs), both doctrines, ordinary gameplay inputs, packaged Chromium play, offline installation and full cabinet regression. Preserve earlier package identities and evidence of failures and recovery. Distinguish emulation from physical tests. Leave merge and release to the owner and deployment to the approved main workflow.

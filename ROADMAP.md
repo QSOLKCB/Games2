@@ -78,12 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Signal Bastion — fifteenth expedition implementation candidate
+## Stellar Command — sixteenth expedition implementation candidate
+
+[STAR_COMMAND_RTS-001 — Stellar Command](star-command-rts/ROADMAP.md) takes
+the Tide Union and Lumen Pact to ten alien sectors. Build a colony, transport
+crystal and research new technology while rival colonies compete for uplinks.
+Skirmishes support up to three AI rivals. The implementation awaits owner
+review. Dedicated polish and release review remain separate.
+
+## Signal Bastion — fifteenth expedition implementation (merged PR #35)
 
 [TOWER_DEFENCE-001 — Signal Bastion](tower-defence/ROADMAP.md) brings the
 first strategy campaign to Batch II. Build and upgrade six tower families on
 ten islands. Keep routes open for ground convoys and cover the air lane.
-The implementation awaits owner review. Polish and release remain separate.
+Dedicated polish and release review remain separate.
 
 ## Astrolance — fourteenth expedition implementation (merged PR #34)
 

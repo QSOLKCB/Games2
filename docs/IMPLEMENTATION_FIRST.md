@@ -63,11 +63,16 @@ with ten orbital skirmishes and merged in #33.
 [Astrolance](../star-rail/README.md) opened Batch II, The Strategic Frontier,
 with ten rail missions, rescues and four flagship encounters. It merged in #34.
 
-[Signal Bastion](../tower-defence/README.md) is the fifteenth candidate.
-Its ten islands use the pinned VANILLAJS navigation, clock and chip audio
-modules. The [donor assessment](../tower-defence/PROVENANCE.md) found no
-qualified ARCADE2 strategy modules to import. Eighteen further concepts
-remain. Each implementation needs owner review and merge.
+[Signal Bastion](../tower-defence/README.md) merged in #35 with ten islands,
+six tower families and endless survival. Its [donor assessment](../tower-defence/PROVENANCE.md)
+found no qualified ARCADE2 strategy modules to import.
+
+[Stellar Command](../star-command-rts/README.md) is the sixteenth candidate.
+Its ten sectors and skirmishes use the pinned VANILLAJS navigation, clock and
+chip audio modules. The [RTS donor review](../star-command-rts/PROVENANCE.md)
+found no qualified ARCADE2 RTS handoff. Games2 owns the economy, fog of war
+and rival AI. Seventeen further concepts remain. Each implementation needs
+owner review and merge.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.

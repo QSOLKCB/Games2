@@ -252,6 +252,18 @@
       "artwork": "cabinet/assets/tower-defence.svg",
       "releaseLabel": "TOWER_DEFENCE-001 · Playable preview",
       "order": 44
+    },
+    {
+      "slug": "star-command-rts",
+      "title": "Stellar Command",
+      "subtitle": "The Dawn Array",
+      "description": "Lead the Tide Union or Lumen Pact across ten alien sectors. Mine crystal, research new technology and capture the beacons of the Dawn Array. Face up to three rival colonies in skirmish mode.",
+      "genre": "Real-time strategy",
+      "status": "playable",
+      "directory": "star-command-rts",
+      "artwork": "cabinet/assets/star-command-rts.svg",
+      "releaseLabel": "STAR_COMMAND_RTS-001 · Playable preview",
+      "order": 45
     }
   ]
 }
