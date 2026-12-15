@@ -55,11 +55,12 @@ and neutral protection. Redoubt merged (#29) with destructible barricades,
 independent movement and aim, telegraphed strikes and armored cores.
 Friction Arena opened G2-EXPEDITION-I with the Flywheel Cup and merged
 in #30. Rival Circuit merged in #31 with a ten-court championship, aerial
-combat, directional attacks, counter timing and local play. The twelfth
-candidate, [Section Nine](../squadcommand/README.md), adds ten squad missions
-with rescue, escort, defence and reconnaissance. No new ARCADE2 imports.
-21 further concepts remain after this candidate. Void Circuit waits for
-the owner review gate.
+combat, directional attacks, counter timing and local play. Section Nine merged
+in #32 with ten squad missions covering rescue, escort, defence and
+reconnaissance. The thirteenth candidate, [Void Circuit](../space-arena/README.md),
+adds ten orbital skirmishes with relay captures and ace duels. No new
+ARCADE2 imports. Twenty further concepts remain after this candidate.
+Batch I ends here, pending owner review.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.

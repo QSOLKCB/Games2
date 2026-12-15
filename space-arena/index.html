@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <title>Void Circuit · Games2</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg aria-hidden="true" viewBox="0 0 46 36"><path fill="#68f6fa" d="M1 4h11l6 22 18-22h9L20 34h-7z"/><path fill="white" d="M16 4h15L20 17z"/></svg>Void <em>Circuit</em></h1>
+    <nav>
+      <button id="sound" type="button" aria-pressed="false" aria-label="Sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 8q4 4 0 8m3-11q6 7 0 14"/><path class="off" d="m16 10 5 5m0-5-5 5"/></svg>
+        <span id="audio-label">Sound off</span>
+      </button>
+      <button id="help" aria-label="Controls"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h1m3 0h1m3 0h1m3 0h.1M6 12h1m3 0h1m3 0h1m3 0h.1M8 15h8"/></svg><span>Controls</span></button>
+      <a href="../" aria-label="Back to cabinet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg><span>Cabinet</span></a>
+    </nav>
+  </header>
+  <section class="console" aria-label="Flight console">
+    <div class="hud">
+      <div class="gauge" id="hull-gauge"><label>Hull <b id="hull"></b></label><i></i></div>
+      <div class="gauge" id="shield-gauge"><label>Shield <b id="shield"></b></label><i></i></div>
+      <div class="gauge" id="mirror-gauge"><label>Reflect <b id="mirror"></b></label><i></i></div>
+      <div class="score"><label>Score <b id="chain"></b></label><strong id="score"></strong></div>
+      <div class="time"><label>Time</label><strong id="time"></strong></div>
+    </div>
+    <div class="viewport">
+      <canvas id="field" width="960" height="540" tabindex="-1" aria-label="Void Circuit space arena. Use Controls for flight instructions."></canvas>
+      <div id="result" role="status" hidden><b id="outcome"></b><span id="summary"></span></div>
+    </div>
+    <aside>
+      <div class="select">
+        <label for="stage-choice">Starfall Cup <small id="progress"></small></label>
+        <select id="stage-choice"></select>
+        <div id="track" aria-hidden="true"></div>
+      </div>
+      <div class="orders">
+        <label id="mode">Objectives</label>
+        <div id="orders"></div>
+        <span id="objective" class="sr"></span>
+      </div>
+      <p id="tip"></p>
+      <div id="actions">
+        <button id="start" class="primary">Launch</button>
+        <button id="advance" class="primary" hidden>Next</button>
+        <button id="pause" hidden>Pause</button>
+        <button id="restart" hidden>Restart</button>
+      </div>
+    </aside>
+    <div class="touch">
+      <div id="stick" aria-label="Thrust stick"><i id="knob"></i></div>
+      <button id="brake">Brake</button>
+      <button id="guard">Reflect</button>
+      <button id="fire">Fire</button>
+    </div>
+  </section>
+  <footer>
+    <div class="keys">
+      <span><kbd>WASD</kbd> Thrust</span><span><kbd>Space</kbd> Auto fire</span>
+      <span><kbd>Click</kbd> Aim &amp; fire</span><span><kbd>X</kbd> Reflect</span><span><kbd>C</kbd> Brake</span>
+    </div>
+    <span id="offline">Installing</span>
+  </footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <form method="dialog"><button>Close</button></form>
+    <h2 id="guide-title">Flight controls</h2>
+    <p>You fly the white ship. Finish every objective before time or hull runs out. Clear all ten arenas to win the Starfall Cup.</p>
+    <table>
+      <thead><tr><th>Action</th><th>Keyboard / mouse</th><th>Gamepad</th></tr></thead>
+      <tbody>
+        <tr><td>Thrust</td><td>WASD / arrows</td><td>Left stick / D-pad</td></tr>
+        <tr><td>Auto fire</td><td>Hold Space</td><td>A</td></tr>
+        <tr><td>Aim &amp; fire</td><td>Click / drag</td><td>Right stick</td></tr>
+        <tr><td>Reflect</td><td>X / Shift</td><td>X</td></tr>
+        <tr><td>Brake</td><td>C</td><td>B</td></tr>
+        <tr><td>Launch / next</td><td>Enter</td><td>A / Start</td></tr>
+        <tr><td>Pause / resume</td><td>P / Esc</td><td>Start</td></tr>
+        <tr><td>Restart</td><td>R</td><td>Screen button</td></tr>
+      </tbody>
+    </table>
+    <p>On touch, drag the left stick and hold Fire, or drag on the arena to aim. Your ship coasts after you let go. Brake to hold the gold rings for two seconds each.</p>
+    <p>Your shots bounce once. Watch for orange warnings and tap Reflect just before impact to send incoming pulses back. Gold shards count toward collection goals. Green cells repair hull and shields.</p>
+    <p>Chain hits on rival ships by taking them down within 3½ seconds of each other without taking damage. A full shield absorbs damage first and recharges after a quiet spell.</p>
+  </dialog>
+</main>
+</body>
+</html>
