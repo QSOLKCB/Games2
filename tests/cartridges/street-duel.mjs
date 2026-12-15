@@ -376,6 +376,19 @@ async function touch({context,page,direct,artifacts}) {
   assert.equal(parts.stats[0].jumps,1);assert.equal(parts.stats[1].casts,1);
   assert.ok(await narrow());
   await picture(page,artifacts,'rival-touch');
+  // A scrolled roster can leave the narrower, vertically centred playfield
+  // in view while clipping the tops of the two flanking controller banks.
+  await click(page,'menu');
+  await page.setViewportSize({width:568,height:320});
+  await page.locator('#start').scrollIntoViewIfNeeded();
+  await page.locator('#start').tap();
+  await page.clock.runFor(160);
+  const jump1=await point(10,'up'),jump2=await point(11,'up',1);
+  await send('touchStart',[jump1,jump2]);
+  await page.clock.runFor(96);
+  assert.deepEqual((await inspect(page)).stats.map(p=>p.jumps),[1,1]);
+  await send('touchEnd');
+  await page.screenshot({path:join(artifacts,'rival-compact.jpg'),quality:90});
   await session.detach();
   console.log('CDP touch and cancellation, simultaneous directional and two-player controls passed');
 }

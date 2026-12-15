@@ -9,11 +9,11 @@ Baseline [merged PR #30](https://github.com/QSOLKCB/Games2/pull/30) at `526b6bbe
 | --- | --- |
 | Base site | `406c4f49efbee824579ee2ede97d05604bb4827fccdcd836a91e6613bb1fbc13` |
 | Base site-manifest.json SHA-256 | `b062bd5158e0873b8681cfaf75e47304f79e5a7259139e13c79bd6086ed6346f` |
-| Rival Circuit content version | `711a2b526eaece6afdd3696402c35c7dd6251554856e88d1731fe4059d36b5a9` |
-| manifest.json SHA-256 | `434265d13ab9486f5b6d4f6ff0a95c2de9f4a95cfd88ec4b6333d014ba4caace` |
-| Package SHA-256, 25 files | `50cf6b2e41a3fb5f390de25c6cc93ef298cf686e62f589b9868cc01fa79c7e55` |
-| Site version, 352 files | `09133686b011ec0f86a7678eaca0f6377373ebd8d59fed0363e279e612c4753b` |
-| Candidate site-manifest.json SHA-256 | `d0ab5f3730e56e35bdd2a9f6f306497467690975fc6324d27e7c99a6d2ea0492` |
+| Rival Circuit content version | `380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339` |
+| manifest.json SHA-256 | `199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d` |
+| Package SHA-256, 25 files | `862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973` |
+| Site version, 352 files | `727aa61a1c638c6a491832d39d9ad5722ea494945ccb4dc1ab4400805dc29b69` |
+| Candidate site-manifest.json SHA-256 | `0807931d9fb7a47f40ac61d4b1347f823852d9d194eb1f0210d5938f4d30b711` |
 
 Built and verified the standalone cartridge before registering it. Rebuilt merged main and compared the exact baseline manifest. The assembled site has 17 playable cartridges and 170 stages. [The receipt](evidence.json) contains all 16 unchanged records, including Friction Arena. Independently read the bytes of each package, hashed every file and manifest, then hashed the ordered game-relative path, byte count and SHA-256 records. No dependency on the stored package digest alone. [Source closure](../PROVENANCE.md).
 
@@ -38,7 +38,7 @@ Node 22.18.0, Bun 1.4.5, Playwright 1.64.0 and headless Chromium 156.0.8078.4 on
 - Replayed both routes exactly in Node and Bun. Input receipts use unsigned little-endian 16-bit words so the Burst bit survives. State hashes use compact JSON.
 - In Chromium, Mica cleared all ten courts and earned all ten unlocks. A fresh offline navigation after court five resumed at Mirror Lake. Reload after the title retained ten clears. Restart on the last court restored the original starting state.
 - The initial arcade idle loss took 1,702 ticks and awarded no progress. A restart and keyboard win took 1,292. Two real keyboard banks drove independent movement and casts. P2 won 2–0 in 3,302 ticks. Practice advanced through the exact active frame of a guarded kick at tick 78. Neither local mode awarded arcade progress.
-- Exercised the guide, blur, pause, restart, pick persistence, malformed saves, storage denial and a session-only advance. Verified the exact worker scope and a fresh direct offline load. Checked real Web Audio source starts, loop stop, resume and mute. Checked two emulated standard controllers, neutral gating, mixed keyboard/pad seats and disconnect. CDP touch checks include cancellations before and after sampling, releasing down into cast, simultaneous low sweep, dual input and landscape play.
+- Exercised the guide, blur, pause, restart, pick persistence, malformed saves, storage denial and a session-only advance. Verified the exact worker scope and a fresh direct offline load. Checked real Web Audio source starts, loop stop, resume and mute. Checked two emulated standard controllers, neutral gating, mixed keyboard/pad seats and disconnect. CDP touch checks include cancellations before and after sampling, releasing down into cast, simultaneous low sweep, dual input and landscape play. A new 568×320 test taps Start from the scrolled roster, checks both jump buttons are fully within the viewport, then verifies two simultaneous jumps.
 - Verified standard and adversarial inputs, closed contact, projectile clashes and returns, trades, timing, hit-confirm links, meter, damage scaling, hit limits, timeouts, tied scores, counter windows and deterministic replay. Sprite tests validate 20 distinct frame masks and pixels. PCM tests hash each loop, compare split rendering and check cue bounds.
 - The longer stress run used every ordered pairing on all ten courts. Node and Bun produced identical summaries and terminal-state digest `0a022a35959e26a9b1a9a4bf58b2f291117e35f7e2c4e789dc1ec8a58973c2d3`. 1,000 matches yielded 577 P1 wins, 421 P2 wins and two draws over 3,629,899 ticks with 4,467 pause checks. Sixty complete practice sessions ran 6,480,000 ticks with 8,207 resets. These asymmetric scripted inputs do not measure human balance.
 - A separate 600-match exploration tried one repeated command every six ticks, otherwise neutral. Palm, kick, cast, forward palm, low palm and sweep were each tried with every courier on every court. None won any of stages 5–10. This checks those schedules only.
@@ -46,6 +46,12 @@ Node 22.18.0, Bun 1.4.5, Playwright 1.64.0 and headless Chromium 156.0.8078.4 on
 ## Findings and corrections
 
 The initial fast fall suppressed horizontal steering. Preserved the crossing test and restored air steering under Down. An early soak observed a heel dive at −99 subunits per tick. The donor applies impulses after its fall limit. Increased gravity within the motor instead, retained the −92 limit and added a dedicated regression. The first mobile preview crowded the roster and separated each player's landscape buttons. Rechecked the corrected layout at 320×580, 390×844, 844×390, 768×1024, 1110×850 and 1440×900.
+
+A later sweep of 14 viewport sizes across all three modes found both jump buttons clipped by 5.8 pixels on 568×320 landscape after the scrolled roster closed. Reproduced with touch and a failing on-screen geometry assertion. Start and resize now align the entire court, including the controls on either side. All 42 combinations passed on the revised build. The new regression passed on Chromium 141 and 156. Attack data, simulation and both original input receipts are unchanged.
+
+An additional local update test served the first PR build at the same loopback URL as the revision. A deliberately truncated interface file caused Chromium to reject the update and preserve the previous cache. Restoring the exact file and reconnecting replaced the cache, reloaded the idle menu once and left a second tab's paused simulation unchanged at tick 12. A fresh offline reload retained Iris and successfully cast a ring.
+
+For a supplementary headless timing sample, the packaged modules stepped and drew 288 measured frames per court after 24 warm-up frames. The test used a 480×252 canvas, batches of 12 frames and a pixel readback per batch. The 95th-percentile batch averages ranged from 0.69 to 0.96 ms per frame across ten courts. This measures local CPU work and readback. Physical display and frame pacing still need separate review.
 
 ### Starward Signal accepted-baseline discrepancy
 
@@ -60,13 +66,13 @@ The older engine's click re-enqueues the shield. The existing assertion and game
 
 ## Extended offline roster
 
-[All 100 browser results](roster.json) came from independent fresh profiles, one per courier. Each profile installed the game, switched offline, reopened the direct URL and earned every clear. A new offline navigation after stage five recovered progress and the chosen courier. All ten completed 10/10, totalling 206 rounds and 184,193 ticks. Exact state comparisons and per-stage progress assertions passed. The result file SHA-256 is `69a7ce5d2c351fa0b9c267035a45cf68e5d9a1778e7c88f07c12481fb7b92202`.
+[All 100 browser results](roster.json) came from independent fresh profiles, one per courier. Each profile installed the game, switched offline, reopened the direct URL and earned every clear. A new offline navigation after stage five recovered progress and the chosen courier. All ten completed 10/10, totalling 206 rounds and 184,193 ticks. Exact state comparisons and per-stage progress assertions passed. The result file SHA-256 is `b7c7a0b0a62bf211215fcf3fc06139c7f37a0d09e3acbda8cf97dea68682abf2`.
 
 Route selection used four-tick decisions except Tama at six. During schedule selection, Kite and Nix both lost the final at four ticks and cleared it at five. The browser used those fixed schedules from tick zero. The extra sweep demonstrates reachability with all ten couriers. It does not estimate a new player's chance of winning.
 
 ## Captures
 
-The [roster](rival-roster.jpg), [Cloud Cinema clash](rival-court-3.jpg), [practice guard](rival-practice.jpg), [two-seat portrait](rival-touch.jpg), [two-seat landscape](rival-landscape.jpg) and [offline championship](rival-champion.jpg) are actual packaged Chromium captures. [File digests](screenshots.sha256) identify the six stored JPEGs. They are review material outside the runtime package.
+The [roster](rival-roster.jpg), [Cloud Cinema clash](rival-court-3.jpg), [practice guard](rival-practice.jpg), [two-seat portrait](rival-touch.jpg), [two-seat landscape](rival-landscape.jpg), [compact dual jump](rival-compact.jpg) and [offline championship](rival-champion.jpg) are actual packaged Chromium captures. [File digests](screenshots.sha256) identify the seven stored JPEGs. They are review material outside the runtime package.
 
 ## Collection gates
 
@@ -76,10 +82,12 @@ The [roster](rival-roster.jpg), [Cloud Cinema clash](rival-court-3.jpg), [practi
 | Workflow trust policy, source and package verification | Passed. No workflow or accepted cartridge changes. |
 | Node test suites | 210 root, 28 Strike Pixel, 19 Circuit Vice. All 257 passed with zero skips. |
 | Bun | 25 focused and 18 campaign checks passed. Overlaps Node. |
-| Packaged Chromium | 12 Circuit Vice, 14 Strike Pixel and 26 cabinet checks passed. The full cabinet browser run took 351.674 seconds. |
-| Final verification | Same 352-file site after play. All six review captures matched the standalone JPEG digests in the integrated run. |
+| Packaged Chromium | 12 Circuit Vice, 14 Strike Pixel and 26 cabinet checks passed. The full cabinet browser run took 349.336 seconds. |
+| Final verification | Same 352-file site after play. The screenshot list records the integrated browser run. |
 
-The local collection pass used a clean snapshot of the runtime, registry and tests. Two browser helpers were also exported to share them with the extended offline roster run. Browser tools are development-only. Hosted checks run on the implementation PR.
+Six standalone JPEGs also matched their integrated digests. Practice had a different page background in the standalone capture (SHA-256 `4bdbe9e5a28b0b8ff272e6d989255328d54df29bbcd571ab9840d98894346b49`). Both reached the same active frame and block at tick 78. A 1080×556 comparison inside the court at (68, 76) found zero differing pixels. Full-page JPEGs are evidence of specific runs. Pixel identity across browser configurations is unverified.
+
+The local collection pass used a clean snapshot of the runtime, registry and tests. An extra replication of the superseded first revision ended on SIGTERM after the Starward check. It is excluded from the totals. Browser tools are development-only. Hosted checks run on the implementation PR.
 
 ## Reproduce
 

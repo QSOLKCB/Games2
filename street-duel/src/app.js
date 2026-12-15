@@ -197,8 +197,13 @@ function start() {
   clock.reset();
   sync();
   sound.play('round');
-  const bounds=$('machine').getBoundingClientRect();
-  if(bounds.bottom>innerHeight-55||bounds.top<0)$('screen').scrollIntoView({block:'start'});
+  alignCourt();
+}
+// The touch banks can be taller than the canvas on a short landscape screen.
+function alignCourt() {
+  if(!active())return;
+  const court=$('machine'),bounds=court.getBoundingClientRect();
+  if(bounds.top<0||bounds.bottom>innerHeight-55)court.scrollIntoView({block:'start'});
 }
 function togglePause() {
   if(!active())return;
@@ -236,6 +241,7 @@ $('frame').addEventListener('click',()=>{
 });
 window.addEventListener('blur',autoPause);
 window.addEventListener('pagehide',autoPause);
+window.addEventListener('resize',alignCourt);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)autoPause();});
 $('sound').addEventListener('click',async()=>{
   $('sound').disabled=true;

@@ -1,12 +1,12 @@
 {
   "baseline": "406c4f49efbee824579ee2ede97d05604bb4827fccdcd836a91e6613bb1fbc13",
-  "site": "09133686b011ec0f86a7678eaca0f6377373ebd8d59fed0363e279e612c4753b",
+  "site": "727aa61a1c638c6a491832d39d9ad5722ea494945ccb4dc1ab4400805dc29b69",
   "files": 352,
   "added": {
     "slug": "street-duel",
-    "version": "711a2b526eaece6afdd3696402c35c7dd6251554856e88d1731fe4059d36b5a9",
-    "manifestSHA256": "434265d13ab9486f5b6d4f6ff0a95c2de9f4a95cfd88ec4b6333d014ba4caace",
-    "packageSHA256": "50cf6b2e41a3fb5f390de25c6cc93ef298cf686e62f589b9868cc01fa79c7e55",
+    "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+    "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+    "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
     "files": 25
   },
   "retained": [
