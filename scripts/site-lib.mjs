@@ -16,7 +16,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "arena-fighter",
   "boomer",
   "bridge-command",
-  "bubble-rescue",
   "combined-arms-rts",
   "coverfire",
   "cyber-fps",

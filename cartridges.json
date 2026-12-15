@@ -144,6 +144,18 @@
       "artwork": "cabinet/assets/ninja-combat.svg",
       "releaseLabel": "NINJA_COMBAT-001 · Playable preview",
       "order": 35
+    },
+    {
+      "slug": "bubble-rescue",
+      "title": "Cloudbound Rescue",
+      "subtitle": "The Floating Sanctuary",
+      "description": "Rescue unsettled sky creatures across ten missions and 72 roosts. Jump between one-way decks, trap creatures in temporary capsules, carry them to the dock and release all 263 safely.",
+      "genre": "Single-screen rescue platformer",
+      "status": "playable",
+      "directory": "bubble-rescue",
+      "artwork": "cabinet/assets/bubble-rescue.svg",
+      "releaseLabel": "BUBBLE_RESCUE-001 · Playable preview",
+      "order": 36
     }
   ]
 }

@@ -1,6 +1,6 @@
-# Cloudbound Rescue (working title) — roadmap
+# Cloudbound Rescue — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status:** BUBBLE_RESCUE-001 playable implementation candidate; not an individual release or owner sign-off.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | BUBBLE_RESCUE-001 | **Proposed backlog; not started** | One room with trapping, safe release, score and next-room progression. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | BUBBLE_RESCUE-001 | **Implementation candidate** | Ten missions with 72 authored roosts, 263 creatures, temporary capsules, carrying, safe release, score and progression. [Evidence](PROVENANCE.md). Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
 | Polish | BUBBLE_RESCUE-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,8 +18,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original whimsical single-screen trapping platform game with original creatures and movement.
 
-Provisional engine candidates: **combat2d, sprite2d, tilemap, motion2d**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
+Pinned VANILLAJS **time, motion2d, combat2d** leaf modules; reviewed motor and swept-contact helper. Game-owned one-way deck contacts, capsule/carry and rescue rules. See [provenance](PROVENANCE.md).
 Asset generation may use CAD/Creator-Interop, but independent game worlds must
 remain owned by Games2; there is no runtime server or CDN requirement.
 

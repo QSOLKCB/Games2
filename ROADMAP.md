@@ -78,7 +78,14 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Lantern Strike — sixth expedition implementation candidate
+## Cloudbound Rescue — seventh expedition implementation candidate
+
+[BUBBLE_RESCUE-001 — The Floating Sanctuary](bubble-rescue/ROADMAP.md): ten
+missions, 72 roosts, 263 creatures, 61 crown wisps and 46 gust roosts.
+Temporary capsule capture, one-way platforms, carry and safe release.
+Dedicated polish and release review pending.
+
+## Lantern Strike — sixth expedition implementation (merged PR #26)
 
 [NINJA_COMBAT-001 — The Dawn Accord](ninja-combat/ROADMAP.md): ten original
 missions, 79 arenas, 181 adversaries and 31 wardens. Height-aware melee and

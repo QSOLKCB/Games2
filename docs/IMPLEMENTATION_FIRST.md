@@ -49,8 +49,9 @@ next. SHADOW_RAIDERS-001 uses existing Games2/VANILLAJS mechanics without import
 unqualified ARCADE2 lab source. SHADOW_RAIDERS-001 merged (#22); City Reckoning used existing Games2/VANILLAJS
 mechanics and merged (#23). Moonline merged (#24) with original 2D
 stealth and companion rules. Relic Road merged (#25) with original mythic melee and local co-op. Lantern
-Strike is the sixth candidate with original height-aware combat and no new
-ARCADE2 imports. 27 further concepts remain after this candidate.
+Strike merged (#26) with original height-aware combat. Cloudbound Rescue is the
+seventh candidate with original trapping, platforming and safe-release rules.
+No new ARCADE2 imports. 26 further concepts remain after this candidate.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.
