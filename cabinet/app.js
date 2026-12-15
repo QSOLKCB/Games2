@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['coverfire', ['The Last Redoubt', '10 missions', 'Secure 63 defensive fronts and disable 233 rogue machines.', 'Destructible barricades · relocation · timed shield exposure']],
   ['rail-enforcers', ['The Clear Signal', '10 missions', 'Secure 74 stops, disable 204 rogue machines and scan 93 rescue beacons.', 'Nonlethal pulse · target discrimination · timed cover']],
   ['bubble-rescue', ['The Floating Sanctuary', '10 missions', 'Rescue 263 sky creatures across 72 roosts.', 'Capsules · carry creatures to safety · one-way ledges']],
   ['ninja-combat', ['The Dawn Accord', '10 missions', 'Relight 79 lanterns and defeat 31 wardens across the chain.', 'Airborne strikes · disc throwing and timed reflections']],

@@ -168,6 +168,18 @@
       "artwork": "cabinet/assets/rail-enforcers.svg",
       "releaseLabel": "RAIL_ENFORCERS-001 · Playable preview",
       "order": 37
+    },
+    {
+      "slug": "coverfire",
+      "title": "Redoubt",
+      "subtitle": "The Last Redoubt",
+      "description": "Defend ten original missions across 63 defensive fronts against 233 rogue machines. Relocate between destructible barricades, duck to absorb telegraphed strikes, reload in cover and time pulses against armored cores.",
+      "genre": "Cover-action gallery shooter",
+      "status": "playable",
+      "directory": "coverfire",
+      "artwork": "cabinet/assets/coverfire.svg",
+      "releaseLabel": "COVERFIRE-001 · Playable preview",
+      "order": 38
     }
   ]
 }

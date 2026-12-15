@@ -28,6 +28,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Lantern Strike](ninja-combat/README.md) | Ten missions through 79 arenas, 181 adversaries and 31 wardens; jumping, throwing and timed guard |
 | [Cloudbound Rescue](bubble-rescue/README.md) | Ten missions across 72 roosts with 263 creatures; capsule capture, one-way platforms and safe release |
 | [Signal Response](rail-enforcers/README.md) | Ten missions across 74 rail stops, 204 rogue machines, 93 rescues and 77 neutral drones |
+| [Redoubt](coverfire/README.md) | Ten missions across 63 defensive fronts, 233 rogue machines, destructible cover and targeted strikes |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel

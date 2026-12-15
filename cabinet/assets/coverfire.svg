@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6a7f83"/><stop offset="1" stop-color="#d3bea0"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#sky)"/>
+<circle cx="512" cy="100" r="49" fill="#e2c29b"/>
+<path d="M0 202V134L65 105 120 151 187 97 245 151 316 117 380 164 448 128 510 151 575 108 640 132V245H0Z" fill="#41575a"/>
+<path d="M20 211V155H95V211M122 211V131H201V211M239 211V166H300V211M346 211V143H409V211M460 211V160H526V211M544 211V142H625V211" fill="#34464a" stroke="#8b9c96" stroke-width="3"/>
+<path d="M0 214H640V360H0Z" fill="#394e51"/><path d="M258 214H382L640 360H0Z" fill="#263a40"/><path d="M0 246H640M0 282H640M0 333H640M290 214L176 360M350 214L464 360" stroke="#698389" stroke-width="3" fill="none"/>
+<g transform="translate(449 183)"><path d="M-39-25L-20-41H20L39-25V26L20 41H-20L-39 26Z" fill="#c28e70" stroke="#23383b" stroke-width="5"/><circle r="27" fill="#344a4d" stroke="#9ee4cd" stroke-width="5"/><rect x="-15" y="-7" width="30" height="14" rx="3" fill="#f4cb9a"/></g>
+<g transform="translate(160 195)"><path d="M-31-22H31L38 0 25 26H-25L-38 0Z" fill="#c4b183" stroke="#354345" stroke-width="5"/><rect x="-15" y="-6" width="30" height="12" fill="#f5d9b1"/></g>
+<path d="M406 253L490 253 490 302 406 302Z" fill="#f4b66c" opacity=".48"/><path d="M406 253V302M490 253V302" stroke="#f8d797" stroke-width="3"/><path d="M449 221L449 285" stroke="#ffdb9e" stroke-width="3"/>
+<g transform="translate(70 260)"><path d="M-12 0H100L108 15V67H-12Z" fill="#829a91" stroke="#283e42" stroke-width="5"/><path d="M0 16H88V48H0Z" fill="#435b5b"/><path d="M4 56H25M33 56H54M62 56H83" stroke="#a2e1c5" stroke-width="5"/></g>
+<g transform="translate(278 260)"><path d="M-12 0H100L108 15V67H-12Z" fill="#829a91" stroke="#283e42" stroke-width="5"/><path d="M0 16H88V48H0Z" fill="#435b5b"/><path d="M33 18L41 34 31 46" stroke="#172e32" stroke-width="4" fill="none"/><path d="M4 56H25M33 56H54" stroke="#a2e1c5" stroke-width="5"/><path d="M62 56H83" stroke="#5f4540" stroke-width="5"/></g>
+<g transform="translate(518 260)"><path d="M0 67L7 38 32 57 44 30 68 57 85 42 103 67Z" fill="#667e79" stroke="#33484a" stroke-width="4"/></g>
+<g transform="translate(324 264)"><path d="M-20 48L-14 3H14L20 48Z" fill="#9ac7b6" stroke="#23383b" stroke-width="4"/><rect x="-13" y="-16" width="26" height="21" rx="4" fill="#314a4b"/><rect x="-9" y="-11" width="18" height="6" fill="#d7ecdc"/></g>
+<text x="26" y="68" fill="#fff0cf" font-family="system-ui,sans-serif" font-size="59" font-weight="900" letter-spacing="4">REDOUBT</text>
+<text x="30" y="94" fill="#e5f0dc" font-family="monospace" font-size="20">THE LAST REDOUBT</text>
+</svg>
