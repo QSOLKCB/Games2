@@ -1,0 +1,937 @@
+{
+  "implementation": "c416c07312f7c99be2a6452bbab08d0755fb62b4",
+  "package": {
+    "slug": "need4speed2",
+    "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+    "manifestSHA256": "339f84f3f7607b309204447c204be54f80a2c8ab785cbc49e1125cfd3793df2c",
+    "packageSHA256": "69b07c746ebbaa1d4c096b6d3e95f9b0ca028ddf796f59f88fe73fc9c4ccb13e",
+    "files": 25
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 1095779672,
+        "matched": 1000,
+        "ticksPerPass": 3559998,
+        "decisions": 427962,
+        "won": 789,
+        "lost": 211,
+        "expired": 182,
+        "checkpoints": 60719,
+        "rejected": 10000,
+        "series": {
+          "won": 394,
+          "lost": 106,
+          "expired": 86
+        },
+        "trial": {
+          "won": 395,
+          "lost": 105,
+          "expired": 96
+        },
+        "vehicles": [
+          250,
+          250,
+          250,
+          250
+        ],
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "contacts": 3875,
+        "brakingTicks": 535848,
+        "events": {
+          "draft": 1774,
+          "hit": 3853,
+          "lost": 211,
+          "shift": 40017,
+          "pass": 1407,
+          "split": 3506,
+          "lap": 865,
+          "won": 789
+        },
+        "peak": {
+          "tick": 7200,
+          "speed": 92,
+          "offset": 7.7,
+          "draft": 1,
+          "skid": 1
+        },
+        "commandSHA256": "9c3c32bbf416155ef49f1fc7e25420adcc81f0dce311315969307d850c22297e",
+        "stateSHA256": "696d31c72f220da7a9b13747d30c6ecec8f14761f4f673c4606cef901a2425f7",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 100,
+          "periodTicks": 6,
+          "stepMs": {
+            "count": 52060,
+            "p50": 0.0019600000000536966,
+            "p95": 0.002239999999972042,
+            "p99": 0.0035799999999994725,
+            "max": 0.09164000000055239
+          },
+          "packMs": {
+            "count": 3417,
+            "p50": 0.0019099999999525608,
+            "p95": 0.002419999999972333,
+            "p99": 0.003990000000158034,
+            "max": 0.0678000000002612
+          }
+        },
+        "wallMs": 9781.805856,
+        "processBytes": {
+          "before": {
+            "rss": 66674688,
+            "heapUsed": 9785744
+          },
+          "sampledPeak": {
+            "rss": 98398208,
+            "heapUsed": 29860568
+          },
+          "after": {
+            "rss": 98209792,
+            "heapUsed": 15552152
+          },
+          "samplePeriodTicks": 300
+        }
+      },
+      "processMaxRSSKiB": 96092
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 1095779672,
+        "matched": 1000,
+        "ticksPerPass": 3559998,
+        "decisions": 427962,
+        "won": 789,
+        "lost": 211,
+        "expired": 182,
+        "checkpoints": 60719,
+        "rejected": 10000,
+        "series": {
+          "won": 394,
+          "lost": 106,
+          "expired": 86
+        },
+        "trial": {
+          "won": 395,
+          "lost": 105,
+          "expired": 96
+        },
+        "vehicles": [
+          250,
+          250,
+          250,
+          250
+        ],
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "contacts": 3875,
+        "brakingTicks": 535848,
+        "events": {
+          "draft": 1774,
+          "hit": 3853,
+          "lost": 211,
+          "shift": 40017,
+          "pass": 1407,
+          "split": 3506,
+          "lap": 865,
+          "won": 789
+        },
+        "peak": {
+          "tick": 7200,
+          "speed": 92,
+          "offset": 7.7,
+          "draft": 1,
+          "skid": 1
+        },
+        "commandSHA256": "9c3c32bbf416155ef49f1fc7e25420adcc81f0dce311315969307d850c22297e",
+        "stateSHA256": "696d31c72f220da7a9b13747d30c6ecec8f14761f4f673c4606cef901a2425f7",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 100,
+          "periodTicks": 6,
+          "stepMs": {
+            "count": 52060,
+            "p50": 0.0020999999997002305,
+            "p95": 0.002749999999650754,
+            "p99": 0.0036000000000058208,
+            "max": 0.3386209999998755
+          },
+          "packMs": {
+            "count": 3417,
+            "p50": 0.0020499999991443474,
+            "p95": 0.002899999999499414,
+            "p99": 0.004689999999754946,
+            "max": 0.2839899999999034
+          }
+        },
+        "wallMs": 10212.540992,
+        "processBytes": {
+          "before": {
+            "rss": 55607296,
+            "heapUsed": 1332678
+          },
+          "sampledPeak": {
+            "rss": 89595904,
+            "heapUsed": 6554625
+          },
+          "after": {
+            "rss": 73355264,
+            "heapUsed": 6554625
+          },
+          "samplePeriodTicks": 300
+        }
+      },
+      "processMaxRSSKiB": 87496
+    }
+  ],
+  "campaign": {
+    "mode": "keyboard",
+    "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+    "tour": [
+      [
+        "Azure Strand",
+        1779,
+        1,
+        2
+      ],
+      [
+        "Heather Run",
+        2084,
+        1,
+        1
+      ],
+      [
+        "Copper Mesa",
+        2151,
+        1,
+        3
+      ],
+      [
+        "Lumen Port",
+        2501,
+        1,
+        3
+      ],
+      [
+        "Verdant Steps",
+        2596,
+        1,
+        6
+      ],
+      [
+        "Silver Pass",
+        2650,
+        2,
+        6
+      ],
+      [
+        "Mosaic Bay",
+        2739,
+        2,
+        1
+      ],
+      [
+        "Ember Ridge",
+        2915,
+        2,
+        15
+      ],
+      [
+        "Rainlight",
+        3071,
+        2,
+        3
+      ],
+      [
+        "Crown Divide",
+        3286,
+        2,
+        3
+      ]
+    ],
+    "scores": [
+      50,
+      35
+    ],
+    "audit": {
+      "keys": 1886,
+      "touches": 0,
+      "mouse": 0
+    },
+    "trials": [
+      [
+        "Azure Strand",
+        1825,
+        2640
+      ],
+      [
+        "Heather Run",
+        2082,
+        2820
+      ],
+      [
+        "Copper Mesa",
+        2154,
+        2880
+      ],
+      [
+        "Lumen Port",
+        2496,
+        3180
+      ],
+      [
+        "Verdant Steps",
+        2569,
+        3240
+      ],
+      [
+        "Silver Pass",
+        2625,
+        3240
+      ],
+      [
+        "Mosaic Bay",
+        2754,
+        3360
+      ],
+      [
+        "Ember Ridge",
+        2909,
+        3540
+      ],
+      [
+        "Rainlight",
+        3098,
+        3720
+      ],
+      [
+        "Crown Divide",
+        3283,
+        3900
+      ]
+    ],
+    "offline": true
+  },
+  "touch": {
+    "mode": "touch",
+    "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+    "tour": [
+      [
+        "Azure Strand",
+        1692,
+        1,
+        0
+      ],
+      [
+        "Heather Run",
+        2108,
+        1,
+        0
+      ],
+      [
+        "Copper Mesa",
+        2155,
+        1,
+        1
+      ],
+      [
+        "Lumen Port",
+        2454,
+        1,
+        0
+      ],
+      [
+        "Verdant Steps",
+        2609,
+        2,
+        4
+      ],
+      [
+        "Silver Pass",
+        2650,
+        2,
+        3
+      ],
+      [
+        "Mosaic Bay",
+        2670,
+        1,
+        0
+      ],
+      [
+        "Ember Ridge",
+        2912,
+        2,
+        9
+      ],
+      [
+        "Rainlight",
+        3042,
+        2,
+        7
+      ],
+      [
+        "Crown Divide",
+        3265,
+        2,
+        1
+      ]
+    ],
+    "scores": [
+      47,
+      38
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 2867,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "pad": {
+    "mode": "pad",
+    "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+    "tour": [
+      [
+        "Azure Strand",
+        1908,
+        1,
+        4
+      ],
+      [
+        "Heather Run",
+        2100,
+        1,
+        4
+      ],
+      [
+        "Copper Mesa",
+        2184,
+        1,
+        4
+      ],
+      [
+        "Lumen Port",
+        2532,
+        1,
+        4
+      ],
+      [
+        "Verdant Steps",
+        2569,
+        2,
+        4
+      ],
+      [
+        "Silver Pass",
+        2611,
+        1,
+        5
+      ],
+      [
+        "Mosaic Bay",
+        2805,
+        2,
+        8
+      ],
+      [
+        "Ember Ridge",
+        2922,
+        2,
+        4
+      ],
+      [
+        "Rainlight",
+        3100,
+        2,
+        6
+      ],
+      [
+        "Crown Divide",
+        3256,
+        3,
+        6
+      ]
+    ],
+    "scores": [
+      47,
+      36
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "devices": [
+    "{\"version\":\"657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Apex Vista garage, camera, driving controls, chart, pit, guide and timeout passed at 16 viewports",
+    "PASS devices"
+  ],
+  "trial": [
+    "{\"version\":\"657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06\",\"mode\":\"trial\",\"browser\":\"156.0.8078.4\"}",
+    "Trial, hood view, offline ghost, slower retry and malformed record passed 1782 1926",
+    "PASS trial"
+  ],
+  "lifecycle": [
+    "{\"version\":\"657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06\",\"mode\":\"lifecycle\",\"browser\":\"156.0.8078.4\"}",
+    "Returning pad player selected unlocked tracks and entered time trials and Tour offline",
+    "Offline loss, restart, Web Audio, blur, analog, held buttons, pagehide and reconnect passed 5319",
+    "Touch multitap, cancellation and held brake passed",
+    "PASS lifecycle"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "0da60314b562ae9ca412cbb8bb6ba486dfef75eccddb891df4eb93acf6f7b417",
+    "candidate": "ec757bb9ccc9c5074490a373c7917a3e70e26fe7f627a2a5f6350e1a6acb1ceb",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "narc",
+      "need4speed2",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "result": "PASS",
+    "race": {
+      "stage": "0",
+      "phase": "playing",
+      "tick": "24",
+      "driver": "0",
+      "mode": "series",
+      "distance": "1.7111954154417515",
+      "speed": "8.200637046716754",
+      "lateral": "1.5604575341500282",
+      "offset": "0.26837553006313125",
+      "gear": "1",
+      "place": "4",
+      "lap": "1",
+      "view": "chase",
+      "ghost": "0",
+      "pace": "0",
+      "contacts": "0",
+      "ready": "true"
+    }
+  },
+  "recovery": {
+    "picker": {
+      "blocked": [
+        0,
+        3
+      ],
+      "selected": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "missing-worker": {
+      "initialStatus": 404,
+      "played": {
+        "stage": "0",
+        "phase": "won",
+        "tick": "1779",
+        "driver": "0",
+        "mode": "series",
+        "distance": "2086.636514",
+        "speed": "76",
+        "lateral": "9.680483155684958e-7",
+        "offset": "0.7814131057273657",
+        "gear": "6",
+        "place": "1",
+        "lap": "2",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "2",
+        "ready": "true"
+      },
+      "next": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "cache": {
+      "entries": 24,
+      "corruptHash": "cf7498f72fe9dfe0ea92c431e0ff289a249ca7bb6c52a9d69053f1e1fb2ba410",
+      "misses": [
+        {
+          "path": "src/tracks.js",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        },
+        {
+          "path": "style.css",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        }
+      ],
+      "restored": [
+        {
+          "path": "src/tracks.js",
+          "cached": "a1ead038bdc17caf476e6e48e05a3b642aeaf1f6538a5d64d5158aa70f9094c4",
+          "served": "a1ead038bdc17caf476e6e48e05a3b642aeaf1f6538a5d64d5158aa70f9094c4"
+        },
+        {
+          "path": "style.css",
+          "cached": "6b7b6d71a7ad4aea4e86ca325d48f2041d32e986e99a26d24856a3365b36b1ef",
+          "served": "6b7b6d71a7ad4aea4e86ca325d48f2041d32e986e99a26d24856a3365b36b1ef"
+        }
+      ],
+      "played": {
+        "stage": "0",
+        "phase": "won",
+        "tick": "1779",
+        "driver": "0",
+        "mode": "series",
+        "distance": "2086.636514",
+        "speed": "76",
+        "lateral": "9.680483155684958e-7",
+        "offset": "0.7814131057273657",
+        "gear": "6",
+        "place": "1",
+        "lap": "2",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "2",
+        "ready": "true"
+      },
+      "savedProgressPreserved": true
+    },
+    "blocked": {
+      "played": {
+        "stage": "0",
+        "phase": "won",
+        "tick": "1779",
+        "driver": "0",
+        "mode": "series",
+        "distance": "2086.636514",
+        "speed": "76",
+        "lateral": "9.680483155684958e-7",
+        "offset": "0.7814131057273657",
+        "gear": "6",
+        "place": "1",
+        "lap": "2",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "2",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "quota": {
+      "played": {
+        "stage": "0",
+        "phase": "won",
+        "tick": "1779",
+        "driver": "0",
+        "mode": "series",
+        "distance": "2086.636514",
+        "speed": "76",
+        "lateral": "9.680483155684958e-7",
+        "offset": "0.7814131057273657",
+        "gear": "6",
+        "place": "1",
+        "lap": "2",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "2",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "malformed": {
+      "malformed": [
+        "-1",
+        "0",
+        "3e0",
+        "3.0",
+        "11",
+        "Infinity",
+        " 5",
+        "09",
+        "{\"unlocked\":10}",
+        "1\n",
+        "+1",
+        ""
+      ],
+      "played": {
+        "stage": "0",
+        "phase": "won",
+        "tick": "1779",
+        "driver": "0",
+        "mode": "series",
+        "distance": "2086.636514",
+        "speed": "76",
+        "lateral": "9.680483155684958e-7",
+        "offset": "0.7814131057273657",
+        "gear": "6",
+        "place": "1",
+        "lap": "2",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "2",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared",
+      "advanced": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "1",
+        "phase": "grid",
+        "tick": "0",
+        "driver": "0",
+        "mode": "series",
+        "distance": "0",
+        "speed": "0",
+        "lateral": "0",
+        "offset": "0",
+        "gear": "1",
+        "place": "4",
+        "lap": "1",
+        "view": "chase",
+        "ghost": "0",
+        "pace": "0",
+        "contacts": "0",
+        "ready": "true",
+        "online": false
+      }
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/main.js",
+    "vendor/vanillajs/modules/math/index.js",
+    "vendor/vanillajs/modules/road-arcade/index.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/modules/vehicle-audio/index.js",
+    "vendor/vanillajs/modules/terrain/index.js",
+    "vendor/vanillajs/modules/scenic3d/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/tracks.js",
+    "dist/src/main.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ]
+}

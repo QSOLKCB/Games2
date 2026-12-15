@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Circuit Critters — twenty-second expedition implementation candidate
+## Apex Vista — twenty-third expedition implementation candidate
 
-[KART_RACER-001 — Circuit Critters](kart-racer/ROADMAP.md) opens Batch IV
+[NEED4SPEED2-001 — Apex Vista](need4speed2/ROADMAP.md) continues Batch IV
+with ten scenic circuits and four cars. Use the slipstream to pass rivals
+in the Coastal and Highland Leagues. Compare sector times with your best
+ghost in solo trials. Dedicated polish and owner release review remain
+separate.
+
+## Circuit Critters — twenty-second expedition implementation (merged PR #42)
+
+[KART_RACER-001 — Circuit Critters](kart-racer/ROADMAP.md) opened Batch IV
 with ten two-lap tracks. Pick one of six drivers, charge a drift and use
 nectar, bubbles or a breeze to reach the podium. The Orchard and Lantern
 Cups each span five races. Dedicated polish and owner release review remain
