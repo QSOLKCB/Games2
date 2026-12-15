@@ -1,0 +1,5421 @@
+{
+  "implementation": "d96174cbfbca25766eec2563e539181b5d7aeb7b",
+  "package": {
+    "slug": "future-detective",
+    "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+    "manifestSHA256": "0949ac1e934b2197f251439d4219a2baf4033a1a4c68f913a78cd9298572d7c7",
+    "packageSHA256": "6d8b3f0267eeca1e681fa26d964690b89d7f00680df368b154916e7ff56aea03",
+    "files": 20
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 1447382081,
+        "matched": 1000,
+        "guided": 700,
+        "detours": 200,
+        "exploratory": 300,
+        "won": 318,
+        "lost": 682,
+        "stops": 282,
+        "unspentStops": 21,
+        "courierErrors": 200,
+        "timelineErrors": 200,
+        "lastHourFilings": 264,
+        "checkpoints": 22811,
+        "rejected": 7700,
+        "afterSettlement": 3000,
+        "commands": {
+          "go": 7254,
+          "search": 4269,
+          "check": 793,
+          "review": 1077,
+          "file": 718
+        },
+        "distinctInputs": 879,
+        "peak": {
+          "tick": 18,
+          "visited": 6,
+          "found": 6,
+          "reviews": 6
+        },
+        "commandSHA256": "d55d34fc32ecce285e19bdad1ff3dbd042baafd5a175f5e7ee90547591ac27c9",
+        "stateSHA256": "56479d68737dc78a03af37d7c8cfe7b2754d45445abf07c5200d811621ae2f99",
+        "dense": {
+          "stages": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pairs": 500,
+          "goMs": {
+            "count": 3695,
+            "p50": 0.004570000000001073,
+            "p95": 0.005639999999999645,
+            "p99": 0.011510000000001241,
+            "max": 0.0886199999999917
+          },
+          "searchMs": {
+            "count": 2372,
+            "p50": 0.004349999999988086,
+            "p95": 0.005650000000002819,
+            "p99": 0.010969999999986157,
+            "max": 0.15282100000000298
+          },
+          "checkMs": {
+            "count": 389,
+            "p50": 0.0008200000000044838,
+            "p95": 0.004919999999998481,
+            "p99": 0.01049000000000433,
+            "max": 0.03650100000000123
+          },
+          "reviewMs": {
+            "count": 404,
+            "p50": 0.0027800000000297587,
+            "p95": 0.004909999999995307,
+            "p99": 0.006160000000001276,
+            "max": 0.06632999999999356
+          },
+          "wonMs": {
+            "count": 152,
+            "p50": 0.00283999999999196,
+            "p95": 0.005030000000001422,
+            "p99": 0.010769999999979518,
+            "max": 0.011990000000000833
+          },
+          "wrongFileMs": {
+            "count": 200,
+            "p50": 0.002670000000023265,
+            "p95": 0.004440000000002442,
+            "p99": 0.0052400000000005775,
+            "max": 0.016790000000014516
+          },
+          "stopMs": {
+            "count": 148,
+            "p50": 0.002479999999991378,
+            "p95": 0.0045900000000074215,
+            "p99": 0.005079999999992424,
+            "max": 0.070570000000032
+          },
+          "refusalMs": {
+            "count": 2357,
+            "p50": 0.0006300000000010186,
+            "p95": 0.0019100000000094042,
+            "p99": 0.0027100000000004343,
+            "max": 0.06916999999999973
+          },
+          "settledMs": {
+            "count": 1500,
+            "p50": 5.000000001587068e-05,
+            "p95": 0.00018999999999635975,
+            "p99": 0.00022999999999839815,
+            "max": 0.0003600000000005821
+          }
+        },
+        "wallMs": 377.63807299999996,
+        "processBytes": {
+          "before": {
+            "rss": 48087040,
+            "heapUsed": 5035504
+          },
+          "sampledPeak": {
+            "rss": 67325952,
+            "heapUsed": 10358592
+          },
+          "after": {
+            "rss": 67325952,
+            "heapUsed": 6792936
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 65748
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 1447382081,
+        "matched": 1000,
+        "guided": 700,
+        "detours": 200,
+        "exploratory": 300,
+        "won": 318,
+        "lost": 682,
+        "stops": 282,
+        "unspentStops": 21,
+        "courierErrors": 200,
+        "timelineErrors": 200,
+        "lastHourFilings": 264,
+        "checkpoints": 22811,
+        "rejected": 7700,
+        "afterSettlement": 3000,
+        "commands": {
+          "go": 7254,
+          "search": 4269,
+          "check": 793,
+          "review": 1077,
+          "file": 718
+        },
+        "distinctInputs": 879,
+        "peak": {
+          "tick": 18,
+          "visited": 6,
+          "found": 6,
+          "reviews": 6
+        },
+        "commandSHA256": "d55d34fc32ecce285e19bdad1ff3dbd042baafd5a175f5e7ee90547591ac27c9",
+        "stateSHA256": "56479d68737dc78a03af37d7c8cfe7b2754d45445abf07c5200d811621ae2f99",
+        "dense": {
+          "stages": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pairs": 500,
+          "goMs": {
+            "count": 3695,
+            "p50": 0.004069999999998686,
+            "p95": 0.00531000000000148,
+            "p99": 0.009339999999980364,
+            "max": 0.02773000000000181
+          },
+          "searchMs": {
+            "count": 2372,
+            "p50": 0.0036300000000011323,
+            "p95": 0.004799999999999471,
+            "p99": 0.006719999999997839,
+            "max": 0.016821000000021513
+          },
+          "checkMs": {
+            "count": 389,
+            "p50": 0.00030000000000995897,
+            "p95": 0.004490000000000549,
+            "p99": 0.005070999999997383,
+            "max": 0.015590000000003101
+          },
+          "reviewMs": {
+            "count": 404,
+            "p50": 0.0017800000000036675,
+            "p95": 0.0028800000000046566,
+            "p99": 0.004559999999997899,
+            "max": 0.01530999999999949
+          },
+          "wonMs": {
+            "count": 152,
+            "p50": 0.0019299999999873307,
+            "p95": 0.003919999999993706,
+            "p99": 0.015629999999998034,
+            "max": 0.015770000000003392
+          },
+          "wrongFileMs": {
+            "count": 200,
+            "p50": 0.0016399999999947568,
+            "p95": 0.0024700000000166256,
+            "p99": 0.0045900000000074215,
+            "max": 0.014140000000054442
+          },
+          "stopMs": {
+            "count": 148,
+            "p50": 0.0013099999999894862,
+            "p95": 0.004379999999997608,
+            "p99": 0.0065899999999885495,
+            "max": 0.006709999999998217
+          },
+          "refusalMs": {
+            "count": 2357,
+            "p50": 0.00020999999998139174,
+            "p95": 0.0010499999999922238,
+            "p99": 0.001589999999993097,
+            "max": 0.007760000000001099
+          },
+          "settledMs": {
+            "count": 1500,
+            "p50": 3.999999999848569e-05,
+            "p95": 5.999999999062311e-05,
+            "p99": 8.00000000005241e-05,
+            "max": 0.0006699999999852935
+          }
+        },
+        "wallMs": 291.51675300000005,
+        "processBytes": {
+          "before": {
+            "rss": 37097472,
+            "heapUsed": 1534976
+          },
+          "sampledPeak": {
+            "rss": 64442368,
+            "heapUsed": 8334336
+          },
+          "after": {
+            "rss": 62218240,
+            "heapUsed": 2477872
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 62932
+    }
+  ],
+  "campaign": [
+    {
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "mode": "campaign",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 1,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 9,
+      "time": 6
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 2,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 9,
+      "time": 5
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 3,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 4,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 12,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 5,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 13,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 6,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 13,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 7,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 15,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 8,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 9,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 10,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "tick": 15,
+      "time": 2
+    },
+    {
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "offlineWins": 10,
+      "deadlineLoss": 11,
+      "restarted": true
+    }
+  ],
+  "touch": [
+    {
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "mode": "touch",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 1,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 9,
+      "time": 6
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 2,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 9,
+      "time": 5
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 3,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 4,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 12,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 5,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 13,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 6,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 13,
+      "time": 4
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 7,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 15,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 8,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 9,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 14,
+      "time": 3
+    },
+    {
+      "game": "Cipher Atlas",
+      "stage": 10,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "tick": 15,
+      "time": 2
+    },
+    {
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "offlineWins": 10,
+      "deadlineLoss": 11,
+      "restarted": true,
+      "audit": {
+        "touch": 254,
+        "other": 0,
+        "keyboard": 0
+      }
+    }
+  ],
+  "devices": [
+    "{\"version\":\"33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Cipher Atlas keyboard, mouse, virtual pad, touch, interruption, audio and 16 viewports passed",
+    "PASS devices"
+  ],
+  "theory": [
+    "{\"version\":\"33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7\",\"mode\":\"theory\",\"browser\":\"156.0.8078.4\"}",
+    "Invalid route, incomplete, contradicted and zero-hour reports, incorrect timeline, reset and review passed",
+    "PASS theory"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "9992851953bf4e36e19d9a7f553c5db20aa492e79f030c91b458daa7d65a0043",
+    "candidate": "8ee6f79453fb3d5d0c366166cba96954c3cc0d51f3ede60642fd8ece05c2d1eb",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "result": "PASS"
+  },
+  "controller": {
+    "emulated": "standard",
+    "inputs": {
+      "pointer": 0,
+      "keyboard": 0
+    },
+    "presses": 36,
+    "pressed": [
+      0,
+      2,
+      13,
+      0,
+      2,
+      5,
+      15,
+      0,
+      2,
+      12,
+      0,
+      2,
+      4,
+      1,
+      7,
+      13,
+      13,
+      13,
+      0,
+      1,
+      6,
+      13,
+      13,
+      0,
+      12,
+      12,
+      0,
+      13,
+      0,
+      13,
+      13,
+      0,
+      1,
+      8,
+      0,
+      0
+    ],
+    "commands": [
+      {
+        "command": {
+          "type": "search"
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "1",
+          "time": "13",
+          "stage": "0",
+          "at": "0",
+          "checked": "false",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "0",
+          "found": "0",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "go",
+          "to": 3
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "2",
+          "time": "12",
+          "stage": "0",
+          "at": "3",
+          "checked": "false",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "3",
+          "found": "0",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "search"
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "3",
+          "time": "11",
+          "stage": "0",
+          "at": "3",
+          "checked": "false",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "3",
+          "found": "0,3",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "check"
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "4",
+          "time": "10",
+          "stage": "0",
+          "at": "3",
+          "checked": "true",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "3",
+          "found": "0,3",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "go",
+          "to": 4
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "5",
+          "time": "9",
+          "stage": "0",
+          "at": "4",
+          "checked": "true",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "4",
+          "found": "0,3",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "search"
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "6",
+          "time": "8",
+          "stage": "0",
+          "at": "4",
+          "checked": "true",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "4",
+          "found": "0,3,4",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "go",
+          "to": 1
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "7",
+          "time": "7",
+          "stage": "0",
+          "at": "1",
+          "checked": "true",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "0,3,4",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "search"
+        },
+        "browser": {
+          "phase": "playing",
+          "tick": "8",
+          "time": "6",
+          "stage": "0",
+          "at": "1",
+          "checked": "true",
+          "who": "-1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "0,3,4,1",
+          "pins": "",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "file",
+          "who": 3,
+          "events": [
+            3,
+            0,
+            1,
+            4
+          ]
+        },
+        "browser": {
+          "phase": "won",
+          "tick": "9",
+          "time": "6",
+          "stage": "0",
+          "at": "1",
+          "checked": "true",
+          "who": "3",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "0,3,4,1",
+          "pins": "3,0,1,4",
+          "ready": "true",
+          "online": false
+        }
+      }
+    ],
+    "win": {
+      "phase": "won",
+      "tick": "9",
+      "time": "6",
+      "stage": "0",
+      "at": "1",
+      "checked": "true",
+      "who": "3",
+      "panel": "map",
+      "index": "0",
+      "cursor": "1",
+      "found": "0,3,4,1",
+      "pins": "3,0,1,4",
+      "ready": "true",
+      "online": false
+    },
+    "progress": "· 1/10 cleared",
+    "advanced": {
+      "phase": "playing",
+      "tick": "0",
+      "time": "13",
+      "stage": "1",
+      "at": "1",
+      "checked": "false",
+      "who": "-1",
+      "panel": "map",
+      "index": "0",
+      "cursor": "1",
+      "found": "",
+      "pins": "",
+      "ready": "true",
+      "online": false
+    },
+    "stateSHA256": "f51cda08f43962bdccdd33faf0e0659ed4f2923919206e4142b19c3542e7a292"
+  },
+  "full-pad": {
+    "cases": [
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 35,
+        "pressed": [
+          0,
+          2,
+          13,
+          0,
+          2,
+          5,
+          15,
+          0,
+          2,
+          12,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          0,
+          12,
+          12,
+          0,
+          13,
+          0,
+          13,
+          13,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "13",
+              "stage": "0",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "12",
+              "stage": "0",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "11",
+              "stage": "0",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "0,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "10",
+              "stage": "0",
+              "at": "3",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "0,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "9",
+              "stage": "0",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "0,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "8",
+              "stage": "0",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "0,3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "7",
+              "stage": "0",
+              "at": "1",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "0,3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "6",
+              "stage": "0",
+              "at": "1",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "0,3,4,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 3,
+              "events": [
+                3,
+                0,
+                1,
+                4
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "9",
+              "time": "6",
+              "stage": "0",
+              "at": "1",
+              "checked": "true",
+              "who": "3",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "0,3,4,1",
+              "pins": "3,0,1,4",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "9",
+          "time": "6",
+          "stage": "0",
+          "at": "1",
+          "checked": "true",
+          "who": "3",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "0,3,4,1",
+          "pins": "3,0,1,4",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 1/10 cleared",
+        "stateSHA256": "f51cda08f43962bdccdd33faf0e0659ed4f2923919206e4142b19c3542e7a292"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 33,
+        "pressed": [
+          0,
+          2,
+          15,
+          0,
+          2,
+          5,
+          13,
+          0,
+          2,
+          14,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          0,
+          13,
+          0,
+          13,
+          13,
+          0,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "12",
+              "stage": "1",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "11",
+              "stage": "1",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "10",
+              "stage": "1",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "9",
+              "stage": "1",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "8",
+              "stage": "1",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "7",
+              "stage": "1",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "1,2,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "6",
+              "stage": "1",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,2,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "5",
+              "stage": "1",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,2,5,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 4,
+              "events": [
+                1,
+                2,
+                5,
+                4
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "9",
+              "time": "5",
+              "stage": "1",
+              "at": "4",
+              "checked": "true",
+              "who": "4",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,2,5,4",
+              "pins": "1,2,5,4",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "9",
+          "time": "5",
+          "stage": "1",
+          "at": "4",
+          "checked": "true",
+          "who": "4",
+          "panel": "map",
+          "index": "0",
+          "cursor": "4",
+          "found": "1,2,5,4",
+          "pins": "1,2,5,4",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 2/10 cleared",
+        "stateSHA256": "2017d624e3d5b454958a4dc90c80d884c4c18ccc08956c791c2dc3c3358b2a92"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 49,
+        "pressed": [
+          0,
+          2,
+          14,
+          0,
+          2,
+          13,
+          0,
+          15,
+          0,
+          2,
+          5,
+          14,
+          0,
+          14,
+          0,
+          2,
+          15,
+          0,
+          14,
+          12,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          13,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          13,
+          0,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "16",
+              "stage": "2",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "15",
+              "stage": "2",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "14",
+              "stage": "2",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "2,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "13",
+              "stage": "2",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "2,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "12",
+              "stage": "2",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "2,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "11",
+              "stage": "2",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "2,1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "10",
+              "stage": "2",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "2,1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "9",
+              "stage": "2",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "2,1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "8",
+              "stage": "2",
+              "at": "3",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "2,1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "7",
+              "stage": "2",
+              "at": "3",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "2,1,5,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "6",
+              "stage": "2",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "2,1,5,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "5",
+              "stage": "2",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "2,1,5,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "13",
+              "time": "4",
+              "stage": "2",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "2,1,5,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 1,
+              "events": [
+                5,
+                1,
+                2,
+                3,
+                0
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "14",
+              "time": "4",
+              "stage": "2",
+              "at": "0",
+              "checked": "true",
+              "who": "1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "2,1,5,3,0",
+              "pins": "5,1,2,3,0",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "14",
+          "time": "4",
+          "stage": "2",
+          "at": "0",
+          "checked": "true",
+          "who": "1",
+          "panel": "map",
+          "index": "0",
+          "cursor": "0",
+          "found": "2,1,5,3,0",
+          "pins": "5,1,2,3,0",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 3/10 cleared",
+        "stateSHA256": "ae2b4dca7223e9cfea2a37690208a27e7397a388d63b89f7695f74703a72f5d4"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 52,
+        "pressed": [
+          0,
+          2,
+          15,
+          0,
+          2,
+          5,
+          14,
+          12,
+          0,
+          2,
+          15,
+          13,
+          0,
+          15,
+          0,
+          2,
+          12,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          13,
+          0,
+          12,
+          0,
+          12,
+          12,
+          0,
+          13,
+          13,
+          13,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "16",
+              "stage": "3",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "15",
+              "stage": "3",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "14",
+              "stage": "3",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "13",
+              "stage": "3",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "12",
+              "stage": "3",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "11",
+              "stage": "3",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3,4,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "10",
+              "stage": "3",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,4,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "8",
+              "stage": "3",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "7",
+              "stage": "3",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "5",
+              "stage": "3",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,4,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "4",
+              "stage": "3",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,4,0,5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 6,
+              "events": [
+                4,
+                3,
+                0,
+                5,
+                2
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "12",
+              "time": "4",
+              "stage": "3",
+              "at": "2",
+              "checked": "true",
+              "who": "6",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,4,0,5,2",
+              "pins": "4,3,0,5,2",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "12",
+          "time": "4",
+          "stage": "3",
+          "at": "2",
+          "checked": "true",
+          "who": "6",
+          "panel": "map",
+          "index": "0",
+          "cursor": "2",
+          "found": "3,4,0,5,2",
+          "pins": "4,3,0,5,2",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 4/10 cleared",
+        "stateSHA256": "11f20c1847ef040a207bc0f1b62267557d0f20c9a92132f2b53260dbba9a496d"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 47,
+        "pressed": [
+          0,
+          2,
+          12,
+          0,
+          2,
+          13,
+          0,
+          14,
+          12,
+          0,
+          2,
+          5,
+          15,
+          13,
+          0,
+          15,
+          0,
+          2,
+          12,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          0,
+          13,
+          0,
+          12,
+          12,
+          0,
+          12,
+          0,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "17",
+              "stage": "4",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "16",
+              "stage": "4",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "15",
+              "stage": "4",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "4,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "14",
+              "stage": "4",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "4,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "13",
+              "stage": "4",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "4,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "12",
+              "stage": "4",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "4,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "11",
+              "stage": "4",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "4,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "10",
+              "stage": "4",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "4,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "9",
+              "stage": "4",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "4,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "8",
+              "stage": "4",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "4,1,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "5",
+              "stage": "4",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "4,1,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "4",
+              "stage": "4",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "4,1,0,5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 2,
+              "events": [
+                2,
+                4,
+                1,
+                0,
+                5
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "13",
+              "time": "4",
+              "stage": "4",
+              "at": "2",
+              "checked": "true",
+              "who": "2",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "4,1,0,5,2",
+              "pins": "2,4,1,0,5",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "13",
+          "time": "4",
+          "stage": "4",
+          "at": "2",
+          "checked": "true",
+          "who": "2",
+          "panel": "map",
+          "index": "0",
+          "cursor": "2",
+          "found": "4,1,0,5,2",
+          "pins": "2,4,1,0,5",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 5/10 cleared",
+        "stateSHA256": "bf9f4de89e1c18491714d4fead85fb975b2047dde22f218971de35795b9fe6d9"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 51,
+        "pressed": [
+          0,
+          2,
+          12,
+          0,
+          2,
+          14,
+          13,
+          0,
+          2,
+          14,
+          0,
+          2,
+          12,
+          0,
+          2,
+          15,
+          0,
+          2,
+          5,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          0,
+          12,
+          0,
+          13,
+          13,
+          0,
+          13,
+          13,
+          13,
+          0,
+          12,
+          12,
+          0,
+          13,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "17",
+              "stage": "5",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "15",
+              "stage": "5",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "14",
+              "stage": "5",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "13",
+              "stage": "5",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "12",
+              "stage": "5",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "11",
+              "stage": "5",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "10",
+              "stage": "5",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "9",
+              "stage": "5",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "8",
+              "stage": "5",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "6",
+              "stage": "5",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "5",
+              "stage": "5",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "4",
+              "stage": "5",
+              "at": "1",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 7,
+              "events": [
+                1,
+                0,
+                2,
+                5,
+                3,
+                4
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "13",
+              "time": "4",
+              "stage": "5",
+              "at": "1",
+              "checked": "true",
+              "who": "7",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0,1",
+              "pins": "1,0,2,5,3,4",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "13",
+          "time": "4",
+          "stage": "5",
+          "at": "1",
+          "checked": "true",
+          "who": "7",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "5,2,4,3,0,1",
+          "pins": "1,0,2,5,3,4",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 6/10 cleared",
+        "stateSHA256": "7f03aba6071a3fd5f660eb8d62b4e18bbc5ef1c392316938167e2f98a637bd0e"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 48,
+        "pressed": [
+          0,
+          13,
+          0,
+          2,
+          12,
+          0,
+          2,
+          15,
+          13,
+          0,
+          12,
+          0,
+          2,
+          15,
+          0,
+          2,
+          5,
+          14,
+          13,
+          0,
+          2,
+          15,
+          0,
+          2,
+          4,
+          1,
+          7,
+          0,
+          1,
+          6,
+          0,
+          13,
+          13,
+          13,
+          0,
+          13,
+          0,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "19",
+              "stage": "6",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "18",
+              "stage": "6",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "16",
+              "stage": "6",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "15",
+              "stage": "6",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "14",
+              "stage": "6",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "12",
+              "stage": "6",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "11",
+              "stage": "6",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "3,0,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "10",
+              "stage": "6",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,0,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "9",
+              "stage": "6",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,0,1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "8",
+              "stage": "6",
+              "at": "2",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,0,1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "6",
+              "stage": "6",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,0,1,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "5",
+              "stage": "6",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,0,1,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "13",
+              "time": "4",
+              "stage": "6",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,0,1,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "14",
+              "time": "3",
+              "stage": "6",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,0,1,2,4,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 0,
+              "events": [
+                0,
+                3,
+                4,
+                5,
+                2,
+                1
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "15",
+              "time": "3",
+              "stage": "6",
+              "at": "5",
+              "checked": "true",
+              "who": "0",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,0,1,2,4,5",
+              "pins": "0,3,4,5,2,1",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "15",
+          "time": "3",
+          "stage": "6",
+          "at": "5",
+          "checked": "true",
+          "who": "0",
+          "panel": "map",
+          "index": "0",
+          "cursor": "5",
+          "found": "3,0,1,2,4,5",
+          "pins": "0,3,4,5,2,1",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 7/10 cleared",
+        "stateSHA256": "038228e90eb8796265e150b9f9b25c8004e44f7041be7ee4c992de7725465937"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 57,
+        "pressed": [
+          0,
+          2,
+          15,
+          0,
+          2,
+          15,
+          12,
+          0,
+          2,
+          14,
+          0,
+          2,
+          14,
+          0,
+          2,
+          15,
+          13,
+          0,
+          15,
+          0,
+          2,
+          5,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          0,
+          12,
+          0,
+          13,
+          13,
+          0,
+          13,
+          0,
+          12,
+          12,
+          12,
+          12,
+          0,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "17",
+              "stage": "7",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "15",
+              "stage": "7",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "14",
+              "stage": "7",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "13",
+              "stage": "7",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "12",
+              "stage": "7",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "3,4,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "11",
+              "stage": "7",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "3,4,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "10",
+              "stage": "7",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "3,4,2,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "9",
+              "stage": "7",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3,4,2,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "8",
+              "stage": "7",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "3,4,2,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "7",
+              "stage": "7",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "3,4,2,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "5",
+              "stage": "7",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,2,1,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "4",
+              "stage": "7",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,2,1,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "13",
+              "time": "3",
+              "stage": "7",
+              "at": "5",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,2,1,0,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 5,
+              "events": [
+                2,
+                1,
+                3,
+                4,
+                0,
+                5
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "14",
+              "time": "3",
+              "stage": "7",
+              "at": "5",
+              "checked": "true",
+              "who": "5",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "3,4,2,1,0,5",
+              "pins": "2,1,3,4,0,5",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "14",
+          "time": "3",
+          "stage": "7",
+          "at": "5",
+          "checked": "true",
+          "who": "5",
+          "panel": "map",
+          "index": "0",
+          "cursor": "5",
+          "found": "3,4,2,1,0,5",
+          "pins": "2,1,3,4,0,5",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 8/10 cleared",
+        "stateSHA256": "110f4dc3dc39540a795a2ee52e475157426b84ff4e36d6e0150da741b3ed893d"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 54,
+        "pressed": [
+          0,
+          2,
+          12,
+          0,
+          2,
+          14,
+          13,
+          0,
+          2,
+          14,
+          0,
+          2,
+          15,
+          0,
+          5,
+          14,
+          12,
+          0,
+          2,
+          15,
+          0,
+          2,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          12,
+          0,
+          12,
+          12,
+          12,
+          12,
+          0,
+          13,
+          0,
+          13,
+          13,
+          0,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "20",
+              "stage": "8",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "18",
+              "stage": "8",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "17",
+              "stage": "8",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "15",
+              "stage": "8",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "14",
+              "stage": "8",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "12",
+              "stage": "8",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "11",
+              "stage": "8",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "9",
+              "stage": "8",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "8",
+              "stage": "8",
+              "at": "4",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "7",
+              "stage": "8",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "6",
+              "stage": "8",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 1
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "4",
+              "stage": "8",
+              "at": "1",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "13",
+              "time": "3",
+              "stage": "8",
+              "at": "1",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0,1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 3,
+              "events": [
+                5,
+                4,
+                0,
+                1,
+                3,
+                2
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "14",
+              "time": "3",
+              "stage": "8",
+              "at": "1",
+              "checked": "true",
+              "who": "3",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "5,2,4,3,0,1",
+              "pins": "5,4,0,1,3,2",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "14",
+          "time": "3",
+          "stage": "8",
+          "at": "1",
+          "checked": "true",
+          "who": "3",
+          "panel": "map",
+          "index": "0",
+          "cursor": "1",
+          "found": "5,2,4,3,0,1",
+          "pins": "5,4,0,1,3,2",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· 9/10 cleared",
+        "stateSHA256": "c0a722d209138e5caefee193103a6bb665e37f03900e536bd7454cfe25679475"
+      },
+      {
+        "emulated": "standard",
+        "inputs": {
+          "pointer": 0,
+          "keyboard": 0
+        },
+        "presses": 63,
+        "pressed": [
+          0,
+          2,
+          15,
+          0,
+          13,
+          0,
+          2,
+          12,
+          0,
+          2,
+          14,
+          13,
+          0,
+          2,
+          14,
+          0,
+          2,
+          15,
+          0,
+          14,
+          12,
+          0,
+          2,
+          5,
+          4,
+          1,
+          7,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          0,
+          1,
+          6,
+          13,
+          13,
+          13,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          13,
+          13,
+          13,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          13,
+          0,
+          12,
+          12,
+          12,
+          0,
+          1,
+          8,
+          0
+        ],
+        "commands": [
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "1",
+              "time": "21",
+              "stage": "9",
+              "at": "1",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "1",
+              "found": "1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "2",
+              "time": "19",
+              "stage": "9",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 5
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "3",
+              "time": "16",
+              "stage": "9",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "1",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "4",
+              "time": "15",
+              "stage": "9",
+              "at": "5",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "5",
+              "found": "1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 2
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "5",
+              "time": "12",
+              "stage": "9",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1,5",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "6",
+              "time": "11",
+              "stage": "9",
+              "at": "2",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "2",
+              "found": "1,5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "7",
+              "time": "10",
+              "stage": "9",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,5,2",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "8",
+              "time": "9",
+              "stage": "9",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 3
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "9",
+              "time": "8",
+              "stage": "9",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "1,5,2,4",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "10",
+              "time": "7",
+              "stage": "9",
+              "at": "3",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "3",
+              "found": "1,5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 4
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "11",
+              "time": "6",
+              "stage": "9",
+              "at": "4",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "4",
+              "found": "1,5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "go",
+              "to": 0
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "12",
+              "time": "4",
+              "stage": "9",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "1,5,2,4,3",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "search"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "13",
+              "time": "3",
+              "stage": "9",
+              "at": "0",
+              "checked": "false",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "1,5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "check"
+            },
+            "browser": {
+              "phase": "playing",
+              "tick": "14",
+              "time": "2",
+              "stage": "9",
+              "at": "0",
+              "checked": "true",
+              "who": "-1",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "1,5,2,4,3,0",
+              "pins": "",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "file",
+              "who": 6,
+              "events": [
+                4,
+                1,
+                5,
+                2,
+                3,
+                0
+              ]
+            },
+            "browser": {
+              "phase": "won",
+              "tick": "15",
+              "time": "2",
+              "stage": "9",
+              "at": "0",
+              "checked": "true",
+              "who": "6",
+              "panel": "map",
+              "index": "0",
+              "cursor": "0",
+              "found": "1,5,2,4,3,0",
+              "pins": "4,1,5,2,3,0",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "tick": "15",
+          "time": "2",
+          "stage": "9",
+          "at": "0",
+          "checked": "true",
+          "who": "6",
+          "panel": "map",
+          "index": "0",
+          "cursor": "0",
+          "found": "1,5,2,4,3,0",
+          "pins": "4,1,5,2,3,0",
+          "ready": "true",
+          "online": false
+        },
+        "progress": "· Complete",
+        "stateSHA256": "6c4000caa4d4025497633d95f6a8b6d2d86c19dc11da27eae8fd11c8c3c82b46"
+      }
+    ],
+    "presses": 489,
+    "orders": 128
+  },
+  "cache": {
+    "entries": 19,
+    "corruptHash": "d9b5f2fe2df2159b8915db4cad7ad108343fe78c455ff509a7bfe933fe74632d",
+    "misses": [
+      {
+        "path": "src/cases.js",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      },
+      {
+        "path": "style.css",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      }
+    ],
+    "restored": [
+      {
+        "path": "src/cases.js",
+        "cached": "d5b866268ca0d564dd9dad518eda4c08d279093ab17e9047f666ffcb0bb6c6b9",
+        "served": "d5b866268ca0d564dd9dad518eda4c08d279093ab17e9047f666ffcb0bb6c6b9"
+      },
+      {
+        "path": "style.css",
+        "cached": "8a723d9ac57a0a4b10240dbad29fb860b2abc749bd4c017736392cba99b91f6e",
+        "served": "8a723d9ac57a0a4b10240dbad29fb860b2abc749bd4c017736392cba99b91f6e"
+      }
+    ],
+    "played": {
+      "phase": "playing",
+      "tick": "1",
+      "time": "13",
+      "stage": "0",
+      "at": "0",
+      "checked": "false",
+      "who": "-1",
+      "panel": "map",
+      "index": "0",
+      "cursor": "0",
+      "found": "0",
+      "pins": "",
+      "ready": "true",
+      "online": false
+    },
+    "savedProgressPreserved": true
+  },
+  "blocked": {
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 36,
+      "pressed": [
+        0,
+        2,
+        13,
+        0,
+        2,
+        5,
+        15,
+        0,
+        2,
+        12,
+        0,
+        2,
+        4,
+        1,
+        7,
+        13,
+        13,
+        13,
+        0,
+        1,
+        6,
+        13,
+        13,
+        0,
+        12,
+        12,
+        0,
+        13,
+        0,
+        13,
+        13,
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "1",
+            "time": "13",
+            "stage": "0",
+            "at": "0",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "0",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "2",
+            "time": "12",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "3",
+            "time": "11",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "check"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "4",
+            "time": "10",
+            "stage": "0",
+            "at": "3",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "5",
+            "time": "9",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "6",
+            "time": "8",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "7",
+            "time": "7",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "8",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "file",
+            "who": 3,
+            "events": [
+              3,
+              0,
+              1,
+              4
+            ]
+          },
+          "browser": {
+            "phase": "won",
+            "tick": "9",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "3",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "3,0,1,4",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "tick": "9",
+        "time": "6",
+        "stage": "0",
+        "at": "1",
+        "checked": "true",
+        "who": "3",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "0,3,4,1",
+        "pins": "3,0,1,4",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared · session only",
+      "advanced": {
+        "phase": "playing",
+        "tick": "0",
+        "time": "13",
+        "stage": "1",
+        "at": "1",
+        "checked": "false",
+        "who": "-1",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "",
+        "pins": "",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "f51cda08f43962bdccdd33faf0e0659ed4f2923919206e4142b19c3542e7a292"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "tick": "0",
+      "time": "14",
+      "stage": "0",
+      "at": "0",
+      "checked": "false",
+      "who": "-1",
+      "panel": "map",
+      "index": "0",
+      "cursor": "0",
+      "found": "",
+      "pins": "",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "quota": {
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 36,
+      "pressed": [
+        0,
+        2,
+        13,
+        0,
+        2,
+        5,
+        15,
+        0,
+        2,
+        12,
+        0,
+        2,
+        4,
+        1,
+        7,
+        13,
+        13,
+        13,
+        0,
+        1,
+        6,
+        13,
+        13,
+        0,
+        12,
+        12,
+        0,
+        13,
+        0,
+        13,
+        13,
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "1",
+            "time": "13",
+            "stage": "0",
+            "at": "0",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "0",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "2",
+            "time": "12",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "3",
+            "time": "11",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "check"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "4",
+            "time": "10",
+            "stage": "0",
+            "at": "3",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "5",
+            "time": "9",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "6",
+            "time": "8",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "7",
+            "time": "7",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "8",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "file",
+            "who": 3,
+            "events": [
+              3,
+              0,
+              1,
+              4
+            ]
+          },
+          "browser": {
+            "phase": "won",
+            "tick": "9",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "3",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "3,0,1,4",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "tick": "9",
+        "time": "6",
+        "stage": "0",
+        "at": "1",
+        "checked": "true",
+        "who": "3",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "0,3,4,1",
+        "pins": "3,0,1,4",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared · session only",
+      "advanced": {
+        "phase": "playing",
+        "tick": "0",
+        "time": "13",
+        "stage": "1",
+        "at": "1",
+        "checked": "false",
+        "who": "-1",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "",
+        "pins": "",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "f51cda08f43962bdccdd33faf0e0659ed4f2923919206e4142b19c3542e7a292"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "tick": "0",
+      "time": "14",
+      "stage": "0",
+      "at": "0",
+      "checked": "false",
+      "who": "-1",
+      "panel": "map",
+      "index": "0",
+      "cursor": "0",
+      "found": "",
+      "pins": "",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "malformed": {
+    "malformed": [
+      "-1",
+      "0",
+      "3e0",
+      "3.0",
+      "11",
+      "Infinity",
+      " 5",
+      "09",
+      "{\"unlocked\":10}",
+      "1\n",
+      "+1",
+      ""
+    ],
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 36,
+      "pressed": [
+        0,
+        2,
+        13,
+        0,
+        2,
+        5,
+        15,
+        0,
+        2,
+        12,
+        0,
+        2,
+        4,
+        1,
+        7,
+        13,
+        13,
+        13,
+        0,
+        1,
+        6,
+        13,
+        13,
+        0,
+        12,
+        12,
+        0,
+        13,
+        0,
+        13,
+        13,
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "1",
+            "time": "13",
+            "stage": "0",
+            "at": "0",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "0",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "2",
+            "time": "12",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "3",
+            "time": "11",
+            "stage": "0",
+            "at": "3",
+            "checked": "false",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "check"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "4",
+            "time": "10",
+            "stage": "0",
+            "at": "3",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "3",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "5",
+            "time": "9",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "6",
+            "time": "8",
+            "stage": "0",
+            "at": "4",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "4",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "go",
+            "to": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "7",
+            "time": "7",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "search"
+          },
+          "browser": {
+            "phase": "playing",
+            "tick": "8",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "-1",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "file",
+            "who": 3,
+            "events": [
+              3,
+              0,
+              1,
+              4
+            ]
+          },
+          "browser": {
+            "phase": "won",
+            "tick": "9",
+            "time": "6",
+            "stage": "0",
+            "at": "1",
+            "checked": "true",
+            "who": "3",
+            "panel": "map",
+            "index": "0",
+            "cursor": "1",
+            "found": "0,3,4,1",
+            "pins": "3,0,1,4",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "tick": "9",
+        "time": "6",
+        "stage": "0",
+        "at": "1",
+        "checked": "true",
+        "who": "3",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "0,3,4,1",
+        "pins": "3,0,1,4",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared",
+      "advanced": {
+        "phase": "playing",
+        "tick": "0",
+        "time": "13",
+        "stage": "1",
+        "at": "1",
+        "checked": "false",
+        "who": "-1",
+        "panel": "map",
+        "index": "0",
+        "cursor": "1",
+        "found": "",
+        "pins": "",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "f51cda08f43962bdccdd33faf0e0659ed4f2923919206e4142b19c3542e7a292"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "tick": "0",
+      "time": "13",
+      "stage": "1",
+      "at": "1",
+      "checked": "false",
+      "who": "-1",
+      "panel": "map",
+      "index": "0",
+      "cursor": "1",
+      "found": "",
+      "pins": "",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/main.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/cases.js",
+    "dist/src/main.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ]
+}
