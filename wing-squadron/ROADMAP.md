@@ -1,6 +1,6 @@
-# Solstice Wing (working title) — roadmap
+# Solstice Wing — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status** · Pass 1 candidate under Expedition Omega, Batch IV.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | WING_SQUADRON-001 | **Proposed backlog; not started** | One playable escort/scramble mission at fixed-tick simulation. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | WING_SQUADRON-001 | **Candidate** | Ten missions, free flight, wing orders, escorts, capital ships and branching encounters at a fixed tick rate. [Immutable module audit](PROVENANCE.md) · [Verification and recovery](docs/QUALIFICATION.md) |
 | Polish | WING_SQUADRON-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,10 +18,15 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original cinematic space fighter campaign with simulation independent from cutscene FPS.
 
-Provisional engine candidates: **flight, trajectory, airframe, cockpit-rig, render-lit**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
+The player can enter both routes of ten sorties with the same flight
+controls. A fixed 30 Hz simulation owns flight, enemy formations, escort
+orders, damage and gate crossings. Planets, sector skies, cockpit, music
+and mesh projection follow independently. See the [pilot guide](README.md).
+
+The separate polish pass should assess physical controllers, audio, aiming
+comfort, small-screen readability, close passes, thermal recovery and timing
+on the last two crossings. Repeat both campaign routes and installation
+recovery after any change.
 
 ## Acceptance and exclusions
 

@@ -23,8 +23,7 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "pinball",
   "survival-frontier",
   "tacticalresponse",
-  "voxel-sandbox",
-  "wing-squadron"
+  "voxel-sandbox"
 ]);
 const plannedGameSet=new Set(PLANNED_GAME_DIRECTORIES);
 const plannedFiles=['AGENTS.md','README.md','ROADMAP.md'];

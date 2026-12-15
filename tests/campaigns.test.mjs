@@ -13,13 +13,13 @@ import {ROUNDS, matchOptions} from '../strikepixel/src/league.js';
 import {validateSettings, DEFAULT_SETTINGS} from '../strikepixel/src/settings.js';
 
 test('all standalone copies of the campaign menu stay identical', async () => {
-  const copies=await Promise.all(['cyber-ninja','starward-signal','neon-apex','pinball','narc','strikepixel','platformer','shadow-raiders','urban-vigilante','stealth-dancer','fantasy-brawler','ninja-combat','bubble-rescue','rail-enforcers','coverfire','arena-fighter','street-duel','squadcommand','space-arena','star-rail','tower-defence','star-command-rts','combined-arms-rts','mech-rts','scenario-foundry','worldconquest','future-detective','kart-racer','need4speed2','bridge-command']
+  const copies=await Promise.all(['cyber-ninja','starward-signal','neon-apex','pinball','narc','strikepixel','platformer','shadow-raiders','urban-vigilante','stealth-dancer','fantasy-brawler','ninja-combat','bubble-rescue','rail-enforcers','coverfire','arena-fighter','street-duel','squadcommand','space-arena','star-rail','tower-defence','star-command-rts','combined-arms-rts','mech-rts','scenario-foundry','worldconquest','future-detective','kart-racer','need4speed2','bridge-command','wing-squadron']
     .map(slug=>readFile(new URL('../'+slug+'/src/tour.js',import.meta.url),'utf8')));
   assert.equal(new Set(copies).size,1);
 });
 
 test('all cartridges use the same safe update and reload policy',async()=>{
-  const sources=await Promise.all(['cyber-ninja','starward-signal','neon-apex','pinball','narc','strikepixel','platformer','shadow-raiders','urban-vigilante','stealth-dancer','fantasy-brawler','ninja-combat','bubble-rescue','rail-enforcers','coverfire','arena-fighter','street-duel','squadcommand','space-arena','star-rail','tower-defence','star-command-rts','combined-arms-rts','mech-rts','scenario-foundry','worldconquest','future-detective','kart-racer','need4speed2','bridge-command']
+  const sources=await Promise.all(['cyber-ninja','starward-signal','neon-apex','pinball','narc','strikepixel','platformer','shadow-raiders','urban-vigilante','stealth-dancer','fantasy-brawler','ninja-combat','bubble-rescue','rail-enforcers','coverfire','arena-fighter','street-duel','squadcommand','space-arena','star-rail','tower-defence','star-command-rts','combined-arms-rts','mech-rts','scenario-foundry','worldconquest','future-detective','kart-racer','need4speed2','bridge-command','wing-squadron']
     .map(async slug=>(await readFile(new URL('../'+slug+'/src/offline.js',import.meta.url),'utf8'))
       .replace("manifest.game!=='"+slug+"'","manifest.game!=='game'")));
   assert.equal(new Set(sources).size,1);

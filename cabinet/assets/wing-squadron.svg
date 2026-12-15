@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A white and orange Solstice fighter banks above the gas giant as two wingmates escort the seed ferry Lark towards sunrise">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="space" x1=".3" x2=".76" y2="1">
+      <stop stop-color="#07112d"/><stop offset=".46" stop-color="#462c6c"/><stop offset=".74" stop-color="#bc4977"/><stop offset="1" stop-color="#290f3a"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#ffffc3"/><stop offset=".18" stop-color="#ffc95e"/><stop offset=".48" stop-color="#ff7535" stop-opacity=".73"/><stop offset="1" stop-color="#e03465" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="night" cx=".34" cy=".77" r=".67">
+      <stop stop-color="#0c1139"/><stop offset=".59" stop-color="#092955"/><stop offset=".85" stop-color="#035a8e"/>
+      <stop offset=".97" stop-color="#28cdd8"/><stop offset="1" stop-color="#cdfff4"/>
+    </radialGradient>
+    <linearGradient id="hull" x1=".15" y1=".9" x2=".82" y2="0">
+      <stop stop-color="#9cb9d7"/><stop offset=".38" stop-color="#f8fffc"/><stop offset=".9" stop-color="#fff2c9"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <linearGradient id="paint" x1="0" y1=".9" x2=".92" y2="0">
+      <stop stop-color="#e53938"/><stop offset=".54" stop-color="#ff6725"/><stop offset="1" stop-color="#ffc044"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2=".85" y2=".41">
+      <stop stop-color="#122556"/><stop offset=".53" stop-color="#2770a1"/><stop offset=".73" stop-color="#62eafa"/><stop offset="1" stop-color="#fff5ae"/>
+    </linearGradient>
+    <linearGradient id="wake" x2="1" y2="0">
+      <stop stop-color="#42bfff" stop-opacity="0"/><stop offset=".77" stop-color="#68faff"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <radialGradient id="plume"><stop stop-color="white"/><stop offset=".35" stop-color="#b9ffff"/><stop offset=".67" stop-color="#33cffd" stop-opacity=".58"/><stop offset="1" stop-color="#456df9" stop-opacity="0"/></radialGradient>
+    <pattern id="stars" width="129" height="101" patternUnits="userSpaceOnUse" fill="#d9ecff">
+      <path d="M7 32h2v1H7ZM66 92h2v2h-2ZM13 75h3v2h-3ZM31 8h2v1h-2ZM96 51h1v2h-1ZM73 12h2v2h-2ZM60 68h1v1h-1Z"/>
+      <circle cx="112" cy="33" r="1.6"/><circle cx="29" cy="57" r="1.1"/>
+    </pattern>
+    <clipPath id="ocean"><circle cx="151" cy="669" r="533"/></clipPath>
+    <path id="glint" d="M0-12L2-2L15 0L2 2L0 12L-2 2L-15 0L-2-2Z" fill="#fff3cb"/>
+    <g id="thruster">
+      <path d="M-365 42L5-19V18Z" fill="url(#wake)"/>
+      <ellipse rx="25" ry="30" fill="#1a2f55" stroke="#7996bd" stroke-width="4"/>
+      <ellipse rx="20" ry="25" fill="#102443" stroke="#68eeff" stroke-dasharray="16 5" stroke-width="3"/>
+      <ellipse rx="48" ry="49" fill="url(#plume)"/>
+      <ellipse rx="13" ry="18" fill="#fff"/>
+      <path d="M0-6L-240 23L0 7Z" fill="url(#wake)"/>
+    </g>
+    <g id="wing">
+      <path d="M-18-7L-107 0L-17 0ZM-21 8L-118 23L-24 17Z" fill="url(#wake)"/>
+      <path d="M-12-10L-45-35L14-16L28-8L81-4L40 8L-6 36L-27 37L-7 17L-36 16L-19 0L-30-12Z" fill="url(#hull)" stroke="#07162f" stroke-width="2"/>
+      <path d="M-26-26L13-15L-10-12ZM-7 26L18 14L-5 33L-22 36ZM-25 14L-5-5L62-4L7 7Z" fill="#20d4e1"/>
+      <path d="M-23 4L-26-18L-8-4L-1 11L21 2L42 6L-32 18Z" fill="#136e9d"/>
+      <path d="M6-3L17-12L35-9L45-5Z" fill="#225882"/>
+      <circle cx="-20" cy="-6" r="5" fill="white"/><circle cx="-28" cy="13" r="5" fill="#afffff"/>
+    </g>
+  </defs>
+  <path fill="url(#space)" d="M0 0H800V450H0Z"/>
+  <path fill="#6a3f88" opacity=".55" d="M0 21L189 0L136 57L338 42L509 2L451 60L514 75L455 177L0 262Z"/>
+  <path fill="#a04585" d="M0 87L140 55L63 85L293 45L164 99L296 64L685 17L545 91L244 187L0 192Z"/>
+  <path fill="#ef7461" opacity=".42" d="M245 122L535 42L462 86L800 8V105L609 162L660 112Z"/>
+  <path fill="url(#stars)" d="M0 0H800V450H0Z"/>
+  <circle cx="666" cy="102" r="225" fill="url(#sun)"/>
+  <path fill="#ffbd6a" opacity=".59" d="M65 98L619 85L800 98L744 106L390 111Z"/>
+  <circle cx="666" cy="102" r="65" fill="#fffccb" stroke="#ffbb63" stroke-width="5"/>
+  <circle cx="666" cy="102" r="54" fill="#fffef1"/>
+  <path d="M394 106L635 101L800 104L678 108Z" fill="#fff7c2"/>
+  <path d="M597 78A73 73 0 0 1 680 30M729 60A76 76 0 0 1 742 117" fill="none" stroke="#ffeb97" stroke-width="4"/>
+  <circle cx="151" cy="669" r="533" fill="url(#night)" stroke="#78dfff" stroke-width="6"/>
+  <g clip-path="url(#ocean)" fill="none">
+    <path d="M-70 131Q285 280 624 354M-110 198Q80 297 513 391M-50 320L540 509" stroke="#629acc" stroke-width="25" opacity=".31"/>
+    <path d="M-36 150Q230 267 458 295M-79 238Q129 318 296 347M-20 360Q111 404 339 443" stroke="#84eff9" stroke-width="4" opacity=".4"/>
+    <path d="M-32 194L212 272M-30 268L262 360M-20 350L407 470" stroke="#8eede6" stroke-width="7" opacity=".19"/>
+  </g>
+  <g fill="none" stroke="#80eefa" transform="rotate(-15 160 291)">
+    <ellipse cx="245" cy="196" rx="652" ry="199" stroke-width="45" opacity=".41"/>
+    <ellipse cx="245" cy="196" rx="676" ry="211" stroke-width="6"/>
+    <ellipse cx="245" cy="196" rx="713" ry="234" stroke-width="17" opacity=".42"/>
+    <ellipse cx="245" cy="196" rx="692" ry="223" stroke-width="3"/>
+  </g>
+  <use href="#glint" transform="translate(42 39)"/><use href="#glint" transform="translate(460 43) scale(.6)"/>
+  <use href="#glint" transform="translate(732 252) scale(.75)"/>
+  <g transform="translate(538 63) rotate(-8)">
+    <path d="M-66 3L-19-1V4Z" fill="url(#wake)"/>
+    <path d="M-21-10L16-9L28-16L43-10L57-1L30 10L-25 9L-33 0Z" fill="#516086" stroke="#142144" stroke-width="2"/>
+    <path d="M-23-10L14-10L25-4L17 8H-20L-28-1Z" fill="#ff9f3f"/>
+    <path d="M-14-10L-11 7M-3-10L0 7M9-10L12 8" stroke="#64294a" stroke-width="2"/>
+    <path d="M16-9L27-15L42-10L50-4L31-3Z" fill="#fff6dd"/>
+    <path d="M-32-4H-27V4H-32Z" fill="#8affec"/>
+  </g>
+  <use href="#wing" transform="translate(139 88) rotate(-11) scale(1.15)"/>
+  <use href="#wing" transform="translate(413 92) rotate(-15) scale(.64)"/>
+  <!-- The player's twin nacelles, offset canopy and cantilevered fins. -->
+  <g transform="translate(385 218) rotate(-16) scale(.875)" stroke-linejoin="round">
+    <path d="M110-11L-98-147L-228-154L-126-63L-142-16L-54 9Z" fill="#303e69" stroke="#131632" stroke-width="6"/>
+    <path d="M118-16L-96-149L-208-150L-52-64Z" fill="url(#hull)"/>
+    <path d="M-63-121L-97-147L-211-149L-145-112Z" fill="url(#paint)"/>
+    <path d="M-113-131L-20-72L-80-99L-190-110Z" fill="#354967"/>
+    <path d="M-154-150L-235-165L-251-147L-201-131L-111-131Z" fill="#556286" stroke="#132748" stroke-width="3"/>
+    <path d="M-236-160L-151-145L-113-133L-223-146Z" fill="#d4f4ff"/>
+    <path d="M-135-80L-32-77L69-45L77-12L-188-3L-200-26Z" fill="url(#paint)" stroke="#2e2344" stroke-width="5"/>
+    <path d="M-129-66L-58-68L20-41L-119-47Z" fill="url(#hull)"/>
+    <path d="M-151-45L-203-149L-166-146L-40-41L-57-24Z" fill="url(#paint)" stroke="#20223d" stroke-width="4"/>
+    <path d="M-198-144L-174-140L-117-85L-173-99Z" fill="#fcf0c8"/>
+    <path d="M-182-63L-90-62L-60-23L-115 0L-204-7Z" fill="#46567a"/>
+    <path d="M-188-60L-106-58L-126-43L-197-39Z" fill="#93a7c4"/>
+    <use href="#thruster" transform="translate(-198 -30) scale(.89)"/>
+    <path d="M-141-24L-41-63L99-32L173-20L310 4L160 38L8 50L-142 28Z" fill="url(#hull)" stroke="#152246" stroke-width="5"/>
+    <path d="M-142-24L-85-32L29 20L121 28L279 8L152 41L-10 53L-140 26Z" fill="#58779c"/>
+    <path d="M-123 12L32 36L169 31L282 8L176 37L42 55L-118 28Z" fill="#182848"/>
+    <path d="M-60-53L-27-58L60 6L22 11ZM118-8L180-14L248-3L209 3Z" fill="url(#paint)"/>
+    <path d="M9-38L62-63L117-53L171-18L98-11L35-21Z" fill="url(#glass)" stroke="#142441" stroke-width="5"/>
+    <path d="M33-37L67-57L95-52L55-40ZM76-35L107-51L148-25Z" fill="#b7ffff"/>
+    <path d="M59-62L102-11M114-52L151-19" fill="none" stroke="#223e61" stroke-width="5"/>
+    <path d="M65 18L88 19M103 18L124 18M138 18L157 17" stroke="#69faff" stroke-width="6"/>
+    <path d="M-137-23L-83-29L-51 19L-108 47L-152 24Z" fill="#35415f" stroke="#14213a" stroke-width="4"/>
+    <use href="#thruster" transform="translate(-133 10) scale(.7)"/>
+    <path d="M171 23L10 191L-119 201L-65 107L-85 40L-22 12Z" fill="#2a3856" stroke="#0c1837" stroke-width="6"/>
+    <path d="M164 20L11 177L-107 193L-4 57Z" fill="url(#hull)"/>
+    <path d="M90 96L20 170L-103 191L-44 117Z" fill="url(#paint)"/>
+    <path d="M119 49L2 129L-11 151L25 134Z" fill="#5c7594"/>
+    <path d="M22 156L-142 190L-153 210L-76 217L68 172Z" fill="#30446b" stroke="#142248" stroke-width="4"/>
+    <path d="M-136 191L0 165L57 171L-93 195L-132 201Z" fill="#b9d7e6"/>
+    <path d="M-142 197L-127 199L-133 209L-145 208Z" fill="#ffcc50"/>
+    <path d="M-132 21L67 2L100 20L-47 96L-182 114L-201 69Z" fill="url(#paint)" stroke="#0b1c3b" stroke-width="6"/>
+    <path d="M-141 28L62 6L84 18L-62 42L-121 52Z" fill="url(#hull)"/>
+    <path d="M-95 77L67 29L-16 81L-124 97Z" fill="#aa2743"/>
+    <path d="M-193 46L-114 27L-74 60L-106 110L-196 116L-221 80Z" fill="#293d61" stroke="#122344" stroke-width="4"/>
+    <path d="M-192 45L-131 30L-103 34L-157 63L-204 70Z" fill="#799ec3"/>
+    <path d="M-167 41L-274-88L-229-92L-33 12L-53 40Z" fill="url(#paint)" stroke="#202346" stroke-width="5"/>
+    <path d="M-272-85L-229-88L-91-15L-217-43Z" fill="#ffb63a"/>
+    <path d="M-232-38L-177-30L-142-3L-209-13Z" fill="#fff4d2"/>
+    <path d="M-144 17L-69 16L-49 38L-107 40Z" fill="#405b83"/>
+    <path d="M-104 23L-87 33M-88 22L-71 32" stroke="#0c233e" stroke-width="5"/>
+    <use href="#thruster" transform="translate(-194 81) scale(1.19)"/>
+    <path d="M-364 88L-201 78L-197 84Z" fill="white"/>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080c24">
+<title>Solstice Wing · The Orchard Fleet</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../" aria-label="Return to Games2">‹ Games2</a>
+  <span>Orchard fleet</span>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="camera">Cockpit</button>
+  <button id="help">Guide</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <h1>Solstice Wing</h1>
+  <div><label>Sortie <select id="stage-choice"></select></label> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Fighter view. Drag to steer."></canvas>
+  <section id="dock">
+    <div id="briefing">
+      <small id="serial"></small>
+      <h2 id="name"></h2>
+      <p id="story"></p>
+      <p class="ice" id="rule"></p>
+      <ul><li><b>Dawn</b> <span id="east"></span></li><li><b>Dusk</b> <span id="west"></span></li></ul>
+    </div>
+    <div id="results" hidden aria-live="polite">
+      <small id="report"></small><h2 id="result"></h2>
+      <p id="reason"></p><p id="score"></p>
+    </div>
+    <div id="pit" hidden>
+      <small>Flight suspended</small><h2>Holding pattern</h2>
+      <p id="recap"></p>
+      <button id="resume" class="hot">Resume</button>
+      <button id="restart">Restart</button>
+      <button id="exit">Briefing</button>
+    </div>
+    <div id="launch">
+      <p id="record"></p>
+      <button id="advance" class="hot" hidden></button>
+      <button id="start" class="hot">Launch</button>
+      <button id="back" hidden>Briefing</button>
+    </div>
+  </section>
+  <section id="panel" hidden>
+    <div id="orders"><strong id="leg"></strong><span id="wing"></span><time id="timer"></time></div>
+    <div id="meters">
+      <label>Hull <span id="hull"></span></label>
+      <label>Shield <span id="shield"></span></label>
+      <label>Lark <span id="ferry"></span></label>
+      <label>Heat <span id="heat"></span></label>
+      <label>Boost <span id="charge"></span></label>
+    </div>
+    <div id="message"></div>
+    <div id="controls">
+      <div id="stick" aria-label="Drag to steer">✧</div>
+      <button data-fly="track">Track<kbd>T</kbd></button>
+      <button data-fly="fire">Fire<kbd>Space</kbd></button>
+      <button data-fly="boost">Boost<kbd>Shift</kbd></button>
+      <button data-fly="brake">Brake<kbd>S</kbd></button>
+      <button data-fly="next">Next<kbd>N</kbd></button>
+      <button data-fly="wing">Wing<kbd>W</kbd></button>
+      <button data-fly="flare"><span id="flare">Flare</span><kbd>F</kbd></button>
+    </div>
+    <p id="hint">Steer with arrows or drag. Hold Track and fire in bursts. Follow a gate to choose a route.</p>
+  </section>
+</section>
+<footer><span id="objective"></span><span id="offline">Checking installation…</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close" autofocus>Close</button>
+  <h2 id="guide">Flight manual</h2>
+  <p>Save the seed ferry Lark. Clear the scramble, cross one gate and clear the second group before time runs out. Stay within 3,800 m of Lark. If either of you falls, retry the sortie.</p>
+  <h3>01 · Turn and follow</h3>
+  <p>Use arrows, the left stick or drag on the view or star pad. You cruise automatically. Hold <b>Track</b> (T / LT) to steer towards your target. <b>Next</b> (N / X) cycles targets, including gates. The golden arrow points to contacts outside the view.</p>
+  <p><b>Boost</b> (Shift / RT) closes distance. Release to recharge. <b>Brake</b> (S / B) slows the fighter. Use C or LB to swap views.</p>
+  <h3>02 · Hold the line</h3>
+  <p>When the ring turns gold, hold <b>Fire</b> (Space / A) in short bursts. Release to cool. Full heat locks fire until cold. Clear a carrier’s escorts to drop its screen. At half strength it launches a spread.</p>
+  <p><b>Flare</b> (F / RB) clears all incoming bolts, including those headed for Lark. Your shield recharges out of fire except in the shadow of Half a Sun.</p>
+  <p><b>Wing</b> (W / Y) cycles orders. Cover stays near you. Strike follows your target. Guard defends Lark. Wingmates lost in the scramble stay down until the next sortie.</p>
+  <h3>03 · Cross the fork</h3>
+  <p>Dawn repairs up to 50 hull. Dusk fills shields. Hold Track to steer through the selected gate or cross either by hand. Both routes unlock the next sortie. Revisit the other route for a different encounter and dispatch.</p>
+  <p>P, Escape or Start pauses. In menus use ↑ ↓ to select an unlocked sortie, Enter / A to launch, resume or advance, R / Y to retry and B / pad B to return to briefing. Release all controller inputs after a pause or connection change.</p>
+  <p>Sound is optional. Local progress records clears and routes on this browser when storage is available.</p>
+</dialog>
+</body>
+</html>
