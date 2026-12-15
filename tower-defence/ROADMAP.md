@@ -1,38 +1,22 @@
-# Signal Bastion (working title) — roadmap
+# Signal Bastion roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The owner selected Signal Bastion for G2-EXPEDITION-II after [Astrolance #34](https://github.com/QSOLKCB/Games2/pull/34). The implementation follows the [accepted main revision](https://github.com/QSOLKCB/Games2/commit/03d10d6083d8baf397f0c87f4b1ffec827404135). The [tower defence concept](../docs/GAME_IDEAS.md) now spans ten islands.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Status | Evidence and remaining gate |
+| --- | --- | --- |
+| TOWER_DEFENCE-001 · Implementation | Candidate for owner review | [Play guide](README.md), [donor assessment](PROVENANCE.md), [qualification](docs/QUALIFICATION.md), [implementation PR](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+TOWER_DEFENCE-001). The owner reviews the game and registry addition before merge. |
+| TOWER_DEFENCE-002 · Dedicated polish | Deferred to the collection polish campaign after implementation merge | Separate PR with fresh gameplay, device, performance and offline evidence. Owner review and merge required. |
+| Initial release review | Pending | Both passes merged, required CI green, deployed preview verified, limitations recorded, owner playthrough from the cabinet and explicit release approval |
 
-**Inspiration reference:** Tower defence. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation scope
 
-## Implementation → Polish → Release Review
+Defend the lighthouse across 80 campaign waves or play Endless on an unlocked island. The ten maps combine multiple ground gates, an air route, five environmental rules and three difficulty settings. Six tower families share a brass budget. Upgrades, priorities, sales and route changes work between waves and in combat. Original Canvas sprites, synthesized stereo music and local campaign progress ship with the game.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | TOWER_DEFENCE-001 | **Proposed backlog; not started** | One map, three towers, timed waves and deterministic pathing. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | TOWER_DEFENCE-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+## Dedicated polish
 
-## Design and engineering scope
+- Observe first-time players at Sunwake Bay. Review the cost of changing a build, relay placement, late-game boss health, medic clusters, difficulty differences and the Endless curve.
+- Check finger occlusion, controller navigation, keyboard focus, text alternatives, target indicators and reduced motion on real devices. Refine terrain, animation, tower silhouettes, sound levels and music transitions after observation.
+- Measure route previews, first audio generation, frame pacing and memory during long, crowded battles on target hardware. Record device details and limitations.
+- Repeat campaign, interruption, restart, storage recovery and deterministic replay checks. Rebuild the full cabinet, compare earlier package identities, retest offline installation and verify the deployed preview after the approved merge.
 
-An original path-and-tower defence game with bounded enemy waves.
-
-Provisional engine candidates: **navigation, tilemap, combat2d, sprite2d**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Repository roadmap](../ROADMAP.md) · [Implementation-first policy](../docs/IMPLEMENTATION_FIRST.md) · [Development process](../docs/DEVELOPMENT_PROCESS.md)

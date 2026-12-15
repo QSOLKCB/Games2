@@ -34,6 +34,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Section Nine](squadcommand/README.md) | Ten island rescues with independent crew orders, linked switches, skiff escorts, defence and refits |
 | [Void Circuit](space-arena/README.md) | Ten orbital arenas with inertial flight, pulse reflections, shard collection, relay captures and three ace duels |
 | [Astrolance](star-rail/README.md) | Ten rail flights with branching routes, rescue pods, barrier timing and four three-phase flagships |
+| [Signal Bastion](tower-defence/README.md) | Defend ten island lighthouses across 80 waves with six tower families, changing routes and endless survival |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -151,8 +152,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Void Circuit (#21–#33)
-merged. Astrolance is the fourteenth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Astrolance (#21–#34)
+merged. Signal Bastion is the fifteenth implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

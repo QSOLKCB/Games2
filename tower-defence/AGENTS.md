@@ -1,13 +1,10 @@
-# Signal Bastion (working title) — agent rules
+# Signal Bastion engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [expedition schedule](../docs/IMPLEMENTATION_FIRST.md), [play guide](README.md), [local roadmap](ROADMAP.md), [original ideas](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Tower defence` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep TOWER_DEFENCE-001 focused on this cartridge and its cabinet integration. TOWER_DEFENCE-002 requires a separate polish PR after implementation merge. Release review remains an owner gate.
+- Keep simulation at 30 fixed steps per second. Preserve the population, queue, shot and effect limits in [game.js](src/game.js). Rendering, sound and devices must remain independent of authoritative state. Replay identical commands at identical ticks and check single settlement of each outcome.
+- Validate purchases and routes before committing state. After a build or sale, every gate and both endpoints of each moving ground raider’s current step must still reach the light. Test blocked routes and mid-wave edits against the [independent route checks](../tests/bastion-routes.test.mjs). Account for each brass charge, bounty, wave reward and refund exactly once.
+- Preserve pointer cancellation, neutral gamepad recovery, keyboard focus, reduced motion, the campaign storage key and the game’s own offline worker scope. Keep Endless separate from campaign unlocks.
+- Games2 owns the islands, combat rules, controls, artwork and music. Preserve [immutable dependencies and notices](PROVENANCE.md). Review engine changes separately. No commercial game assets or code, remote runtime dependencies, accounts, telemetry, advertising or payments.
+- Repeat [qualification](docs/QUALIFICATION.md) with ordinary campaign inputs, actual packaged Chromium play, offline restart, regression checks and package identity comparisons. Record failures and recoveries. Distinguish emulated devices from physical tests. Leave merge and release to the owner and deployment to the approved main workflow.

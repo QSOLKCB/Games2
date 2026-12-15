@@ -60,11 +60,14 @@ in #32 with ten squad missions covering rescue, escort, defence and
 reconnaissance. [Void Circuit](../space-arena/README.md) closed Batch I
 with ten orbital skirmishes and merged in #33.
 
-The owner selected [Astrolance](../star-rail/README.md) to open Batch II,
-The Strategic Frontier. This fourteenth candidate adds ten rail missions
-with route forks, rescues and four flagship encounters. No new ARCADE2
-imports. Nineteen further concepts remain. The owner reviews and merges
-each implementation before the next game branches from accepted main.
+[Astrolance](../star-rail/README.md) opened Batch II, The Strategic Frontier,
+with ten rail missions, rescues and four flagship encounters. It merged in #34.
+
+[Signal Bastion](../tower-defence/README.md) is the fifteenth candidate.
+Its ten islands use the pinned VANILLAJS navigation, clock and chip audio
+modules. The [donor assessment](../tower-defence/PROVENANCE.md) found no
+qualified ARCADE2 strategy modules to import. Eighteen further concepts
+remain. Each implementation needs owner review and merge.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.
