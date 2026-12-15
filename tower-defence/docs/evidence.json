@@ -1,0 +1,276 @@
+{
+  "baseline": "59d3e7755219e4724675920b6b3b64faacade11c6ac1a9f5e9fe4b64477802ae",
+  "site": "6080380d8f88a34312570fe659c95a9b7171ffcec01a8c5e52975b01b8853cda",
+  "files": 447,
+  "added": {
+    "slug": "tower-defence",
+    "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+    "manifestSHA256": "21f75486c377f7c747a6c6ed93c40957ece6ca6e45aa95fe33cf0cb7a1c55296",
+    "packageSHA256": "b31883eaf82c4bae57aede5b63d309b3da37494bd22081c227fe9f4d50ac9772",
+    "files": 22
+  },
+  "retained": [
+    {
+      "slug": "arena-fighter",
+      "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+      "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+      "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
+      "files": 22
+    },
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "space-arena",
+      "version": "66f9c42ab49827e4dd52902c2f2ccabb2f0321ec8132ef52e2c27c70806d8baf",
+      "manifestSHA256": "29f1763ff65cd882b6b1ddf0353cef53afec9939767e737e429841aaa0be9d23",
+      "packageSHA256": "ed3cae79bc5997200261186a6ba29e814cc0c02d7a076858b6087614467955cc",
+      "files": 22
+    },
+    {
+      "slug": "squadcommand",
+      "version": "f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86",
+      "manifestSHA256": "20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda",
+      "packageSHA256": "fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074",
+      "files": 26
+    },
+    {
+      "slug": "star-rail",
+      "version": "0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c",
+      "manifestSHA256": "5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd",
+      "packageSHA256": "1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46",
+      "files": 21
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "street-duel",
+      "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+      "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+      "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
+      "files": 25
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    }
+  ],
+  "campaign": [
+    {
+      "name": "Sunwake Bay",
+      "waves": 6,
+      "ticks": 4118,
+      "orders": 13,
+      "kills": 90,
+      "leaks": 0,
+      "brass": 239,
+      "integrity": 100,
+      "inputSHA256": "93604cd6f4b1ca70cd17b260064bf46057bfee2f18a83714eb6f657a9239e716",
+      "stateSHA256": "8d295b1324176828ee440f5ab0cf447116b7292549db4233dd760d5b281028cb"
+    },
+    {
+      "name": "Ochre Steps",
+      "waves": 6,
+      "ticks": 4166,
+      "orders": 13,
+      "kills": 96,
+      "leaks": 0,
+      "brass": 295,
+      "integrity": 100,
+      "inputSHA256": "38f4b556770b982a6b8160b47e545825f7e8188fc60c6a2e7ae174ed30be3704",
+      "stateSHA256": "c461e26543209f8b4235b0b47c4adc6ee481e5c564bd4734840af451f11764ef"
+    },
+    {
+      "name": "Pineglass",
+      "waves": 7,
+      "ticks": 4752,
+      "orders": 16,
+      "kills": 126,
+      "leaks": 0,
+      "brass": 295,
+      "integrity": 100,
+      "inputSHA256": "11f4dfc320620254dc1957f86043400329e158fd58b46c4ffb67f09ede57f046",
+      "stateSHA256": "23f854b6f618872688f7594146e4ad386628b32e73f014dea082e9aa899eb574"
+    },
+    {
+      "name": "White Narrows",
+      "waves": 7,
+      "ticks": 5095,
+      "orders": 17,
+      "kills": 133,
+      "leaks": 0,
+      "brass": 234,
+      "integrity": 100,
+      "inputSHA256": "6f2f017852a34f481a9058f00d705ef7dc7b2a0dd0183fc0fda70f96904fb371",
+      "stateSHA256": "9484b7e0f807b9fead8843b87c6ef8c0d2f27cade3ecc11e3e5e4cc48d2315b9"
+    },
+    {
+      "name": "Night Ferry",
+      "waves": 8,
+      "ticks": 3984,
+      "orders": 20,
+      "kills": 168,
+      "leaks": 0,
+      "brass": 293,
+      "integrity": 100,
+      "inputSHA256": "14e745c80bc69c9d8be6591383ae65e5c84d510f44ba433d2265439587e0c051",
+      "stateSHA256": "3d1935b3fd183e073c37ffa0d168aa60cef24f8bdcd4494becf29476d8d5864f"
+    },
+    {
+      "name": "Blue Kilns",
+      "waves": 8,
+      "ticks": 5291,
+      "orders": 21,
+      "kills": 176,
+      "leaks": 0,
+      "brass": 229,
+      "integrity": 100,
+      "inputSHA256": "81801f2c5801574d4c1e46216810f5c44c62067b56472d8499db26c16bef3dec",
+      "stateSHA256": "f0935e23e14fcc57b19dae20c2dc6072daa0b9df7e334ca4b0b825be50bdcbd4"
+    },
+    {
+      "name": "Sunken Court",
+      "waves": 9,
+      "ticks": 5550,
+      "orders": 23,
+      "kills": 216,
+      "leaks": 0,
+      "brass": 260,
+      "integrity": 100,
+      "inputSHA256": "418b30ad1c13679285c5ef36c3a168e6d6fea94ad049d82ab83b5bf6f86b1d6e",
+      "stateSHA256": "c196a965999d60c03c3c33b876bb3821c9195da28e2f3861c14d872f3bf6d1f5"
+    },
+    {
+      "name": "Rookery",
+      "waves": 9,
+      "ticks": 6345,
+      "orders": 23,
+      "kills": 225,
+      "leaks": 0,
+      "brass": 321,
+      "integrity": 100,
+      "inputSHA256": "e527dc98650f8690c137861044cea88b8340c943b6642080e8cc752479bc6790",
+      "stateSHA256": "118719a8ceab569e33f6e1ba71ccd0c6b64ebb2f106f5d180383db132ec2086e"
+    },
+    {
+      "name": "Crown Glacier",
+      "waves": 10,
+      "ticks": 7506,
+      "orders": 27,
+      "kills": 269,
+      "leaks": 1,
+      "brass": 349,
+      "integrity": 45,
+      "inputSHA256": "beacafa1814000211b56b0a6e49475b51e4e0a5dde7e414ea0f857986a68746b",
+      "stateSHA256": "7a2c46f4e36c5f1b6a855570c76549510948b92450372a252135ba0d1b52c744"
+    },
+    {
+      "name": "Last Meridian",
+      "waves": 10,
+      "ticks": 5990,
+      "orders": 28,
+      "kills": 280,
+      "leaks": 0,
+      "brass": 282,
+      "integrity": 100,
+      "inputSHA256": "58186a21255efbfb303fc338b2dcfd47832f3860db6b161395b10ffbeab47c1e",
+      "stateSHA256": "405bb119088f703dfad2cef794a2550731a577bc50494dd87d375a25b7c97209"
+    }
+  ]
+}

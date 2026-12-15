@@ -1,0 +1,890 @@
+{
+  "game": {
+    "slug": "tower-defence",
+    "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+    "manifestSHA256": "21f75486c377f7c747a6c6ed93c40957ece6ca6e45aa95fe33cf0cb7a1c55296",
+    "packageSHA256": "b31883eaf82c4bae57aede5b63d309b3da37494bd22081c227fe9f4d50ac9772",
+    "files": 22
+  },
+  "node": {
+    "runtime": "Node 22.18.0",
+    "ticksPerSecond": 30,
+    "caps": {
+      "towers": 48,
+      "enemies": 96,
+      "wave": 160,
+      "shots": 144,
+      "effects": 96
+    },
+    "battle": {
+      "map": "Sunwake Bay",
+      "difficulty": "calm",
+      "mode": "endless",
+      "phase": "lost",
+      "wave": 50,
+      "ticks": 37232,
+      "kills": 2928,
+      "leaks": 9,
+      "peaks": {
+        "towers": 48,
+        "enemies": 53,
+        "wave": 108,
+        "shots": 18,
+        "effects": 40
+      },
+      "wallMs": 204.604241,
+      "fullBoardStepMs": {
+        "minEnemies": 24,
+        "samples": 3442,
+        "median": 0.007699999999999818,
+        "p95": 0.010220000000003893,
+        "p99": 0.01535099999998124,
+        "max": 0.1206409999999778
+      },
+      "processBytes": {
+        "before": {
+          "rss": 46460928,
+          "heapUsed": 5368136
+        },
+        "sampledPeak": {
+          "rss": 62877696,
+          "heapUsed": 7779448
+        },
+        "after": {
+          "rss": 60837888,
+          "heapUsed": 7061816
+        },
+        "samplePeriodTicks": 128
+      }
+    },
+    "stability": {
+      "cycles": 1000,
+      "matchedReplays": 1000,
+      "won": 17,
+      "lost": 983,
+      "ticksPerPass": 827773,
+      "peaks": {
+        "towers": 3,
+        "enemies": 19,
+        "wave": 22,
+        "shots": 1,
+        "effects": 7
+      },
+      "fullTraceSHA256": "2b3325395a43abad96d871619b0b782fa4d4780350c14cee1df53b8bac8adacc",
+      "simulationTraceSHA256": "74fae396531805c10bfadfa1b17e759f181c7ab1e2961e09259403013d60bb67",
+      "wallMs": 2661.803624,
+      "processBytes": {
+        "before": {
+          "rss": 60837888,
+          "heapUsed": 7753808
+        },
+        "after": {
+          "rss": 71208960,
+          "heapUsed": 12734624
+        }
+      }
+    },
+    "processMaxRSSKiB": 71264
+  },
+  "bun": {
+    "runtime": "Bun 1.4.5",
+    "ticksPerSecond": 30,
+    "caps": {
+      "towers": 48,
+      "enemies": 96,
+      "wave": 160,
+      "shots": 144,
+      "effects": 96
+    },
+    "battle": {
+      "map": "Sunwake Bay",
+      "difficulty": "calm",
+      "mode": "endless",
+      "phase": "lost",
+      "wave": 50,
+      "ticks": 37232,
+      "kills": 2928,
+      "leaks": 9,
+      "peaks": {
+        "towers": 48,
+        "enemies": 53,
+        "wave": 108,
+        "shots": 18,
+        "effects": 40
+      },
+      "wallMs": 334.204518,
+      "fullBoardStepMs": {
+        "minEnemies": 24,
+        "samples": 3442,
+        "median": 0.007560000000012224,
+        "p95": 0.01254999999997608,
+        "p99": 0.017580000000009477,
+        "max": 0.40408000000002176
+      },
+      "processBytes": {
+        "before": {
+          "rss": 35303424,
+          "heapUsed": 1636352
+        },
+        "sampledPeak": {
+          "rss": 69828608,
+          "heapUsed": 8615936
+        },
+        "after": {
+          "rss": 66105344,
+          "heapUsed": 2083918
+        },
+        "samplePeriodTicks": 128
+      }
+    },
+    "stability": {
+      "cycles": 1000,
+      "matchedReplays": 1000,
+      "won": 17,
+      "lost": 983,
+      "ticksPerPass": 827773,
+      "peaks": {
+        "towers": 3,
+        "enemies": 19,
+        "wave": 22,
+        "shots": 1,
+        "effects": 7
+      },
+      "fullTraceSHA256": "39ec54deea96f6984e0d835c76163a67a56f5f9a30105de97df6285e085f1121",
+      "simulationTraceSHA256": "74fae396531805c10bfadfa1b17e759f181c7ab1e2961e09259403013d60bb67",
+      "wallMs": 4678.27253,
+      "processBytes": {
+        "before": {
+          "rss": 66105344,
+          "heapUsed": 2083918
+        },
+        "after": {
+          "rss": 79601664,
+          "heapUsed": 13666404
+        }
+      }
+    },
+    "processMaxRSSKiB": 79336
+  },
+  "browser": {
+    "chromium": "156.0.8078.4",
+    "scenario": "Sunwake Bay · Calm · Endless · 4×",
+    "viewport": [
+      1280,
+      850
+    ],
+    "offline": true,
+    "peak": 53,
+    "peakHeapSample": 7822820,
+    "waves": [
+      {
+        "wave": 1,
+        "ticks": 393,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 1,
+        "predictedPeak": 10,
+        "heapSample": 6505992,
+        "scriptMs": 0.8830000000000001,
+        "taskMs": 113.449
+      },
+      {
+        "wave": 2,
+        "ticks": 445,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 1,
+        "predictedPeak": 9,
+        "heapSample": 6707204,
+        "scriptMs": 0.6709999999999997,
+        "taskMs": 103.64099999999998
+      },
+      {
+        "wave": 3,
+        "ticks": 465,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 1,
+        "predictedPeak": 10,
+        "heapSample": 6957740,
+        "scriptMs": 0.9510000000000005,
+        "taskMs": 98.92100000000003
+      },
+      {
+        "wave": 4,
+        "ticks": 468,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 2,
+        "predictedPeak": 10,
+        "heapSample": 6986536,
+        "scriptMs": 0.6910000000000006,
+        "taskMs": 113.41299999999998
+      },
+      {
+        "wave": 5,
+        "ticks": 609,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 2,
+        "predictedPeak": 12,
+        "heapSample": 7053816,
+        "scriptMs": 0.791,
+        "taskMs": 133.1
+      },
+      {
+        "wave": 6,
+        "ticks": 581,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 3,
+        "predictedPeak": 13,
+        "heapSample": 7167212,
+        "scriptMs": 0.8139999999999953,
+        "taskMs": 123.919
+      },
+      {
+        "wave": 7,
+        "ticks": 642,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 3,
+        "predictedPeak": 14,
+        "heapSample": 7295392,
+        "scriptMs": 0.889999999999995,
+        "taskMs": 144.713
+      },
+      {
+        "wave": 8,
+        "ticks": 593,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 4,
+        "predictedPeak": 15,
+        "heapSample": 7553128,
+        "scriptMs": 0.8160000000000043,
+        "taskMs": 142.9800000000001
+      },
+      {
+        "wave": 9,
+        "ticks": 610,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 4,
+        "predictedPeak": 15,
+        "heapSample": 7608928,
+        "scriptMs": 0.794999999999997,
+        "taskMs": 145.55999999999992
+      },
+      {
+        "wave": 10,
+        "ticks": 694,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 5,
+        "predictedPeak": 15,
+        "heapSample": 7664944,
+        "scriptMs": 0.7040000000000033,
+        "taskMs": 152.03599999999983
+      },
+      {
+        "wave": 11,
+        "ticks": 521,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 6,
+        "predictedPeak": 16,
+        "heapSample": 7558508,
+        "scriptMs": 0.6970000000000032,
+        "taskMs": 130.40500000000011
+      },
+      {
+        "wave": 12,
+        "ticks": 517,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 6,
+        "predictedPeak": 16,
+        "heapSample": 7292496,
+        "scriptMs": 0.7629999999999998,
+        "taskMs": 195.28600000000006
+      },
+      {
+        "wave": 13,
+        "ticks": 518,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 7,
+        "predictedPeak": 18,
+        "heapSample": 7822820,
+        "scriptMs": 0.9370000000000073,
+        "taskMs": 190.11899999999991
+      },
+      {
+        "wave": 14,
+        "ticks": 537,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 7,
+        "predictedPeak": 20,
+        "heapSample": 5348840,
+        "scriptMs": 0.7140000000000063,
+        "taskMs": 175.33299999999974
+      },
+      {
+        "wave": 15,
+        "ticks": 549,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 8,
+        "predictedPeak": 23,
+        "heapSample": 5406592,
+        "scriptMs": 0.9129999999999971,
+        "taskMs": 175.106
+      },
+      {
+        "wave": 16,
+        "ticks": 509,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 8,
+        "predictedPeak": 26,
+        "heapSample": 5123012,
+        "scriptMs": 0.674999999999995,
+        "taskMs": 163.17899999999997
+      },
+      {
+        "wave": 17,
+        "ticks": 504,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 9,
+        "predictedPeak": 27,
+        "heapSample": 5464332,
+        "scriptMs": 0.7189999999999974,
+        "taskMs": 172.36799999999963
+      },
+      {
+        "wave": 18,
+        "ticks": 543,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 10,
+        "predictedPeak": 27,
+        "heapSample": 5667292,
+        "scriptMs": 1.0290000000000021,
+        "taskMs": 185.82399999999976
+      },
+      {
+        "wave": 19,
+        "ticks": 541,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 11,
+        "predictedPeak": 27,
+        "heapSample": 5562800,
+        "scriptMs": 0.7910000000000139,
+        "taskMs": 195.932
+      },
+      {
+        "wave": 20,
+        "ticks": 645,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 12,
+        "predictedPeak": 27,
+        "heapSample": 5108312,
+        "scriptMs": 1.0570000000000024,
+        "taskMs": 222.52399999999994
+      },
+      {
+        "wave": 21,
+        "ticks": 548,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 13,
+        "predictedPeak": 28,
+        "heapSample": 5155020,
+        "scriptMs": 0.7260000000000044,
+        "taskMs": 197.0340000000004
+      },
+      {
+        "wave": 22,
+        "ticks": 607,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 14,
+        "predictedPeak": 30,
+        "heapSample": 5286080,
+        "scriptMs": 0.8679999999999799,
+        "taskMs": 212.96500000000052
+      },
+      {
+        "wave": 23,
+        "ticks": 571,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 15,
+        "predictedPeak": 28,
+        "heapSample": 5678540,
+        "scriptMs": 0.7000000000000062,
+        "taskMs": 194.2959999999996
+      },
+      {
+        "wave": 24,
+        "ticks": 586,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 16,
+        "predictedPeak": 29,
+        "heapSample": 6679412,
+        "scriptMs": 0.7619999999999849,
+        "taskMs": 211.96500000000017
+      },
+      {
+        "wave": 25,
+        "ticks": 721,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 17,
+        "predictedPeak": 29,
+        "heapSample": 5382768,
+        "scriptMs": 1.0590000000000044,
+        "taskMs": 253.31799999999927
+      },
+      {
+        "wave": 26,
+        "ticks": 611,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 18,
+        "predictedPeak": 32,
+        "heapSample": 6062508,
+        "scriptMs": 0.8519999999999917,
+        "taskMs": 233.76399999999987
+      },
+      {
+        "wave": 27,
+        "ticks": 650,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 20,
+        "predictedPeak": 29,
+        "heapSample": 5416828,
+        "scriptMs": 0.8770000000000167,
+        "taskMs": 238.03100000000032
+      },
+      {
+        "wave": 28,
+        "ticks": 654,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 21,
+        "predictedPeak": 34,
+        "heapSample": 6056468,
+        "scriptMs": 0.9630000000000194,
+        "taskMs": 262.12899999999985
+      },
+      {
+        "wave": 29,
+        "ticks": 701,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 22,
+        "predictedPeak": 31,
+        "heapSample": 5499716,
+        "scriptMs": 1.1839999999999906,
+        "taskMs": 297.9139999999996
+      },
+      {
+        "wave": 30,
+        "ticks": 809,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 23,
+        "predictedPeak": 35,
+        "heapSample": 5020636,
+        "scriptMs": 1.1700000000000044,
+        "taskMs": 312.67099999999994
+      },
+      {
+        "wave": 31,
+        "ticks": 835,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 24,
+        "predictedPeak": 34,
+        "heapSample": 5581208,
+        "scriptMs": 1.1819999999999886,
+        "taskMs": 295.1790000000001
+      },
+      {
+        "wave": 32,
+        "ticks": 746,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 26,
+        "predictedPeak": 41,
+        "heapSample": 6724340,
+        "scriptMs": 0.7130000000000192,
+        "taskMs": 236.5560000000002
+      },
+      {
+        "wave": 33,
+        "ticks": 828,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 27,
+        "predictedPeak": 33,
+        "heapSample": 6701956,
+        "scriptMs": 0.8479999999999599,
+        "taskMs": 242.09299999999968
+      },
+      {
+        "wave": 34,
+        "ticks": 730,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 29,
+        "predictedPeak": 34,
+        "heapSample": 5852196,
+        "scriptMs": 1.0950000000000126,
+        "taskMs": 317.98200000000065
+      },
+      {
+        "wave": 35,
+        "ticks": 981,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 30,
+        "predictedPeak": 32,
+        "heapSample": 5896440,
+        "scriptMs": 1.568999999999987,
+        "taskMs": 407.2529999999999
+      },
+      {
+        "wave": 36,
+        "ticks": 792,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 32,
+        "predictedPeak": 38,
+        "heapSample": 6466540,
+        "scriptMs": 0.9099999999999664,
+        "taskMs": 293.0879999999991
+      },
+      {
+        "wave": 37,
+        "ticks": 881,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 33,
+        "predictedPeak": 36,
+        "heapSample": 7200720,
+        "scriptMs": 1.0890000000000066,
+        "taskMs": 332.12800000000084
+      },
+      {
+        "wave": 38,
+        "ticks": 900,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 35,
+        "predictedPeak": 43,
+        "heapSample": 6628972,
+        "scriptMs": 0.9129999999999971,
+        "taskMs": 320.83200000000113
+      },
+      {
+        "wave": 39,
+        "ticks": 914,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 37,
+        "predictedPeak": 39,
+        "heapSample": 6717148,
+        "scriptMs": 0.9689999999999976,
+        "taskMs": 353.7879999999998
+      },
+      {
+        "wave": 40,
+        "ticks": 1123,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 38,
+        "predictedPeak": 43,
+        "heapSample": 6964268,
+        "scriptMs": 1.3579999999999703,
+        "taskMs": 415.95599999999956
+      },
+      {
+        "wave": 41,
+        "ticks": 935,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 40,
+        "predictedPeak": 39,
+        "heapSample": 6327820,
+        "scriptMs": 0.9370000000000211,
+        "taskMs": 344.46500000000134
+      },
+      {
+        "wave": 42,
+        "ticks": 1055,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 41,
+        "predictedPeak": 44,
+        "heapSample": 6877352,
+        "scriptMs": 1.0709999999999886,
+        "taskMs": 395.5979999999997
+      },
+      {
+        "wave": 43,
+        "ticks": 999,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 43,
+        "predictedPeak": 38,
+        "heapSample": 6354956,
+        "scriptMs": 0.9970000000000256,
+        "taskMs": 372.9839999999989
+      },
+      {
+        "wave": 44,
+        "ticks": 1132,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 45,
+        "predictedPeak": 47,
+        "heapSample": 7624508,
+        "scriptMs": 1.0839999999999739,
+        "taskMs": 415.8340000000003
+      },
+      {
+        "wave": 45,
+        "ticks": 1198,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 47,
+        "predictedPeak": 41,
+        "heapSample": 5152424,
+        "scriptMs": 1.3580000000000259,
+        "taskMs": 409.06599999999924
+      },
+      {
+        "wave": 46,
+        "ticks": 1179,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 48,
+        "predictedPeak": 46,
+        "heapSample": 5862172,
+        "scriptMs": 1.0189999999999921,
+        "taskMs": 368.6519999999991
+      },
+      {
+        "wave": 47,
+        "ticks": 1042,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 48,
+        "predictedPeak": 40,
+        "heapSample": 5945460,
+        "scriptMs": 0.8850000000000247,
+        "taskMs": 364.5769999999988
+      },
+      {
+        "wave": 48,
+        "ticks": 1302,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 48,
+        "predictedPeak": 50,
+        "heapSample": 6010452,
+        "scriptMs": 1.1159999999999504,
+        "taskMs": 459.2130000000001
+      },
+      {
+        "wave": 49,
+        "ticks": 1103,
+        "phase": "playing",
+        "hp": 100,
+        "towers": 48,
+        "predictedPeak": 42,
+        "heapSample": 5653676,
+        "scriptMs": 1.0339999999999794,
+        "taskMs": 402.5949999999998
+      },
+      {
+        "wave": 50,
+        "ticks": 1215,
+        "phase": "lost",
+        "hp": 0,
+        "towers": 48,
+        "predictedPeak": 53,
+        "heapSample": 6057148,
+        "scriptMs": 1.1700000000000044,
+        "taskMs": 450.24299999999863
+      }
+    ],
+    "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+    "captureWave": 50,
+    "phase": "lost",
+    "ticks": 37232,
+    "kills": 2928,
+    "leaks": 9
+  },
+  "deviceRuns": {
+    "campaign": {
+      "verifiedOffline": [
+        "Signal Bastion offline 1 won 6 4118 90 100 239",
+        "Signal Bastion offline 2 won 6 4166 96 100 295",
+        "Signal Bastion offline 3 won 7 4752 126 100 295",
+        "Signal Bastion offline 4 won 7 5095 133 100 234",
+        "Signal Bastion offline 5 won 8 3984 168 100 293",
+        "Signal Bastion offline 6 won 8 5291 176 100 229",
+        "Signal Bastion offline 7 won 9 5550 216 100 260",
+        "Signal Bastion offline 8 won 9 6345 225 100 321",
+        "Signal Bastion offline 9 won 10 7506 269 45 349",
+        "Signal Bastion offline 10 won 10 5990 280 100 282"
+      ],
+      "terminal": "PASS 2026-12-15T10:01:01.788Z"
+    },
+    "keys": {
+      "verifiedOffline": [
+        "keys 1 4118 90 100",
+        "keys 2 4166 96 100",
+        "keys 3 4752 126 100",
+        "keys 4 5095 133 100",
+        "keys 5 3984 168 100",
+        "keys 6 5291 176 100",
+        "keys 7 5550 216 100",
+        "keys 8 6345 225 100",
+        "keys 9 7506 269 45",
+        "keys 10 5990 280 100"
+      ],
+      "terminal": "PASS keys 156.0.8078.4 2026-12-15T10:00:48.799Z"
+    },
+    "touch": {
+      "verifiedOffline": [
+        "touch 1 4118 90 100",
+        "touch 2 4166 96 100",
+        "touch 3 4752 126 100",
+        "touch 4 5095 133 100",
+        "touch 5 3984 168 100",
+        "touch 6 5291 176 100",
+        "touch 7 5550 216 100",
+        "touch 8 6345 225 100",
+        "touch 9 7506 269 45",
+        "touch 10 5990 280 100"
+      ],
+      "terminal": "PASS touch 156.0.8078.4 2026-12-15T10:01:03.951Z"
+    },
+    "pad": {
+      "verifiedOffline": [
+        "pad 1 4118 90 100",
+        "pad 2 4166 96 100",
+        "pad 3 4752 126 100",
+        "pad 4 5095 133 100",
+        "pad 5 3984 168 100",
+        "pad 6 5291 176 100",
+        "pad 7 5550 216 100",
+        "pad 8 6345 225 100",
+        "pad 9 7506 269 45",
+        "pad 10 5990 280 100"
+      ],
+      "terminal": "PASS pad 156.0.8078.4 2026-12-15T10:00:50.840Z"
+    }
+  },
+  "deviceChecks": [
+    "Signal Bastion keyboard, mouse, touch, cancellation, pad, speed, audio and 14 viewports passed",
+    "PASS 2026-12-15T09:57:57.342Z"
+  ],
+  "storage": [
+    "PASS cabinet online and offline play, priorities, upgrades, refunds, pause, restart and return",
+    "PASS nine malformed campaign values",
+    "PASS blocked storage, guide pause, temporary unlock and reload"
+  ],
+  "layout": {
+    "fonts": [
+      "default",
+      "DejaVu Sans"
+    ],
+    "sizes": 252,
+    "checks": 1008,
+    "screens": [
+      "Sunwake Bay selected tower",
+      "Last Meridian briefing"
+    ],
+    "issues": 0
+  },
+  "upgrade": {
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "urban-vigilante"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "result": "PASS"
+  },
+  "cache": {
+    "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+    "entries": 21,
+    "status": 503,
+    "removed": true,
+    "recovered": "994816b2a31561a11f67f95cd5d0922a8994e03651c7aca7c86e1a4511c396dd",
+    "play": {
+      "tick": 203,
+      "online": false
+    }
+  },
+  "negative": {
+    "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+    "report": {
+      "expanded": "AssertionError unexpected or missing published files\n+ actual - expected\n\n  [\n    'LICENSE',\n    'NOTICE'",
+      "omitted": "AssertionError unexpected or missing published files\n+ actual - expected\n... Skipped lines\n\n  [\n    'LICE",
+      "damaged": "AssertionError Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  [\n    ",
+      "forged": "AssertionError Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    engineCommit: 'd6d"
+    }
+  }
+}
