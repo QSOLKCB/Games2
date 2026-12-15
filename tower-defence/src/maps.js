@@ -1,0 +1,143 @@
+// SPDX-License-Identifier: Apache-2.0
+// Ground gates A, sky buoy W, lighthouse G, amplifier +, water ~, basalt #, trees T.
+export const WIDTH = 16, HEIGHT = 10;
+export const ISLANDS = {
+  lagoon: ['High tide', 'Ground raiders move 25% faster beside water.'],
+  mesa: ['Dust squall', 'During even waves, ground batteries lose 15% range.'],
+  alpine: ['Tailwind', 'Wings move 30% faster over the ice.'],
+  glade: ['Wild sap', 'Ground raiders recover health near trees.'],
+  dusk: ['Blackout', 'Every six seconds, unboosted towers slow for two seconds.'],
+};
+
+function island(name, biome, waves, story, rows) {
+  const tiles = rows.join('');
+  const starts = [...tiles].flatMap((t,i) => t === 'A' ? [i] : []);
+  if (rows.length !== HEIGHT || rows.some(r => r.length !== WIDTH || /[^.A+WG~#T]/.test(r)) ||
+      starts.length < 2 || tiles.split('G').length !== 2 || tiles.split('W').length !== 2)
+    throw Error('Invalid island ' + name);
+  return Object.freeze({name, biome, waves, story, tiles, starts:Object.freeze(starts),
+    goal:tiles.indexOf('G'), air:tiles.indexOf('W')});
+}
+
+export const MAPS = Object.freeze([
+  island('Sunwake Bay','lagoon',6,'Light the first lens before the mail boats lose the channel.',[
+    '~~~..TT..W..~~~~',
+    '~...#.......T..~',
+    'A.......+.#....~',
+    '...T.~~.....T...',
+    '~....~~.T....+..',
+    '~.+..#........G.',
+    '...T....#..+....',
+    'A.....+...T..#.~',
+    '~..#...T.......~',
+    '~~~~..~~~...~~~~',
+  ]),
+  island('Ochre Steps','mesa',6,'Hold the salt lift on its last ascent out of the quarry.',[
+    '#..A..##..W...~~',
+    '.....#...+....#~',
+    '.#...#..#...#...',
+    '.....+..#.....G.',
+    '..##....#..+....',
+    'A...+.....###...',
+    '..#...###.....#.',
+    '.....#...+..T...',
+    '~.#....T....#..~',
+    '~~...#....A...~~',
+  ]),
+  island('Pineglass','glade',7,'Keep the canopy radios singing until the survey team returns.',[
+    '~.TT.....A..TT.~',
+    '...T.~~....T...~',
+    'A....~~.T....+..',
+    '..T.+.....TT....',
+    '..T..TT.....T..W',
+    '.+....T.+......~',
+    '...T.....#..G..~',
+    '~~..TT.....+..~~',
+    '~......#..T....~',
+    '...A.TT...~~..~~',
+  ]),
+  island('White Narrows','alpine',7,'Protect a drifting icebreaker on the long north passage.',[
+    '~~~..T.W....~~~~',
+    'A.......#....T.~',
+    '...+..~....+...~',
+    '.T...~~~.#....~~',
+    '~~.#..~....~~.~~',
+    '~.....+...~~~..~',
+    '..###..#..+...G.',
+    '...T....T.......',
+    'A....~.....#....',
+    '~~..~~~..A....~~',
+  ]),
+  island('Night Ferry','dusk',8,'Guide the midnight ferry between two silent headlands.',[
+    '~...A..~..A....~',
+    '...#...~...T..#.',
+    '.T...+...+......',
+    '...##..T...#..T.',
+    'W....#.G...#....',
+    '.~...+...+....~.',
+    '.~.T...#...T..~.',
+    '....##...#......',
+    '..#........#....',
+    '~...A.~~~..A..~~',
+  ]),
+  island('Blue Kilns','lagoon',8,'Save the glassworks that grind the network’s replacement lenses.',[
+    '~~...A..~~..T..~',
+    '~.T.....~~....+.',
+    '....~.#...+..G..',
+    'A..~~.....#.....',
+    '..+~~~.~~....~..',
+    '....~..~~.T..~~.',
+    '~.T...+........A',
+    '~...#...~~.#+...',
+    '~~....T.~~....~~',
+    '~~~~..W....~~~~~',
+  ]),
+  island('Sunken Court','mesa',9,'Relight the well at the heart of the old signal school.',[
+    '..A..##..A...#..',
+    '.#..+....##.....',
+    '...#####...+.#..',
+    '...#..+..#...#.A',
+    '.+.#.G...#.###..',
+    '...#...+.#......',
+    '.T.###..##..+#..',
+    '......+....#....',
+    'W..#....##...T..',
+    '~~...#..A...#..~',
+  ]),
+  island('Rookery','glade',9,'Keep the roosting islands connected through the bloom.',[
+    '~~...T.W..T..A..',
+    '~..T.....+..T...',
+    '..G..TT......~..',
+    '...+.T..##..~~~.',
+    '.T....+..T..~~..',
+    '...TT..T.T....+A',
+    '~~..T.....+..TT.',
+    '~.+...TT..T.....',
+    '...T.....~~.TT..',
+    'A....#..A~~....~',
+  ]),
+  island('Crown Glacier','alpine',10,'Anchor the last repeater before the ice shelf breaks away.',[
+    '..A..~..A..~.T..',
+    '..#..~..#..~..+.',
+    '....+......~...A',
+    '~.TT...##.....#.',
+    '~...~.+...TT....',
+    'W...~~..G....~..',
+    '.#.....+..#..~..',
+    '..+..##..~..+..A',
+    'A..T.....~..#...',
+    '~~....~....T..~~',
+  ]),
+  island('Last Meridian','dusk',10,'Synchronise the ten lights and open the sea road home.',[
+    '~.A..~..W.....A~',
+    '....#...~.T..#..',
+    '.#....+.~..+....',
+    '...TT...#....~~.',
+    '.+..~..+..#.....',
+    'A...~...G..T...A',
+    '...#..#..+...#..',
+    '.T..+....~.T..+.',
+    '.....T...~......',
+    '~.A.....##...A.~',
+  ]),
+]);

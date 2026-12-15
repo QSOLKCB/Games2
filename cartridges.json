@@ -240,6 +240,18 @@
       "artwork": "cabinet/assets/star-rail.svg",
       "releaseLabel": "STAR_RAIL-001 · Playable preview",
       "order": 43
+    },
+    {
+      "slug": "tower-defence",
+      "title": "Signal Bastion",
+      "subtitle": "The Lighthouse Chain",
+      "description": "Keep ten island beacons burning. Divert ground convoys, cover the sky and spend brass on six tower families. Weather 80 campaign waves or see how long the last light holds in endless mode.",
+      "genre": "Tower defence",
+      "status": "playable",
+      "directory": "tower-defence",
+      "artwork": "cabinet/assets/tower-defence.svg",
+      "releaseLabel": "TOWER_DEFENCE-001 · Playable preview",
+      "order": 44
     }
   ]
 }

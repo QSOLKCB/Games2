@@ -78,13 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Astrolance — fourteenth expedition implementation candidate
+## Signal Bastion — fifteenth expedition implementation candidate
+
+[TOWER_DEFENCE-001 — Signal Bastion](tower-defence/ROADMAP.md) brings the
+first strategy campaign to Batch II. Build and upgrade six tower families on
+ten islands. Keep routes open for ground convoys and cover the air lane.
+The implementation awaits owner review. Polish and release remain separate.
+
+## Astrolance — fourteenth expedition implementation (merged PR #34)
 
 [STAR_RAIL-001 — Astrolance](star-rail/ROADMAP.md) opens G2-EXPEDITION-II,
 The Strategic Frontier. Protect ten evacuation lanes through asteroid fields,
 orbital arrays and industrial trenches. Choose repair or overdrive at each
-fork, recover stranded pilots and defeat four command ships. The implementation
-awaits owner review. Dedicated polish and release review remain separate.
+fork, recover stranded pilots and defeat four command ships.
+Dedicated polish and release review remain separate.
 
 ## Void Circuit — thirteenth expedition implementation (merged PR #33)
 

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e2941">
+  <title>Signal Bastion · Games2</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg viewBox="0 0 46 42" aria-hidden="true"><path fill="#ffc452" d="M0 7l16 5v5L0 20zm46 0-16 5v5l16 3zM21 0h4v4h-4z"/><path fill="#fff7d8" d="M16 8l7-5 7 5v2H16zm2 4h10v6H18zm-3 8h16v4H15zm3 6h10l3 10H15zM9 38h28v4H9z"/><path fill="#ff9152" d="M18 28l10-2 1 4-12 3z"/></svg>Signal <span>Bastion</span></h1>
+    <nav aria-label="Game">
+      <button id="sound" aria-pressed="false" title="Sound" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3z"/><path id="waves" d="m17 10 5 5m0-5-5 5"/></svg><span>Sound</span></button>
+      <button id="help" aria-label="Field guide" title="Field guide"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg><span>Field guide</span></button>
+      <a href="../" aria-label="Cabinet" title="Cabinet"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7m-6-7h17"/></svg><span>Cabinet</span></a>
+    </nav>
+  </header>
+  <section id="console" aria-label="Island defence">
+    <div id="status">
+      <div class="place"><span class="label" id="island"></span><strong id="name"></strong></div>
+      <div class="stats">
+        <div title="Lighthouse integrity"><svg viewBox="0 0 20 20"><path fill="#ff7668" d="M1 4h2V2h5v2h4V2h5v2h2v7h-2v2h-2v2h-2v2h-2v2H9v-2H7v-2H5v-2H3v-2H1Z"/></svg><b id="hp"></b></div>
+        <div title="Brass for building"><svg viewBox="0 0 20 20"><path fill="#ffb13b" d="M2 5h3V2h10v3h3v10h-3v3H5v-3H2z"/><path fill="#ffed91" d="M4 6h2V4h8v2H7v7H4z"/><path fill="#b56731" d="M9 9h4v4H9z"/></svg><b id="cash"></b></div>
+        <div><span class="label">Wave</span><b id="round"></b></div>
+      </div>
+    </div>
+    <div id="station">
+      <div id="map">
+        <canvas id="board" width="1024" height="640" tabindex="0" aria-label="Island grid. Arrows to move, 1 to 6 to choose a tower, Enter to build or inspect, Space to send a wave."></canvas>
+        <div id="curtain" hidden><strong>Paused</strong><button id="resume">Resume</button></div>
+      </div>
+      <aside>
+        <section id="brief">
+          <div class="label">Campaign <span id="progress"></span></div>
+          <h2 id="headline"></h2>
+          <select id="stage-choice" aria-label="Island"></select>
+          <p id="story"></p>
+          <strong id="objective"></strong>
+          <div class="choices">
+            <label>Mode<select id="mode"><option value="campaign">Campaign</option><option value="endless">Endless</option></select></label>
+            <label>Difficulty<select id="difficulty"><option value="calm">Calm</option><option value="normal" selected>Normal</option><option value="storm">Storm</option></select></label>
+          </div>
+          <button class="main" id="start">Start defence</button>
+          <button id="advance" hidden></button>
+        </section>
+        <section id="workshop" hidden>
+          <div class="label">Build towers <span id="count"></span></div>
+          <div id="tools"></div>
+          <div id="details">
+            <strong id="inspect"></strong>
+            <div id="hint"></div>
+            <div id="orders" hidden>
+              <button id="priority"></button>
+              <button id="upgrade"></button>
+              <button id="sell"></button>
+            </div>
+          </div>
+          <div id="forecast"></div>
+          <button class="main" id="wave">Send wave</button>
+        </section>
+      </aside>
+    </div>
+    <div id="bar">
+      <div id="message" role="status"></div>
+      <div id="buttons">
+        <button id="speed" title="Cycle simulation speed (F)">1×</button>
+        <button id="pause" title="Pause or resume (P)">Pause</button>
+        <button id="restart" title="Restart island (R)">Restart</button>
+        <button id="back" title="Return to briefing">Islands</button>
+      </div>
+    </div>
+  </section>
+  <footer><div><strong id="weather"></strong> <span id="climate"></span></div><span id="offline">Checking installation</span></footer>
+</main>
+<dialog id="guide">
+  <form method="dialog"><button>Close</button></form>
+  <h2>Field guide</h2>
+  <p>Keep the lighthouse lit. Choose a tower, then tap open ground. Build while a convoy is moving or take as long as you need between waves.</p>
+  <p><b>Read the island.</b> Red gates feed the sandy paths. Towers divert ground raiders. Every gate and every traveller needs a way through. Wings fly along the dotted line. Gold lightning pads boost fire rate by 25%.</p>
+  <p><b>Spend brass.</b> Kills and clears pay for towers. Select a tower to improve its power and reach twice, change its target priority or sell it for 70% of total cost, rounded down.</p>
+  <p><b>Know the fleet.</b> Swarms sprint ahead of scouts. Armor halves most damage. Medics repair nearby ships. Jammers slow towers within two tiles. A dreadnought costs 55 integrity if it gets through.</p>
+  <p><b>Choose a watch.</b> Calm adds 60 brass and reduces enemy health by 25%. Storm adds 20% health. Endless runs until the light goes out and leaves campaign progress untouched.</p>
+  <h3>Keyboard</h3>
+  <p>Arrows move · 1–6 choose · Enter starts, builds or selects · Esc clears · Space sends · U upgrades · T targets · X sells · F changes speed · P pauses · R restarts.</p>
+  <h3>Standard controller</h3>
+  <p>Stick or D-pad moves · bumpers choose · A starts, selects or upgrades · B clears · X sends · left trigger targets · right trigger sells · right stick click changes speed · Start pauses · Y restarts. Release all controls after a disconnect.</p>
+</dialog>
+</body>
+</html>
