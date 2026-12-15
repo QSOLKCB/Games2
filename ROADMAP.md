@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Deepwatch Bridge — twenty-fourth expedition implementation candidate
+## Solstice Wing — twenty-fifth expedition implementation candidate
 
-[BRIDGE_COMMAND-001 — Deepwatch Bridge](bridge-command/ROADMAP.md) continues
+[WING_SQUADRON-001 — Solstice Wing](wing-squadron/ROADMAP.md) will close
+Batch IV on acceptance. Fly ten sorties with Mica and Fenn to protect
+the seed ferry Lark. Choose the Dawn or Dusk gate for a different second
+encounter and dispatch in each sortie. Dedicated polish and owner release
+review remain separate.
+
+## Deepwatch Bridge — twenty-fourth expedition implementation (merged PR #44)
+
+[BRIDGE_COMMAND-001 — Deepwatch Bridge](bridge-command/ROADMAP.md) continued
 Batch IV with ten sectors of the Lumen Sea. Command the rescue ship Rill,
 intercept drifting ferries and share power between four officers as they
 escort civilian ships and investigate the missing Sounder. Dedicated polish

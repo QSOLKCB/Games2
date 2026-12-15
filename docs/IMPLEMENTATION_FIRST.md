@@ -124,11 +124,19 @@ geometry, handling and vehicle audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/b5320f08071954f5be2813da2c433e9c690294f8).
 Chromium played the deployed preview online and offline.
 
-[Deepwatch Bridge](../bridge-command/README.md) is the twenty-fourth
-implementation candidate. Its ten sectors combine crew orders, power
-routing, orbital rescues and civilian escorts. The
-[source record](../bridge-command/PROVENANCE.md) covers VANILLAJS orbital
-physics, time, math and chip audio. Nine concepts remain.
+[Deepwatch Bridge](../bridge-command/README.md) merged in #44. Its ten
+sectors combine crew orders, power routing, orbital rescues and civilian
+escorts. The [source record](../bridge-command/PROVENANCE.md) covers
+VANILLAJS orbital physics, time, math and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49614194652)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/b2b84582c9d64a35645120ead24c2f404e83273c).
+Chromium confirmed course orders and movement online and offline.
+
+[Solstice Wing](../wing-squadron/README.md) is the twenty-fifth
+implementation candidate and will close Batch IV on acceptance. Ten sorties
+offer two routes each, with free flight, wing orders and carrier encounters.
+The [source record](../wing-squadron/PROVENANCE.md) covers VANILLAJS flight,
+collision, math, time and chip audio. Eight concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

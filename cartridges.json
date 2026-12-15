@@ -360,6 +360,18 @@
       "artwork": "cabinet/assets/bridge-command.svg",
       "releaseLabel": "BRIDGE_COMMAND-001 · Playable preview",
       "order": 53
+    },
+    {
+      "slug": "wing-squadron",
+      "title": "Solstice Wing",
+      "subtitle": "The Orchard Fleet",
+      "description": "Escort the seed ferry Lark through ten sorties. Direct Mica and Fenn, break through carrier screens and choose the Dawn or Dusk gate for a different encounter and dispatch on every crossing.",
+      "genre": "Space flight",
+      "status": "playable",
+      "directory": "wing-squadron",
+      "artwork": "cabinet/assets/wing-squadron.svg",
+      "releaseLabel": "WING_SQUADRON-001 · Playable preview",
+      "order": 54
     }
   ]
 }

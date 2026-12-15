@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains twenty-nine prior previews and adds the Deepwatch Bridge implementation candidate. 9 rows remain unimplemented.
+The cabinet retains thirty prior previews and adds the Solstice Wing implementation candidate. 8 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -34,8 +34,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas | Carmen Sandiego-style investigation | FUTURE_DETECTIVE-001 merged (#41) · [roadmap](../future-detective/ROADMAP.md) |
 | 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 merged (#33) · [roadmap](../space-arena/ROADMAP.md) |
 | 25 | [`star-rail/`](../star-rail/README.md) | Astrolance | Star Wars: The Arcade Game | STAR_RAIL-001 merged (#34) · [roadmap](../star-rail/ROADMAP.md) |
-| 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge | Star Trek: Bridge Commander | BRIDGE_COMMAND-001 implementation candidate · [roadmap](../bridge-command/ROADMAP.md) |
-| 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
+| 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge | Star Trek: Bridge Commander | BRIDGE_COMMAND-001 merged (#44) · [roadmap](../bridge-command/ROADMAP.md) |
+| 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing | Wing Commander IV / Prophecy | WING_SQUADRON-001 implementation candidate · [roadmap](../wing-squadron/ROADMAP.md) |
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters | Mario Kart | KART_RACER-001 merged (#42) · [roadmap](../kart-racer/ROADMAP.md) |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay (working title) | MechWarrior | Unimplemented concept |
