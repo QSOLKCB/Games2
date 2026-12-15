@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cloudbound Rescue — Games2</title><link rel="stylesheet" href="./style.css"></head>
+<body><nav><a href="../">← Games2 cabinet</a></nav><main><header><h1>Cloudbound Rescue</h1><h2 id="stage-name">Dewdrop Harbor</h2></header>
+<section class="bar" aria-label="Campaign"><label for="stage-choice">Mission</label><select id="stage-choice"></select><span id="progress"></span><button id="advance" hidden>Next</button></section>
+<p id="objective"></p><canvas id="field" width="640" height="360" tabindex="0" aria-label="Cloudbound Rescue trapping platform game"></canvas>
+<p id="stats"></p><p id="message" aria-live="polite"></p>
+<div class="bar"><button id="start">Start</button><button id="pause" disabled>Pause</button><button id="restart" hidden>Restart</button><button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-pressed="false">Reduce motion</button></div>
+<section class="touch" aria-label="Touch controls"><div class="bar"><button data-control="left" aria-label="Move left">◀</button><button data-control="right" aria-label="Move right">▶</button><button data-control="jump">Jump</button><button data-control="drop">Drop</button><button data-control="cast">Cast</button><button data-control="release">Release</button></div></section>
+<p>A/D or arrows move · Space jump · S/↓ drop through ledges · J cast capsule · E hold to release at dock · P/Esc pause.</p>
+<p>Controller: stick/D-pad, south jump, down drop, west cast, north release. Simultaneous touch actions supported.</p>
+<p id="offline" data-state="checking">Checking offline installation…</p></main><script type="module" src="./src/app.js"></script></body></html>

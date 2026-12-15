@@ -26,6 +26,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Moonline](stealth-dancer/README.md) | Ten stealth missions across 65 rooftop sectors, 65 encrypted relays and Mote decoys |
 | [Relic Road](fantasy-brawler/README.md) | Ten mythic trials across 68 arenas, 20 Colossi and solo/local co-op |
 | [Lantern Strike](ninja-combat/README.md) | Ten missions through 79 arenas, 181 adversaries and 31 wardens; jumping, throwing and timed guard |
+| [Cloudbound Rescue](bubble-rescue/README.md) | Ten missions across 72 roosts with 263 creatures; capsule capture, one-way platforms and safe release |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
