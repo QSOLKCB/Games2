@@ -96,6 +96,18 @@
       "artwork": "cabinet/assets/shadow-raiders.svg",
       "releaseLabel": "SHADOW_RAIDERS-001 · Playable preview",
       "order": 31
+    },
+    {
+      "slug": "urban-vigilante",
+      "title": "City Reckoning",
+      "subtitle": "The Last Broadcast",
+      "description": "Secure ten urban missions across 75 streets. Use close strikes, limited arc pulses, guards and evasions, destroy pulse barriers and rescue civilians from 48 shelters.",
+      "genre": "Urban arcade action",
+      "status": "playable",
+      "directory": "urban-vigilante",
+      "artwork": "cabinet/assets/urban-vigilante.svg",
+      "releaseLabel": "URBAN_VIGILANTE-001 · Playable preview",
+      "order": 32
     }
   ]
 }

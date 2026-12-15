@@ -78,12 +78,21 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Shadow Raiders — second expedition candidate
+## City Reckoning — third expedition candidate
+
+[URBAN_VIGILANTE-001 — The Last Broadcast](urban-vigilante/ROADMAP.md): ten urban
+missions, 75 streets, 176 fictional adversaries and 48 civilian rescues. Close
+combat, arc pulses, destructible pulse barriers, supplies, guards and dodges.
+Single-player first; local co-op remains future scope. Package/browser CI and
+owner review pending; dedicated polish deferred.
+
+## Shadow Raiders — second expedition implementation (merged PR #22)
 
 [SHADOW_RAIDERS-001 — The Obsidian Regent](shadow-raiders/ROADMAP.md): ten original
 martial arts raids across 71 districts, five enemy classes, light and heavy attacks,
 guard/counter and dodge, relics and saved campaign progression. Package/browser CI
-and owner review pending; dedicated polish deferred. No new ARCADE2 source imported.
+and owner review were candidate gates; PR #22 is merged. Dedicated polish and
+initial release remain pending. No new ARCADE2 source imported.
 
 ## Spiral Spring — first expedition implementation (merged PR #21)
 
