@@ -228,6 +228,18 @@
       "artwork": "cabinet/assets/space-arena.svg",
       "releaseLabel": "SPACE_ARENA-001 · Playable preview",
       "order": 42
+    },
+    {
+      "slug": "star-rail",
+      "title": "Astrolance",
+      "subtitle": "The Evacuation Arc",
+      "description": "Fly through ten orbital battlefields. Tag rescue pods, break interceptor formations and choose between repairs and an elite route with lance overdrive. Time your barrier and crack the three cores of each flagship.",
+      "genre": "3D rail shooter",
+      "status": "playable",
+      "directory": "star-rail",
+      "artwork": "cabinet/assets/star-rail.svg",
+      "releaseLabel": "STAR_RAIL-001 · Playable preview",
+      "order": 43
     }
   ]
 }

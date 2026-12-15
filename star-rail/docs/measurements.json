@@ -1,0 +1,277 @@
+{
+  "game": {
+    "slug": "star-rail",
+    "version": "a18b4e9c91797dc69219fa6e5c6a7f9461010602a9b14c2fb7bdecad7b816052",
+    "manifestSHA256": "67fed1b031eef3af659f631b1123c10cea80e54adb00b35c8086393d2dc1eb8c",
+    "packageSHA256": "4c1dc30b9542c65329e5623d2636027cdb11bf7b2d9b181759be7397e04b2139",
+    "files": 21
+  },
+  "primaryCampaign": "evidence.json",
+  "touchOnly": {
+    "width": 375,
+    "height": 568,
+    "completed": 10,
+    "emulated": true,
+    "matchedPrimary": true
+  },
+  "directionalInput": {
+    "tick": 20385,
+    "decisions": 6799,
+    "intervals": 2398,
+    "pods": 30,
+    "kills": 484,
+    "score": 157200,
+    "intervalTicks": 3,
+    "emulatedGamepadMatchesKeyboard": true,
+    "flights": [
+      {
+        "stage": 0,
+        "name": "Sunward Run",
+        "phase": "won",
+        "tick": 1615,
+        "hp": 100,
+        "score": 10035,
+        "route": 1,
+        "pods": 3,
+        "kills": 30,
+        "decisions": 539,
+        "intervals": 120,
+        "stateDigest": "52cc54b7a2f23158c86c7f8a00aa8897dac57ba8cb0ed50d539de2f7cb9059f2"
+      },
+      {
+        "stage": 1,
+        "name": "Quartz Wake",
+        "phase": "won",
+        "tick": 1746,
+        "hp": 100,
+        "score": 11280,
+        "route": -1,
+        "pods": 3,
+        "kills": 39,
+        "decisions": 582,
+        "intervals": 152,
+        "stateDigest": "726aca2538e51894fca587c364806b3c20a3786b50a2fe02512d5ce96455359a"
+      },
+      {
+        "stage": 2,
+        "name": "The Harrow",
+        "phase": "won",
+        "tick": 1873,
+        "hp": 100,
+        "score": 15760,
+        "route": 1,
+        "pods": 3,
+        "kills": 40,
+        "decisions": 625,
+        "intervals": 190,
+        "stateDigest": "f7b8a9ca3f7c00e10fd0744c89272b596d44c656fd271a014bfe32060aff8e5e"
+      },
+      {
+        "stage": 3,
+        "name": "Copper Divide",
+        "phase": "won",
+        "tick": 1966,
+        "hp": 100,
+        "score": 13145,
+        "route": -1,
+        "pods": 3,
+        "kills": 48,
+        "decisions": 656,
+        "intervals": 191,
+        "stateDigest": "1bf1f3bae2fcb84a0bd366819cede78344a32efc5e12dedae43f6f6967a4f8ab"
+      },
+      {
+        "stage": 4,
+        "name": "Signal Bloom",
+        "phase": "won",
+        "tick": 1900,
+        "hp": 100,
+        "score": 16195,
+        "route": 1,
+        "pods": 3,
+        "kills": 56,
+        "decisions": 634,
+        "intervals": 207,
+        "stateDigest": "b4fd58749fe97420fd712a28923b615215f46cf687b94886c00a79627e52e331"
+      },
+      {
+        "stage": 5,
+        "name": "Sixfold Sun",
+        "phase": "won",
+        "tick": 2201,
+        "hp": 79,
+        "score": 16860,
+        "route": -1,
+        "pods": 3,
+        "kills": 52,
+        "decisions": 734,
+        "intervals": 257,
+        "stateDigest": "ce3af421e680e02c108a31835624b835f0a8637cbad2117ea0c4b63980052773"
+      },
+      {
+        "stage": 6,
+        "name": "Black Ice",
+        "phase": "won",
+        "tick": 1982,
+        "hp": 100,
+        "score": 19325,
+        "route": 1,
+        "pods": 3,
+        "kills": 65,
+        "decisions": 661,
+        "intervals": 267,
+        "stateDigest": "e1917299129a06e07ce48f5fb79ae66513cfe04462d2335699a1d2fa71a8855e"
+      },
+      {
+        "stage": 7,
+        "name": "Emberworks",
+        "phase": "won",
+        "tick": 2207,
+        "hp": 100,
+        "score": 17485,
+        "route": -1,
+        "pods": 3,
+        "kills": 54,
+        "decisions": 736,
+        "intervals": 310,
+        "stateDigest": "86e1489959e45a1738b155ac217ca741952c6085606de6bd1605ce93421b7be7"
+      },
+      {
+        "stage": 8,
+        "name": "Twin Horizon",
+        "phase": "won",
+        "tick": 2294,
+        "hp": 79,
+        "score": 19515,
+        "route": 1,
+        "pods": 3,
+        "kills": 49,
+        "decisions": 765,
+        "intervals": 332,
+        "stateDigest": "fc0d4320c56851e8b155222e46106f4ed21cce006d1c5855435ddf5057cda2d9"
+      },
+      {
+        "stage": 9,
+        "name": "The Last Arc",
+        "phase": "won",
+        "tick": 2601,
+        "hp": 32,
+        "score": 17600,
+        "route": -1,
+        "pods": 3,
+        "kills": 51,
+        "decisions": 867,
+        "intervals": 372,
+        "stateDigest": "af0c71d2fa766953d5d4a7cf4bf94202f2e8cb7ae61d100bf2ab2395646aca0a"
+      }
+    ]
+  },
+  "cacheRepair": {
+    "version": "a18b4e9c91797dc69219fa6e5c6a7f9461010602a9b14c2fb7bdecad7b816052",
+    "entries": 20,
+    "status": 503,
+    "removed": true,
+    "recovered": "4dd317732e26c717f356b2a5f6f461d6ff846adc5a560655ed3b6d6803d9f1fb",
+    "play": {
+      "tick": 8,
+      "online": false
+    }
+  },
+  "layouts": {
+    "stages": [
+      1,
+      10
+    ],
+    "fonts": [
+      "default",
+      "DejaVu Sans"
+    ],
+    "sizes": 252,
+    "checks": 1008
+  },
+  "soak": {
+    "cycles": 1000,
+    "routes": 20,
+    "interval": 12,
+    "ticks": 1966532,
+    "longest": 2514,
+    "decisions": 164375,
+    "rescues": 3000,
+    "kills": 52424,
+    "minHull": 54,
+    "minEnergy": 1,
+    "peak": {
+      "ships": 7,
+      "incoming": 5,
+      "effects": 6,
+      "cues": 3
+    },
+    "events": {
+      "fire": 203610,
+      "hit": 89778,
+      "burst": 56624,
+      "upgrade": 2500,
+      "gate": 3000,
+      "won": 1000,
+      "boss": 400,
+      "shield": 2544,
+      "damage": 1750
+    },
+    "traceSHA256": "76a536510af851f118db805127e837a2399d9f64422ad7f55cdc70f27413aa86"
+  },
+  "runtime": [
+    {
+      "runtime": "Node 22.18.0",
+      "platform": "linux",
+      "architecture": "x64",
+      "elapsedMs": 2424,
+      "heapBytes": {
+        "initial": 5128144,
+        "sampledPeak": 10089464,
+        "final": 8980112
+      },
+      "rssBytes": {
+        "initial": 46141440,
+        "sampledPeak": 65327104,
+        "final": 65327104
+      },
+      "processMaxRSSKiB": 63796
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "platform": "linux",
+      "architecture": "x64",
+      "elapsedMs": 1901,
+      "heapBytes": {
+        "initial": 1354752,
+        "sampledPeak": 8104960,
+        "final": 2712674
+      },
+      "rssBytes": {
+        "initial": 31477760,
+        "sampledPeak": 67121152,
+        "final": 59879424
+      },
+      "processMaxRSSKiB": 65804
+    }
+  ],
+  "canvas": {
+    "browser": "156.0.8078.4",
+    "method": "Headless Chromium, normal motion, 960 x 540 Canvas2D + complete RGBA readback every tenth simulation tick of missions 1, 2, 4, 6, 10 in a local package. Five uncached planet generation frames reported separately. No DOM or Web Audio timing. Concurrent qualification processes.",
+    "frames": 1008,
+    "boss": 90,
+    "ships": 6,
+    "nonInitial": 1003,
+    "rebuild": [
+      107.59999999403954,
+      154.80000001192093,
+      114.09999999403954,
+      91.40000000596046,
+      105.7000000178814
+    ],
+    "median": 3.2999999821186066,
+    "p95": 6,
+    "max": 18.400000005960464,
+    "maxHeap": 12700000
+  }
+}
