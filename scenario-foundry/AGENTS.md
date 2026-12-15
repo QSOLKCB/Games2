@@ -1,13 +1,10 @@
-# Scenario Foundry (working title) — agent rules
+# Scenario Foundry engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [repository policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md),
+[implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [ideas](../docs/GAME_IDEAS.md),
+[donors](../docs/DONOR_CATALOGUE.md), [game guide](README.md) and [roadmap](ROADMAP.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `StarCraft UMS WWII and paintball modes` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep SCENARIO_FOUNDRY-001 focused on this original game and necessary cabinet integration. Apply the owner's Omega conditions on the exact candidate and verify main and automatic Pages before advancing. Keep -002 and release review separate.
+- Keep scenarios declarative and bounded. Validate an entire design before installing, playing, saving or exporting. Never run imported code. Preserve campaign progress independently of custom play.
+- Use fixed command ticks and deterministic turn order. Keep presentation, audio and device clocks outside replay state. Exercise ordinary input in the packaged browser, including pause, cancellation, disconnect, restart, editor, offline and storage failures.
+- Preserve [immutable source records](PROVENANCE.md), notices, scope and licence. No upstream edits, unqualified labs, remote runtime dependencies, copied commercial material, accounts, advertising or paid features. Verify the standalone game before registration and compare every retained package. No manual deployment.

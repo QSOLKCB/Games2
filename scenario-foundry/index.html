@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12364b">
+<title>Scenario Foundry · The Tide Press</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="mark" viewBox="0 0 74 74" aria-hidden="true">
+      <circle fill="#ec612d" cx="36" cy="38" r="34"/><circle cx="36" cy="36" r="31" fill="#fff7df" stroke="#12364b" stroke-width="3"/>
+      <path d="M9 43q9-9 18 0t18 0 17 0l-6 12Q36 75 15 54" fill="#078a87"/>
+      <path d="M14 46q6-5 14 1t16 0 14 0" fill="none" stroke="#fff7df" stroke-width="3"/>
+      <path d="M36 9 41 24 56 29 41 34 36 49 30 34 15 29 30 24Z" fill="#ffc440" stroke="#12364b" stroke-width="3"/>
+      <circle fill="#12364b" cx="36" cy="29" r="4"/>
+    </svg>
+    <div><h1>Scenario Foundry</h1><strong class="kicker">The Tide Press</strong></div>
+    <nav><button id="sound" aria-pressed="false">♫ Sound</button><button id="help">How to play</button><a href="../">Cabinet ↗</a></nav>
+  </header>
+  <section class="desk">
+    <div id="atlas">
+      <div class="status"><strong id="plate"></strong><span id="round"></span><strong id="score"></strong></div>
+      <canvas id="board" width="960" height="760" tabindex="0" aria-label="Nine by seven chart. Use arrows and Enter or tap a tile." aria-describedby="message"></canvas>
+      <div id="caption"><span id="message" role="status"></span><b id="position"></b></div>
+    </div>
+    <aside>
+      <section id="campaign">
+        <div id="picker">
+          <label for="stage-choice" class="kicker">Campaign <span id="progress"></span></label>
+          <select id="stage-choice"></select>
+        </div>
+        <div id="brief">
+          <div id="illustration"><canvas width="640" height="180" id="cast" aria-hidden="true"></canvas></div>
+          <small id="edition" class="kicker"></small>
+          <h2 id="title"></h2>
+          <p id="story"></p>
+        </div>
+        <div id="mission">
+          <strong id="goal-name" class="kicker"></strong>
+          <b id="objective"></b>
+          <span id="weather"></span>
+        </div>
+        <div id="launch" class="stack">
+          <button id="advance" class="primary" hidden></button>
+          <button id="start" class="primary">Play</button>
+          <button id="workshop">✎ Make a scenario</button>
+        </div>
+        <div id="play" hidden>
+          <div id="crew"></div>
+          <p id="hint"></p>
+          <div class="row">
+            <button id="threat" aria-pressed="false">Danger</button>
+            <button id="pass" class="primary">End round</button>
+          </div>
+        </div>
+        <div id="paused" hidden>
+          <h2>Ink break</h2>
+          <button id="resume" class="primary">Resume</button>
+        </div>
+        <div id="manage" class="row">
+          <button id="pause">Pause</button>
+          <button id="restart">Restart</button>
+          <button id="back">Charts</button>
+        </div>
+      </section>
+      <section id="editor" hidden>
+        <div class="row"><strong class="kicker">Workshop</strong><button id="leave">Charts</button></div>
+        <label>Plate name<input id="name" maxlength="32" autocomplete="off"></label>
+        <div class="row">
+          <label>Objective<select id="goal"></select></label>
+          <label>Event<select id="event"></select></label>
+        </div>
+        <div class="row">
+          <label>Rounds<select id="rounds"></select></label>
+          <label>Interval<select id="period"></select></label>
+          <label>Holds<select id="quota"></select></label>
+        </div>
+        <div class="row"><label>Start with<select id="template"></select></label><button id="copy">Copy chart</button></div>
+        <div id="tools" aria-label="Tile palette"></div>
+        <p id="admission" role="status"></p>
+        <div class="row"><button id="undo">Undo tile</button><button id="test" class="primary">Playtest</button></div>
+        <div class="row"><button id="save">Save plate</button><button id="load">Load plate</button></div>
+        <details id="exchange">
+          <summary>Share offline · JSON</summary>
+          <label>Paste or copy a plate<textarea id="code" maxlength="1025" rows="5" spellcheck="false" autocomplete="off"></textarea></label>
+          <div class="row"><button id="ingest">Import</button><button id="share">Export</button></div>
+        </details>
+      </section>
+    </aside>
+  </section>
+  <footer><span id="shortcut">Arrows · Enter to play · E end round · P pause · R restart</span><span id="offline">Installing</span></footer>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <form method="dialog"><h2 id="guide-title">Field guide</h2><button autofocus>Close</button></form>
+  <p>Each printer makes one move or stamps in place per round. Pick a printer, then a teal dot. Hover or steer to preview the dashed ink pattern. Tap the selected printer to stay and print. The next available printer takes focus.</p>
+  <h3>Read the paper</h3>
+  <p>Hare moves four squares and prints a small cross. Squid moves two and prints lines three squares long. Bear moves two and prints a square including diagonals. Pools and plum ink cost two steps. Bear ignores water. Ink follows your path. Move onto a brass key to open all gates.</p>
+  <p>Land on gold seals to restore a chart. For guard jobs, splash more than half the seals teal and hold through the moth turn. On mail runs, land on a parcel and carry it to the striped post. Each courier holds one. Lost mail drops where the printer fell.</p>
+  <h3>Survive the moths</h3>
+  <p>End round gives up any unused moves. Each moth moves one square towards a printer or a guard plate, then takes a pip from an adjacent printer. Print over it to stun it for this turn. Hit it twice in the same turn to clear it. Danger shows possible reach, ignoring moving blockers.</p>
+  <p>Tailwind lets moths move up to two squares. Capturing a guard seal ends the move. High tide costs a pip on pools except for Bear. A new brood can hatch at unpainted or plum nests, up to the starting count. Repaint the eggs to block it.</p>
+  <h3>Controls</h3>
+  <p>Arrows or pad steer. Enter or A starts, resumes or confirms. Q or B cycles printers. 1–3 select Hare, Squid or Bear. D or left bumper toggles danger. E or X ends the round. P or Start pauses. R or Y restarts. Tab reaches page controls.</p>
+  <h3>Make a plate</h3>
+  <p>Use keyboard or touch in the workshop. Copy any chart, choose rules, select a tool and tap the grid. Paper erases. Test, save one plate locally or export text to copy. Replacing a draft or slot discards its old contents. A valid plate can still be impossible. Only winning a playtest marks it solved this session. No custom result unlocks the campaign.</p>
+</dialog>
+</body>
+</html>

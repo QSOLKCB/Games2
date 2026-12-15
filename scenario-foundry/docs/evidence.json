@@ -1,0 +1,284 @@
+{
+  "baseline": "9b21e1b6cf363670ccc480a1cd0458fad4ec571bce63cd0046614e9730e6da49",
+  "site": "28b3b1583c9100eadc7f216d014a94f4c0eba7e07f88e26a762c61a1fab41142",
+  "files": 544,
+  "added": {
+    "slug": "scenario-foundry",
+    "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
+    "manifestSHA256": "b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369",
+    "packageSHA256": "c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153",
+    "files": 22
+  },
+  "retained": [
+    {
+      "slug": "arena-fighter",
+      "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+      "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+      "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
+      "files": 22
+    },
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "combined-arms-rts",
+      "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
+      "manifestSHA256": "dc653e5ee75bae996fe411acf5d4d5a8c48b802e48864ea41f84c2a2674ddfb8",
+      "packageSHA256": "28bce8589da07a7330e43e7cf9170b57f4505fe78b0d4617352e3945bd3039ca",
+      "files": 24
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "mech-rts",
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "manifestSHA256": "bab2477ebd7b2d657c9c7b0a36d74e2ddb6424fe6e59d370a9bbe0fe29d4f978",
+      "packageSHA256": "ec61f01b6a475f8bd36470cfdd075e3628d542197f7aaedc698dc79154a6f9fb",
+      "files": 23
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "space-arena",
+      "version": "66f9c42ab49827e4dd52902c2f2ccabb2f0321ec8132ef52e2c27c70806d8baf",
+      "manifestSHA256": "29f1763ff65cd882b6b1ddf0353cef53afec9939767e737e429841aaa0be9d23",
+      "packageSHA256": "ed3cae79bc5997200261186a6ba29e814cc0c02d7a076858b6087614467955cc",
+      "files": 22
+    },
+    {
+      "slug": "squadcommand",
+      "version": "f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86",
+      "manifestSHA256": "20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda",
+      "packageSHA256": "fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074",
+      "files": 26
+    },
+    {
+      "slug": "star-command-rts",
+      "version": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13",
+      "manifestSHA256": "7b82d39f987a94125d32e11c795dc67ab87d2dc80244d97ecf711e66a6381552",
+      "packageSHA256": "ab286f6723507eb584fc341183e525fe1ad8236f6c059d6f4a00de9806fa008b",
+      "files": 24
+    },
+    {
+      "slug": "star-rail",
+      "version": "0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c",
+      "manifestSHA256": "5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd",
+      "packageSHA256": "1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46",
+      "files": 21
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "street-duel",
+      "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+      "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+      "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
+      "files": 25
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "tower-defence",
+      "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+      "manifestSHA256": "21f75486c377f7c747a6c6ed93c40957ece6ca6e45aa95fe33cf0cb7a1c55296",
+      "packageSHA256": "b31883eaf82c4bae57aede5b63d309b3da37494bd22081c227fe9f4d50ac9772",
+      "files": 22
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    }
+  ],
+  "campaign": [
+    {
+      "name": "First Impression",
+      "round": 4,
+      "tick": 11,
+      "score": 4,
+      "reason": "Chart restored",
+      "orders": 11,
+      "inputSHA256": "a84ea778e0f80a97e7abcf8f8e5ec01b65097664c34cf59df980438e7eebbc57",
+      "stateSHA256": "203c421533983dcff5b639d4e1424d33919573f4696c8fef66209f55bfd28878"
+    },
+    {
+      "name": "Lockkeeper",
+      "round": 6,
+      "tick": 22,
+      "score": 5,
+      "reason": "Chart restored",
+      "orders": 22,
+      "inputSHA256": "e97850de907b8ffaa0970b3eec1b19b213e8c5f8bda08bc95ae63ed5cc505b3c",
+      "stateSHA256": "b621816a5097bf58cc5263663762669e9eedd46ad0370b5a3e71fbb3631f747f"
+    },
+    {
+      "name": "Wet Edition",
+      "round": 3,
+      "tick": 9,
+      "score": 3,
+      "reason": "The colours held",
+      "orders": 9,
+      "inputSHA256": "7a1c5f858525ace3788f011d510d8a70b67adc2bc9078f1292790ca5d1551f82",
+      "stateSHA256": "276ad5a1f4664f61a541afff661c6c901462bb4c72639e6f356d136dc4cf4ca9"
+    },
+    {
+      "name": "The Lost Letters",
+      "round": 7,
+      "tick": 27,
+      "score": 2,
+      "reason": "Mail delivered",
+      "orders": 27,
+      "inputSHA256": "37a0916ca7835156f05d066569030e700a602109b8b105cd576ffecad1b22124",
+      "stateSHA256": "f20a7489ab7e83be3425aa64dd12b8f01265271467ad6faeb67cb1fd822731e7"
+    },
+    {
+      "name": "Blue Quarry",
+      "round": 8,
+      "tick": 30,
+      "score": 6,
+      "reason": "Chart restored",
+      "orders": 30,
+      "inputSHA256": "6e3ed93a348b4a0590074ae08a0903efe37efbd3b863211f1c578d9294e3f23d",
+      "stateSHA256": "18ae5a0e3ab452704e90ce27509e2dcb0a61d81dfe60f847630b0f8ce2184a47"
+    },
+    {
+      "name": "Four Corners",
+      "round": 7,
+      "tick": 21,
+      "score": 4,
+      "reason": "The colours held",
+      "orders": 21,
+      "inputSHA256": "1c26ca254f7cd95e95a75338872c6ce4d04c43ade6257b7a7e338a9b99a53bcd",
+      "stateSHA256": "653d28f4d175e174bea43713461b58f4828c4a1e85b8f0c8a1ae40519f4fb3a8"
+    },
+    {
+      "name": "Long Post",
+      "round": 10,
+      "tick": 38,
+      "score": 3,
+      "reason": "Mail delivered",
+      "orders": 38,
+      "inputSHA256": "6190b85fa308464736b24440d8794f1f4de05f1c2b9a39f1d7c921af10b9c1e9",
+      "stateSHA256": "82124f712c54cf9216edf5372ad3bcc6dd620af1c66614de90fb96a341d0f833"
+    },
+    {
+      "name": "The Ebb Almanac",
+      "round": 6,
+      "tick": 22,
+      "score": 8,
+      "reason": "Chart restored",
+      "orders": 22,
+      "inputSHA256": "fd1a8cc0a79891d2370d819ebed3604ba52d4640c68059b2677b9396216608d3",
+      "stateSHA256": "e5b51bfbcf55d9f967b3d46d7c3439a93a790490a06b83badfe8a7757a02246d"
+    },
+    {
+      "name": "Moth Parliament",
+      "round": 7,
+      "tick": 28,
+      "score": 5,
+      "reason": "The colours held",
+      "orders": 28,
+      "inputSHA256": "f5c10c7bdb4eb2c357d192ded8daef63e6c1fcf12c472ea658273c3d67047bce",
+      "stateSHA256": "07b12ddd5558ec43b4722ca42a7193f2c5e0650e06e04d9ecd6325ad627dab94"
+    },
+    {
+      "name": "The Tide Press",
+      "round": 12,
+      "tick": 47,
+      "score": 4,
+      "reason": "Mail delivered",
+      "orders": 47,
+      "inputSHA256": "3d9c41c82ce6f36570c047e5eeeb0f9ab69e4cd6fd6e3aabf5e57bf121d44e0e",
+      "stateSHA256": "b1b14e62b1e42c287ba7e70b1f497a6584e155958f9e9d1aa332c67930306825"
+    }
+  ]
+}

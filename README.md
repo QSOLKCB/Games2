@@ -38,6 +38,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Stellar Command](star-command-rts/README.md) | Lead one of two factions across ten sectors in beacon races, freight contracts, research missions and sieges |
 | [Frontline Works](combined-arms-rts/README.md) | Reopen the railway through ten flooded districts with mobile construction, ore convoys, steel mills and field repairs |
 | [Iron Citadel](mech-rts/README.md) | Design and refit a mech squad, link workshops to your Keep and hold the bells across ten sky islands |
+| [Scenario Foundry](scenario-foundry/README.md) | Stamp seals, defend colour plates and deliver mail across ten harbour charts, then design and playtest your own scenarios |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -155,8 +156,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Frontline Works (#21–#37)
-merged. Iron Citadel is the eighteenth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Iron Citadel (#21–#38)
+merged. Scenario Foundry is the nineteenth implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

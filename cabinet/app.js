@@ -23,6 +23,7 @@ const campaigns = new Map([
   ['star-command-rts', ['The Dawn Array', '10 sectors', 'Build a colony and race rival fleets to the uplinks.', 'Two doctrines · six unit types · skirmishes']],
   ['combined-arms-rts', ['The Copper March', '10 districts', 'Restore rail service from Slate Ferry to the coast.', 'Mobile Rigs · steel mills · forward Depots']],
   ['mech-rts', ['The Long Peal', '10 islands', 'Hold the bells from Dawn Anvil to the Last Peal.', '27 mech designs · heat tides · skirmishes']],
+  ['scenario-foundry', ['The Tide Press', '10 charts', 'Restore the harbour atlas and deliver the last letters.', 'Three printers · ink trails · scenario editor']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

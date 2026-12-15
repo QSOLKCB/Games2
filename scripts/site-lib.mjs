@@ -25,7 +25,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "narc",
   "need4speed2",
   "pinball",
-  "scenario-foundry",
   "survival-frontier",
   "tacticalresponse",
   "voxel-sandbox",
