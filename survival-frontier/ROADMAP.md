@@ -1,38 +1,21 @@
-# Farland (working title) — roadmap
+# Farland · Drift Almanac
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+This original survival game follows the [implementation-first schedule](../docs/IMPLEMENTATION_FIRST.md) and [Games2 development process](../docs/DEVELOPMENT_PROCESS.md). Its [original genre reference](../docs/GAME_IDEAS.md) remains preserved.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Identifier | Status and evidence |
+| --- | --- | --- |
+| Implementation | SURVIVAL_FRONTIER-001 | [Implementation candidate](https://github.com/QSOLKCB/Games2/pull/48) · [controls](README.md), [source review](PROVENANCE.md) and [qualification](docs/QUALIFICATION.md) |
+| Polish | SURVIVAL_FRONTIER-002 | Deferred until after implementation merge and scheduling of a separate owner-reviewed polish PR. |
+| Release review | Initial release | Pending both merges, green checks, deployed preview, documented limitations, owner cabinet playthrough and explicit release approval. |
 
-**Inspiration reference:** Survival games. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation
 
-## Implementation → Polish → Release Review
+Ten rescue routes and a seeded 30-day expedition share exploration, regrowing resources, shelter, storms, night hazards, food and water management and craftable supplies. A bounded local journal resumes Wild play. Maps cover 220 cells. Progress, best scores and the journal use separate local records. No network multiplayer or commerce.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | SURVIVAL_FRONTIER-001 | **Proposed backlog; not started** | One bounded biome, day-night hazard and survival objective. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | SURVIVAL_FRONTIER-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+The [source assessment](PROVENANCE.md) covers navigation, terrain, interactions, narrative and related local technology. The [checks](docs/QUALIFICATION.md) cover fixed updates, rejected inputs, conservation, pacing, replay, saves, offline gameplay and package integrity.
 
-## Design and engineering scope
+## Deferred work
 
-An offline survival sandbox with original ecology, resource systems and rescue goals.
+Observe new players discovering actions and planning trips. Review home-camp difficulty, late rescues, the weather cycle, nighttime contrast, small screens, physical controller comfort, cue balance and target-device frame times. Test overnight journal recovery with owners. Recheck all gameplay, progression, installation and cabinet gates after changes. Keep polish and release separate.
 
-Provisional engine candidates: **terrain, navigation, interactions, narrative**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Agent policy](AGENTS.md) · [Portfolio](../ROADMAP.md)

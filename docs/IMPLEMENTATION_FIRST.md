@@ -148,11 +148,18 @@ VANILLAJS geometry, collision, navigation, math, time and chip audio.
 The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49639106721)
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/2528a2875cfd2223ce300f262d321d5a255c9146).
 
-[Forge Frontier](../voxel-sandbox/README.md) is the twenty-seventh
-implementation candidate. Its ten Sunworks charts pair excavation and
-crafting with power routing. The creative workshop saves local worlds and
-supports offline file transfer. The [source record](../voxel-sandbox/PROVENANCE.md)
-covers VANILLAJS terrain, math, time and chip audio. Six concepts remain.
+[Forge Frontier](../voxel-sandbox/README.md) merged in #47. Its ten Sunworks
+charts pair excavation and crafting with power routing. The creative workshop
+saves local worlds and supports offline file transfer. The
+[source record](../voxel-sandbox/PROVENANCE.md) covers VANILLAJS terrain,
+math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49651912375)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/1a194d6e595e46cfe03b3f74de8de48a842d4297).
+
+[Farland](../survival-frontier/README.md) is the twenty-eighth implementation
+candidate. Its ten rescue routes and separate thirty-day expedition combine
+foraging, campcraft and changing weather. The [source record](../survival-frontier/PROVENANCE.md)
+covers VANILLAJS navigation, math, time and chip audio. Five concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 
