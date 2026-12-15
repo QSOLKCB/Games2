@@ -93,6 +93,9 @@ export function createControls({field,barrier,guide,state,launch,pause,restart})
     try { gamepad=Array.from(navigator.getGamepads?.()??[]).find(g=>g?.connected&&g.mapping==='standard'); }
     catch { /* Keyboard and pointer remain available. */ }
     if (!gamepad) {
+      // Disconnection is an interruption even on a paused/ready screen.
+      // Only a neutral sample from a connected pad may rearm its controls.
+      blocked=true;
       if (pad && playing()) pause();
       previous=[];
       pad=null;

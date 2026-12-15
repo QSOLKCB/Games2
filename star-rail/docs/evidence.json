@@ -1,12 +1,12 @@
 {
   "baseline": "4c6a48bacbe1e6e845673a18dea7e36bc36e8a4125dc6fc0fe6b4186de57f36c",
-  "site": "75b7e2068b64cbe9a2e36f330575df2d9dbaa18d1e022d419d7d0f335281ef9f",
+  "site": "59d3e7755219e4724675920b6b3b64faacade11c6ac1a9f5e9fe4b64477802ae",
   "files": 424,
   "added": {
     "slug": "star-rail",
-    "version": "a18b4e9c91797dc69219fa6e5c6a7f9461010602a9b14c2fb7bdecad7b816052",
-    "manifestSHA256": "67fed1b031eef3af659f631b1123c10cea80e54adb00b35c8086393d2dc1eb8c",
-    "packageSHA256": "4c1dc30b9542c65329e5623d2636027cdb11bf7b2d9b181759be7397e04b2139",
+    "version": "0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c",
+    "manifestSHA256": "5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd",
+    "packageSHA256": "1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46",
     "files": 21
   },
   "retained": [

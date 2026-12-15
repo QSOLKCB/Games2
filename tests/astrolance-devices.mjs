@@ -235,6 +235,26 @@ async function controller({page, direct}) {
   await hold();
   await hold([9]);
   assert.equal(await phase(page), 'playing');
+
+  // Disconnecting after pause and a neutral poll must rearm the latch too.
+  await hold();
+  await hold([9]);
+  const paused = await frozen(page);
+  await hold();
+  for (const button of [0,9,3]) {
+    await connect(false);
+    await page.clock.runFor(80);
+    await connect(true);
+    assert.deepEqual(await hold([button], [.9,0,0,0], 240), paused,
+      'reconnection while paused accepted held button '+button);
+    assert.deepEqual(await hold([], [.9,0,0,0]), paused, 'non-neutral stick rearmed the pad');
+    assert.deepEqual(await hold([0], [.9,0,0,0]), paused);
+    assert.deepEqual(await hold(), paused, 'neutral poll resumed without a press');
+  }
+  await hold([0]);
+  assert.equal(await phase(page), 'playing');
+  await hold();
+  assert.ok((await hold([0,1], [.9,-.65,0,0], 125)).reload > 0);
 }
 
 async function recovery({page, direct}) {

@@ -50,14 +50,14 @@ A separate software Canvas2D sample ran five full simulated missions with the pa
 
 ## Cabinet and build identity
 
-A fresh build of tree `92ff3b44f01d0068e2eb901541d4d19d0b04f349` matched the recovered 402-file Batch I manifest byte for byte. Its 258 root tests passed. On the candidate, 302 root, 28 Strike Pixel and 19 Circuit Vice tests passed in Node. Bun passed 61 overlapping checks. The 20-game build contains 424 files and 200 campaign stages. All 374 files from the earlier 19 game packages matched their accepted bytes, totalling 2,452,466 bytes. The new game contains 21 files totalling 145,423 bytes.
+A fresh build of tree `92ff3b44f01d0068e2eb901541d4d19d0b04f349` matched the recovered 402-file Batch I manifest byte for byte. Its 258 root tests passed. On the original candidate `e370b624e5b45e288f328e7eb0ba0e050c2eaf30`, 302 root, 28 Strike Pixel and 19 Circuit Vice tests passed in Node. Bun passed 61 overlapping checks. The 20-game build contains 424 files and 200 campaign stages. All 374 files from the earlier 19 game packages matched their accepted bytes, totalling 2,452,466 bytes. The original game package contains 21 files totalling 145,423 bytes. Its historical browser measurements and screenshots retain the original package identity in [measurements.json](measurements.json). The receipt and table below identify the corrected package.
 
 | Identity | SHA-256 |
 | --- | --- |
-| Worker version | `a18b4e9c91797dc69219fa6e5c6a7f9461010602a9b14c2fb7bdecad7b816052` |
-| Game manifest | `67fed1b031eef3af659f631b1123c10cea80e54adb00b35c8086393d2dc1eb8c` |
-| Game package | `4c1dc30b9542c65329e5623d2636027cdb11bf7b2d9b181759be7397e04b2139` |
-| Cabinet version | `75b7e2068b64cbe9a2e36f330575df2d9dbaa18d1e022d419d7d0f335281ef9f` |
+| Worker version | `0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c` |
+| Game manifest | `5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd` |
+| Game package | `1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46` |
+| Cabinet version | `59d3e7755219e4724675920b6b3b64faacade11c6ac1a9f5e9fe4b64477802ae` |
 
 To reproduce, build the accepted merge with `node scripts/build-site.mjs` in a separate checkout. Copy its `site/site-manifest.json` to `../base-site-manifest.json` relative to the candidate checkout. Use the [pinned development tools](../../docs/DEPLOYMENT.md) for the browser commands.
 
@@ -87,3 +87,12 @@ The first elite route could offer an upgrade after the lance was already capped.
 A local cabinet run on the superseded pre-chord build stopped with status 143 after the third sortie. That partial run is excluded. The corrected build ran separately.
 
 Software-driven play demonstrates reachability. Human balance, physical controllers, phone hardware and other browser engines remain unverified. Fast pilots can have quiet intervals between formations. Dedicated polish and release review remain separate. The [implementation PR](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+STAR_RAIL-001) records the exact candidate and hosted checks. Public preview verification follows the owner merge.
+
+
+## PR #34 review correction — controller reconnect while paused
+
+The original input adapter dropped its previous-button history on disconnect but left the neutral latch armed after a neutral poll on the paused screen. The new [mocked input regression](../../tests/astrolance-input.test.mjs) first failed on the original source (held A changed paused to playing). Disconnect now closes the latch regardless of phase. Only a connected neutral sample can rearm it. The test passes after the change: A, Start and Y cannot resume or restart on reconnect, a non-neutral stick cannot rearm the pad, a fresh press following neutral resumes, and ordinary aim/fire/barrier input recovers. The existing packaged [controller check](../../tests/astrolance-devices.mjs) also includes the paused/disconnected/held-button sequence.
+
+Executed locally on Node 24.24.0: 303/303 root tests, 28/28 Strike Pixel tests, 19/19 Circuit Vice tests; 1,000-flight soak with the identical trace SHA-256 above; source and workflow verification; full 20-game build and verification; screenshot digest verification. The evidence receipt was independently regenerated against the exact accepted #33 baseline (baseline manifest SHA-256 `dce458913ba97f434a6488ffeb33de4f703a9af98be7a9bb6ba20b76f536202a`); all 19 retained manifest/package identities and all ten campaign input/state digests are unchanged. The new package identities are in the updated table above.
+
+The local Playwright installation has no Chromium executable and cannot start a browser; Bun is unavailable. The additional browser regression is included in the existing hosted CI path but was not executed locally on this correction. The earlier device measurements remain historical rather than a new physical or browser qualification claim.
