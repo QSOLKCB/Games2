@@ -1,0 +1,1297 @@
+{
+  "implementation": "03d50d81fd30d4349fc0541a6705a4b7faf08b4c",
+  "package": {
+    "slug": "voxel-sandbox",
+    "version": "a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7",
+    "manifestSHA256": "9a69ad02b382dd5943f9cfc1492fc13926f8506b25bf9d23dec459054cc147f0",
+    "packageSHA256": "fb648631a67f0069ca9a3036586f110a08b727472f313a2ca6c36216216cf3cd",
+    "files": 22
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 1179603527,
+        "matched": 1000,
+        "won": 500,
+        "lost": 500,
+        "checkpoints": 15189,
+        "ticksPerPass": 244974,
+        "rejected": 10000,
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "controls": {
+          "up": 2589,
+          "left": 2813,
+          "right": 2796,
+          "down": 2428,
+          "raise": 2675,
+          "lower": 2383,
+          "turn": 6143,
+          "slice": 2098,
+          "dig": 43005,
+          "build": 44369,
+          "craft": 3831,
+          "next": 38973,
+          "scan": 4633,
+          "cycle": 3531,
+          "prev": 2166,
+          "select": 32500,
+          "point": 42017,
+          "idle": 6024
+        },
+        "creative": {
+          "worlds": 1000,
+          "ticks": 196689,
+          "dug": 34150,
+          "built": 33860,
+          "saves": 2000,
+          "biomes": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        "peak": {
+          "tick": 4785,
+          "score": 10225,
+          "bag": 4,
+          "powered": 18,
+          "saveBytes": 3179,
+          "occupied": 3072
+        },
+        "routes": [
+          {
+            "name": "Honey Wharf",
+            "tick": 9,
+            "score": 1450,
+            "dug": 1,
+            "built": 2,
+            "crafted": 1,
+            "energy": 6,
+            "inputSHA256": "7d2a3ac49bf87b6d87930310a1b0fbfb3a13a2814985ff6fc164b20d0f7d0c35",
+            "stateSHA256": "8c1261be40853ac7988650c0865ab8d566aaa312378a69dce778cdef22b97d34"
+          },
+          {
+            "name": "Mirror Quarry",
+            "tick": 17,
+            "score": 2375,
+            "dug": 4,
+            "built": 3,
+            "crafted": 2,
+            "energy": 5,
+            "inputSHA256": "76509357bb37b43181b64d677671ce44447c36ad13e2e873d973b6ab9dd735f6",
+            "stateSHA256": "83c531a3fb3109bb2938730660c1c8057b2f54d39fd13c245e5dbe55e75abe2d"
+          },
+          {
+            "name": "Larkspur Lift",
+            "tick": 20,
+            "score": 3525,
+            "dug": 3,
+            "built": 4,
+            "crafted": 2,
+            "energy": 7,
+            "inputSHA256": "c17e8af89665b9bb870f59e2b09789f30c7ac5277c2dd8842bc8372bf39469ca",
+            "stateSHA256": "e8fa6e53ebfcb4a9f00a3f72350cc1a56c06d6c44751df3d1dbc2a976b178c1b"
+          },
+          {
+            "name": "Split Harvest",
+            "tick": 27,
+            "score": 4450,
+            "dug": 5,
+            "built": 5,
+            "crafted": 3,
+            "energy": 6,
+            "inputSHA256": "c9e54538fac55b2f16bd0528114149a4135f65b8208028135910ec240e3c652e",
+            "stateSHA256": "681cfcfbae6c461a065a5dab2cc3370e5f2ea4e3014e4cadb29cdd9c706c1f8b"
+          },
+          {
+            "name": "Copper Hollow",
+            "tick": 37,
+            "score": 5225,
+            "dug": 6,
+            "built": 5,
+            "crafted": 3,
+            "energy": 3,
+            "inputSHA256": "a820f09629981ef1e963abed695e34ab034de1b25dfc9f88cb6c4af5778a81ee",
+            "stateSHA256": "8fc01d2fef50ea28217c17670c324ea0832f8bf8603f75df0a701ad3002d92de"
+          },
+          {
+            "name": "Deep Choir",
+            "tick": 32,
+            "score": 6450,
+            "dug": 6,
+            "built": 6,
+            "crafted": 3,
+            "energy": 6,
+            "inputSHA256": "58d61a1642262528676f998947f9315c51404ff9b9d1c3f52ad1424c68159548",
+            "stateSHA256": "da1b9606bc226784d2133a458808d7c3fbb53b72601232ee79fec1773458bb2a"
+          },
+          {
+            "name": "Glass Orchard",
+            "tick": 36,
+            "score": 7600,
+            "dug": 7,
+            "built": 6,
+            "crafted": 3,
+            "energy": 8,
+            "inputSHA256": "e527e954b4e460ee587bda3fe4123e90d3fda97ce9c3de0ebc477f3c731c46ac",
+            "stateSHA256": "d97966c8dc73b54c8150f3e85f2d23c9c28b1feb9cd28681d0ac52664b73ebb3"
+          },
+          {
+            "name": "Furnace Bend",
+            "tick": 56,
+            "score": 8225,
+            "dug": 10,
+            "built": 8,
+            "crafted": 4,
+            "energy": 3,
+            "inputSHA256": "8d1b40cd9b9bc1626d9d8b6347123b8d5418e7474bfdd85f88aa5bad2b537695",
+            "stateSHA256": "96b33ca3808b7e97a3e5095e2e8dead88caaea9338c33cd70805927c09cdc2b8"
+          },
+          {
+            "name": "Night Weave",
+            "tick": 69,
+            "score": 9225,
+            "dug": 10,
+            "built": 9,
+            "crafted": 5,
+            "energy": 3,
+            "inputSHA256": "391431c5b158501396aef04b44442018a5eb5e0d1a94c6c73906198ca57dc324",
+            "stateSHA256": "f67597891e84205b75c7101a947b97cbab3618804556622c163653019baa582d"
+          },
+          {
+            "name": "Crown of Day",
+            "tick": 96,
+            "score": 10225,
+            "dug": 16,
+            "built": 14,
+            "crafted": 7,
+            "energy": 3,
+            "inputSHA256": "55281e7dd607be15e8ff7d4884a6e07076d8c9ecd1cca82a8a5ecd1fb5492044",
+            "stateSHA256": "94f48bf121522dae8c046ecb47c0edf175bd8e3feb56f78fb422e62c151d7574"
+          }
+        ],
+        "commandSHA256": "7544aef0cea787af3ccca4e5bfdb81ecfdaf18ab3992860cba0298e03e721a50",
+        "stateSHA256": "2f263bafbd1c00243a9aa65eccb89a729f085feee09503946c25753fef53a591",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 1,
+          "stepMs": {
+            "count": 15200,
+            "p50": 0.0006699999999000283,
+            "p95": 0.002840000000105647,
+            "p99": 0.003680000000031214,
+            "max": 0.022370000000137225
+          },
+          "editMs": {
+            "count": 70224,
+            "p50": 0.0003299999998489511,
+            "p95": 0.0005300000000261207,
+            "p99": 0.0009399999999004649,
+            "max": 0.21665000000029977
+          },
+          "restoreMs": {
+            "count": 2000,
+            "p50": 0.45551000000023123,
+            "p95": 0.55753100000004,
+            "p99": 0.7439610000001267,
+            "max": 1.1100520000000031
+          }
+        },
+        "wallMs": 6791.4302800000005,
+        "processBytes": {
+          "before": {
+            "rss": 46604288,
+            "heapUsed": 5241288
+          },
+          "sampledPeak": {
+            "rss": 125308928,
+            "heapUsed": 56074720
+          },
+          "after": {
+            "rss": 125456384,
+            "heapUsed": 31026136
+          },
+          "samplePeriodTicks": 512
+        }
+      },
+      "processMaxRSSKiB": 123908
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 1179603527,
+        "matched": 1000,
+        "won": 500,
+        "lost": 500,
+        "checkpoints": 15189,
+        "ticksPerPass": 244974,
+        "rejected": 10000,
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "controls": {
+          "up": 2589,
+          "left": 2813,
+          "right": 2796,
+          "down": 2428,
+          "raise": 2675,
+          "lower": 2383,
+          "turn": 6143,
+          "slice": 2098,
+          "dig": 43005,
+          "build": 44369,
+          "craft": 3831,
+          "next": 38973,
+          "scan": 4633,
+          "cycle": 3531,
+          "prev": 2166,
+          "select": 32500,
+          "point": 42017,
+          "idle": 6024
+        },
+        "creative": {
+          "worlds": 1000,
+          "ticks": 196689,
+          "dug": 34150,
+          "built": 33860,
+          "saves": 2000,
+          "biomes": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ]
+        },
+        "peak": {
+          "tick": 4785,
+          "score": 10225,
+          "bag": 4,
+          "powered": 18,
+          "saveBytes": 3179,
+          "occupied": 3072
+        },
+        "routes": [
+          {
+            "name": "Honey Wharf",
+            "tick": 9,
+            "score": 1450,
+            "dug": 1,
+            "built": 2,
+            "crafted": 1,
+            "energy": 6,
+            "inputSHA256": "7d2a3ac49bf87b6d87930310a1b0fbfb3a13a2814985ff6fc164b20d0f7d0c35",
+            "stateSHA256": "8c1261be40853ac7988650c0865ab8d566aaa312378a69dce778cdef22b97d34"
+          },
+          {
+            "name": "Mirror Quarry",
+            "tick": 17,
+            "score": 2375,
+            "dug": 4,
+            "built": 3,
+            "crafted": 2,
+            "energy": 5,
+            "inputSHA256": "76509357bb37b43181b64d677671ce44447c36ad13e2e873d973b6ab9dd735f6",
+            "stateSHA256": "83c531a3fb3109bb2938730660c1c8057b2f54d39fd13c245e5dbe55e75abe2d"
+          },
+          {
+            "name": "Larkspur Lift",
+            "tick": 20,
+            "score": 3525,
+            "dug": 3,
+            "built": 4,
+            "crafted": 2,
+            "energy": 7,
+            "inputSHA256": "c17e8af89665b9bb870f59e2b09789f30c7ac5277c2dd8842bc8372bf39469ca",
+            "stateSHA256": "e8fa6e53ebfcb4a9f00a3f72350cc1a56c06d6c44751df3d1dbc2a976b178c1b"
+          },
+          {
+            "name": "Split Harvest",
+            "tick": 27,
+            "score": 4450,
+            "dug": 5,
+            "built": 5,
+            "crafted": 3,
+            "energy": 6,
+            "inputSHA256": "c9e54538fac55b2f16bd0528114149a4135f65b8208028135910ec240e3c652e",
+            "stateSHA256": "681cfcfbae6c461a065a5dab2cc3370e5f2ea4e3014e4cadb29cdd9c706c1f8b"
+          },
+          {
+            "name": "Copper Hollow",
+            "tick": 37,
+            "score": 5225,
+            "dug": 6,
+            "built": 5,
+            "crafted": 3,
+            "energy": 3,
+            "inputSHA256": "a820f09629981ef1e963abed695e34ab034de1b25dfc9f88cb6c4af5778a81ee",
+            "stateSHA256": "8fc01d2fef50ea28217c17670c324ea0832f8bf8603f75df0a701ad3002d92de"
+          },
+          {
+            "name": "Deep Choir",
+            "tick": 32,
+            "score": 6450,
+            "dug": 6,
+            "built": 6,
+            "crafted": 3,
+            "energy": 6,
+            "inputSHA256": "58d61a1642262528676f998947f9315c51404ff9b9d1c3f52ad1424c68159548",
+            "stateSHA256": "da1b9606bc226784d2133a458808d7c3fbb53b72601232ee79fec1773458bb2a"
+          },
+          {
+            "name": "Glass Orchard",
+            "tick": 36,
+            "score": 7600,
+            "dug": 7,
+            "built": 6,
+            "crafted": 3,
+            "energy": 8,
+            "inputSHA256": "e527e954b4e460ee587bda3fe4123e90d3fda97ce9c3de0ebc477f3c731c46ac",
+            "stateSHA256": "d97966c8dc73b54c8150f3e85f2d23c9c28b1feb9cd28681d0ac52664b73ebb3"
+          },
+          {
+            "name": "Furnace Bend",
+            "tick": 56,
+            "score": 8225,
+            "dug": 10,
+            "built": 8,
+            "crafted": 4,
+            "energy": 3,
+            "inputSHA256": "8d1b40cd9b9bc1626d9d8b6347123b8d5418e7474bfdd85f88aa5bad2b537695",
+            "stateSHA256": "96b33ca3808b7e97a3e5095e2e8dead88caaea9338c33cd70805927c09cdc2b8"
+          },
+          {
+            "name": "Night Weave",
+            "tick": 69,
+            "score": 9225,
+            "dug": 10,
+            "built": 9,
+            "crafted": 5,
+            "energy": 3,
+            "inputSHA256": "391431c5b158501396aef04b44442018a5eb5e0d1a94c6c73906198ca57dc324",
+            "stateSHA256": "f67597891e84205b75c7101a947b97cbab3618804556622c163653019baa582d"
+          },
+          {
+            "name": "Crown of Day",
+            "tick": 96,
+            "score": 10225,
+            "dug": 16,
+            "built": 14,
+            "crafted": 7,
+            "energy": 3,
+            "inputSHA256": "55281e7dd607be15e8ff7d4884a6e07076d8c9ecd1cca82a8a5ecd1fb5492044",
+            "stateSHA256": "94f48bf121522dae8c046ecb47c0edf175bd8e3feb56f78fb422e62c151d7574"
+          }
+        ],
+        "commandSHA256": "7544aef0cea787af3ccca4e5bfdb81ecfdaf18ab3992860cba0298e03e721a50",
+        "stateSHA256": "2f263bafbd1c00243a9aa65eccb89a729f085feee09503946c25753fef53a591",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 1,
+          "stepMs": {
+            "count": 15200,
+            "p50": 0.00046999999995023245,
+            "p95": 0.003150000000005093,
+            "p99": 0.00426000000015847,
+            "max": 0.43969099999958416
+          },
+          "editMs": {
+            "count": 70224,
+            "p50": 0.00016999999979816494,
+            "p95": 0.00030000000060681487,
+            "p99": 0.0009700000000520959,
+            "max": 0.46113100000002305
+          },
+          "restoreMs": {
+            "count": 2000,
+            "p50": 0.628240999999889,
+            "p95": 1.1738610000002154,
+            "p99": 1.3371110000000002,
+            "max": 1.9917820000000575
+          }
+        },
+        "wallMs": 8208.058795,
+        "processBytes": {
+          "before": {
+            "rss": 32604160,
+            "heapUsed": 1456128
+          },
+          "sampledPeak": {
+            "rss": 81424384,
+            "heapUsed": 15603836
+          },
+          "after": {
+            "rss": 74424320,
+            "heapUsed": 8061875
+          },
+          "samplePeriodTicks": 512
+        }
+      },
+      "processMaxRSSKiB": 79516
+    }
+  ],
+  "campaign": {
+    "mode": "keyboard",
+    "version": "a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7",
+    "tour": [
+      [
+        "Honey Wharf",
+        15,
+        1450,
+        1,
+        2,
+        1,
+        6
+      ],
+      [
+        "Mirror Quarry",
+        29,
+        2375,
+        4,
+        3,
+        2,
+        5
+      ],
+      [
+        "Larkspur Lift",
+        34,
+        3525,
+        3,
+        4,
+        2,
+        7
+      ],
+      [
+        "Split Harvest",
+        46,
+        4450,
+        5,
+        5,
+        3,
+        6
+      ],
+      [
+        "Copper Hollow",
+        64,
+        5225,
+        6,
+        5,
+        3,
+        3
+      ],
+      [
+        "Deep Choir",
+        55,
+        6450,
+        6,
+        6,
+        3,
+        6
+      ],
+      [
+        "Glass Orchard",
+        62,
+        7600,
+        7,
+        6,
+        3,
+        8
+      ],
+      [
+        "Furnace Bend",
+        97,
+        8225,
+        10,
+        8,
+        4,
+        3
+      ],
+      [
+        "Night Weave",
+        120,
+        9225,
+        10,
+        9,
+        5,
+        3
+      ],
+      [
+        "Crown of Day",
+        168,
+        10225,
+        16,
+        14,
+        7,
+        3
+      ]
+    ],
+    "audit": {
+      "keys": 418,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "touch": {
+    "mode": "touch",
+    "version": "a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7",
+    "tour": [
+      [
+        "Honey Wharf",
+        15,
+        1450,
+        1,
+        2,
+        1,
+        6
+      ],
+      [
+        "Mirror Quarry",
+        29,
+        2375,
+        4,
+        3,
+        2,
+        5
+      ],
+      [
+        "Larkspur Lift",
+        34,
+        3525,
+        3,
+        4,
+        2,
+        7
+      ],
+      [
+        "Split Harvest",
+        46,
+        4450,
+        5,
+        5,
+        3,
+        6
+      ],
+      [
+        "Copper Hollow",
+        64,
+        5225,
+        6,
+        5,
+        3,
+        3
+      ],
+      [
+        "Deep Choir",
+        55,
+        6450,
+        6,
+        6,
+        3,
+        6
+      ],
+      [
+        "Glass Orchard",
+        62,
+        7600,
+        7,
+        6,
+        3,
+        8
+      ],
+      [
+        "Furnace Bend",
+        97,
+        8225,
+        10,
+        8,
+        4,
+        3
+      ],
+      [
+        "Night Weave",
+        120,
+        9225,
+        10,
+        9,
+        5,
+        3
+      ],
+      [
+        "Crown of Day",
+        168,
+        10225,
+        16,
+        14,
+        7,
+        3
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 418,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "pad": {
+    "mode": "pad",
+    "version": "a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7",
+    "tour": [
+      [
+        "Honey Wharf",
+        24,
+        1450,
+        1,
+        2,
+        1,
+        6
+      ],
+      [
+        "Mirror Quarry",
+        46,
+        2375,
+        4,
+        3,
+        2,
+        5
+      ],
+      [
+        "Larkspur Lift",
+        54,
+        3525,
+        3,
+        4,
+        2,
+        7
+      ],
+      [
+        "Split Harvest",
+        73,
+        4450,
+        5,
+        5,
+        3,
+        6
+      ],
+      [
+        "Copper Hollow",
+        100,
+        5225,
+        6,
+        5,
+        3,
+        3
+      ],
+      [
+        "Deep Choir",
+        86,
+        6450,
+        6,
+        6,
+        3,
+        6
+      ],
+      [
+        "Glass Orchard",
+        97,
+        7600,
+        7,
+        6,
+        3,
+        8
+      ],
+      [
+        "Furnace Bend",
+        152,
+        8225,
+        10,
+        8,
+        4,
+        3
+      ],
+      [
+        "Night Weave",
+        187,
+        9225,
+        10,
+        9,
+        5,
+        3
+      ],
+      [
+        "Crown of Day",
+        261,
+        10225,
+        16,
+        14,
+        7,
+        3
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "devices": [
+    "{\"version\":\"a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Forge Frontier briefing, all rotations, touch picking, pause, guide, restart, workshop and result passed at 19 viewports",
+    "PASS devices"
+  ],
+  "lifecycle": [
+    "{\"version\":\"a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7\",\"mode\":\"lifecycle\",\"browser\":\"156.0.8078.4\"}",
+    "Offline loss, restart, Web Audio, picking, guide, blur, analog, held buttons, pagehide and reconnect passed 16",
+    "Creative touch cancellation, construction, slot restore, quota, invalid input and separate-profile offline transfer passed 3172",
+    "PASS lifecycle"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "b3c88bfcbdae75d0b854e38c70c096e3035552e65dda91ab821e25f79996ab9e",
+    "candidate": "634661697fc701363afa76c3ff1d15e6f12c8e334176d07790cc7b754f7194e9",
+    "installed": [
+      "arena-fighter",
+      "bridge-command",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "mech-sim",
+      "narc",
+      "need4speed2",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "wing-squadron",
+      "worldconquest"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bridge-command",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "mech-sim",
+      "narc",
+      "need4speed2",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "voxel-sandbox",
+      "wing-squadron",
+      "worldconquest"
+    ],
+    "result": "PASS",
+    "work": {
+      "tick": "2",
+      "stage": "0",
+      "phase": "playing",
+      "energy": "8",
+      "score": "0",
+      "x": "2",
+      "y": "4",
+      "z": "4",
+      "id": "7",
+      "rotation": "0",
+      "full": "true",
+      "free": "false",
+      "dug": "1",
+      "crafted": "1",
+      "built": "0",
+      "done": "0",
+      "lit": "0",
+      "seed": "401",
+      "cell": "0",
+      "dirty": "false",
+      "ready": "true"
+    }
+  },
+  "recovery": {
+    "picker": {
+      "blocked": [
+        0,
+        3
+      ],
+      "selected": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "missing-worker": {
+      "initialStatus": 404,
+      "played": {
+        "tick": "15",
+        "stage": "0",
+        "phase": "won",
+        "energy": "6",
+        "score": "1450",
+        "x": "8",
+        "y": "6",
+        "z": "8",
+        "id": "7",
+        "rotation": "0",
+        "full": "false",
+        "free": "false",
+        "dug": "1",
+        "crafted": "1",
+        "built": "2",
+        "done": "2",
+        "lit": "1",
+        "seed": "401",
+        "cell": "7",
+        "dirty": "false",
+        "ready": "true"
+      },
+      "next": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "cache": {
+      "entries": 21,
+      "corruptHash": "a44828916749351b9cf91caacfe4ed72822ee705c357de65208f0d25bd26d3f6",
+      "misses": [
+        {
+          "path": "src/world.js",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        },
+        {
+          "path": "style.css",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        }
+      ],
+      "restored": [
+        {
+          "path": "src/world.js",
+          "cached": "d80a7c111b3c5afd078324dbd7e276d13d736d7019d2d720125ac5bc3a2820a6",
+          "served": "d80a7c111b3c5afd078324dbd7e276d13d736d7019d2d720125ac5bc3a2820a6"
+        },
+        {
+          "path": "style.css",
+          "cached": "d4965a2073d52ca00b39cbb1d94b4fb1186102567f71500740def718b6c5dae9",
+          "served": "d4965a2073d52ca00b39cbb1d94b4fb1186102567f71500740def718b6c5dae9"
+        }
+      ],
+      "played": {
+        "tick": "15",
+        "stage": "0",
+        "phase": "won",
+        "energy": "6",
+        "score": "1450",
+        "x": "8",
+        "y": "6",
+        "z": "8",
+        "id": "7",
+        "rotation": "0",
+        "full": "false",
+        "free": "false",
+        "dug": "1",
+        "crafted": "1",
+        "built": "2",
+        "done": "2",
+        "lit": "1",
+        "seed": "401",
+        "cell": "7",
+        "dirty": "false",
+        "ready": "true"
+      },
+      "best": "99999",
+      "savedProgressPreserved": true
+    },
+    "blocked": {
+      "played": {
+        "tick": "15",
+        "stage": "0",
+        "phase": "won",
+        "energy": "6",
+        "score": "1450",
+        "x": "8",
+        "y": "6",
+        "z": "8",
+        "id": "7",
+        "rotation": "0",
+        "full": "false",
+        "free": "false",
+        "dug": "1",
+        "crafted": "1",
+        "built": "2",
+        "done": "2",
+        "lit": "1",
+        "seed": "401",
+        "cell": "7",
+        "dirty": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "tick": "0",
+        "stage": "0",
+        "phase": "briefing",
+        "energy": "10",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "7",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "401",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 1450 · session only",
+      "restoredRecord": "No score · session only"
+    },
+    "quota": {
+      "played": {
+        "tick": "15",
+        "stage": "0",
+        "phase": "won",
+        "energy": "6",
+        "score": "1450",
+        "x": "8",
+        "y": "6",
+        "z": "8",
+        "id": "7",
+        "rotation": "0",
+        "full": "false",
+        "free": "false",
+        "dug": "1",
+        "crafted": "1",
+        "built": "2",
+        "done": "2",
+        "lit": "1",
+        "seed": "401",
+        "cell": "7",
+        "dirty": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "tick": "0",
+        "stage": "0",
+        "phase": "briefing",
+        "energy": "10",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "7",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "401",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 1450 · session only",
+      "restoredRecord": "No score"
+    },
+    "malformed": {
+      "malformed": [
+        "-1",
+        "0",
+        "3e0",
+        "3.0",
+        "11",
+        "Infinity",
+        " 5",
+        "09",
+        "{\"unlocked\":10}",
+        "1\n",
+        "+1",
+        ""
+      ],
+      "malformedBests": [
+        "0",
+        "01",
+        "-2",
+        "100000",
+        "Infinity",
+        " 1",
+        "1:1",
+        "1e0",
+        "1\n",
+        "+1",
+        "1.0",
+        ""
+      ],
+      "played": {
+        "tick": "15",
+        "stage": "0",
+        "phase": "won",
+        "energy": "6",
+        "score": "1450",
+        "x": "8",
+        "y": "6",
+        "z": "8",
+        "id": "7",
+        "rotation": "0",
+        "full": "false",
+        "free": "false",
+        "dug": "1",
+        "crafted": "1",
+        "built": "2",
+        "done": "2",
+        "lit": "1",
+        "seed": "401",
+        "cell": "7",
+        "dirty": "false",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared",
+      "advanced": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "tick": "0",
+        "stage": "1",
+        "phase": "briefing",
+        "energy": "14",
+        "score": "0",
+        "x": "2",
+        "y": "4",
+        "z": "4",
+        "id": "8",
+        "rotation": "0",
+        "full": "true",
+        "free": "false",
+        "dug": "0",
+        "crafted": "0",
+        "built": "0",
+        "done": "0",
+        "lit": "0",
+        "seed": "925",
+        "cell": "4",
+        "dirty": "false",
+        "ready": "true",
+        "online": false
+      },
+      "record": "Best 1450",
+      "restoredRecord": "Best 1450"
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/main.js",
+    "vendor/vanillajs/modules/math/index.js",
+    "vendor/vanillajs/modules/terrain/index.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/missions.js",
+    "dist/src/main.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ]
+}
