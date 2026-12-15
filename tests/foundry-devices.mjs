@@ -252,6 +252,13 @@ async function mobile({page,context,direct,artifacts}) {
   await touch('touchStart',a,{...b,id:2});
   await touch('touchEnd');
   assert.equal((await read(page)).tick,0,'second contact confirmed the primary tap');
+  const button=await page.locator('#pass').boundingBox();
+  for(const outside of [{x:8,y:a.y},{x:button.x+button.width/2,y:button.y+button.height/2}]){
+    await touch('touchStart',a);
+    await touch('touchStart',a,{...outside,id:2});
+    await touch('touchEnd');
+    assert.equal((await read(page)).tick,0,'outside contact left a pending board tap');
+  }
   await session.detach();
 
   const move = async () => {

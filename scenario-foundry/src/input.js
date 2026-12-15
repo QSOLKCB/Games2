@@ -44,6 +44,10 @@ export function attach(board,guide,act) {
     const y=Math.floor(((e.clientY-r.y)*760/r.height-30)/100);
     return x>=0&&x<W&&y>=0&&y<H?x+y*W:-1;
   }
+  // A second contact can be over the toolbar or outside the playfield.
+  window.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||pending&&e.target!==board)pending=null;
+  },true);
   board.addEventListener('pointerdown',e=>{
     if(!e.isPrimary||pending||e.button!==0){pending=null;return;}
     const cell=point(e);

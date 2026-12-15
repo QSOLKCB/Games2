@@ -34,7 +34,8 @@ than the moths actually visit.
 - **Colour guard** needs a teal majority after the moths move. The required holds can be in different rounds.
 - **Special delivery** needs one courier per parcel in transit. Land on a parcel, then on the striped post. Move off the post to let the next courier through. Another printer can retrieve a fallen teammate’s parcel.
 
-Tailwind lets each moth take a second step. High tide costs a pip for Hare
+Tailwind lets moths move up to two tiles. Capturing a guard seal ends the move.
+High tide costs a pip for Hare
 or Squid in a pool. A new brood can refill empty nests up to the original
 moth count. Paint the egg symbols teal to block hatching. The job ends when
 you meet the objective, lose the last printer, run out of rounds or can no

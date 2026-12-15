@@ -337,3 +337,21 @@ test('malformed, extra, unavailable and spent orders fail atomically',()=>{
   send(s,pass);
   send(s,move('H',9));
 });
+
+test('tailwind continues across a plum seal but stops at a fresh capture',()=>{
+  const s=createGame(MAPS[8]);
+  for(let i=0;i<3;i++)send(s,pass);
+  assert.equal(s.ink[60],2);
+  assert.equal(printer(s,'B').hp,2);
+  assert.ok(s.moths.some(m=>m.at===61));
+  send(s,pass);
+  assert.ok(s.moths.some(m=>m.at===59));
+  settled(s,'lost');
+
+  const fresh=plate(['H.o.M..oo'],{goal:'hold',event:'gust'});
+  send(fresh,pass);
+  assert.equal(fresh.moths[0].at,3);
+  send(fresh,pass);
+  assert.equal(fresh.ink[2],2);
+  assert.equal(fresh.moths[0].at,2);
+});

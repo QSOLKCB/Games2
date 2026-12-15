@@ -156,9 +156,10 @@ function endRound(s) {
     const steps=pulse==='gust'?2:1;
     for(let k=0;k<steps;k++){
       const next=chase(s,m);
+      const captured=s.goal==='hold'&&s.board[next]==='o'&&s.ink[next]!==2;
       m.at=next;
       paint(s,next,2);
-      if(s.goal==='hold'&&s.board[next]==='o')break;
+      if(captured)break;
     }
     const prey=s.crew.filter(u=>u.hp&&distance(m.at,u.at)===1)
       .sort((a,b)=>Number(b.carrying)-Number(a.carrying)||a.hp-b.hp)[0];

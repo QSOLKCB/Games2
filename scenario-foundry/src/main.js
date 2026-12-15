@@ -22,7 +22,7 @@ const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const clock=new FixedClock({step:1/24,maxFrame:.125,maxSteps:3});
 const editor=workshop(edit,map=>load(map,true,true),notify);
 const html=document.documentElement;
-const advice={calm:'No events',flood:'Pools cost 1 pip',gust:'Moths move twice',hatch:'Open nests refill'};
+const advice={calm:'No events',flood:'Pools cost 1 pip',gust:'Moths move up to two',hatch:'Open nests refill'};
 const feedback={tag:'Ink hit',pass:'Moths moved',gate:'Gates open',tide:'Event resolved',
   move:'Printed',stamp:'Seal restored',pickup:'Mail collected',deliver:'Mail delivered'};
 let stage=0,s,map,custom=false,usedWorkshop=false;
