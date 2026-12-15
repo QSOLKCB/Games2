@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#162c35">
+<title>Farland · Drift Almanac</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a><h1>Farland</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button><button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>Drift Almanac <span>· Rescue service</span></b>
+  <div><label for="stage-choice">Route </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Wilderness chart. Select explored land to walk there."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small>
+        <h2 id="name"></h2>
+        <p id="story"></p>
+        <p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="score"></p>
+      </div>
+      <div class="line"><button id="start" class="gold">Begin</button><button id="advance" hidden></button><button id="back" hidden>Charts</button></div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Work suspended</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="gold">Resume</button><button id="restart">Restart</button><button id="exit">Charts</button></div>
+    </section>
+    <section id="studio">
+      <small>Thirty days in the wild</small>
+      <div class="line" id="new-world">
+        <label>Seed <input id="seed" type="number" min="1" max="999999" value="148"></label>
+        <button id="creative">Set out</button>
+        <button id="load">Load</button>
+      </div>
+      <button id="save" hidden>Save journal</button>
+      <p id="storage" role="status"></p>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <b id="time"></b><span id="skyline"></span>
+      <div id="vitals"></div><div id="bag"></div>
+      <span id="goals"></span>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <button data-op="stop" title="X · cancel walk">Stop</button>
+      <button data-op="up" aria-label="Up">↑</button>
+      <button data-op="use" class="gold" title="Space · interact here">Use</button>
+      <button data-op="eat" title="E · eat one fruit">Eat</button>
+      <button data-op="drink" title="Q · drink a flask">Drink</button>
+      <button data-op="left" aria-label="Left">←</button>
+      <button data-op="down" aria-label="Down">↓</button>
+      <button data-op="right" aria-label="Right">→</button>
+      <button data-op="rest" title="H · recover in camp">Rest</button>
+      <button data-op="wait" title="T · pass three hours">Wait</button>
+      <button data-op="camp" title="C · two wood and one reed">Camp</button>
+      <button data-op="fire" title="F · one wood">Fire</button>
+      <button data-op="wrap" title="V · two reeds">Coat</button>
+      <button data-op="kit" title="K · one herb and one reed">Kit</button>
+      <button data-op="raft" title="B · two wood and one reed">Raft</button>
+    </div>
+    <p id="recipes">Camp or raft · 2 wood + 1 reed<br>Fire · 1 wood &nbsp; Coat · 2 reeds<br>Kit · 1 herb + 1 reed</p>
+  </div>
+</section>
+<footer><span id="objective"></span> <span id="offline" role="status"></span></footer>
+</main>
+<dialog aria-labelledby="manual">
+  <button id="close">Close</button>
+  <h2 id="manual">Drift Almanac</h2>
+  <p>Only your orders spend time. Read the route, scout the fog and finish the list before the last tide. Search every broken boat, rescue the travelers, then stand on the dock and choose Use. A rescue consumes an aid kit.</p>
+  <h3>First steps</h3>
+  <p>Use the tree at your feet, walk right and Use the reeds. Build a Camp on that cleared patch. Walk east to a fruit bush and Use it. Use a spring to refill. The skiff on the first island lies east of the springs. Collect its radio, walk farther east and Use the dock.</p>
+  <p>Each step takes an hour, or two in mud. Tap explored land to follow a short route. An order or Stop interrupts it. Rock blocks travel. Craft a raft, then step manually into water to bridge a single tile for good. Watch your supplies during long walks.</p>
+  <h3>Campcraft</h3>
+  <p>Camp or raft costs two wood and one reed. A coat needs two reeds, a kit needs one herb and one reed, and fire costs one wood. Harvest trees, reeds, fruit and herbs with Use. Each pack pocket holds twelve. Plants regrow unless a camp replaces them.</p>
+  <p>Build camps or fires on clear land, including harvested patches. Fire guards a two-step radius for 18 hours. Each distinct site counts once, even after it goes out. Camp protects its own tile. Rest in camp for six hours to recover health. Wait passes three hours anywhere.</p>
+  <p>Night lasts from 19:00 to 06:00. Cold, storms and prowlers can hurt you. A coat reduces exposure. Heat increases thirst. Eat fruit and drink flasks before food or water runs out. Use a spring to drink and fill three flasks.</p>
+  <h3>Keys</h3>
+  <p>Arrows or WASD move. Space uses the current tile. E eats, Q drinks, X stops travel, H rests and T waits. C builds a camp, F lights a fire, V weaves a coat, K makes an aid kit and B makes a raft. P pauses. Enter starts, advances or resumes. R retries from pause or results.</p>
+  <h3>Standard controller</h3>
+  <p>Use the D-pad or left stick to move. A interacts, B eats, X drinks and Y camps. Bumpers craft fire and coat. Triggers craft kit and raft. Click left stick to rest or right stick to stop. Back waits and Start pauses. In menus use Up / Down for routes, A to begin or continue, Y to retry and B for the route list.</p>
+  <h3>Wild journal</h3>
+  <p>Choose a seed from 1 to 999999 to start a separate 30-day expedition. Explore to increase your score. Pause and Save journal to keep one expedition locally. Load resumes that journal. Save before leaving. Wild play does not unlock campaign routes.</p>
+</dialog>
+</body>
+</html>

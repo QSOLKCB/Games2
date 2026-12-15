@@ -1,0 +1,123 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+:root{color-scheme:dark;--ink:#152434;--muted:#becbd4;--mint:#91dfef;--gold:#ffd988;
+  background:#112132;color:#fff7e1;font:16px/1.42 system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(ellipse at 24% 0,#41516a,transparent 75%);min-height:100dvh}
+main{max-width:1410px;margin:auto;padding:0 clamp(8px,2vw,28px) 14px}
+nav,header,footer,.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{min-height:68px;flex-wrap:nowrap}
+h1{font:900 clamp(18px,3vw,30px) Georgia,serif;text-transform:uppercase;letter-spacing:.07em;margin:0 auto 0 .5em;color:var(--gold)}
+a{color:var(--mint);text-decoration:none;font-weight:700}
+a:hover{text-decoration:underline}
+header,footer{justify-content:space-between;color:var(--muted);font-size:14px;padding:12px 0}
+header{border-top:1px solid #507076}
+header b,small{color:var(--mint);font-size:12px;letter-spacing:.14em;font-weight:800;text-transform:uppercase}
+header span{color:var(--muted)}
+button,select,input{font:inherit;font-weight:650;border:1px solid #6c8193;
+  background:#294458;color:inherit;padding:8px 12px;border-radius:7px;max-width:100%;min-width:0}
+button,select{cursor:pointer;touch-action:manipulation}
+button:hover,select:hover{background:#3b5877}
+button:active,button[aria-pressed=true]{background:var(--mint);color:var(--ink)}
+button.gold{color:var(--ink);background:var(--gold);border-color:#ffe2ac}
+button.gold:hover{background:#ffe6b0}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:2px}
+#deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(329px,30%);align-items:center;
+  border:1px solid #486469;border-radius:6px;background:#18283a;overflow:hidden}
+#sky{width:100%;height:auto;display:block;touch-action:manipulation}
+#dock{background:#1b2d41;padding:clamp(14px,1.7vw,28px);align-self:stretch;display:grid;align-content:center}
+#dock p{font-size:.95rem}
+h2{font:700 clamp(25px,3vw,38px)/1.05 Georgia,serif;margin:10px 0;color:var(--gold)}
+p{margin:10px 0 14px}
+#studio{border-top:1px dashed #557579;padding-top:12px;margin-top:12px}
+#studio .line{margin-top:10px}
+#studio button,#studio select,#seed{font-size:.9rem;padding:7px 10px}
+#seed{width:7.5em}
+#storage,#record{color:var(--muted);font-size:.85rem!important;margin:7px 0 0}
+#rule{color:var(--mint)}
+dialog{max-width:min(92vw,640px);max-height:86dvh;border:1px solid #538688;background:var(--ink);border-radius:14px;padding:24px}
+dialog::backdrop{background:#05151bc9}
+#close{float:right;position:sticky;top:0;z-index:2}
+h3{color:var(--mint)}
+[data-phase=playing] :is(header,footer){display:none}
+[data-phase=playing] #sky{touch-action:none;cursor:crosshair}
+[data-phase=playing] #deck{grid-template-columns:minmax(0,1fr) minmax(355px,33%)}
+#panel{padding:12px;display:grid;gap:10px;align-content:center;background:#1b2d41;align-self:stretch}
+#meters{display:grid;gap:4px;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+#time{font-size:1.2em;color:var(--gold)}
+#goals,#message{color:var(--mint)}
+#message{margin:0;min-height:3em}
+#orders{display:grid;gap:4px;grid-template-columns:repeat(5,1fr)}
+#orders button{font-size:14px;padding:12px 0;touch-action:none}
+#recipes{margin:0;padding:10px 0 0;font-size:14px;color:var(--muted);border-top:1px dashed #7794a0}
+#meters>*{grid-column:1/-1}
+#meters #time,#meters #skyline{grid-column:auto}
+#vitals{color:#c6ecac}
+#vitals.warn{color:#ffab82}
+#bag{color:#e8d6ae}
+#sky{image-rendering:pixelated}
+#message::first-letter{text-transform:uppercase}
+#orders button{border-bottom:3px solid #607789}
+#orders [data-op=use]{border-color:#da994d}
+#orders button:nth-child(n+11){background:#434437;color:#ffe4a8;border-color:#8f7b56}
+#orders button:nth-child(n+11):hover{background:#605a45}
+#panel{gap:8px}
+#meters{grid-template-columns:auto 1fr}
+@media(max-width:850px){
+  #deck{display:block}
+  nav{min-height:48px;gap:4px}nav button,nav a,header,header select{font-size:13px}
+  nav button,header select{padding:7px}
+  #dock{padding:16px}
+}
+@media(max-width:850px),(max-aspect-ratio:6/5){
+  [data-phase=playing] #deck{display:grid;grid-template-columns:1fr}
+  [data-phase=playing] #sky{width:min(100%,calc((100dvh - 354px)*1.777));margin:auto}
+  #meters{grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px}
+  #time{font-size:inherit}
+  #panel{padding:8px;gap:6px}
+  #orders button{padding:9px 0}
+  #message{font-size:14px}
+  #recipes{display:none}
+}
+@media(max-width:520px){
+  main{padding:0 4px}h1{font-size:clamp(14px,4.6vw,21px);margin-left:0}
+  nav{min-height:42px}nav a,nav button{font-size:11px}nav button{padding:6px 4px}
+  header b{display:none}#progress{display:block}
+  #panel{padding:6px}
+  #meters{display:flex;flex-wrap:wrap;font-size:12px;gap:2px 8px}
+  #goals{width:100%}
+  #orders button{padding:8px 0;font-size:13px}
+  #message{font-size:13px;min-height:3em}
+  [data-phase=playing] #sky{width:min(100%,calc((100dvh - 318px)*1.777))}
+}
+@media(min-aspect-ratio:6/5) and (max-height:790px){
+  [data-phase=playing] main{padding:0 6px}
+  [data-phase=playing] nav{min-height:44px}
+  [data-phase=playing] #deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,34%)}
+  [data-phase=playing] #sky{width:min(100%,calc((100dvh - 55px)*1.777));margin:auto}
+  #panel{padding:6px;gap:6px;font-size:14px}
+  #meters{grid-template-columns:auto 1fr;font-size:13px}
+  #orders button{font-size:13px;padding:9px 0}
+}
+@media(max-height:505px) and (min-aspect-ratio:6/5){
+  [data-phase=playing] #deck{grid-template-columns:minmax(0,1fr) minmax(277px,40%)}
+  #recipes{display:none}
+  #panel{gap:4px;padding:4px}
+  #orders button{font-size:12px;padding:5px 0}
+  #message,#meters{font-size:12px}
+  #meters{display:flex;flex-wrap:wrap;gap:0 6px}
+  #goals{width:100%}#time{font-size:12px}
+}
+
+@media(max-height:660px){
+ #recipes{display:none}
+ #meters{font-size:12px}
+ #message{font-size:13px}
+ #orders button{padding:6px 0}
+}
+@media(max-height:400px){
+ #panel{padding:4px;gap:2px}
+ #meters{font-size:11px;line-height:1.25;gap:1px 6px}
+ #message{font-size:12px;line-height:1.25}
+ #orders button{padding:4px 0}
+}

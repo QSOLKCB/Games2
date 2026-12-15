@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-two prior previews and adds the Forge Frontier implementation candidate. 6 rows remain unimplemented.
+The cabinet retains thirty-three prior previews and adds the Farland implementation candidate. 5 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -24,8 +24,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena | Mortal Kombat | ARENA_FIGHTER-001 merged #30 · [roadmap](../arena-fighter/ROADMAP.md) |
 | 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit | Street Fighter II | STREET_DUEL-001 merged #31 · [roadmap](../street-duel/ROADMAP.md) |
 | 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [PINBALL-001 playable candidate](../pinball/ROADMAP.md) |
-| 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier | Minecraft-style sandbox | VOXEL_SANDBOX-001 implementation candidate · [roadmap](../voxel-sandbox/ROADMAP.md) |
-| 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland (working title) | Survival games | Unimplemented concept |
+| 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier | Minecraft-style sandbox | VOXEL_SANDBOX-001 merged (#47) · [roadmap](../voxel-sandbox/ROADMAP.md) |
+| 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland | Survival games | SURVIVAL_FRONTIER-001 implementation candidate · [roadmap](../survival-frontier/ROADMAP.md) |
 | 18 | [`star-command-rts/`](../star-command-rts/README.md) | Stellar Command | StarCraft RTS | STAR_COMMAND_RTS-001 merged (#36) · [roadmap](../star-command-rts/ROADMAP.md) |
 | 19 | [`combined-arms-rts/`](../combined-arms-rts/README.md) | Frontline Works | Command & Conquer RTS | COMBINED_ARMS_RTS-001 merged (#37) · [roadmap](../combined-arms-rts/ROADMAP.md) |
 | 20 | [`scenario-foundry/`](../scenario-foundry/README.md) | Scenario Foundry | StarCraft UMS WWII and paintball modes | SCENARIO_FOUNDRY-001 merged (#39) · [roadmap](../scenario-foundry/ROADMAP.md) |

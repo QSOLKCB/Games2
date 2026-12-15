@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Forge Frontier — twenty-seventh expedition implementation candidate
+## Farland — twenty-eighth expedition implementation candidate
 
-[VOXEL_SANDBOX-001 — Forge Frontier](voxel-sandbox/ROADMAP.md) continues
+[SURVIVAL_FRONTIER-001 — Farland](survival-frontier/ROADMAP.md) continues
+Batch V with ten rescue routes in the Drift Almanac. Forage, cross channels,
+recover radio parts and bring stranded travelers to the ferry. A separate
+thirty-day expedition can resume from a local journal. Dedicated polish
+and owner release review remain separate.
+
+## Forge Frontier — twenty-seventh expedition implementation (merged PR #47)
+
+[VOXEL_SANDBOX-001 — Forge Frontier](voxel-sandbox/ROADMAP.md) continued
 Batch V with the ten Sunworks charts. Mine ore, forge conductors and route
 power from the sun core to every receiver. Build freely in the creative
 workshop, save to three local slots or transfer world files. Dedicated

@@ -396,6 +396,18 @@
       "artwork": "cabinet/assets/voxel-sandbox.svg",
       "releaseLabel": "VOXEL_SANDBOX-001 · Playable preview",
       "order": 56
+    },
+    {
+      "slug": "survival-frontier",
+      "title": "Farland",
+      "subtitle": "Drift Almanac",
+      "description": "Scout ten coastal routes, salvage radios and rescue travelers before the last tide. Forage for supplies, build a camp and light fires to keep prowlers away. Save a separate thirty-day expedition in your journal.",
+      "genre": "Wilderness survival",
+      "status": "playable",
+      "directory": "survival-frontier",
+      "artwork": "cabinet/assets/survival-frontier.svg",
+      "releaseLabel": "SURVIVAL_FRONTIER-001 · Playable preview",
+      "order": 57
     }
   ]
 }

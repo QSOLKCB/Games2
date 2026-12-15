@@ -20,7 +20,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "immersive-fps",
   "narc",
   "pinball",
-  "survival-frontier",
   "tacticalresponse"
 ]);
 const plannedGameSet=new Set(PLANNED_GAME_DIRECTORIES);
