@@ -40,6 +40,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Iron Citadel](mech-rts/README.md) | Design and refit a mech squad, link workshops to your Keep and hold the bells across ten sky islands |
 | [Scenario Foundry](scenario-foundry/README.md) | Stamp seals, defend colour plates and deliver mail across ten harbour charts, then design and playtest your own scenarios |
 | [Worldlines](worldconquest/README.md) | Negotiate trade pacts, build markets and check contest odds as the Wind League pursues ten island charters |
+| [Cipher Atlas](future-detective/README.md) | Ride night trams across Vela, test witness accounts and reconstruct the missing hour in ten cases |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -157,8 +158,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Scenario Foundry (#21–#39)
-merged. Worldlines is the twentieth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Worldlines (#21–#40)
+merged. Cipher Atlas is the twenty-first implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

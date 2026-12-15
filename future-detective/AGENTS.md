@@ -1,13 +1,10 @@
-# Cipher Atlas (working title) — agent rules
+# Cipher Atlas engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read [the repository rules](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md),
+[implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [ideas](../docs/GAME_IDEAS.md),
+[donors](../docs/DONOR_CATALOGUE.md), [player guide](README.md) and [roadmap](ROADMAP.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Carmen Sandiego-style investigation` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Scope FUTURE_DETECTIVE-001 to this original investigation game and necessary cabinet integration. The owner approved the Omega implementation sequence. Respect every review, merge and deployment gate. Leave the polish campaign and owner release decision separate.
+- Use the [pinned engine record](PROVENANCE.md) and notices. Preserve original story, art and sound. No commercial game assets, remote runtime dependencies, telemetry, advertising or upstream edits.
+- Preserve discrete command ticks, atomic rejection, bounded travel, full evidence, unique deductions and a reachable solution on every chart. Test false leads, invalid reports, pause, held inputs, focus loss, restart, storage and offline recovery.
+- Verify a standalone build and actual browser play before registration. Check all prior package identities, main and the automatic Pages preview. No manual deployment.

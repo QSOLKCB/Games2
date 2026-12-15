@@ -78,7 +78,15 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Worldlines — twentieth expedition implementation candidate
+## Cipher Atlas — twenty-first expedition implementation candidate
+
+[FUTURE_DETECTIVE-001 — Cipher Atlas](future-detective/ROADMAP.md) closes
+Batch III with ten cases in the floating city of Vela. Budget time for
+tram rides and station searches. Test a witness tip against the records,
+identify one of eight couriers and reconstruct the timeline. Dedicated
+polish and owner release review remain separate.
+
+## Worldlines — twentieth expedition implementation (merged PR #40)
 
 [WORLDCONQUEST-001 — Worldlines](worldconquest/ROADMAP.md) continues
 Batch III with ten island charts. Spend three orders each round to claim

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1023">
+  <title>Cipher Atlas · The Missing Hour</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <path d="M31 33 48 50" stroke="#b99aff" stroke-width="10"/>
+      <circle cx="23" cy="22" r="18" fill="#171830" stroke="#55edcc" stroke-width="5"/>
+      <path d="M12 23 31 13 22 32 20 24Z" fill="#ffca78"/>
+      <path d="M20 24 31 13 22 32Z" fill="#ff7293"/>
+    </svg>
+    <div><h1>Cipher Atlas</h1><small>The Missing Hour</small></div>
+  </div>
+  <nav aria-label="Game">
+    <a href="../">‹ Cabinet</a>
+    <button id="sound" aria-pressed="false">♫ Sound</button>
+    <button id="help">Guide</button>
+    <button id="pause" hidden>Ⅱ Pause</button>
+  </nav>
+</header>
+<main>
+  <div class="heading">
+    <div><small id="number"></small><h2 id="title"></h2></div>
+    <div id="budget"><strong id="time"></strong><span>hours left</span></div>
+    <div id="tally"><strong id="count"></strong><span>records</span></div>
+    <div id="stamp"><strong id="truth"></strong><span>witness tip</span></div>
+  </div>
+  <div id="tabs" hidden role="group" aria-label="Investigation tools">
+    <button id="map">Map</button><button id="book">Notes</button><button id="cast">Couriers</button>
+    <button id="line">Timeline</button><button id="file">Report</button>
+  </div>
+  <div class="desk">
+    <div id="workspace">
+      <div id="city">
+        <canvas id="board" tabindex="0" width="960" height="540" aria-label="Vela rail map. Move with the arrows and press Enter to ride."></canvas>
+        <div class="legend"><span>● You</span><span>▰ New record</span><span>◆ Check tip</span><span>✓ Visited</span></div>
+        <p id="position"></p>
+      </div>
+      <div id="journal" class="sheet" hidden>
+        <small>Evidence ledger</small><h3>Station records</h3>
+        <div id="notes"></div>
+      </div>
+      <div id="lineup" class="sheet" hidden>
+        <div class="row"><h3>Courier registry</h3><button id="cross" aria-pressed="false">Rule out</button></div>
+        <p id="instruction"></p>
+        <div id="people"></div>
+      </div>
+      <div id="timeline" class="sheet" hidden>
+        <div class="row"><h3>Reconstruct the hour</h3><button id="undo">Undo</button></div>
+        <p>Pin records from first to last. Select a pinned event to remove it.</p>
+        <ol id="sequence"></ol>
+        <div id="records"></div>
+      </div>
+      <div id="filing" class="sheet" hidden>
+        <small>Vela transit bureau</small><h3 id="suspect"></h3>
+        <ol id="account"></ol>
+        <p id="missing"></p>
+        <button id="review">Check theory · 1 h</button>
+        <button id="submit" class="primary">File final report →</button>
+        <p id="opinion" role="status"></p>
+      </div>
+    </div>
+    <aside>
+      <div id="brief">
+        <label id="picker">Campaign <span id="progress"></span><select id="stage-choice"></select></label>
+        <small id="tag"></small><h2 id="headline"></h2>
+        <p id="story"></p>
+        <button id="advance" class="primary" hidden></button>
+        <button id="start" class="primary">Open case →</button>
+      </div>
+      <div id="paused" hidden>
+        <small>Off duty</small><h2>Case paused</h2>
+        <button id="resume" class="primary">Resume →</button>
+      </div>
+      <div id="field" hidden>
+        <small id="where"></small><h3 id="station"></h3>
+        <p id="local"></p><p id="sensor"></p><p id="timing"></p>
+        <button id="search" class="primary">Investigate · 1 h</button>
+        <button id="check">Check witness tip · 1 h</button>
+        <h4 id="routes">Direct trains</h4><div id="trains"></div>
+      </div>
+      <div id="evidence" hidden>
+        <small id="category"></small>
+        <div id="clues"></div>
+        <button id="return">‹ Back to map</button>
+      </div>
+      <div id="witness"><h4 id="lead"></h4><p id="rumor"></p></div>
+      <div id="manage" hidden><button id="restart">Restart</button><button id="back">Cases</button></div>
+    </aside>
+  </div>
+  <div id="dispatch"><strong id="objective"></strong><span id="message" role="status"></span></div>
+</main>
+<footer><span>Vela · Night bureau</span><span id="offline"></span></footer>
+<dialog id="guide">
+  <form method="dialog"><button>Close</button></form>
+  <small>Night bureau</small><h2>How to solve a case</h2>
+  <h3>Travel and investigate</h3>
+  <p>Mint shows your station. Ride a direct line by choosing its other end. The number on the rail is its cost in hours. Investigate each gold file. Some files unlock after you find another record. Notes lists the requirements. Check the witness tip at the pink diamond after searching there.</p>
+  <p>Only rides, investigations, checks and optional theory reviews spend time. If you cannot act before gathering the evidence, the last tram departs. Once you have all the evidence you can file at zero hours.</p>
+  <h3>Identify the courier</h3>
+  <p>Match the shell, antennae and lens to the observations in Couriers. Exactly one means one trait matches and the other does not. Both or neither means two matches or zero. A witness tip needs verification. The checked observation replaces it. Rule out couriers with the toggle, then switch back to choose one.</p>
+  <h3>Rebuild the sequence</h3>
+  <p>Pin the records in event order. A gap can run either way. The order in which you found the records is irrelevant. Open Report and spend a spare hour to check your theory or file it directly. A wrong filing ends the case. Only cleared cases save in this browser.</p>
+  <h3>Keyboard</h3>
+  <p>Arrows navigate and Enter confirms. X investigates, rules out the highlighted courier or undoes a pin. C checks the tip. Keys 1–5 open Map, Notes, Couriers, Timeline and Report. V checks your theory. Escape returns to the map. P pauses and R restarts.</p>
+  <h3>Standard pad</h3>
+  <p>Use the D-pad or left stick, A to confirm, X to investigate, cross out or undo, RB to verify a tip, LB for Notes, RT for Couriers, LT for Timeline, View for Report and B for Map. On the report X checks the theory and A files. Start pauses and Y restarts.</p>
+</dialog>
+</body>
+</html>
