@@ -1,10 +1,10 @@
 {
-  "implementation": "6ec7c94e68437306a26ac5df229ce02413cc63b0",
+  "implementation": "3a39c04526074624580b3533f87d5a80674680ee",
   "package": {
     "slug": "combined-arms-rts",
-    "version": "c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a",
-    "manifestSHA256": "e8fb3e53fb91bb4331521103450095e898b32cbc13de337ff1a817b8bbaf863d",
-    "packageSHA256": "56dcd1c13814161406473a06f445f4987940128a886a01162c9a71819de69096",
+    "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
+    "manifestSHA256": "0d073651092019ec9cbf1a72f84e27dba962743bd66ec0e4b9789ff83ed9477b",
+    "packageSHA256": "fc6be9db821807b1753a0438f6d642bd57d3f0f121fd73f540e6edc064393a9d",
     "files": 24
   },
   "runtimes": [
@@ -63,7 +63,7 @@
           {
             "map": "Kiln Row",
             "opening": "convoy",
-            "ticks": 2365,
+            "ticks": 2239,
             "phase": "won",
             "samples": 232,
             "peaks": {
@@ -73,13 +73,13 @@
               "queue": 1,
               "shots": 22,
               "effects": 38,
-              "wrecks": 31
+              "wrecks": 32
             }
           },
           {
             "map": "Kiln Row",
             "opening": "motor",
-            "ticks": 2947,
+            "ticks": 2543,
             "phase": "won",
             "samples": 95,
             "peaks": {
@@ -111,7 +111,7 @@
           {
             "map": "Reed Cut",
             "opening": "motor",
-            "ticks": 4638,
+            "ticks": 7200,
             "phase": "lost",
             "samples": 152,
             "peaks": {
@@ -191,7 +191,7 @@
           {
             "map": "Brass Hollow",
             "opening": "convoy",
-            "ticks": 2179,
+            "ticks": 2128,
             "phase": "won",
             "samples": 214,
             "peaks": {
@@ -271,7 +271,7 @@
           {
             "map": "Rook Viaduct",
             "opening": "motor",
-            "ticks": 2430,
+            "ticks": 2185,
             "phase": "won",
             "samples": 126,
             "peaks": {
@@ -309,7 +309,7 @@
             "peaks": {
               "liveUnits": 44,
               "reservedPerSide": 26,
-              "buildingsPerSide": 5,
+              "buildingsPerSide": 6,
               "queue": 1,
               "shots": 19,
               "effects": 31,
@@ -349,28 +349,28 @@
             }
           }
         ],
-        "wallMs": 1124.640122,
+        "wallMs": 1138.0048069999998,
         "stepMs": {
           "minimumLiveUnits": 40,
           "samples": 3314,
           "withShots": 2300,
-          "median": 0.025319999999965148,
-          "p95": 0.11565100000001394,
-          "p99": 0.2383609999999976,
-          "max": 3.345236
+          "median": 0.02585999999996602,
+          "p95": 0.11597100000000182,
+          "p99": 0.2615109999999845,
+          "max": 3.075496000000001
         },
         "processBytes": {
           "before": {
-            "rss": 53940224,
-            "heapUsed": 5214528
+            "rss": 53792768,
+            "heapUsed": 5199816
           },
           "sampledPeak": {
-            "rss": 82563072,
-            "heapUsed": 20411928
+            "rss": 85446656,
+            "heapUsed": 20197728
           },
           "after": {
-            "rss": 80998400,
-            "heapUsed": 12304192
+            "rss": 83816448,
+            "heapUsed": 18250736
           },
           "samplePeriodTicks": 64
         }
@@ -382,9 +382,9 @@
           "campaign": 500,
           "skirmish": 500
         },
-        "won": 275,
-        "lost": 725,
-        "ticksPerPass": 2955994,
+        "won": 257,
+        "lost": 743,
+        "ticksPerPass": 2949833,
         "peaks": {
           "liveUnits": 41,
           "reservedPerSide": 24,
@@ -394,25 +394,25 @@
           "effects": 46,
           "wrecks": 32
         },
-        "traceSHA256": "638e93db0be4799b638a854d61a3588d87f7eef1d20ed79e24d484177741deef",
-        "wallMs": 50006.904583,
+        "traceSHA256": "68aafe104ec6371feb76c2be6244b16488af42e0817787fab740edce6a0680d9",
+        "wallMs": 62077.195716,
         "processBytes": {
           "before": {
-            "rss": 80998400,
-            "heapUsed": 12311824
+            "rss": 83816448,
+            "heapUsed": 18258368
           },
           "sampledPeak": {
-            "rss": 132980736,
-            "heapUsed": 52210016
+            "rss": 136962048,
+            "heapUsed": 56336096
           },
           "after": {
-            "rss": 132612096,
-            "heapUsed": 24320120
+            "rss": 134795264,
+            "heapUsed": 27997520
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 132936
+      "processMaxRSSKiB": 138044
     },
     {
       "runtime": "Bun 1.4.5",
@@ -469,7 +469,7 @@
           {
             "map": "Kiln Row",
             "opening": "convoy",
-            "ticks": 2365,
+            "ticks": 2239,
             "phase": "won",
             "samples": 232,
             "peaks": {
@@ -479,13 +479,13 @@
               "queue": 1,
               "shots": 22,
               "effects": 38,
-              "wrecks": 31
+              "wrecks": 32
             }
           },
           {
             "map": "Kiln Row",
             "opening": "motor",
-            "ticks": 2947,
+            "ticks": 2543,
             "phase": "won",
             "samples": 95,
             "peaks": {
@@ -517,7 +517,7 @@
           {
             "map": "Reed Cut",
             "opening": "motor",
-            "ticks": 4638,
+            "ticks": 7200,
             "phase": "lost",
             "samples": 152,
             "peaks": {
@@ -597,7 +597,7 @@
           {
             "map": "Brass Hollow",
             "opening": "convoy",
-            "ticks": 2179,
+            "ticks": 2128,
             "phase": "won",
             "samples": 214,
             "peaks": {
@@ -677,7 +677,7 @@
           {
             "map": "Rook Viaduct",
             "opening": "motor",
-            "ticks": 2430,
+            "ticks": 2185,
             "phase": "won",
             "samples": 126,
             "peaks": {
@@ -715,7 +715,7 @@
             "peaks": {
               "liveUnits": 44,
               "reservedPerSide": 26,
-              "buildingsPerSide": 5,
+              "buildingsPerSide": 6,
               "queue": 1,
               "shots": 19,
               "effects": 31,
@@ -755,28 +755,28 @@
             }
           }
         ],
-        "wallMs": 1652.085173,
+        "wallMs": 2290.603142,
         "stepMs": {
           "minimumLiveUnits": 40,
           "samples": 3314,
           "withShots": 2300,
-          "median": 0.03167000000007647,
-          "p95": 0.09192999999999074,
-          "p99": 0.20811000000003332,
-          "max": 2.7522149999999996
+          "median": 0.039669999999887295,
+          "p95": 0.12232000000005883,
+          "p99": 0.3610610000000065,
+          "max": 8.075035999999955
         },
         "processBytes": {
           "before": {
-            "rss": 39690240,
+            "rss": 40378368,
             "heapUsed": 1783808
           },
           "sampledPeak": {
-            "rss": 94146560,
-            "heapUsed": 9373549
+            "rss": 104443904,
+            "heapUsed": 8932731
           },
           "after": {
-            "rss": 79536128,
-            "heapUsed": 9373549
+            "rss": 84844544,
+            "heapUsed": 8932987
           },
           "samplePeriodTicks": 64
         }
@@ -788,9 +788,9 @@
           "campaign": 500,
           "skirmish": 500
         },
-        "won": 275,
-        "lost": 725,
-        "ticksPerPass": 2955994,
+        "won": 257,
+        "lost": 743,
+        "ticksPerPass": 2949833,
         "peaks": {
           "liveUnits": 41,
           "reservedPerSide": 24,
@@ -800,25 +800,25 @@
           "effects": 46,
           "wrecks": 32
         },
-        "traceSHA256": "638e93db0be4799b638a854d61a3588d87f7eef1d20ed79e24d484177741deef",
-        "wallMs": 57244.510888,
+        "traceSHA256": "68aafe104ec6371feb76c2be6244b16488af42e0817787fab740edce6a0680d9",
+        "wallMs": 67281.873992,
         "processBytes": {
           "before": {
-            "rss": 79536128,
-            "heapUsed": 9373549
+            "rss": 84844544,
+            "heapUsed": 8932987
           },
           "sampledPeak": {
-            "rss": 158384128,
-            "heapUsed": 35809156
+            "rss": 158892032,
+            "heapUsed": 36414458
           },
           "after": {
-            "rss": 132759552,
-            "heapUsed": 22673254
+            "rss": 135589888,
+            "heapUsed": 10929312
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 154928
+      "processMaxRSSKiB": 155936
     }
   ],
   "desktop": [
@@ -892,11 +892,11 @@
       "input": "keyboard/mouse",
       "stage": 5,
       "phase": "won",
-      "tick": 2015,
+      "tick": 2029,
       "orders": 26,
-      "steel": 17,
-      "ore": 125,
-      "forged": 555,
+      "steel": 20,
+      "ore": 120,
+      "forged": 560,
       "delivered": 660,
       "kills": 21,
       "score": 980,
@@ -924,11 +924,11 @@
       "input": "keyboard/mouse",
       "stage": 7,
       "phase": "won",
-      "tick": 1188,
+      "tick": 1196,
       "orders": 22,
-      "steel": 73,
-      "ore": 75,
-      "forged": 325,
+      "steel": 78,
+      "ore": 70,
+      "forged": 330,
       "delivered": 380,
       "kills": 10,
       "score": 62,
@@ -956,13 +956,13 @@
       "input": "keyboard/mouse",
       "stage": 9,
       "phase": "won",
-      "tick": 2820,
+      "tick": 2847,
       "orders": 45,
-      "steel": 60,
-      "ore": 140,
-      "forged": 780,
+      "steel": 72,
+      "ore": 135,
+      "forged": 785,
       "delivered": 900,
-      "kills": 30,
+      "kills": 28,
       "score": 980,
       "rival": 0
     },
@@ -972,7 +972,7 @@
       "input": "keyboard/mouse",
       "stage": 10,
       "phase": "won",
-      "tick": 1644,
+      "tick": 1641,
       "orders": 32,
       "steel": 24,
       "ore": 105,
@@ -983,20 +983,20 @@
       "rival": 0
     },
     {
-      "version": "c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a",
+      "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
       "viewport": {
         "width": 1280,
         "height": 850
       },
       "offlineWins": 10,
-      "idleLossAt": 1824,
+      "idleLossAt": 1825,
       "restarted": true
     }
   ],
   "touchAndSkirmish": [
     {
       "chromium": "156.0.8078.4",
-      "package": "c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a"
+      "package": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8"
     },
     {
       "mode": "skirmish",
@@ -1025,9 +1025,9 @@
         "sampledPeakPlayerUnits": 17,
         "JSHeapUsedSize": {
           "samples": 21,
-          "first": 5940232,
-          "peak": 11776996,
-          "last": 11736556
+          "first": 5983380,
+          "peak": 11913568,
+          "last": 9997240
         }
       }
     },
@@ -1101,11 +1101,11 @@
       "input": "touch",
       "stage": 5,
       "phase": "won",
-      "tick": 2015,
+      "tick": 2029,
       "orders": 26,
-      "steel": 17,
-      "ore": 125,
-      "forged": 555,
+      "steel": 20,
+      "ore": 120,
+      "forged": 560,
       "delivered": 660,
       "kills": 21,
       "score": 980,
@@ -1133,11 +1133,11 @@
       "input": "touch",
       "stage": 7,
       "phase": "won",
-      "tick": 1188,
+      "tick": 1196,
       "orders": 22,
-      "steel": 73,
-      "ore": 75,
-      "forged": 325,
+      "steel": 78,
+      "ore": 70,
+      "forged": 330,
       "delivered": 380,
       "kills": 10,
       "score": 62,
@@ -1165,13 +1165,13 @@
       "input": "touch",
       "stage": 9,
       "phase": "won",
-      "tick": 2820,
+      "tick": 2847,
       "orders": 45,
-      "steel": 60,
-      "ore": 140,
-      "forged": 780,
+      "steel": 72,
+      "ore": 135,
+      "forged": 785,
       "delivered": 900,
-      "kills": 30,
+      "kills": 28,
       "score": 980,
       "rival": 0
     },
@@ -1181,7 +1181,7 @@
       "input": "touch",
       "stage": 10,
       "phase": "won",
-      "tick": 1644,
+      "tick": 1641,
       "orders": 32,
       "steel": 24,
       "ore": 105,
@@ -1192,7 +1192,7 @@
       "rival": 0
     },
     {
-      "version": "c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a",
+      "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
       "viewport": {
         "width": 390,
         "height": 844
@@ -1203,12 +1203,12 @@
         "keyboard": 0
       },
       "offlineWins": 10,
-      "idleLossAt": 1824,
+      "idleLossAt": 1825,
       "restarted": true
     }
   ],
   "controller": [
-    "Package c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a",
+    "Package b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
     "{",
     "  phase: 'won',",
     "  speed: '4',",
@@ -1249,9 +1249,9 @@
     "}"
   ],
   "devices": [
-    "Start 2026-12-15T11:17:17.510Z 156.0.8078.4",
+    "Start 2026-12-15T11:30:24.511Z 156.0.8078.4",
     "Frontline Works keyboard, mouse, touch, cancellation, pad, speed, audio and 16 viewports passed",
-    "PASS 2026-12-15T11:17:30.249Z"
+    "PASS 2026-12-15T11:30:37.868Z"
   ],
   "moduleAudioProbe": {
     "chromium": "156.0.8078.4",
@@ -1292,7 +1292,7 @@
   },
   "rollover": {
     "baseline": "fe7253e4575c7765c27021d6312bf88b372dd946487d02843fac84c656006f5d",
-    "candidate": "1ee91f7c72f97da7f3cc5f291eac92bbb59efd24084d61b3c917a632ff0ccd0f",
+    "candidate": "5b03442b488f913c72b9a9f3bfb62e5f4c834fd4813af0f475f326d902a4644a",
     "installed": [
       "arena-fighter",
       "bubble-rescue",
@@ -1346,7 +1346,7 @@
     "result": "PASS"
   },
   "cacheRecovery": {
-    "version": "c4d0713a21737521d7e92d3202068d4b382e7453ee83ed4583554f6c88b4455a",
+    "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
     "entries": 23,
     "status": 503,
     "removed": true,
