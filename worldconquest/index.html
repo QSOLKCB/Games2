@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081e32">
+  <title>Worldlines · The Meridian Compact</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="-24 -24 48 48" aria-hidden="true">
+        <circle r="18" fill="none" stroke="currentColor"/>
+        <path d="M0-24 5-5 23 0 5 5 0 24-5 5-23 0-5-5Z" fill="#ffe5a0"/>
+        <path d="M0 0 0-24 5-5 23 0 0 0 0 24-5 5-23 0Z" fill="#c5883e"/>
+        <circle r="4" fill="#0e2b41"/>
+      </svg>
+      <div><h1>Worldlines</h1><small>The Meridian Compact</small></div>
+    </div>
+    <nav aria-label="Game">
+      <a href="../">‹ Cabinet</a>
+      <button id="sound" aria-pressed="false">♫ Sound</button>
+      <button id="help">Guide</button>
+      <button id="pause" hidden>Ⅱ Pause</button>
+    </nav>
+  </header>
+  <main>
+    <div class="heading">
+      <h2 id="title"></h2>
+      <span id="objective"></span>
+      <strong id="round"></strong>
+    </div>
+    <div class="desk">
+      <div class="map">
+        <canvas id="board" width="1040" height="684" tabindex="0" aria-label="Province chart. Arrows move the cursor. Press Enter to select and again to confirm."></canvas>
+        <div class="mapline"><span id="position"></span><span id="weather"></span></div>
+        <div id="standings" aria-label="Leagues and charter progress"></div>
+      </div>
+      <aside>
+        <section id="brief">
+          <div id="picker">
+            <label for="stage-choice">Campaign <span id="progress"></span></label>
+            <select id="stage-choice"></select>
+          </div>
+          <div class="seal" aria-hidden="true">✦</div>
+          <small id="edition"></small>
+          <h2 id="headline"></h2>
+          <p id="story"></p>
+          <button id="advance" class="primary" hidden></button>
+          <button id="start" class="primary">Play chart →</button>
+          <details id="custom">
+            <summary>Set up a skirmish</summary>
+            <label>Chart<select id="chart"></select></label>
+            <div class="row">
+              <label>Rivals<select id="style"><option>calm</option><option selected>normal</option><option>bold</option></select></label>
+              <label>Seed<input id="seed" value="417" maxlength="32" inputmode="numeric" autocomplete="off"></label>
+            </div>
+            <button id="sail">Start skirmish</button>
+            <p>All charts available for practice. No campaign credit.</p>
+          </details>
+        </section>
+        <section id="paused" hidden>
+          <div class="seal">Ⅱ</div>
+          <small>Council in recess</small>
+          <h2>Paused</h2>
+          <button class="primary" id="resume">Resume →</button>
+        </section>
+        <section id="play" hidden>
+          <div id="balances">
+            <div><small>Orders</small><b id="actions"></b></div>
+            <div><small>Gold</small><b id="gold"></b></div>
+            <div><small>Grain</small><b id="grain"></b></div>
+          </div>
+          <div class="caption"><h3 id="source"></h3><button id="next" aria-label="Next friendly province">↻</button></div>
+          <p class="sub" id="detail"></p>
+          <div id="economy">
+            <div class="row">
+              <button id="recruit">Recruit +2<small>3g · 2 grain</small></button>
+              <button id="fort">Fort<small>4g · 1 grain</small></button>
+              <button id="market">Market<small>5g</small></button>
+            </div>
+            <div class="row">
+              <button id="buy">Buy 4 grain<small>Pay 3g</small></button>
+              <button id="sell">Sell 4 grain<small>Get 2g</small></button>
+              <button id="transfer" aria-pressed="false">Transfer<small>Own land</small></button>
+            </div>
+            <h4>Trade pacts</h4>
+            <div class="row">
+              <button id="pact1"></button><button id="pact2"></button><button id="pact3"></button>
+            </div>
+          </div>
+          <div id="preview" hidden>
+            <div class="caption"><h3 id="dest"></h3><button id="cancel" aria-label="Cancel preview">×</button></div>
+            <div class="row forces">
+              <button id="minus" aria-label="Send one fewer">−</button>
+              <strong id="count"></strong>
+              <button id="plus" aria-label="Send one more">+</button>
+            </div>
+            <b id="odds"></b>
+            <meter id="chance" min="0" max="64" value="0"></meter>
+            <p id="formula"></p><p id="stakes"></p>
+            <button id="commit" class="primary"></button>
+          </div>
+          <button id="pass">End round →</button>
+        </section>
+        <div id="manage" hidden>
+          <button id="restart">Restart</button>
+          <button id="back">Charts</button>
+        </div>
+        <p id="message" role="status"></p>
+      </aside>
+    </div>
+    <details id="events" hidden><summary id="recent"></summary><ol id="log"></ol></details>
+  </main>
+  <footer><span id="mode"></span><span id="offline"></span></footer>
+  <dialog id="guide">
+    <form method="dialog"><button>Close</button></form>
+    <small>The Wind League</small><h2>Council guide</h2>
+    <p>Choose one of your turquoise banners. Tap a province across a border or an open dotted sea lane. Set the number to send and confirm the preview. Leave at least one behind. Use Transfer to reinforce your own provinces.</p>
+    <p>You have three orders per round. End round lets rivals act, then pays income. Race to meet the charter first or claim every rival’s last province. A tied closing count continues. An expired charter is a loss. For connected territory your home must still be yours.</p>
+    <h3>Read the chart</h3>
+    <p>Each banner shows units, up to 12. Crowns mark capitals and stars mark survey sites. Red lanes close for one round. A league gains one gold and grain per round, plus one of each per capital. Farms and groves add grain. Harbours add gold. A striped market adds two gold. One building per province. Reserves cap at 99.</p>
+    <h3>Compare the odds</h3>
+    <p>Contesting costs one grain. Add one per other friendly neighbour of the destination, up to two. The guard adds one for a ridge, one for a capital and two for a fort. Both roll 1–8. The guard wins ties. Odds count all 64 pairs. Repeating a seed and the same orders repeats the result.</p>
+    <h3>Negotiate</h3>
+    <p>Pay a rival’s quote to prevent contests between you for this round and the next. Both earn two extra gold per close. During guild races each port earns one seal and each pact and market earns two. Renewal takes a round. A border clash also blocks talks through next round.</p>
+    <h3>Controls</h3>
+    <p>Arrows move. Enter selects or confirms. Escape cancels. − and + change the count. N cycles provinces. Q recruits, F builds a fort, M a market, T transfers, B buys and S sells. 1–3 sign pacts. E ends a round, P pauses and R restarts.</p>
+    <p>Standard pad uses the stick or D-pad to move, A to select or confirm, B to cancel, X to end a round, Y to restart and Start to pause. LB recruits, RB builds a market, LT builds a fort, RT cycles provinces. Click sticks for − and +. View toggles transfer. Hold View and press A or X to buy or sell, or LB, RB or LT to sign a pact.</p>
+    <p>Campaign clears save on this device when storage allows. Skirmishes use a custom seed from 1 to 4294967295. Calm rivals take up to two orders, normal and bold up to three. Bold rivals take more risks.</p>
+  </dialog>
+</body>
+</html>

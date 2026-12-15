@@ -24,6 +24,7 @@ const campaigns = new Map([
   ['combined-arms-rts', ['The Copper March', '10 districts', 'Restore rail service from Slate Ferry to the coast.', 'Mobile Rigs · steel mills · forward Depots']],
   ['mech-rts', ['The Long Peal', '10 islands', 'Hold the bells from Dawn Anvil to the Last Peal.', '27 mech designs · heat tides · skirmishes']],
   ['scenario-foundry', ['The Tide Press', '10 charts', 'Restore the harbour atlas and deliver the last letters.', 'Three printers · ink trails · scenario editor']],
+  ['worldconquest', ['The Meridian Compact', '10 charts', 'Lead the Wind League from Saltwind Sound to the council.', 'Trade pacts · contest odds · skirmishes']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

@@ -78,7 +78,15 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Scenario Foundry — nineteenth expedition implementation candidate
+## Worldlines — twentieth expedition implementation candidate
+
+[WORLDCONQUEST-001 — Worldlines](worldconquest/ROADMAP.md) continues
+Batch III with ten island charts. Spend three orders each round to claim
+provinces, fortify a border or sign a trade pact. Check the odds before
+committing units and watch for storms on the ferry routes. Dedicated
+polish and owner release review remain separate.
+
+## Scenario Foundry — nineteenth expedition implementation (merged PR #39)
 
 [SCENARIO_FOUNDRY-001 — Scenario Foundry](scenario-foundry/ROADMAP.md)
 continues Batch III with ten turn-based charts. Guide three animal printers

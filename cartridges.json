@@ -300,6 +300,18 @@
       "artwork": "cabinet/assets/scenario-foundry.svg",
       "releaseLabel": "SCENARIO_FOUNDRY-001 · Playable preview",
       "order": 48
+    },
+    {
+      "slug": "worldconquest",
+      "title": "Worldlines",
+      "subtitle": "The Meridian Compact",
+      "description": "Lead the Wind League across ten island charts. Sign trade pacts, build markets and forts, and weigh the odds before you contest a province. Race rival leagues to control the ports before a storm closes your ferry route.",
+      "genre": "Turn-based strategy",
+      "status": "playable",
+      "directory": "worldconquest",
+      "artwork": "cabinet/assets/worldconquest.svg",
+      "releaseLabel": "WORLDCONQUEST-001 · Playable preview",
+      "order": 49
     }
   ]
 }

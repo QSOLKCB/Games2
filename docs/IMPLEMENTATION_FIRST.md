@@ -86,10 +86,18 @@ time and chip audio. The [automatic deployment](https://github.com/QSOLKCB/Games
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/e7be8f4e249ca944da08c05862e3e94b432fb370).
 Chromium played the deployed preview online and offline.
 
-[Scenario Foundry](../scenario-foundry/README.md) is the nineteenth
-implementation candidate. Ten turn-based charts and a local scenario editor
-share the same rules. The [source record](../scenario-foundry/PROVENANCE.md)
-covers VANILLAJS time and chip audio. Fourteen concepts remain.
+[Scenario Foundry](../scenario-foundry/README.md) merged in #39. Ten
+turn-based charts and a local scenario editor share the same rules.
+The [source record](../scenario-foundry/PROVENANCE.md) covers VANILLAJS time
+and chip audio. The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49556994129)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/124ac3f48b5ce91404d1e18990670f6e8e882011).
+Chromium played the deployed preview online and offline.
+
+[Worldlines](../worldconquest/README.md) is the twentieth implementation
+candidate. Its ten charts combine territorial contests, trade pacts and
+storms that close ferry routes. The [source record](../worldconquest/PROVENANCE.md)
+covers VANILLAJS time and chip audio, the map checks and the comparison
+with ARCADE2 and 4XGAMES. Thirteen concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 
