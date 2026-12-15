@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-phase="ready" data-mode="tournament">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#151523">
+  <title>Friction Arena · Games2</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <header>
+    <nav><a href="../" aria-label="Return to Games2 cabinet">← <span>Cabinet</span></a></nav>
+    <h1><span class="sr">Friction Arena</span><canvas id="logo" width="664" height="86" aria-hidden="true"></canvas></h1>
+    <div class="tools">
+      <button id="sound" aria-pressed="false">Sound off</button>
+      <button id="motion" aria-pressed="false">Reduce motion</button>
+      <button id="help" aria-haspopup="dialog">Controls <b>?</b></button>
+    </div>
+  </header>
+  <section class="modes" aria-label="Match type">
+    <div id="modes" role="group" aria-label="Mode">
+      <button data-mode="tournament" aria-pressed="true">Tournament</button>
+      <button data-mode="versus" aria-pressed="false">Local VS</button>
+      <button data-mode="training" aria-pressed="false">Training</button>
+    </div>
+    <span id="cup">Flywheel Cup</span>
+    <span id="connection">Checking offline play</span>
+  </section>
+
+  <div class="layout">
+    <section class="stage" aria-label="Ring">
+      <div class="rim">
+        <canvas id="field" width="1024" height="540" tabindex="0" aria-label="Friction Arena match" aria-describedby="stats"></canvas>
+        <div class="mobilebar">
+          <button id="quick-pause">Pause</button>
+          <button id="quick-restart">Restart</button>
+          <button id="quick-menu">Setup</button>
+        </div>
+      </div>
+      <div class="touch" id="touch"></div>
+      <div id="keybar"></div>
+      <p id="stats" class="sr"></p>
+    </section>
+
+    <aside aria-label="Match setup and results">
+      <div class="route" id="tour">
+        <div class="label"><label for="stage-choice">Flywheel Cup</label> <span id="progress"></span></div>
+        <select id="stage-choice"></select>
+        <p id="objective"></p>
+      </div>
+      <div id="free-stage" class="route" hidden>
+        <div class="label"><label for="venue">Arena</label><span id="rule"></span></div>
+        <select id="venue"></select>
+        <label class="option" id="partner-label" hidden>Partner <select id="partner"></select></label>
+        <label class="option" id="seat-label" hidden>Single pad <select id="pad-seat"><option value="0">Player 1</option><option value="1">Player 2</option></select></label>
+      </div>
+
+      <div id="setup">
+        <div class="label">
+          <span id="seat-title">Choose your fighter</span>
+          <div id="seats" role="group" aria-label="Pick for" hidden>
+            <button id="choose1" aria-pressed="true">P1</button>
+            <button id="choose2" aria-pressed="false">P2</button>
+          </div>
+        </div>
+        <div id="roster" role="group" aria-label="Fighters"></div>
+        <div class="bio">
+          <div class="fighter"><strong id="pilot"></strong> <span id="style"></span></div>
+          <div class="ratings" id="ratings"></div>
+          <p id="technique"></p>
+        </div>
+      </div>
+
+      <section id="result" hidden>
+        <div class="label"><span id="round"></span><span id="clock"></span></div>
+        <div id="score"></div>
+        <div id="card"></div>
+        <div id="lab" hidden>
+          <button id="boxes" aria-pressed="true">Hitboxes on</button>
+          <button id="frame" disabled>Step frame</button>
+          <p id="frame-data"></p>
+        </div>
+      </section>
+
+      <p id="message" role="status"></p>
+      <div class="actions">
+        <button id="start" class="primary">Start bout</button>
+        <button id="advance" class="primary" hidden>Next</button>
+        <button id="pause" hidden>Pause</button>
+        <button id="restart" hidden>Restart</button>
+        <button id="menu" hidden>Setup</button>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <span id="offline" data-state="checking">Checking offline installation…</span>
+    <span id="pad-info">Keyboard · Touch · Gamepad</span>
+  </footer>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <form method="dialog"><button aria-label="Close controls">Close ×</button></form>
+  <h2 id="guide-title">Ring guide</h2>
+  <p>Take two rounds to win. Each round lasts 45 seconds. A knockout ends the round early. At the bell, the greater percentage of hull wins. A tie gives both sides a point.</p>
+  <table>
+    <thead><tr><th>Action</th><th>P1</th><th>P2</th><th>Standard pad</th></tr></thead>
+    <tbody>
+      <tr><td>Move</td><td>A D</td><td>← →</td><td>Stick / D-pad</td></tr>
+      <tr><td>Light</td><td>F</td><td>J</td><td>South</td></tr>
+      <tr><td>Heavy</td><td>G</td><td>K</td><td>West</td></tr>
+      <tr><td>Block</td><td>H</td><td>L</td><td>LB</td></tr>
+      <tr><td>Dodge</td><td>R</td><td>U</td><td>East</td></tr>
+      <tr><td>Throw</td><td>T</td><td>I</td><td>RB</td></tr>
+      <tr><td>Drive</td><td>Y</td><td>O</td><td>North</td></tr>
+    </tbody>
+  </table>
+  <p>Use either layout in solo modes. Tap <b>P</b> or <b>Esc</b> to pause or resume. On a pad, release all buttons before playing. Left and right select a fighter and Menu starts, pauses or retries.</p>
+  <p><b>Light</b> lands first. Hold light or heavy to repeat. On the same tick, Drive beats heavy, heavy beats light and strikes beat throws. Equal strikes trade.</p>
+  <p><b>Block</b> stops strikes. Block in the last four ticks for a perfect guard. Release to shed heat. A full heat bar breaks guard. A <b>throw</b> beats a block and swaps sides.</p>
+  <p><b>Dodge</b> with a direction to slip through a hit, or tap to retreat. <b>Drive</b> triggers your special. Watch the two recharge bars. Slam a rival against a rail for six extra damage.</p>
+  <p>Training shows the active strike in red and the target in mint. Pause and step through a move one tick at a time. A knockout resets both fighters.</p>
+</dialog>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>

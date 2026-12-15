@@ -29,6 +29,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Cloudbound Rescue](bubble-rescue/README.md) | Ten missions across 72 roosts with 263 creatures; capsule capture, one-way platforms and safe release |
 | [Signal Response](rail-enforcers/README.md) | Ten missions across 74 rail stops, 204 rogue machines, 93 rescues and 77 neutral drones |
 | [Redoubt](coverfire/README.md) | Ten missions across 63 defensive fronts, 233 rogue machines, destructible cover and targeted strikes |
+| [Friction Arena](arena-fighter/README.md) | Ten Flywheel Cup rivals, ten playable fighters, local versus and frame-step training |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -147,7 +148,9 @@ can be opened directly offline.
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
 33 original backlog concepts. Spiral Spring (#21) and Shadow Raiders (#22) merged;
-City Reckoning (#23) and Moonline (#24) merged; Relic Road is the fifth implementation candidate. The target remains 39 titles, not 39 releases.
+City Reckoning (#23) and Moonline (#24) merged; Relic Road through Redoubt (#25–#29) merged.
+Friction Arena is the tenth expedition implementation candidate. The target
+remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.

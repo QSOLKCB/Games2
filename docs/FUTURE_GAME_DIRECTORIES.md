@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains fourteen prior previews plus the Redoubt implementation candidate; 24 rows remain unimplemented.
+The cabinet retains fifteen prior previews and adds the Friction Arena implementation candidate. 23 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -20,8 +20,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 9 | [`stealth-dancer/`](../stealth-dancer/README.md) | Moonline | Shadow Dancer | STEALTH_DANCER-001 merged (#24); [roadmap](../stealth-dancer/ROADMAP.md) |
 | 10 | [`fantasy-brawler/`](../fantasy-brawler/README.md) | Relic Road | Golden Axe | FANTASY_BRAWLER-001 merged (#25); [roadmap](../fantasy-brawler/ROADMAP.md) |
 | 11 | [`ninja-combat/`](../ninja-combat/README.md) | Lantern Strike | Ninja Combat | NINJA_COMBAT-001 merged (#26); [roadmap](../ninja-combat/ROADMAP.md) |
-| 12 | [`coverfire/`](../coverfire/README.md) | Redoubt | Cabal | COVERFIRE-001 implementation candidate; [roadmap](../coverfire/ROADMAP.md) |
-| 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena (working title) | Mortal Kombat | Unimplemented concept |
+| 12 | [`coverfire/`](../coverfire/README.md) | Redoubt | Cabal | COVERFIRE-001 merged (#29); [roadmap](../coverfire/ROADMAP.md) |
+| 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena | Mortal Kombat | ARENA_FIGHTER-001 implementation candidate · [roadmap](../arena-fighter/ROADMAP.md) |
 | 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit (working title) | Street Fighter II | Unimplemented concept |
 | 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [PINBALL-001 playable candidate](../pinball/ROADMAP.md) |
 | 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier (working title) | Minecraft-style sandbox | Unimplemented concept |

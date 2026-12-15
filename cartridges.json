@@ -180,6 +180,18 @@
       "artwork": "cabinet/assets/coverfire.svg",
       "releaseLabel": "COVERFIRE-001 · Playable preview",
       "order": 38
+    },
+    {
+      "slug": "arena-fighter",
+      "title": "Friction Arena",
+      "subtitle": "Flywheel Cup",
+      "description": "Choose one of ten mechanical fighters. Throw a rival through their guard, dodge a lunge or slam them into a moving rail. Take the Flywheel Cup, face a second player locally or study each strike in training.",
+      "genre": "Arcade fighter",
+      "status": "playable",
+      "directory": "arena-fighter",
+      "artwork": "cabinet/assets/arena-fighter.svg",
+      "releaseLabel": "ARENA_FIGHTER-001 · Playable preview",
+      "order": 39
     }
   ]
 }

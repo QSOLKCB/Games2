@@ -78,7 +78,15 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Redoubt — ninth expedition implementation candidate
+## Friction Arena — tenth expedition implementation candidate
+
+[ARENA_FIGHTER-001 — Friction Arena](arena-fighter/ROADMAP.md) opens Batch I
+of the combat expedition. Ten original mechanical athletes compete for the
+Flywheel Cup across ten best-of-three bouts. Local versus and frame-step
+training share the same deterministic combat rules. Owner review pending.
+Dedicated polish remains deferred to the Grand Polish Campaign.
+
+## Redoubt — ninth expedition implementation (merged PR #29)
 
 [COVERFIRE-001 — The Last Redoubt](coverfire/ROADMAP.md): ten missions, 63
 defensive fronts, 233 rogue machines (73 bulwarks and nine Horizon cores).

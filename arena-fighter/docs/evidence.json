@@ -1,0 +1,333 @@
+{
+  "baseline": "6f56ac63c9cc144600921ab0c480028f253f73275408c660f08a58b668f65b93",
+  "site": "ef8db6ab0e45c9f729fc6b177e3f9bcc3266a65f104a2d92ee56202dc045d7ea",
+  "files": 326,
+  "added": {
+    "slug": "arena-fighter",
+    "version": "f31af9661b17ba6eae07a13ea852ca0e53bfd9302c0f48ee44696ef0940ecec5",
+    "manifestSHA256": "32415a8c17bf8493f856bfe3a0c71f2bd4dcfeea7b575943608274af82fb469c",
+    "packageSHA256": "2f8988a411407c943dff799e3714b8890e064b409ee6ff8ecc4845788d01fb67",
+    "files": 22
+  },
+  "retained": [
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    }
+  ],
+  "routes": [
+    {
+      "fighter": "Rivet",
+      "cadence": 4,
+      "bouts": [
+        {
+          "name": "Copper Quay",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1506,
+          "inputSHA256": "4e8f61aa7c7a4c2421d476eae13946e8169b6301853f3b343a85b6776024ef3a",
+          "finalStateSHA256": "24a860e18a876c2817e72419bead9389b3d857155720b39ad32d685962950275"
+        },
+        {
+          "name": "Parcel Run",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1200,
+          "inputSHA256": "9587004135e5dcd66831689ee4ebf5590840822d3597721821e115121576b568",
+          "finalStateSHA256": "dfdc6e5cbdbc4b1eddecd81435a97a5a05779bc763f001e597cb6a6380f9b347"
+        },
+        {
+          "name": "Blue Cache",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2046,
+          "inputSHA256": "3b7d12914e172d8ea92f09162ff9e496d3a442aa8f47dc5e6c9a4ea2eb6eb07a",
+          "finalStateSHA256": "8e7e11b89f4176177e0b6891f44d29c1101fc235e97cc3bda73b83e0c097ab82"
+        },
+        {
+          "name": "Bell Foundry",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1495,
+          "inputSHA256": "9b45e447c6c5a2415a37fc94c01a21ca94e6ae42f3ce2792cbbb96e461a6a986",
+          "finalStateSHA256": "6cb0b04df9980b9c2d9429d2b9f9994a73bc890c83a5acabab8b5069d6471ecc"
+        },
+        {
+          "name": "Sky Orchard",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1790,
+          "inputSHA256": "254d384efb0bf9d3a1af379db8c1d7615d9007640568347bdcb5b96d4c87d56a",
+          "finalStateSHA256": "faaa76cae25b9b7d14c3643d159f18672b71e0bf565d043c2b5a89177c8f34d8"
+        },
+        {
+          "name": "Glass Exchange",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1707,
+          "inputSHA256": "93d6e0eaeaf74eb57006fc2990490e0fdeb37be5006e782334aa3bc3f5ff93ee",
+          "finalStateSHA256": "de1bcd217e844f83ca2906009ac65efd50faff987828498796965a99bd51bf3e"
+        },
+        {
+          "name": "Vice Works",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1891,
+          "inputSHA256": "946f912cc8b08814eda68eac23473b7ab562aadad0318d8cfe73f4094618a774",
+          "finalStateSHA256": "a15fbafc73fcac2ccfb9d1b4fb871662805981e1de04da87b57aaeeea5c353c6"
+        },
+        {
+          "name": "Gale Bridge",
+          "score": [
+            2,
+            1
+          ],
+          "ticks": 2702,
+          "inputSHA256": "02538414f9f38e48d83e4a9a9fecc8309407b0a633c2c533f9c1763860f50c50",
+          "finalStateSHA256": "5d3741b44a22c56d5f3244a928ef4105f2f47a4042db8c7a6a555ac34f799a1e"
+        },
+        {
+          "name": "The Red Mile",
+          "score": [
+            2,
+            1
+          ],
+          "ticks": 2878,
+          "inputSHA256": "28ea5a520e44fbfaaec32c60ab5efc48b710360313a0e65a46715b3d60dfda73",
+          "finalStateSHA256": "8296ed0642f1ed55c26ccc25f04581728931d45218760f08f440346e4022a0f9"
+        },
+        {
+          "name": "Crown Dynamo",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2062,
+          "inputSHA256": "b01495ecd657b9cfa7a1c5c7d6d09ea0904425c05f2caa8551b7383043b7d51d",
+          "finalStateSHA256": "ff7a70529e63c15e1451046e7926f1f5b2eb6ac2f80f73b0a20b3ec22c3b1453"
+        }
+      ]
+    },
+    {
+      "fighter": "Zip",
+      "cadence": 6,
+      "bouts": [
+        {
+          "name": "Copper Quay",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1979,
+          "inputSHA256": "3143930ab24e46cc52807bb62dc23102b28b63f2ced402fc164c51e5369e4490",
+          "finalStateSHA256": "1d3716bde39055fbe5d2e064e05e0761e6424a23acaab83614182680431e3bb6"
+        },
+        {
+          "name": "Parcel Run",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1577,
+          "inputSHA256": "c217c4de28a3652743d155268cc2a3b142d8456a1c06103ddf5ca2a80732ec94",
+          "finalStateSHA256": "47f869aa9004b17b3eeff4d8a54f0f397e7f92e0bbf2e1f20f5e11a25cfd17bd"
+        },
+        {
+          "name": "Blue Cache",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1267,
+          "inputSHA256": "c9d071377bd691a7c1f276ad5ff291bc99e9adcd642cb21371ae1400e9ecc8ad",
+          "finalStateSHA256": "60cea96b9a05f789c188a96197eff07317f82b6cb424f6a0d647a37c80851e10"
+        },
+        {
+          "name": "Bell Foundry",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1891,
+          "inputSHA256": "ac9bc291762cf265afa6d3ae2da0aac764dcd3628c32acff85123c0ce1c34a6a",
+          "finalStateSHA256": "fb5cf078b05cbb5e721308563552715fb68bbd18b55b5eb4ca48b63ba6942f31"
+        },
+        {
+          "name": "Sky Orchard",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1752,
+          "inputSHA256": "fa2a99b79af90f6f27f82299528ae777d1989e5bf44dd30ef4384e1bae5b57c8",
+          "finalStateSHA256": "31ccf3a5d29f3406a77b789a9f745452be5458eb789a8f50e70e377bc6ad0330"
+        },
+        {
+          "name": "Glass Exchange",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1541,
+          "inputSHA256": "4daa984c2de43b39ac1af26929b1aaa891a64192b9c2b358ddd4740421f51b12",
+          "finalStateSHA256": "32c5d9713da0fd590066426ad82716b1dcb4f0d6c197c12948368c98b777accc"
+        },
+        {
+          "name": "Vice Works",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2147,
+          "inputSHA256": "7b2191941d5c4d030b2e82ec6f937ecf84688fece011e50e3342c4c3a72b6f2a",
+          "finalStateSHA256": "e3ee3bec1e50578eaf39c4dbe439dd6bd9ade0b733d83f2e7d0ca695697118d0"
+        },
+        {
+          "name": "Gale Bridge",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2243,
+          "inputSHA256": "5be2614e21c44413e12de6797ab263193419fbe0d537631fd9e42ec349055020",
+          "finalStateSHA256": "435e0ec7f43c4e3316fb07f3b31522a498885ae71ea50439b3fa073664dae86a"
+        },
+        {
+          "name": "The Red Mile",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1699,
+          "inputSHA256": "a1f91a45fb6dcd10bcfa8bac176b136edf32b833e2aab1086e14e89aa9006380",
+          "finalStateSHA256": "8b1af45e31df125ac5954c1b61ca0b0e1552ec67084ecb181c0cea1210853701"
+        },
+        {
+          "name": "Crown Dynamo",
+          "score": [
+            2,
+            1
+          ],
+          "ticks": 2540,
+          "inputSHA256": "def95181440b1dc97b0384f1d13c2ee0848b8155abe340bd45f487f2d85347af",
+          "finalStateSHA256": "ebf82de7d1106193767b9ce45ee7bfd7808b48f33700a7d9b75bbf0a4785e144"
+        }
+      ]
+    }
+  ]
+}

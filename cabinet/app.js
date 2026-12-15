@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['arena-fighter', ['Flywheel Cup', '10 bouts', 'Take two rounds from each of ten rivals in changing arenas.', 'Guard heat · throws · signature moves']],
   ['coverfire', ['The Last Redoubt', '10 missions', 'Secure 63 defensive fronts and disable 233 rogue machines.', 'Destructible barricades · relocation · timed shield exposure']],
   ['rail-enforcers', ['The Clear Signal', '10 missions', 'Secure 74 stops, disable 204 rogue machines and scan 93 rescue beacons.', 'Nonlethal pulse · target discrimination · timed cover']],
   ['bubble-rescue', ['The Floating Sanctuary', '10 missions', 'Rescue 263 sky creatures across 72 roosts.', 'Capsules · carry creatures to safety · one-way ledges']],

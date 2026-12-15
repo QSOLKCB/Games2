@@ -1,0 +1,10 @@
+Friction Arena
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Original tournament, mechanical athletes, stage illustrations, movement and
+combat rules, animation, interface, sound and cabinet artwork for Games2.
+Unmodified VANILLAJS time, combat2d and motion2d at v3.1.0
+d6da91b91374d28bdd7c201d214f5618b247904c. Upstream LICENSE and NOTICE
+retained in vendor/vanillajs/. Campaign selector, scoped offline helper and
+packaging entry points from Games2 coverfire at merged Redoubt
+c9cff5ac0e2681ff12ff18df2994a4a837d013f9, adapted for this cartridge.
