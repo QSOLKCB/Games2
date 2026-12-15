@@ -38,7 +38,7 @@ export function boxes(f) {
 }
 
 export function floor(s) {
-  const t = s.mode === 'training' ? s.tick % ROUND : ROUND - s.time;
+  const t = s.mode === 'training' ? s.practiceTime : ROUND - s.time;
   let rule = STAGES[s.stage].rule;
   const critical = s.fighters.some(f => f.hp * 3 <= chassis(f).hull);
   if (rule === 'crown') {
@@ -86,7 +86,7 @@ export function newMatch(options={}) {
   const opponent = mode === 'tournament' ? STAGES[stage].rival : p2;
   const s = {
     mode, stage, drill, phase:'playing', tick:0, seed:(seed ^ (stage+1)*65497) >>> 0,
-    score:[0,0], stats:[scorecard(),scorecard()], round:1, time:ROUND,
+    score:[0,0], stats:[scorecard(),scorecard()], round:1, time:ROUND, practiceTime:0,
     fighters:[fighter(p1,0), fighter(opponent,1)], cpu:{wait:0, keys:0, seen:'', repeats:0},
     stop:0, rest:0, verdict:'', winner:null, fx:[], events:[], lastImpact:null,
   };
@@ -289,7 +289,15 @@ function moveBoth(s, surface) {
     }
     f.push -= Math.sign(f.push) * Math.min(Math.abs(f.push), surface.rule === 'ice' ? 2 : 4);
   }
-  // Project both bodies together, preserving order even at a moving rail.
+  confine(s, surface);
+}
+
+// Facing preserves order through simultaneous movement and flips on a throw.
+function confine(s, surface) {
+  const [a,b] = s.fighters;
+  const left = a.face === 1 ? a : b, right = left === a ? b : a;
+  left.x = Math.max(left.x, surface.minX);
+  right.x = Math.min(right.x, surface.maxX);
   const room = chassis(left).radius + chassis(right).radius + 8*SCALE;
   if (right.x-left.x < room) {
     left.x = clamp(Math.floor((left.x+right.x-room)/2), surface.minX, surface.maxX-room);
@@ -458,6 +466,7 @@ export function step(s, first=0, second=0) {
       s.fighters = s.fighters.map(f => fighter(f.id, f.side));
       s.cpu = {wait:0, keys:0, seen:'', repeats:0};
       s.time = ROUND;
+      s.practiceTime = 0;
       s.verdict = '';
       s.winner = s.lastImpact = null;
       note(s, 'round', s.fighters[0]);
@@ -474,6 +483,13 @@ export function step(s, first=0, second=0) {
   const surface = floor(s);
   moveBoth(s, surface);
   if (s.fighters.every(f => f.hp)) resolve(s, surface);
-  if (s.mode !== 'training') s.time--;
+  if (s.mode === 'training') s.practiceTime = (s.practiceTime + 1) % ROUND;
+  else s.time--;
+  // Publish the new rails and positions together. The next tick may be
+  // frozen or terminal, so we cannot wait for the next movement pass.
+  if (surface.rule === 'vice' || STAGES[s.stage].rule === 'crown') {
+    const next = floor(s);
+    if (next.minX > surface.minX) confine(s, next);
+  }
   if (!s.time || s.fighters.some(f => !f.hp)) decideRound(s);
 }

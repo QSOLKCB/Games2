@@ -1,12 +1,12 @@
 {
   "baseline": "6f56ac63c9cc144600921ab0c480028f253f73275408c660f08a58b668f65b93",
-  "site": "ef8db6ab0e45c9f729fc6b177e3f9bcc3266a65f104a2d92ee56202dc045d7ea",
+  "site": "406c4f49efbee824579ee2ede97d05604bb4827fccdcd836a91e6613bb1fbc13",
   "files": 326,
   "added": {
     "slug": "arena-fighter",
-    "version": "f31af9661b17ba6eae07a13ea852ca0e53bfd9302c0f48ee44696ef0940ecec5",
-    "manifestSHA256": "32415a8c17bf8493f856bfe3a0c71f2bd4dcfeea7b575943608274af82fb469c",
-    "packageSHA256": "2f8988a411407c943dff799e3714b8890e064b409ee6ff8ecc4845788d01fb67",
+    "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+    "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+    "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
     "files": 22
   },
   "retained": [
@@ -129,7 +129,7 @@
           ],
           "ticks": 1506,
           "inputSHA256": "4e8f61aa7c7a4c2421d476eae13946e8169b6301853f3b343a85b6776024ef3a",
-          "finalStateSHA256": "24a860e18a876c2817e72419bead9389b3d857155720b39ad32d685962950275"
+          "finalStateSHA256": "7ceb4e18e475a6322dae68f9c7353fa02874f374429e689bc6c163f8597ce797"
         },
         {
           "name": "Parcel Run",
@@ -139,7 +139,7 @@
           ],
           "ticks": 1200,
           "inputSHA256": "9587004135e5dcd66831689ee4ebf5590840822d3597721821e115121576b568",
-          "finalStateSHA256": "dfdc6e5cbdbc4b1eddecd81435a97a5a05779bc763f001e597cb6a6380f9b347"
+          "finalStateSHA256": "a37aa30b236bf51bfd6793507b7d78184463974240fb5e6946cf68f59ca45a92"
         },
         {
           "name": "Blue Cache",
@@ -149,7 +149,7 @@
           ],
           "ticks": 2046,
           "inputSHA256": "3b7d12914e172d8ea92f09162ff9e496d3a442aa8f47dc5e6c9a4ea2eb6eb07a",
-          "finalStateSHA256": "8e7e11b89f4176177e0b6891f44d29c1101fc235e97cc3bda73b83e0c097ab82"
+          "finalStateSHA256": "228b8d0e0ac423c4d50148da88522b77359bc918174bfc0331f6707e85e473b6"
         },
         {
           "name": "Bell Foundry",
@@ -159,7 +159,7 @@
           ],
           "ticks": 1495,
           "inputSHA256": "9b45e447c6c5a2415a37fc94c01a21ca94e6ae42f3ce2792cbbb96e461a6a986",
-          "finalStateSHA256": "6cb0b04df9980b9c2d9429d2b9f9994a73bc890c83a5acabab8b5069d6471ecc"
+          "finalStateSHA256": "fb63a630907f85307f9d2fbd583da7a304272190738105e0885ed8a2764e557f"
         },
         {
           "name": "Sky Orchard",
@@ -169,7 +169,7 @@
           ],
           "ticks": 1790,
           "inputSHA256": "254d384efb0bf9d3a1af379db8c1d7615d9007640568347bdcb5b96d4c87d56a",
-          "finalStateSHA256": "faaa76cae25b9b7d14c3643d159f18672b71e0bf565d043c2b5a89177c8f34d8"
+          "finalStateSHA256": "804c1af0a5c6d5d2ee967fe5f6bc5d9a3a9a2508b1d1175daa13069bc9695040"
         },
         {
           "name": "Glass Exchange",
@@ -179,7 +179,7 @@
           ],
           "ticks": 1707,
           "inputSHA256": "93d6e0eaeaf74eb57006fc2990490e0fdeb37be5006e782334aa3bc3f5ff93ee",
-          "finalStateSHA256": "de1bcd217e844f83ca2906009ac65efd50faff987828498796965a99bd51bf3e"
+          "finalStateSHA256": "5018753213c32dc899e3b035cdebda08cc50c1e91d06efeec52c67d55b988746"
         },
         {
           "name": "Vice Works",
@@ -189,7 +189,7 @@
           ],
           "ticks": 1891,
           "inputSHA256": "946f912cc8b08814eda68eac23473b7ab562aadad0318d8cfe73f4094618a774",
-          "finalStateSHA256": "a15fbafc73fcac2ccfb9d1b4fb871662805981e1de04da87b57aaeeea5c353c6"
+          "finalStateSHA256": "44187a185a10962d71b87f79f0ce563149a59b2532640a92c73bfeed421fcbcf"
         },
         {
           "name": "Gale Bridge",
@@ -199,7 +199,7 @@
           ],
           "ticks": 2702,
           "inputSHA256": "02538414f9f38e48d83e4a9a9fecc8309407b0a633c2c533f9c1763860f50c50",
-          "finalStateSHA256": "5d3741b44a22c56d5f3244a928ef4105f2f47a4042db8c7a6a555ac34f799a1e"
+          "finalStateSHA256": "503e06962d97cc479e7e571a040416222ae00ac9d632ba919cd90d80c10eaf3c"
         },
         {
           "name": "The Red Mile",
@@ -209,7 +209,7 @@
           ],
           "ticks": 2878,
           "inputSHA256": "28ea5a520e44fbfaaec32c60ab5efc48b710360313a0e65a46715b3d60dfda73",
-          "finalStateSHA256": "8296ed0642f1ed55c26ccc25f04581728931d45218760f08f440346e4022a0f9"
+          "finalStateSHA256": "d76d777da21833563f7408832285820b5f1652d62a488425bb9e91a1427dac31"
         },
         {
           "name": "Crown Dynamo",
@@ -219,7 +219,7 @@
           ],
           "ticks": 2062,
           "inputSHA256": "b01495ecd657b9cfa7a1c5c7d6d09ea0904425c05f2caa8551b7383043b7d51d",
-          "finalStateSHA256": "ff7a70529e63c15e1451046e7926f1f5b2eb6ac2f80f73b0a20b3ec22c3b1453"
+          "finalStateSHA256": "dec1c60c15a40a978991400badbd76722e4796b55c8712ff5c294092e062595a"
         }
       ]
     },
@@ -235,7 +235,7 @@
           ],
           "ticks": 1979,
           "inputSHA256": "3143930ab24e46cc52807bb62dc23102b28b63f2ced402fc164c51e5369e4490",
-          "finalStateSHA256": "1d3716bde39055fbe5d2e064e05e0761e6424a23acaab83614182680431e3bb6"
+          "finalStateSHA256": "122acd5acf303c96b04ca2e62f00a8a8d001923e3955f39e7fe292ca72c6801c"
         },
         {
           "name": "Parcel Run",
@@ -245,7 +245,7 @@
           ],
           "ticks": 1577,
           "inputSHA256": "c217c4de28a3652743d155268cc2a3b142d8456a1c06103ddf5ca2a80732ec94",
-          "finalStateSHA256": "47f869aa9004b17b3eeff4d8a54f0f397e7f92e0bbf2e1f20f5e11a25cfd17bd"
+          "finalStateSHA256": "a7e8abbaad6b04686aabb9e4fcd37a5cb3a700df204fe8c48d99a7ff3bee4c34"
         },
         {
           "name": "Blue Cache",
@@ -255,7 +255,7 @@
           ],
           "ticks": 1267,
           "inputSHA256": "c9d071377bd691a7c1f276ad5ff291bc99e9adcd642cb21371ae1400e9ecc8ad",
-          "finalStateSHA256": "60cea96b9a05f789c188a96197eff07317f82b6cb424f6a0d647a37c80851e10"
+          "finalStateSHA256": "384563fca7800f909a250844875a27f118bdca5fe082f5d13bc2268433406cee"
         },
         {
           "name": "Bell Foundry",
@@ -265,7 +265,7 @@
           ],
           "ticks": 1891,
           "inputSHA256": "ac9bc291762cf265afa6d3ae2da0aac764dcd3628c32acff85123c0ce1c34a6a",
-          "finalStateSHA256": "fb5cf078b05cbb5e721308563552715fb68bbd18b55b5eb4ca48b63ba6942f31"
+          "finalStateSHA256": "73214ad042ada6a7fb6654824ce5f1120a03d08c1b3302cb1f773be4e300ac3c"
         },
         {
           "name": "Sky Orchard",
@@ -275,7 +275,7 @@
           ],
           "ticks": 1752,
           "inputSHA256": "fa2a99b79af90f6f27f82299528ae777d1989e5bf44dd30ef4384e1bae5b57c8",
-          "finalStateSHA256": "31ccf3a5d29f3406a77b789a9f745452be5458eb789a8f50e70e377bc6ad0330"
+          "finalStateSHA256": "d7fa41f7f57c07fdfdac8069abd3b8068fe532a9e3aaae8eefd865d6ac952c99"
         },
         {
           "name": "Glass Exchange",
@@ -285,7 +285,7 @@
           ],
           "ticks": 1541,
           "inputSHA256": "4daa984c2de43b39ac1af26929b1aaa891a64192b9c2b358ddd4740421f51b12",
-          "finalStateSHA256": "32c5d9713da0fd590066426ad82716b1dcb4f0d6c197c12948368c98b777accc"
+          "finalStateSHA256": "8b13e64087f5ed87a2273d2755b0c172c6fd35507df5c5f9af7bd1ed8324ee36"
         },
         {
           "name": "Vice Works",
@@ -295,7 +295,7 @@
           ],
           "ticks": 2147,
           "inputSHA256": "7b2191941d5c4d030b2e82ec6f937ecf84688fece011e50e3342c4c3a72b6f2a",
-          "finalStateSHA256": "e3ee3bec1e50578eaf39c4dbe439dd6bd9ade0b733d83f2e7d0ca695697118d0"
+          "finalStateSHA256": "33cdad022f5006d8bb0a6917bbea1d0ffb0a87f92958bf0f7d2b8ed519b6d76c"
         },
         {
           "name": "Gale Bridge",
@@ -305,7 +305,7 @@
           ],
           "ticks": 2243,
           "inputSHA256": "5be2614e21c44413e12de6797ab263193419fbe0d537631fd9e42ec349055020",
-          "finalStateSHA256": "435e0ec7f43c4e3316fb07f3b31522a498885ae71ea50439b3fa073664dae86a"
+          "finalStateSHA256": "575575dbee321b181336c13a769fee1ebba502252156b7d5bd7795810b510515"
         },
         {
           "name": "The Red Mile",
@@ -315,7 +315,7 @@
           ],
           "ticks": 1699,
           "inputSHA256": "a1f91a45fb6dcd10bcfa8bac176b136edf32b833e2aab1086e14e89aa9006380",
-          "finalStateSHA256": "8b1af45e31df125ac5954c1b61ca0b0e1552ec67084ecb181c0cea1210853701"
+          "finalStateSHA256": "28baee5a11cf9fc1182aa42c7569a715fe46ae9aeb2643ce6213388a9c0bc9e7"
         },
         {
           "name": "Crown Dynamo",
@@ -325,7 +325,7 @@
           ],
           "ticks": 2540,
           "inputSHA256": "def95181440b1dc97b0384f1d13c2ee0848b8155abe340bd45f487f2d85347af",
-          "finalStateSHA256": "ebf82de7d1106193767b9ce45ee7bfd7808b48f33700a7d9b75bbf0a4785e144"
+          "finalStateSHA256": "0f75f38a6f906ba0b2c6289112092ef67063780222424ead0c9cd46eb14b1ae8"
         }
       ]
     }

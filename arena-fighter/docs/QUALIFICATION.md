@@ -9,17 +9,17 @@ Accepted Games2 baseline [PR #29](https://github.com/QSOLKCB/Games2/pull/29) at 
 | Measurement | Executed result |
 | --- | --- |
 | Redoubt collection | 15 cartridges, 303 files · `6f56ac63c9cc144600921ab0c480028f253f73275408c660f08a58b668f65b93` |
-| Friction Arena version | `f31af9661b17ba6eae07a13ea852ca0e53bfd9302c0f48ee44696ef0940ecec5` |
-| Manifest SHA-256 | `32415a8c17bf8493f856bfe3a0c71f2bd4dcfeea7b575943608274af82fb469c` |
-| Package SHA-256 | `2f8988a411407c943dff799e3714b8890e064b409ee6ff8ecc4845788d01fb67` |
-| Candidate collection | 16 cartridges, 160 campaign stages, 326 files · `ef8db6ab0e45c9f729fc6b177e3f9bcc3266a65f104a2d92ee56202dc045d7ea` |
+| Friction Arena version | `d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e` |
+| Manifest SHA-256 | `d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178` |
+| Package SHA-256 | `5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be` |
+| Candidate collection | 16 cartridges, 160 campaign stages, 326 files · `406c4f49efbee824579ee2ede97d05604bb4827fccdcd836a91e6613bb1fbc13` |
 
 [Machine-readable results](evidence.json) include every retained identity and both complete route hashes. All 15 existing rows match exactly, including version, file count, manifest and package hashes. The site was verified with the repository tools and independently rehashed from disk. The package digest covers JSON-encoded, path-sorted `{path,bytes,sha256}` rows including the manifest. Friction Arena has 21 listed resources plus the manifest. Neither screenshot nor test code enters the package.
 
 ## Executed checks
 
 - Pinned VANILLAJS archive, 53/53 tests across time, motion2d, arcade foundation and sprite2d. The initial partial archive omitted a sprite lab fixture. Restoring that fixture from the same revision resolved the failure. [Audited closure](../PROVENANCE.md).
-- Node, 182 root tests including 19 Friction Arena tests, 28 Strike Pixel and 19 Circuit Vice. **229 passed**. Bun also passed the 37 Friction Arena and campaign checks. These overlap the Node suite.
+- Node, 184 root tests including 21 Friction Arena tests, 28 Strike Pixel and 19 Circuit Vice. **231 passed**. Bun also passed the 39 Friction Arena and campaign checks. These overlap the Node suite.
 - Workflow policy, source inventories, engine pins, individual packages, complete cabinet build and verification. An intermediate verifier rejected stale bytes after a hint and HUD edit during other browser tests. The first clean sweep was interrupted by SIGTERM in another cartridge and passed on a full rerun. The subsequent CPU adjustment was independently rebuilt and requalified from a clean snapshot.
 - Chromium, 12 Circuit Vice checks, 14 Strike Pixel checks and 25 complete cabinet checks. Cabinet entry, real-time heavy attack, opt-in audio, blur pause and offline restart. The broader collection also exercises campaign deep links, failed installation, cache isolation, reconnect and preservation of paused play.
 - In a separate temporary copy, adapted the existing [update exercise](../../tests/updates.mjs) by changing only the target package and inspector in the test logic. An incomplete Friction Arena update left the verified cache intact. After repair, the menu reloaded once, the paused tab kept its exact state, and the new package loaded offline.
@@ -33,6 +33,16 @@ Accepted Games2 baseline [PR #29](https://github.com/QSOLKCB/Games2/pull/29) at 
 An initial matrix exposed a weakness. Holding Heavy won 46 of the first 50 fighter / stage pairings. From bout two onward the CPU can now anticipate three identical swings by guarding, interrupting a long windup or striking during recovery. Its reaction interval and both players’ move data are unchanged. This defeated an early Zip pilot at Gale Bridge. The pilot now uses its evasive special and intercepts an approaching rival. All win assertions and the six-tick cadence are unchanged.
 
 The final regression runs all ten fighters in every venue while holding just one button. Across the 200 trials, Heavy wins by stage were **10, 5, 2, 1, 1, 0, 0, 0, 0, 0**. Light won once at the quay. These are results for the default seed and these inputs. They do not establish human difficulty.
+
+### Moving-rail correction
+
+An extra Local VS run on the first PR revision found Rivet one pixel beyond the new right rail at tick 2,333 in a Vice Works mirror match. The simulation advanced the rail at contact but waited until the next movement step to constrain the fighters. Hit stop extended that discrepancy. Two new regression tests failed on that revision. The second also caught a training hazard advancing through hit stop.
+
+The corrected simulation confines both centres before returning the new ring and advances the training deck only on active ticks. The two tests now pass. The exact inputs, scores and tick counts of the two complete Cup routes are unchanged. The state digests reflect the new practice clock.
+
+The [longer regression](../scripts/soak.mjs) ran all 100 ordered roster pairs in all ten venues in **both Node and Bun**. Each run finished 1,000 matches, 3,809,278 ticks and 4,821 pause checks. The longest match took 8,295 ticks. There were 580 player-one wins, 419 player-two wins and one draw. The two input streams use different cadences. This is a bounds check, so these totals do not measure player advantage. Both runtimes produced the same SHA-256 over the concatenated final states, `dc2d3e6b5d586b34ba9665f69e5382846a4c602830d81ca8da4c0a9fe7a9957d`.
+
+The same script ran every partner mode at every venue through the natural 108,000-tick practice limit. Each runtime recorded 40 completed sessions, 4,320,000 ticks and 5,932 pair resets. Every paused deck remained stationary through impact freeze and each new pair began at deck time zero.
 
 ## Complete campaigns
 
@@ -80,6 +90,8 @@ node strikepixel/scripts/verify.mjs --source
 node narc/scripts/verify.mjs --source
 node arena-fighter/scripts/verify.mjs --source
 bun test tests/friction-arena.test.mjs tests/campaigns.test.mjs
+node arena-fighter/scripts/soak.mjs
+bun arena-fighter/scripts/soak.mjs
 node --test tests/*.test.mjs
 node --test strikepixel/tests/*.test.mjs
 node --test narc/tests/*.test.mjs
@@ -102,4 +114,4 @@ Each input digest hashes one unsigned button byte per tick. Each final state dig
 
 **Inferred** · The differing touch click counts explain the reproducible Starward symptom on the two tested builds. The runs support deterministic gameplay for the exercised inputs and environments.
 
-**Untested here** · Physical controllers, phones, GPUs and speakers, independent browser engines, human match balance, every possible fighter pairing and production Pages. Hosted CI and owner acceptance are reported on the PR. The Grand Polish Campaign and release review remain pending.
+**Untested here** · Physical controllers, phones, GPUs and speakers, independent browser engines, human match balance and production Pages. Hosted CI and owner acceptance are reported on the PR. The Grand Polish Campaign and release review remain pending.

@@ -311,11 +311,13 @@ test('adversarial two-seat inputs keep both fighters finite and inside the rails
     for (let frame=0; frame<9000 && s.phase==='playing'; frame++) {
       const bounds=floor(s);
       step(s,bits(),bits());
+      const published=floor(s);
       const [a,b]=s.fighters;
       assert.ok(Math.abs(a.x-b.x)>=chassis(a).radius+chassis(b).radius);
       assert.ok(s.fx.length<=8);
       for (const f of s.fighters) {
         assert.ok(Number.isSafeInteger(f.x) && f.x>=bounds.minX && f.x<=bounds.maxX);
+        assert.ok(f.x>=published.minX && f.x<=published.maxX);
         assert.ok(f.hp>=0 && f.hp<=chassis(f).hull && f.heat>=0 && f.heat<GRIP);
       }
     }
@@ -385,4 +387,40 @@ test('CPU commits before seeing new commands and punishes a repeated swing acros
   assert.ok(wins.heavy[0] > 0);
   assert.ok(sum(wins.heavy.slice(0, 5)) > sum(wins.heavy.slice(5)));
   assert.equal(wins.light.at(-1) + wins.heavy.at(-1), 0);
+});
+
+test('published rails contain both bodies on the impact tick and throughout hit stop', () => {
+  for (const side of [0, 1]) {
+    const s = stand(100, 0, 0, 6);
+    const edge = floor(s);
+    const x = side ? edge.maxX - 100*SCALE : edge.minX;
+    s.fighters[0].x = x;
+    s.fighters[1].x = x + 100*SCALE;
+    // Rivet connects on the sixth tick, exactly when the rail first advances.
+    run(s, 6, side ? K.light : 0, side ? 0 : K.light);
+    const ring = floor(s);
+    assert.equal(ring.minX, edge.minX + SCALE);
+    assert.ok(s.stop > 0);
+    assert.equal(s.fighters[side].x, side ? ring.maxX : ring.minX);
+    const positions = s.fighters.map(f => f.x);
+    run(s, s.stop);
+    assert.deepEqual(floor(s), ring);
+    assert.deepEqual(s.fighters.map(f => f.x), positions);
+  }
+});
+
+test('the practice deck freezes on impact and restarts with each pair', () => {
+  const s = newMatch({mode:'training', stage:6});
+  s.fighters[1].x = s.fighters[0].x + 100*SCALE;
+  run(s, 11);
+  step(s, K.light);
+  run(s, 5);
+  const ring = floor(s);
+  assert.ok(s.stop > 0);
+  run(s, s.stop);
+  assert.deepEqual(floor(s), ring);
+  for (let i=0; !s.rest && i<1800; i++) step(s,s.fighters[1].x-s.fighters[0].x>140*SCALE ? K.right : K.heavy);
+  assert.equal(s.rest,60);
+  run(s,60);
+  assert.deepEqual(floor(s),floor(newMatch({stage:6})));
 });
