@@ -78,7 +78,15 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Iron Citadel — eighteenth expedition implementation candidate
+## Scenario Foundry — nineteenth expedition implementation candidate
+
+[SCENARIO_FOUNDRY-001 — Scenario Foundry](scenario-foundry/ROADMAP.md)
+continues Batch III with ten turn-based charts. Guide three animal printers
+through a flooded harbour. Use the workshop to draw a chart, choose rules,
+playtest it and exchange scenarios as text. Dedicated polish and owner release
+review remain separate.
+
+## Iron Citadel — eighteenth expedition implementation (merged PR #38)
 
 [MECH_RTS-001 — Iron Citadel](mech-rts/ROADMAP.md) opens Batch III with ten
 sky islands. Combine a frame, tool and module to build a mech. Link forward

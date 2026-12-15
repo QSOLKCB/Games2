@@ -1,21 +1,96 @@
-# Scenario Foundry (working title)
+# Scenario Foundry · The Tide Press
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+A flood has erased the harbour atlas. Hare, Squid and Bear have one travelling
+press, a dwindling supply of paper and ten charts to print before the last
+post leaves. Ink moths have found the paper too.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+**Play chart** starts the campaign. To take your first turn, send Hare three
+tiles right to the gold seal at E4. Pick a teal dot for Squid or stamp on the
+spot. **End round** gives the moths their turn. You have time to think. The
+clock only advances when you give an order.
 
-**Catalogue origin:** StarCraft UMS WWII and paintball modes — reference to a genre or mechanic **only**, not a licence or authorization to reproduce any commercial game, trademark, story, assets, maps, ROM or soundtrack. This concept will use an original QSOL-IMC identity.
+![The flooded post and its four parcels](docs/foundry-atlas.jpg)
 
-## Concept
+## Work the press
 
-A data-only custom scenario game with original themed rulesets and event logic.
+Each printer moves and stamps once per round. Teal dots show legal destinations.
+Hover or steer for a preview. You can pass through a teammate and end on your
+own square. Pools and plum ink cost two steps. Press machinery blocks travel
+and ink. Land on a key to open every gate.
 
-**Candidate VANILLAJS modules to evaluate:** `creator-interop, mod-sdk, symbolic-events, tactics`. Names reflect modules present in VANILLAJS main as inspected on 20 November 2026; they are *not* a tested dependency closure or a source pin for a game. Before implementation select an immutable commit, check `MODULES.json`, audit dependencies, tests and licensing, and make a self-contained offline package.
+| Printer | Steps | Pips | Impression |
+| --- | ---: | ---: | --- |
+| Hare | 4 | 2 | Short cross around the landing square |
+| Squid | 2 | 3 | Straight lines up to three squares in each direction |
+| Bear | 2 | 4 | A square three tiles wide, reaching around a single corner. Ignores pools |
 
-## First playable slice
+Splash a moth to stun it for the coming moth turn. Two stamps in the same
+round remove it. Moths move towards printers and guard plates, stain the
+tiles they cross and take a pip from an adjacent printer. **Danger** shows
+possible reach, including the next event. The stripes can cover more ground
+than the moths actually visit.
 
-Two bounded offline scenarios, rules validator, export and safe import.
+- **Seal trail** rewards landing on each gold seal. Passing over one or splashing it from a distance leaves the seal open.
+- **Colour guard** needs a teal majority after the moths move. The required holds can be in different rounds.
+- **Special delivery** needs one courier per parcel in transit. Land on a parcel, then on the striped post. Move off the post to let the next courier through. Another printer can retrieve a fallen teammate’s parcel.
 
-**Controls, art, audio, game rules and release details are provisional.** No placeholder game should be registered as playable in `cartridges.json`.
+Tailwind lets each moth take a second step. High tide costs a pip for Hare
+or Squid in a pool. A new brood can refill empty nests up to the original
+moth count. Paint the egg symbols teal to block hatching. The job ends when
+you meet the objective, lose the last printer, run out of rounds or can no
+longer reach the guard quota. Restart gives you a fresh chart.
 
-[Project roadmap](ROADMAP.md) · [Agent constraints](AGENTS.md) · [Games2 master roadmap](../ROADMAP.md) · [Original ideas](../docs/GAME_IDEAS.md)
+## Controls
+
+| Action | Keyboard | Standard controller |
+| --- | --- | --- |
+| Steer | Arrows | D-pad or left stick |
+| Play, continue, resume, confirm | Enter | A |
+| Select next printer | Q | B |
+| Select Hare, Squid or Bear | 1, 2, 3 | Cycle with B |
+| Toggle danger | D | Left bumper |
+| End round | E | X |
+| Pause or resume | P | Start |
+| Restart | R | Y |
+
+Use the buttons and board directly with mouse or touch. Tab reaches page
+controls. Release all pad controls after reconnecting. Sound is opt-in.
+The campaign saves completed charts in this browser, independently of the
+workshop. Blocked storage allows session play. Leaving a match loses that
+match's unfinished moves.
+
+## Make a scenario
+
+Open **Make a scenario** from a briefing. Choose a template and **Copy chart**.
+Select rules and an event interval. Choose a tool, then tap tiles or move the
+cursor with the arrows and press Enter. Paper erases. A unique printer or post
+moves to the new tile. Undo remembers 64 tile edits. Use the guard quota
+only for Colour guard. Try a delivery plate by copying The Lost Letters.
+
+**Playtest** uses the same rules as the campaign. A successful test marks
+the last cleared design for this session. Custom wins give no campaign
+credit. Validation checks the format, objective pieces and connected ground.
+Tight deadlines or hostile layouts can still make an authored puzzle impossible.
+
+**Save plate** replaces one local slot. Copying, loading or importing replaces
+the current draft. Export text first to keep a backup. **Share offline** lets you
+copy a versioned JSON plate into another browser. No files, scripts or remote
+assets are loaded from a design. See the [format checks](src/format.js).
+
+## Run locally
+
+From the repository root with Node 22, run
+
+```sh
+node scenario-foundry/scripts/verify.mjs --source
+node scenario-foundry/scripts/build.mjs
+node scenario-foundry/scripts/verify.mjs
+python3 -m http.server 8080 --bind 127.0.0.1 --directory scenario-foundry/dist
+```
+
+Open [the local game](http://127.0.0.1:8080/) and wait for **Offline ready**.
+Reopen the same address for offline play. When playing from the cabinet, keep
+the direct game URL. Cabinet navigation itself requires a connection.
+
+[Qualification](docs/QUALIFICATION.md) · [Source record](PROVENANCE.md) ·
+[Implementation and deferred polish](ROADMAP.md) · [Engineering policy](AGENTS.md)

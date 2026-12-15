@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains twenty-three prior previews and adds the Iron Citadel implementation candidate. 15 rows remain unimplemented.
+The cabinet retains twenty-four prior previews and adds the Scenario Foundry implementation candidate. 14 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -28,8 +28,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland (working title) | Survival games | Unimplemented concept |
 | 18 | [`star-command-rts/`](../star-command-rts/README.md) | Stellar Command | StarCraft RTS | STAR_COMMAND_RTS-001 merged (#36) · [roadmap](../star-command-rts/ROADMAP.md) |
 | 19 | [`combined-arms-rts/`](../combined-arms-rts/README.md) | Frontline Works | Command & Conquer RTS | COMBINED_ARMS_RTS-001 merged (#37) · [roadmap](../combined-arms-rts/ROADMAP.md) |
-| 20 | [`scenario-foundry/`](../scenario-foundry/README.md) | Scenario Foundry (working title) | StarCraft UMS WWII and paintball modes | Unimplemented concept |
-| 21 | [`mech-rts/`](../mech-rts/README.md) | Iron Citadel | Mech RTS with base-building | MECH_RTS-001 implementation candidate · [roadmap](../mech-rts/ROADMAP.md) |
+| 20 | [`scenario-foundry/`](../scenario-foundry/README.md) | Scenario Foundry | StarCraft UMS WWII and paintball modes | SCENARIO_FOUNDRY-001 implementation candidate · [roadmap](../scenario-foundry/ROADMAP.md) |
+| 21 | [`mech-rts/`](../mech-rts/README.md) | Iron Citadel | Mech RTS with base-building | MECH_RTS-001 merged (#38) · [roadmap](../mech-rts/ROADMAP.md) |
 | 22 | [`tower-defence/`](../tower-defence/README.md) | Signal Bastion | Tower defence | TOWER_DEFENCE-001 merged (#35) · [roadmap](../tower-defence/ROADMAP.md) |
 | 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas (working title) | Carmen Sandiego-style investigation | Unimplemented concept |
 | 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 merged (#33) · [roadmap](../space-arena/ROADMAP.md) |

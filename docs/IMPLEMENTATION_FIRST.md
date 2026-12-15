@@ -79,10 +79,17 @@ records the VANILLAJS pins and ARCADE2 review. The [automatic deployment](https:
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/33d984cb6fae6e02ba3887df63734836d92b2a53).
 Chromium played the deployed preview online and offline.
 
-[Iron Citadel](../mech-rts/README.md) opens Batch III as the eighteenth
-implementation candidate. Its ten islands combine mech design, linked
-workshops and timed bell contests. The [source record](../mech-rts/PROVENANCE.md)
-covers VANILLAJS navigation, time and chip audio. Fifteen concepts remain.
+[Iron Citadel](../mech-rts/README.md) opened Batch III in #38. Its ten
+islands combine mech design, linked workshops and timed bell contests.
+The [source record](../mech-rts/PROVENANCE.md) covers VANILLAJS navigation,
+time and chip audio. The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49543268273)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/e7be8f4e249ca944da08c05862e3e94b432fb370).
+Chromium played the deployed preview online and offline.
+
+[Scenario Foundry](../scenario-foundry/README.md) is the nineteenth
+implementation candidate. Ten turn-based charts and a local scenario editor
+share the same rules. The [source record](../scenario-foundry/PROVENANCE.md)
+covers VANILLAJS time and chip audio. Fourteen concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

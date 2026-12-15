@@ -13,6 +13,7 @@ const {chromium}=require('playwright'),verified=await verifySite();
 const artifacts=resolve(process.env.GAMES2_ARTIFACT_DIR??join(root,'browser-artifacts/cabinet'));
 await mkdir(artifacts,{recursive:true});
 const hosted=await serveSite(),url=hosted.url,gameURL=new URL('strikepixel/',url).href;
+const launch=()=>chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||undefined,args:['--no-sandbox','--enable-unsafe-swiftshader']});
 const checks=[],started=Date.now();let browser;
 const inspect=p=>p.evaluate(()=>strikePixel.inspect());
 async function cabinet(p){await p.waitForFunction(()=>['ready','concept','error'].includes(document.querySelector('#cabinet')?.dataset.state));}
@@ -26,7 +27,7 @@ async function fire(p){
   await p.waitForFunction(n=>strikePixel.inspect().counters.shots>n,before);await p.keyboard.up('f');
 }
 try{
-  browser=await chromium.launch({headless:true,executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||undefined,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+  browser=await launch();
   const context=await browser.newContext({viewport:{width:1440,height:1100}}),p=await context.newPage(),errors=[];
   p.on('pageerror',e=>errors.push(e.message));
   await check('project-prefix cabinet, original artwork, native keyboard selection and truthful concepts',async()=>{
@@ -128,16 +129,51 @@ try{
     await page.screenshot({path:join(artifacts,'circuit-vice.png'),fullPage:true});
     await c.close();
   });
-  for(const slug of verified.games.filter(slug=>!['strikepixel','narc'].includes(slug))){
+  // Long campaigns have isolated contexts and control their play clocks.
+  // Launch checks still use wall time. Run Canvas timing probes separately.
+  // Slugs outside this opt-in list always take the serial path.
+  const cartridges=verified.games.filter(slug=>!['strikepixel','narc'].includes(slug));
+  const independent=['squadcommand','star-rail','tower-defence','combined-arms-rts',
+    'star-command-rts','mech-rts','arena-fighter','street-duel','space-arena','scenario-foundry'];
+  const queue=independent.filter(slug=>cartridges.includes(slug));
+  const complete=[];
+  async function exercise(slug,instance) {
+    const before=Date.now();
     const {play}=await import('../tests/cartridges/'+slug+'.mjs');
-    await check(slug+' cabinet launch, play, recovery and offline restart',()=>play({browser,url,artifacts}));
+    await check(slug+' cabinet launch, play, recovery and offline restart',
+      ()=>play({browser:instance,url,artifacts}));
+    console.log('CARTRIDGE',slug,(Date.now()-before)/1000);
+    complete.push(slug);
   }
-  await check('campaign buttons open saved briefings for all twenty-four cartridges',async()=>{
+  let failed=false;
+  async function runCampaigns(instance) {
+    let slug;
+    try {
+      while(!failed&&queue.length){
+        slug=queue.shift();
+        await exercise(slug,instance);
+      }
+    } catch (error) {
+      failed=true;
+      throw new Error(slug+' campaign failed',{cause:error});
+    }
+  }
+  if(queue.length) {
+    const second=await launch();
+    try {
+      const results=await Promise.allSettled([runCampaigns(browser),runCampaigns(second)]);
+      const errors=results.filter(r=>r.status==='rejected').map(r=>r.reason);
+      if(errors.length)throw new AggregateError(errors,'Cabinet campaign failure');
+    } finally {await second.close();}
+  }
+  for(const slug of cartridges.filter(slug=>!independent.includes(slug)))await exercise(slug,browser);
+  assert.deepEqual(complete.sort(),cartridges.slice().sort());
+  await check('campaign buttons open saved briefings for all twenty-five cartridges',async()=>{
     const c=await browser.newContext({reducedMotion:'reduce'}),page=await c.newPage();
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(url);await cabinet(page);
     assert.equal(await page.locator('#campaign-link').textContent(),'Start campaign');
-    assert.equal(await page.locator('#campaign-count').textContent(),'24 campaigns · 240 stages');
+    assert.equal(await page.locator('#campaign-count').textContent(),'25 campaigns · 250 stages');
     await page.evaluate(slugs=>{
       for(const slug of slugs)localStorage.setItem('games2.'+slug+'.cleared.v1','3');
     },verified.games);

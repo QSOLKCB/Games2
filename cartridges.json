@@ -288,6 +288,18 @@
       "artwork": "cabinet/assets/mech-rts.svg",
       "releaseLabel": "MECH_RTS-001 · Playable preview",
       "order": 47
+    },
+    {
+      "slug": "scenario-foundry",
+      "title": "Scenario Foundry",
+      "subtitle": "The Tide Press",
+      "description": "Guide Hare, Squid and Bear through a flooded harbour. Stamp gold seals, hold colour plates and carry parcels past the ink moths across ten charts. Make your own scenarios in the workshop, playtest them and share them as text.",
+      "genre": "Turn-based tactics",
+      "status": "playable",
+      "directory": "scenario-foundry",
+      "artwork": "cabinet/assets/scenario-foundry.svg",
+      "releaseLabel": "SCENARIO_FOUNDRY-001 · Playable preview",
+      "order": 48
     }
   ]
 }
