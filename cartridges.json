@@ -372,6 +372,18 @@
       "artwork": "cabinet/assets/wing-squadron.svg",
       "releaseLabel": "WING_SQUADRON-001 · Playable preview",
       "order": 54
+    },
+    {
+      "slug": "mech-sim",
+      "title": "Titan Relay",
+      "subtitle": "The Tidelock Array",
+      "description": "Climb into a coastal walker and restore the tide gates across ten districts. Turn the cab while the legs keep moving, cross flooded yards and balance heat and charge to bring the crews home.",
+      "genre": "Mech simulation",
+      "status": "playable",
+      "directory": "mech-sim",
+      "artwork": "cabinet/assets/mech-sim.svg",
+      "releaseLabel": "MECH_SIM-001 · Playable preview",
+      "order": 55
     }
   ]
 }

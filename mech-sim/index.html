@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141c23">
+<title>Titan Relay · The Tidelock Array</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <h1>Titan Relay</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="chart">Map</button>
+  <button id="help">Manual</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <div class="brand">Tidelock Array <span>Coastal service</span></div>
+  <div><label for="stage-choice">District</label> <select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Walker optics and field chart. Drag sideways to turn the torso."></canvas>
+  <section id="dock">
+    <div id="briefing">
+      <small id="serial"></small>
+      <h2 id="name"></h2>
+      <p id="story"></p>
+      <p id="rule"></p>
+      <div id="kits" aria-label="Walker loadout">
+        <button>Delta</button><button>Kite</button><button>Mesa</button>
+      </div>
+      <p id="frame"></p>
+    </div>
+    <div id="results" hidden aria-live="polite">
+      <small id="report"></small><h2 id="result"></h2>
+      <p id="reason"></p><p id="score"></p>
+    </div>
+    <div id="pit" hidden>
+      <small>Drive idle</small><h2>On standby</h2>
+      <p id="recap"></p>
+      <button id="resume" class="bright">Resume</button>
+      <button id="restart">Restart</button>
+      <button id="exit">Briefing</button>
+    </div>
+    <div id="launch">
+      <p id="record"></p>
+      <button id="advance" class="bright" hidden></button>
+      <button id="start" class="bright">Deploy</button>
+      <button id="back" hidden>Briefing</button>
+    </div>
+  </section>
+  <section id="panel" hidden>
+    <div id="orders"><strong id="goal"></strong><span id="step"></span><time id="timer"></time></div>
+    <div id="meters">
+      <label>Hull <span id="hull"></span></label>
+      <label>Ward L <span id="left"></span></label>
+      <label>Coil R <span id="right"></span></label>
+      <label>Legs <span id="legs"></span></label>
+      <label>Heat <span id="heat"></span></label>
+      <label>Cell <span id="energy"></span></label>
+    </div>
+    <div id="message"></div>
+    <div id="controls">
+      <div id="stick" aria-label="Drive and turn">▲<br>◀ ✥ ▶<br>▼</div>
+      <button data-ride="nav">Guide<kbd>G + ↑</kbd></button>
+      <button data-ride="link">Link<kbd>F</kbd></button>
+      <button data-ride="track">Track<kbd>T</kbd></button>
+      <button data-ride="pulse">Pulse<kbd>Space</kbd></button>
+      <button data-ride="ward">Ward<kbd>X</kbd></button>
+      <button data-ride="sprint">Run<kbd>Shift</kbd></button>
+      <button data-ride="vent"><span id="vent">Vent</span><kbd>V</kbd></button>
+      <button data-ride="center">Align<kbd>Z</kbd></button>
+    </div>
+    <p id="hint">Arrows drive the legs. Q / E or drag to twist. Use Guide with Forward to reach the next ring.</p>
+  </section>
+</section>
+<footer><span id="objective"></span><span id="offline">Checking installation…</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close" autofocus>Close</button>
+  <h2 id="guide">Operator manual</h2>
+  <p>Restore the coastal relay array before high tide. Reach the rings in order. Stop and hold <b>Link</b> (F / pad X) until each signal completes. Link at the last lift to extract. Partial progress stays if you step away.</p>
+  <h3>01 / Move</h3>
+  <p>Arrows, WASD, the left stick or the touch pad drive the legs. The walker takes time to stop. Use Shift / RB to run. Water slows the gait and cools the frame. Slag adds heat.</p>
+  <p>Hold <b>Guide</b> with Forward (G + ↑ / LB + left stick up) for route steering and braking. The touch Guide button drives forward unless you set the pace with the thumb pad. Steer by hand to override. C / Select changes between the cab and north-up map. The clock runs in both.</p>
+  <h3>02 / Face the storm</h3>
+  <p>The cabin turns independently by 110° to each side. Use Q and E, right stick or drag across the view. <b>Align</b> (Z / right stick click) returns it to the legs. Hold <b>Track</b> (T / LT) to follow an exposed machine. If it is behind you, turn the legs too.</p>
+  <p><b>Pulse</b> (Space / A or RT) on lock. Towers and seawalls block both sides. A core stays locked until its warden falls. Guide can turn the legs towards that guard inside the ring.</p>
+  <h3>03 / Keep moving</h3>
+  <p>Ward (X / B) softens impacts. Damage to the left arm weakens Ward, the right arm loses pulse power, and damaged legs slow travel. Run fails at 25% leg integrity. At zero hull the rig shuts down.</p>
+  <p>Ward, Run, Link and Pulse compete for cell energy. Vent (V / Y) removes 55 heat for 16 energy every seven seconds. Full heat trips the system until below 42. Walk to a cache for repairs, cooling and charge. Relays fill the cell, cores cool the rig and rescue crews patch the legs but add weight.</p>
+  <p>Use P, Escape or Start to pause. Release the controls after reconnecting. In the briefing use up / down to choose an unlocked district and left / right to choose a frame. Enter / A confirms. B returns to briefing from pause or results. R / Y retries. Clears and best scores save locally on successful extraction.</p>
+</dialog>
+</body>
+</html>

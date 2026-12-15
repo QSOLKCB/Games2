@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="The amber service walker Delta strides through the surf towards a relay mast as the sun breaks over the Tidelock Array">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="sky" x1=".55" y1="0" x2=".35" y2=".78">
+      <stop stop-color="#194671"/><stop offset=".36" stop-color="#45a6bc"/><stop offset=".65" stop-color="#a8dbca"/><stop offset=".9" stop-color="#ffd993"/><stop offset="1" stop-color="#f79c6a"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fffdcb"/><stop offset=".32" stop-color="#ffe686"/><stop offset="1" stop-color="#ffc466" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a1ded0"/><stop offset=".4" stop-color="#438da1"/><stop offset="1" stop-color="#193c58"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".1" y1="0" x2=".4" y2="1">
+      <stop stop-color="#ffe785"/><stop offset=".42" stop-color="#ffbc32"/><stop offset="1" stop-color="#ed7229"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#fff8d2"/><stop offset=".52" stop-color="#bbc7c6"/><stop offset="1" stop-color="#537689"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2=".1">
+      <stop stop-color="#00c4d5"/><stop offset=".6" stop-color="#affffd"/><stop offset="1" stop-color="#27f9e5"/>
+    </linearGradient>
+    <g id="turbine" fill="currentColor">
+      <path d="M-2 0h4l5 189H-7zM0 0l4-9 75-21L18 0zM0 0l-9 1-54-64 55 43zM0 0l7 11-19 73 1-67z"/>
+      <circle r="7"/><circle r="3" fill="#ffca72"/>
+    </g>
+    <g id="pier">
+      <path d="M0 150V68h8V37h12v40h15V48h3V33h2v15h11v26h9V20h8V9h8V0h3v20h12v61h8V42h17v33h17V64h22v86z"/>
+      <path fill="#ffe995" d="M11 45h6v3h-6zm0 6h6v3h-6zm53-25h19v5H64zm0 8h19v2H64zm35 17h9v3h-9z"/>
+    </g>
+    <g id="spray" fill="#b1f5ea">
+      <path d="m0 0 40-2-31-10 43 5-22-15 17 6-24-40 47 45 4-21L85-8l25-1-5-11 24 14 17-17-3 14 18-21-4 21 34-20-16 21 42-5-35 10 58 3z"/>
+      <path fill="#fff9dd" d="m18-2 42-2-7-12 23 10 72 1 14-12-3 10 25 1-9 4zM14-31l-5-7 9 6 6 6zM44-50l-3-13 9 14-1 5zM187-29l11-16-5 16-11 7zM177-44l-5 14-4-1 6-14z"/>
+    </g>
+    <g id="rivet"><circle r="4" fill="#10182a"/><circle cy="-1" r="2.4" fill="#a9bcc2"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v450H0z"/>
+  <circle cx="213" cy="193" r="201" fill="url(#sun)"/>
+  <circle cx="213" cy="193" r="64" fill="#fffece"/>
+  <path fill="#fcf5d1" opacity=".67" d="M0 105l48-16 37-1 12-9 49 1 18-13 94-6-121 30 37 3 132-18-130 33-26-2-44 9H0zM0 168l106-18 66 1 107-14-62 17 80-1-104 10-34-2-26 6zM258 47l69-29 69-1 50-17h142L321 43zM540 187l117-39 52-3 91-48v39l-121 34 21 3z"/>
+  <path fill="#22436a" opacity=".45" d="M0 0h266l-46 21-33 2-22 21-49 7-18 9-40 3L0 87zM720 0h80v58l-118 52 33-33-169 38z"/>
+  <path fill="#fff9d4" opacity=".54" d="M151 117l120-12-49 10zm460 82 189-52v15zM16 214l253-25-106 21zm335-90 70-17-159 18z"/>
+  <path fill="#799aa2" d="M0 291l68-32 71 12 56-18 21 9 81-43 50 20 58-18 69 5 24-13 87 8 117-21 98 32v114H0z"/>
+  <use href="#turbine" color="#86999b" transform="translate(295 134) scale(.96)"/>
+  <use href="#turbine" color="#648694" transform="translate(77 192) scale(.82)"/>
+  <use href="#turbine" color="#43677e" transform="translate(724 126) scale(1.2)"/>
+  <use href="#pier" fill="#607f8b" transform="translate(69 238) scale(1 .75)"/>
+  <use href="#pier" fill="#46677b" transform="translate(215 222) scale(1.17 .94)"/>
+  <use href="#pier" fill="#364e68" transform="translate(608 198) scale(1.39 1.05)"/>
+  <path d="M0 254h48l58 66 38-17h90l30 18h278l31-34h227v70H0z" fill="#334d63"/>
+  <path fill="#fd9750" d="M0 258h47l3 5H0zm112 63 35-15h85l7 5h-92zM567 301l9-9h224v7H577z"/>
+  <path fill="url(#ocean)" d="M0 334h800v116H0z"/>
+  <path fill="#ffe7a4" d="M122 334h178l-71 4 54 3-157 4 31-6zm-48 21 149-7 60 1-66 4zm105 9 98-9-22 5 54 1-180 8zm-15 8 140-6-55 7-36-1-184 25zm-89 45 92-29 77-8-29 8z"/>
+  <path fill="#8fcfd3" d="M0 365l139-13-45 8-94 15zm0 67 121-30-37 15zm640-56 160 12v10zm-72 25 232 18v12zM319 443l42-25 116-5-45 11z"/>
+  <path fill="#203049" d="M0 438l92-19-30 16 71-6-25 21H0zm130 12 194-55 122 5-161 50zm252 0 140-42 127 13 151 29z"/>
+  <!-- Light mast on the salt pier. -->
+  <g transform="translate(137 328)">
+    <path fill="#1a3046" d="M-40 0l12-8h7v-80h9v52h7v-116H6v116h7v-52h8v80h11l9 8z"/>
+    <path fill="#d3c899" d="M-16-9v-59h4v58zm17-5v-124h3v124zm13 3v-57h4v57z"/>
+    <path fill="#fb903b" d="M-25-89h14v20h-14zm36 0h14v20H11z"/>
+    <path fill="#cbff70" d="M-26-90h15v5h-15zm37 0h15v5H11zm-21-46h20v17h-20zm-16 107h51v6h-51z"/>
+    <circle cy="-128" r="26" fill="#edff7b" opacity=".22"/><circle cy="-128" r="6" fill="#fffed5"/>
+    <path d="M-24-107q-18-21 0-42m48 0q18 21 0 42m-55 7q-24-28 0-56m62 0q24 28 0 56" fill="none" stroke="#ddff7f" stroke-width="3"/>
+  </g>
+  <!-- Raised leg and rear arm of Delta. -->
+  <g stroke="#1c2638" stroke-width="4" stroke-linejoin="round">
+    <path fill="#273c53" d="M475 222l-36 63-41-8-19-26 35-43zM423 272l-29 76-40-3 5-80z"/>
+    <path fill="url(#metal)" d="M461 227l-31 42-55-14 31-55z"/>
+    <path fill="#314255" d="M388 242l42 17-15 33-35 6-29-28z"/>
+    <path fill="url(#gold)" d="M373 271l35 16-14 59-59-8 18-52z"/>
+    <path fill="#6e4f45" d="M395 341l-22-10 15-50 23 5z"/>
+    <path fill="#ccdfcf" d="M326 331l58 8 4 26-100-12 11-19z"/>
+    <path fill="#192637" d="M288 352l99 9-5 14-104-11z"/>
+    <path fill="#2d4150" d="M366 112l52 42-50 67-44-16z"/>
+    <path fill="url(#gold)" d="M345 98l50-17 39 23-16 47-59 7-35-12z"/>
+    <path fill="url(#metal)" d="M319 161l37 17 8 31-25 33-55-21-6-29z"/>
+    <path fill="#253345" d="M286 173l48 18 6 36-19 21-46-15-11-28z"/>
+    <path fill="url(#glass)" d="M288 186l33 12 5 22-9 12-34-8-6-17z"/>
+    <!-- Front suspension. -->
+    <path fill="#233548" d="M428 173l113-5 22 63-32 26-97-19-28-35z"/>
+    <path fill="url(#metal)" d="M468 236l69-16 30 59-31 32-46-5z"/>
+    <path fill="#142036" d="M496 294l67-20 33 51-16 75-62-6z"/>
+    <path fill="url(#gold)" d="M495 311l73-19 18 20 10 72-71 16-24-15z"/>
+    <path fill="#975336" d="M549 326l32-12 15 67-35 6z"/>
+    <path fill="#1f354b" d="M488 281l70-17 24 21-4 26-51 22-43-11z"/>
+    <path fill="#d9e0cd" d="M481 278l46-1 13 18-9 30-45-8-10-16z"/>
+    <path fill="url(#metal)" d="M491 378l69-9 43 9 16 35-85 11-106-8 8-20z"/>
+    <path fill="#23384e" d="M425 410l115 3 76-15 8 26-93 12-111-6z"/>
+    <path fill="#475d71" d="M541 387l61-9 14 20-76 15z"/>
+    <path fill="url(#gold)" d="M466 380l35-12 63 5-22 17-57 6z"/>
+  </g>
+  <path fill="#141f30" d="M490 289l32 1 4 13-32-3zm-129-29 27 6-3 9-26-8zm121 134 19 1 2 9-21 1zm29-1 15-1 2 11-16 1z"/>
+  <path fill="#fff291" d="M511 339l28-3 2 8-29 4zm2 15 28-4 2 6-30 5zm-159-61 21 6-2 5-21-6z"/>
+  <!-- Air intakes, cabin and pilot's glass. -->
+  <path fill="#1a2637" d="M395 134l-16-77 20-5 29 21 85-10 49-30 28 13-13 117zM435 84l-5-65 5 1 6 57zm102-17 20-58 5 2-18 58z"/>
+  <path fill="#68fff2" d="M428 19l-1-9 9-1 1 9zm127-8 3-10 9 2-4 10z"/>
+  <g stroke="#162338" stroke-width="4" stroke-linejoin="round">
+    <path fill="url(#metal)" d="M410 80l30-39 60-6 32 17 18 55-99 18z"/>
+    <path fill="#293d56" d="M500 36l32 16 20 55-24 4-21-39z"/>
+    <path fill="url(#gold)" d="M373 94l50-27 99-9 52 37-33 92-132 34-37-47z"/>
+    <path fill="#b85827" d="M502 107l20-49 53 35-23 89-63 23-10-42z"/>
+    <path fill="#26334b" d="M365 108l22-27 92-5 30 28-10 48-37 23-72-8-23-21z"/>
+    <path fill="#101c33" d="M368 102l91-5 22 20-18 39-78-7-17-16z"/>
+    <path fill="url(#glass)" d="M378 109l79-4 11 12-12 21-69-2-10-11z"/>
+    <path fill="#ffb436" d="M387 82l93-7 25 25-38 10-10-13-90 6z"/>
+    <path fill="url(#metal)" d="M382 153l77 8 38-19 21 39-42 29-64-10z"/>
+    <!-- Near shoulder and lowered manipulator. -->
+    <path fill="#263445" d="M541 102l87 14 18 93-51 43-63-48z"/>
+    <path fill="url(#gold)" d="M519 75l86-22 50 34 18 65-78 40-82-35-12-52z"/>
+    <path fill="#b2542b" d="M604 54l51 32 18 66-41 21-19-66-30-20z"/>
+    <path fill="url(#metal)" d="M511 140l91 15 64-29 9 33-75 38-81-26z"/>
+    <path fill="#34495e" d="M602 155l64-29 9 33-75 38z"/>
+    <path fill="#26364d" d="M519 98l59 1 14 25-64-2z"/>
+    <path fill="url(#metal)" d="M571 201l52-16 41 16 10 54-23 37-67 8-46-33-7-38z"/>
+    <path fill="#445a69" d="M619 218l47-14 10 48-25 40-63 11 24-32z"/>
+    <path fill="url(#gold)" d="M545 218l30-24 54-6 35 12-21 25-51 11z"/>
+    <path fill="#203348" d="M529 225l58 5 26 25-6 35-26 21-58-7-24-25 4-34z"/>
+    <path fill="#37596c" d="M532 236l48 4 17 19-4 26-17 13-46-5-17-18 3-26z"/>
+    <path fill="url(#glass)" d="M538 246l35 4 11 12-2 15-12 9-36-4-9-12 3-14z"/>
+  </g>
+  <path fill="#fff6b3" d="M518 74l87-22 10 7-90 23-22 24zM387 80l91-6 6 5-94 6-22 17zm143 26 44 2 4 8-45-1zM343 97l37-15 6 4-41 17zm91-53 60-9-9 7-54 7zm116 175 28-21 50-8-12 10-39 4z"/>
+  <path fill="#102437" d="M412 169l42 6 7 21-37-6zm171-94 10-4 12 13-10 4zm-15 5 10-4 12 13-10 4zm-15 4 10-3 12 13-10 3zm80 157 25-11 2 8-25 12zm-1 17 25-11-3 10-25 11zm-4 15 21-9-2 8-24 12z"/>
+  <path fill="#eafffa" d="M378 111l54-3-31 23-12-1-10-8zM531 260l34-8-24 20-8-4zM285 203l10-11 19 8-24 13z"/>
+  <use href="#rivet" x="518" y="132"/><use href="#rivet" x="589" y="142"/><use href="#rivet" x="535" y="231"/>
+  <use href="#rivet" x="580" y="302"/><use href="#rivet" x="501" y="311"/><use href="#rivet" x="477" y="121"/>
+  <use href="#spray" transform="translate(228 376) scale(.85 .75)"/>
+  <use href="#spray" transform="translate(352 434) scale(1.57 1.23)"/>
+  <path fill="#a0e8df" d="M24 450l147-26-58 19 176-39-79 27 136-15-110 24 74 3-73 7zm313-13 160 4-43 9h-52zm295 13 168-33v17l-80 16z"/>
+  <path fill="#ffffdb" d="M0 380l82-10-45 9zm219 13 112-10-27 5zm335 48 132-6-69 7zm-18-58 4-8 2 11-7 3zm219 15 33-14-9 10-19 8z"/>
+</svg>
