@@ -16,14 +16,24 @@ export function position(e) {
   return [x(a)+(x(b)-x(a))*p,y(a)+(y(b)-y(a))*p];
 }
 export function atPoint(s,p) {
-  let best=17**2, pick;
+  let best=17**2;
+  const picks=[];
   for(const u of s.units) {
     if(!visibleTo(s,0,u)) continue;
     const [px,py]=position(u);
     const distance=(px-p.x)**2+(py-p.y)**2;
-    if(distance<best) {best=distance;pick=u;}
+    if(distance<best){best=distance;picks.length=0;}
+    if(distance===best)picks.unshift(u);
   }
-  return pick ?? s.buildings.find(b=>pad(b.cell).includes(p.cell) && visibleTo(s,0,b));
+  // Last drawn is topmost. Repeated picks on coincident friendlies reach
+  // every unit, including trucks sharing a loading bay.
+  if(picks.length){
+    const friendly=picks.filter(u=>!u.side);
+    if(!friendly.length||p.alternate)return picks[0];
+    const selected=s.selected.length===1?friendly.findIndex(u=>u.id===s.selected[0]):-1;
+    return friendly[(selected+1)%friendly.length];
+  }
+  return s.buildings.find(b=>pad(b.cell).includes(p.cell) && visibleTo(s,0,b));
 }
 function rect(c,color,left,top,w,h) {
   c.fillStyle=color;

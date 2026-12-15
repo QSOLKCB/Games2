@@ -19,7 +19,7 @@ function effect(s,kind,at,side) {
 }
 function account(steel) {
   return {initial:steel,steel,ore:20,forged:0,paid:0,refunds:0,salvaged:0,spilled:0,delivered:0,
-    spentService:0,trains:0,seconds:0,kills:0,supply:0,demand:0,
+    spentService:0,trains:0,stationTicks:0,seconds:0,kills:0,supply:0,demand:0,
     visible:new Uint8Array(SIZE),explored:new Uint8Array(SIZE)};
 }
 function build(s,side,kind,cell,instant=false) {
@@ -346,7 +346,12 @@ function dispatch(s,sound) {
       }
     }
   }
-  if(s.tick%RATE===0)for(let side=0;side<2;side++)if(powered[side])s.sides[side].seconds++;
+  // Credit time under load, once per side even if it holds several stops.
+  for(let side=0;side<2;side++)if(powered[side]) {
+    const f=s.sides[side];
+    f.stationTicks++;
+    f.seconds=Math.floor(f.stationTicks/RATE);
+  }
 }
 export const score=(s,side)=>s.mission==='siege'?home(s,side)?.hp??0:
   s.sides[side][{forge:'forged',rail:'trains',outpost:'seconds'}[s.mission]];

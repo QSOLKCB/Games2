@@ -69,6 +69,30 @@ async function desktop({page, direct}) {
   await page.keyboard.press('Escape');
   assert.equal((await read(page)).selected, 0);
 
+  // Escape must cancel the native drag as well as its on-screen box.
+  const start=await point(page,4,8), end=await point(page,7,12);
+  await page.mouse.move(start.x,start.y);
+  await page.mouse.down();
+  await page.mouse.move(end.x,end.y,{steps:3});
+  await page.keyboard.press('Escape');
+  await page.mouse.up();
+  assert.equal((await read(page)).selected,0,'released cancelled drag selected a team');
+
+  // Independent orders may end on the same tile. Start from the visible
+  // sprite and cycle both units without requiring a group shortcut.
+  const scout=await point(page,6,10), rig=await point(page,5,10);
+  await page.mouse.click(scout.x,scout.y);
+  await page.keyboard.press('KeyM');
+  await page.mouse.click(rig.x,rig.y);
+  await page.clock.runFor(2000);
+  await page.keyboard.press('Escape');
+  for(const name of ['Scout','Rig','Scout']){
+    await page.mouse.click(rig.x,rig.y);
+    assert.equal(await page.locator('#selected').innerText(),name);
+  }
+  await page.keyboard.press('KeyR');
+  assert.deepEqual(await read(page),fresh);
+
   // Same elapsed time, increasing numbers of actual simulation steps.
   let previous = fresh.tick, delta = 0;
   for (const speed of [1, 2, 4]) {

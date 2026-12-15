@@ -13,7 +13,7 @@ COMBINED_ARMS_RTS-001 is the fourth implementation candidate in the Strategic Fr
 3. Keep at least one Crew, Scout, Crawler or Lobber within two tiles of the station. Its flag turns blue. A train leaves every ten simulated seconds while you hold it, provided you have ten steel to pay for dispatch. A rival entering the station area interrupts the countdown.
 4. Dispatch three trains to win. **Next** starts the next district. **Restart** resets the shift. **Districts** returns to the briefing.
 
-Protect your Works throughout the campaign. Losing it ends the shift. You can win any district by disabling Red Foundry's Works. Otherwise, finish the shift order first. If both sides reach the same target together, take the lead to break the tie. Running out of time without a win loses the contract.
+Protect your Works throughout the campaign. Losing it ends the shift. You can win any district by disabling Red Foundry's Works. Otherwise, finish the shift order first. Outpost time accumulates only while the station is held and the Depot has power. If both sides reach the same target together, take the lead to break the tie. Running out of time without a win loses the contract.
 
 ## Orders and controls
 
@@ -94,7 +94,7 @@ Choose the rival separately. **Constructor** builds up before committing its tea
 
 - Use mouse, touch or keyboard to choose briefing settings. The controller covers deployment and field commands. Enter and Space activate focused buttons. On small screens, scroll outside the map to reach controls.
 - Opening the **Guide**, losing focus or disconnecting a controller pauses play. Release the buttons and centre the sticks before resuming. Sound starts muted. Enable reduced motion before loading to reduce animated effects. Vehicles still move.
-- The map relies on vision and team colours and has no full text equivalent. Fog remembers explored ground. Planned routes account for terrain and buildings. Group members get separate destinations but can overlap during travel.
+- The map relies on vision and team colours and has no full text equivalent. Fog remembers explored ground. Planned routes account for terrain and buildings. Formations get separate destinations. Independent orders and truck stops can put units on the same tile. Tap repeatedly to cycle through friendly units there.
 - Only cleared districts persist. A reload or departure discards the current shift. Local progress uses `games2.combined-arms-rts.cleared.v1`. Invalid data starts at Slate Ferry. When storage is blocked, unlocks last for the current page.
 
 ## Run locally and offline

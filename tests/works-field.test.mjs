@@ -297,7 +297,11 @@ test('outpost credit requires simultaneous team presence and a nearby completed 
   advance(s,BUILDINGS.depot.time);
   assert.equal(f.seconds,0);
   const depot = site(s,'depot');
-  advance(s,RATE-s.tick%RATE);
+  // Construction finishes before dispatch on the completion tick.
+  assert.equal(f.stationTicks,1);
+  advance(s,RATE-2);
+  assert.equal(f.seconds,0);
+  step(s);
   assert.equal(f.seconds,1);
   switchLoad(s,depot);
   advance(s,RATE);
@@ -328,4 +332,44 @@ test('simultaneous forge completion settles at the first lead and freezes either
     advance(s,100);
     assert.deepEqual(s,result);
   }
+});
+
+test('a one-tick power pulse per second earns only one tick of outpost time', () => {
+  const s=createGame(2), stop=s.stops[0], f=s.sides[0];
+  place(s,unit(s,'engineer'),cell(13,14));
+  place(s,unit(s,'crew'),stop.cell);
+  send(s,{kind:'build',type:'depot',cell:cell(12,16)});
+  const depot=site(s,'depot');
+  let powered=0;
+  for(let t=0;t<BUILDINGS.depot.time+RATE*RATE;t++){
+    if(!depot.build&&depot.powered!==((s.tick+1)%RATE===0))switchLoad(s,depot);
+    step(s);
+    assert.equal(stop.owner,0);
+    if(!depot.build&&depot.powered)powered++;
+    assert.equal(f.seconds,Math.floor(powered/RATE),'credited an unpowered interval at tick '+s.tick);
+  }
+  assert.equal(f.seconds,1);
+});
+
+test('a rival moves a Rig into range and pays to restore an isolated Drill',()=>{
+  const s=createGame(1,{mode:'skirmish',opening:'motor',stock:420,style:'builder'});
+  const rig=unit(s,'engineer',1),initial=rig.cell,drill=site(s,'drill',1);
+  const producer=site(s,'garage').id,ids=()=>army(s,0).map(u=>u.id);
+  for(const type of ['gun','gun','tender','gun','gun'])send(s,{kind:'train',producer,type});
+  advance(s,180);
+  send(s,{kind:'move',ids:ids(),cell:cell(31,4)});
+  advance(s,88);
+  send(s,{kind:'engage',ids:ids(),target:drill.id});
+  advance(s,155);
+  send(s,{kind:'move',ids:ids(),cell:cell(11,4)});
+  advance(s,59);
+  assert.equal(site(s,'drill',1),undefined);
+  const before=s.sides[1].paid;
+  advance(s,208);
+  assert.notEqual(rig.cell,initial,'rival rig never moved into range');
+  const replacement=site(s,'drill',1);
+  assert.ok(replacement && !replacement.build && replacement.powered);
+  assert.notEqual(replacement.id,drill.id);
+  assert.ok(s.sides[1].paid>=before+BUILDINGS.drill.cost);
+  assert.ok(s.seams[1].left<760);
 });

@@ -275,7 +275,7 @@ function act(action,value) {
     return select(s.units.filter(u=>!u.side&&u.kind===(action==='workers'?'engineer':'hauler')).map(u=>u.id));
   if(action==='power'&&order(s,0,{kind:'power',producer:chosen()?.id}))info(chosen().off?'Power off':'Power requested');
   if(action==='home') return select([home(s,0).id]);
-  if(action==='clear') return select([]);
+  if(action==='clear') {input.cancel();return select([]);}
   if(action==='speed') speed=speed===4?1:speed*2;
   if(action==='cancel' && order(s,0,{kind:'cancel',producer:chosen()?.id})) info('Last order cancelled. Unused steel refunded.');
   if(action==='slot' && chosen()) {
