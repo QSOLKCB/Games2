@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Rivet and Trawl face off over Copper Quay">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#4f3975"/><stop offset=".48" stop-color="#f58260"/><stop offset=".7" stop-color="#ffe495"/><stop offset="1" stop-color="#7a4760"/>
+    </linearGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.7" fill="#17162d" opacity=".25"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V360H0Z"/>
+  <path fill="url(#dots)" d="M0 0H640V136H0Z"/>
+  <circle cx="320" cy="164" r="126" fill="#ffd689" opacity=".36"/>
+  <circle cx="320" cy="164" r="110" fill="#ffeb9d"/>
+  <path fill="#fff4cb" d="M192 99H273L297 89H376L387 97H514L416 104H280ZM105 141H405L317 148H26Z"/>
+  <path fill="#995065" d="M0 199L151 156L228 226L280 192L315 229L424 166L466 221L640 139V360H0Z"/>
+  <path fill="#352343" d="M0 221H164V170H201V235H253V206H293V271H328V190H376V225H451V201H640V360H0Z"/>
+  <g stroke="#181629" stroke-linejoin="round" stroke-width="9">
+    <path fill="#aa3227" d="M0 234L51 167L188 181L232 276L137 360H0Z"/>
+    <path fill="#ff5e2c" d="M38 107L5 30L99 60L51 4L144 33L197 98Z"/>
+    <path fill="#ff5e2c" d="M25 161L21 93L76 43L166 48L216 86L222 155L195 230L123 237L60 213Z"/>
+    <path fill="#ffbb34" stroke="none" d="M36 94L78 50L156 54L191 81L80 81Z"/>
+    <path fill="#fff0bd" stroke="none" d="M98 48L135 51L178 89L141 93Z"/>
+    <path fill="#a5302f" stroke="none" d="M34 142L122 184L199 205L185 224L120 231L48 207Z"/>
+    <path fill="#181629" d="M73 110L230 97L205 170L157 184L98 159Z"/>
+    <path fill="#ffe58c" stroke="none" d="M103 116L221 107L208 132L143 152Z"/>
+    <path fill="#fff6d9" stroke="none" d="M118 117L204 111L144 136Z"/>
+    <path fill="#ffbb34" d="M67 95L224 69L253 91L101 119Z"/>
+    <path fill="#ffecbb" d="M134 186L205 168L194 209L156 214Z"/>
+    <path d="M158 191L164 202M173 186L177 199M187 183L188 195" stroke-width="6"/>
+    <circle cx="58" cy="150" r="42" fill="#62667c"/>
+    <circle cx="58" cy="150" r="24" fill="#aabcca"/>
+    <path d="M43 162L72 139"/>
+    <path fill="#ff7733" d="M-8 360V252L50 214L120 245L141 322L98 370Z"/>
+    <path fill="#ffbe3e" stroke="none" d="M0 255L52 222L99 244L47 243L0 279Z"/>
+    <path d="M12 286L82 264"/>
+    <path fill="#ff542f" d="M100 370L102 291L157 242L227 243L264 279L249 348L211 377Z"/>
+    <path fill="#a53225" stroke="none" d="M111 324L193 334L253 302L245 340L206 373H115Z"/>
+    <path fill="#ffbd35" stroke="none" d="M127 288L163 249L211 249L233 266L165 268Z"/>
+    <path fill="#ff632e" d="M120 322L155 291L195 299L208 330L178 353L135 346Z"/>
+    <path fill="#156677" d="M421 304L452 160L579 144L648 263V366H467Z"/>
+    <path fill="#1dc6bd" d="M448 240L436 141Q429 24 544 33Q646 46 642 142L635 227L560 254Z"/>
+    <path fill="#137987" stroke="none" d="M453 190L636 121L627 225L545 246L451 221Z"/>
+    <path fill="#87fff0" stroke="none" d="M459 79Q489 26 561 45L596 63L535 55Z"/>
+    <path fill="#d58d44" d="M476 49L472 16L560 9L575 39Z"/>
+    <circle cx="472" cy="140" r="91" fill="#d38b40"/>
+    <circle cx="472" cy="140" r="76" fill="#ffd977" stroke-width="5"/>
+    <circle cx="472" cy="140" r="60" fill="#123549" stroke-width="13"/>
+    <path stroke="#7bfff3" stroke-width="20" stroke-linecap="round" d="M420 135L469 159"/>
+    <path stroke="#fff3c8" stroke-width="11" stroke-linecap="round" d="M466 100L503 121"/>
+    <path fill="#ffd45e" d="M445 223L623 204L634 243L451 263Z"/>
+    <circle cx="599" cy="159" r="34" fill="#62667c"/>
+    <path fill="none" stroke-width="30" d="M599 159Q663 164 617 319"/>
+    <path fill="none" stroke="#99ffdb" stroke-width="13" d="M599 159Q663 164 617 319"/>
+    <path fill="#189299" d="M512 337L547 259L601 252L663 287V371H543Z"/>
+    <path fill="#31dbbd" d="M374 327L409 290L431 319L475 299L459 272L403 276L427 247L494 239L557 279L551 346L498 378H416Z"/>
+    <path fill="#a5ffe1" stroke="none" d="M428 263L438 251L492 248L539 279L479 260Z"/>
+    <circle cx="512" cy="310" r="27" fill="#7187a1"/>
+    <path d="M498 297L525 321"/>
+  </g>
+  <path fill="#16162b" d="M222 170L397 140L380 168L439 162L351 213L402 215L209 250L229 225L191 228L268 185Z"/>
+  <path fill="#ff5e2c" d="M267 143L377 123L358 245L250 260Z"/>
+  <path fill="#fff4d5" d="M263 169L284 165L289 209L302 161L322 158L300 231L273 235ZM329 157L367 150L364 168L338 172L337 181L354 178L364 189L360 211L350 221L309 228L314 209L340 205L341 196L325 199L316 188L319 166Z"/>
+</svg>

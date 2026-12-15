@@ -51,9 +51,12 @@ mechanics and merged (#23). Moonline merged (#24) with original 2D
 stealth and companion rules. Relic Road merged (#25) with original mythic melee and local co-op. Lantern
 Strike merged (#26) with original height-aware combat. Cloudbound Rescue merged (#27) with original trapping, platforming and safe-release rules.
 Signal Response merged (#28) with original nonlethal rail targeting, rescues
-and neutral protection. Redoubt is the ninth candidate, using destructible
-barricades, independent movement and aim, telegraphed strikes and armored cores.
-No new ARCADE2 imports. 24 further concepts remain after this candidate.
+and neutral protection. Redoubt merged (#29) with destructible barricades,
+independent movement and aim, telegraphed strikes and armored cores.
+The owner selected Friction Arena to open G2-EXPEDITION-I. This tenth
+implementation candidate offers ten best-of-three tournament bouts, local
+versus and training. No new ARCADE2 imports. 23 further concepts remain
+after this candidate. The next game waits for owner review of this one.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.
