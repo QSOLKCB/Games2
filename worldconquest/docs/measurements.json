@@ -1,0 +1,2002 @@
+{
+  "implementation": "60beb7d931e27c08f5f6a516ba0894335318df16",
+  "package": {
+    "slug": "worldconquest",
+    "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+    "manifestSHA256": "68077770791d1c5b3bd11c8ef7c97d40b762a028d4f9c76da89aab350ab98d9f",
+    "packageSHA256": "93eea19dfcd5df6373f85c10ff01bf486f4c0a6abba09614235a06b41edb15cd",
+    "files": 21
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 5063508,
+        "matched": 1000,
+        "campaign": 500,
+        "skirmish": 500,
+        "calm": 167,
+        "normal": 167,
+        "bold": 166,
+        "won": 87,
+        "lost": 913,
+        "contests": 10687,
+        "checkpoints": 36442,
+        "rejected": 10000,
+        "stormTurns": 2530,
+        "commands": {
+          "buy": 354,
+          "sell": 437,
+          "recruit": 8743,
+          "fort": 346,
+          "market": 3002,
+          "pact": 598,
+          "move": 12931,
+          "pass": 9031
+        },
+        "peak": {
+          "tick": 80,
+          "orders": 240,
+          "units": 103,
+          "gold": 99,
+          "grain": 72,
+          "prestige": 64
+        },
+        "commandSHA256": "a75922043f6c401110e03ca6d02b4f04f3131b01e88a961b6fb0ddaa399bb844",
+        "stateSHA256": "4cbc053c3129995cb8e2fd47a8272e02391bedfc03aa2d04a8f0cec97af44d76",
+        "dense": {
+          "stage": 9,
+          "lands": 24,
+          "teams": 4,
+          "pairs": 100,
+          "orderMs": {
+            "count": 5145,
+            "p50": 0.00141999999999598,
+            "p95": 0.0024599999999850297,
+            "p99": 0.0035199999999946385,
+            "max": 0.06284000000002266
+          },
+          "passMs": {
+            "count": 1759,
+            "p50": 0.07859999999999445,
+            "p95": 0.12375999999994747,
+            "p99": 0.20190999999977066,
+            "max": 1.1854819999998654
+          }
+        },
+        "wallMs": 3412.846596,
+        "processBytes": {
+          "before": {
+            "rss": 46927872,
+            "heapUsed": 5323184
+          },
+          "sampledPeak": {
+            "rss": 104333312,
+            "heapUsed": 26391544
+          },
+          "after": {
+            "rss": 101371904,
+            "heapUsed": 13383128
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 101888
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 5063508,
+        "matched": 1000,
+        "campaign": 500,
+        "skirmish": 500,
+        "calm": 167,
+        "normal": 167,
+        "bold": 166,
+        "won": 87,
+        "lost": 913,
+        "contests": 10687,
+        "checkpoints": 36442,
+        "rejected": 10000,
+        "stormTurns": 2530,
+        "commands": {
+          "buy": 354,
+          "sell": 437,
+          "recruit": 8743,
+          "fort": 346,
+          "market": 3002,
+          "pact": 598,
+          "move": 12931,
+          "pass": 9031
+        },
+        "peak": {
+          "tick": 80,
+          "orders": 240,
+          "units": 103,
+          "gold": 99,
+          "grain": 72,
+          "prestige": 64
+        },
+        "commandSHA256": "a75922043f6c401110e03ca6d02b4f04f3131b01e88a961b6fb0ddaa399bb844",
+        "stateSHA256": "4cbc053c3129995cb8e2fd47a8272e02391bedfc03aa2d04a8f0cec97af44d76",
+        "dense": {
+          "stage": 9,
+          "lands": 24,
+          "teams": 4,
+          "pairs": 100,
+          "orderMs": {
+            "count": 5145,
+            "p50": 0.0010899999999764987,
+            "p95": 0.0019900000002053275,
+            "p99": 0.0038000000001829903,
+            "max": 0.023580000000038126
+          },
+          "passMs": {
+            "count": 1759,
+            "p50": 0.06765999999993255,
+            "p95": 0.10557999999991807,
+            "p99": 0.39510100000006787,
+            "max": 0.5691600000000108
+          }
+        },
+        "wallMs": 3377.707891,
+        "processBytes": {
+          "before": {
+            "rss": 33361920,
+            "heapUsed": 1420288
+          },
+          "sampledPeak": {
+            "rss": 120750080,
+            "heapUsed": 15312253
+          },
+          "after": {
+            "rss": 84901888,
+            "heapUsed": 15312253
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 117920
+    }
+  ],
+  "campaign": [
+    {
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "mode": "campaign",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Worldlines",
+      "stage": 1,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 10,
+      "score": 5,
+      "draws": 8,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 2,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 2,
+      "tick": 5,
+      "score": 4,
+      "draws": 6,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 3,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 4,
+      "tick": 16,
+      "score": 32,
+      "draws": 11,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 4,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 27,
+      "score": 3,
+      "draws": 25,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 5,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 2,
+      "tick": 7,
+      "score": 2,
+      "draws": 6,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 6,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 12,
+      "score": 7,
+      "draws": 15,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 7,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 5,
+      "tick": 20,
+      "score": 49,
+      "draws": 20,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 8,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 26,
+      "score": 6,
+      "draws": 33,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 9,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 26,
+      "score": 4,
+      "draws": 37,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 10,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 25,
+      "score": 3,
+      "draws": 35,
+      "skirmish": false
+    },
+    {
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "offlineWins": 10,
+      "idleLoss": 19,
+      "restarted": true
+    }
+  ],
+  "touch": [
+    {
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "mode": "touch",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Worldlines",
+      "stage": 1,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 10,
+      "score": 5,
+      "draws": 8,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 2,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 2,
+      "tick": 5,
+      "score": 4,
+      "draws": 6,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 3,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 4,
+      "tick": 16,
+      "score": 32,
+      "draws": 11,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 4,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 27,
+      "score": 3,
+      "draws": 25,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 5,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 2,
+      "tick": 7,
+      "score": 2,
+      "draws": 6,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 6,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 12,
+      "score": 7,
+      "draws": 15,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 7,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 5,
+      "tick": 20,
+      "score": 49,
+      "draws": 20,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 8,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 26,
+      "score": 6,
+      "draws": 33,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 9,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 26,
+      "score": 4,
+      "draws": 37,
+      "skirmish": false
+    },
+    {
+      "game": "Worldlines",
+      "stage": 10,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 25,
+      "score": 3,
+      "draws": 35,
+      "skirmish": false
+    },
+    {
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "offlineWins": 10,
+      "idleLoss": 19,
+      "restarted": true,
+      "audit": {
+        "touch": 305,
+        "other": 0,
+        "keyboard": 0
+      }
+    }
+  ],
+  "devices": [
+    "{\"version\":\"6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Worldlines keyboard, mouse, virtual pad, touch, interruption, audio and 16 viewports passed",
+    "PASS devices"
+  ],
+  "skirmish": [
+    "{\"version\":\"6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65\",\"mode\":\"skirmish\",\"browser\":\"156.0.8078.4\"}",
+    "{\"game\":\"Worldlines\",\"stage\":1,\"input\":\"keyboard/mouse\",\"offline\":true,\"phase\":\"won\",\"round\":3,\"tick\":10,\"score\":5,\"draws\":8,\"skirmish\":true}",
+    "Skirmish validation, practice win, isolation, restart and return passed",
+    "PASS skirmish"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "28b3b1583c9100eadc7f216d014a94f4c0eba7e07f88e26a762c61a1fab41142",
+    "candidate": "9992851953bf4e36e19d9a7f553c5db20aa492e79f030c91b458daa7d65a0043",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "result": "PASS"
+  },
+  "controller": {
+    "emulated": "standard",
+    "inputs": {
+      "pointer": 0,
+      "keyboard": 0
+    },
+    "presses": 26,
+    "pressed": [
+      0,
+      15,
+      0,
+      0,
+      15,
+      0,
+      0,
+      12,
+      0,
+      0,
+      2,
+      13,
+      0,
+      0,
+      7,
+      4,
+      4,
+      2,
+      15,
+      13,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    "commands": [
+      {
+        "command": {
+          "type": "move",
+          "from": 6,
+          "to": 7,
+          "n": 5
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "1",
+          "tick": "1",
+          "score": "2",
+          "gold": "8",
+          "grain": "6",
+          "actions": "2",
+          "selected": "7",
+          "cursor": "7",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "from": 7,
+          "to": 8,
+          "n": 4
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "1",
+          "tick": "2",
+          "score": "3",
+          "gold": "8",
+          "grain": "5",
+          "actions": "1",
+          "selected": "8",
+          "cursor": "8",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "from": 8,
+          "to": 2,
+          "n": 3
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "1",
+          "tick": "3",
+          "score": "3",
+          "gold": "8",
+          "grain": "4",
+          "actions": "0",
+          "selected": "8",
+          "cursor": "8",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "pass"
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "tick": "4",
+          "score": "3",
+          "gold": "11",
+          "grain": "8",
+          "actions": "3",
+          "selected": "8",
+          "cursor": "8",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "from": 8,
+          "to": 14,
+          "n": 1
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "tick": "5",
+          "score": "3",
+          "gold": "11",
+          "grain": "7",
+          "actions": "2",
+          "selected": "8",
+          "cursor": "8",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "recruit",
+          "at": 6
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "tick": "6",
+          "score": "3",
+          "gold": "8",
+          "grain": "5",
+          "actions": "1",
+          "selected": "6",
+          "cursor": "6",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "recruit",
+          "at": 6
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "tick": "7",
+          "score": "3",
+          "gold": "5",
+          "grain": "3",
+          "actions": "0",
+          "selected": "6",
+          "cursor": "6",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "pass"
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "3",
+          "tick": "8",
+          "score": "3",
+          "gold": "8",
+          "grain": "7",
+          "actions": "3",
+          "selected": "6",
+          "cursor": "6",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "from": 6,
+          "to": 13,
+          "n": 4
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "3",
+          "tick": "9",
+          "score": "4",
+          "gold": "8",
+          "grain": "6",
+          "actions": "2",
+          "selected": "13",
+          "cursor": "13",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "from": 13,
+          "to": 14,
+          "n": 3
+        },
+        "browser": {
+          "phase": "won",
+          "stage": "0",
+          "round": "3",
+          "tick": "10",
+          "score": "5",
+          "gold": "8",
+          "grain": "5",
+          "actions": "1",
+          "selected": "13",
+          "cursor": "14",
+          "target": "-1",
+          "n": "0",
+          "skirmish": "false",
+          "seed": "417",
+          "style": "normal",
+          "ready": "true",
+          "online": false
+        }
+      }
+    ],
+    "win": {
+      "phase": "won",
+      "stage": "0",
+      "round": "3",
+      "tick": "10",
+      "score": "5",
+      "gold": "8",
+      "grain": "5",
+      "actions": "1",
+      "selected": "13",
+      "cursor": "14",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "417",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    },
+    "progress": "· 1/10 cleared",
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "round": "1",
+      "tick": "0",
+      "score": "1",
+      "gold": "8",
+      "grain": "7",
+      "actions": "3",
+      "selected": "0",
+      "cursor": "0",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "974",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    },
+    "stateSHA256": "1e611bd805008d248d9082f9d41cd3850c7c7d36f5a4152a2a5032cf7c965fb3"
+  },
+  "cache": {
+    "entries": 20,
+    "corruptHash": "b765c7aed460b3e370a676a2de7a2bb8a3d8f7ccc080935bbf1ac0db2016501b",
+    "misses": [
+      {
+        "path": "src/maps.js",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      },
+      {
+        "path": "style.css",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      }
+    ],
+    "restored": [
+      {
+        "path": "src/maps.js",
+        "cached": "b3bad78716b4af84370f660a15e84cdbb1430c3dc08de010c52ec66ea656ba61",
+        "served": "b3bad78716b4af84370f660a15e84cdbb1430c3dc08de010c52ec66ea656ba61"
+      },
+      {
+        "path": "style.css",
+        "cached": "ab7e20620bedbc84d500f59d6bb96fdd12b968024493baf98c4340aaeb333e87",
+        "served": "ab7e20620bedbc84d500f59d6bb96fdd12b968024493baf98c4340aaeb333e87"
+      }
+    ],
+    "played": {
+      "phase": "playing",
+      "stage": "0",
+      "round": "1",
+      "tick": "1",
+      "score": "1",
+      "gold": "5",
+      "grain": "5",
+      "actions": "2",
+      "selected": "6",
+      "cursor": "6",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "417",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    },
+    "savedProgressPreserved": true
+  },
+  "blocked": {
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 26,
+      "pressed": [
+        0,
+        15,
+        0,
+        0,
+        15,
+        0,
+        0,
+        12,
+        0,
+        0,
+        2,
+        13,
+        0,
+        0,
+        7,
+        4,
+        4,
+        2,
+        15,
+        13,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 7,
+            "n": 5
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "1",
+            "score": "2",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "7",
+            "cursor": "7",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 7,
+            "to": 8,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "2",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 2,
+            "n": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "3",
+            "score": "3",
+            "gold": "8",
+            "grain": "4",
+            "actions": "0",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "4",
+            "score": "3",
+            "gold": "11",
+            "grain": "8",
+            "actions": "3",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 14,
+            "n": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "5",
+            "score": "3",
+            "gold": "11",
+            "grain": "7",
+            "actions": "2",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "6",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "7",
+            "score": "3",
+            "gold": "5",
+            "grain": "3",
+            "actions": "0",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "8",
+            "score": "3",
+            "gold": "8",
+            "grain": "7",
+            "actions": "3",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 13,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "9",
+            "score": "4",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "13",
+            "cursor": "13",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 13,
+            "to": 14,
+            "n": 3
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "3",
+            "tick": "10",
+            "score": "5",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "13",
+            "cursor": "14",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "3",
+        "tick": "10",
+        "score": "5",
+        "gold": "8",
+        "grain": "5",
+        "actions": "1",
+        "selected": "13",
+        "cursor": "14",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "417",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared · session only",
+      "advanced": {
+        "phase": "playing",
+        "stage": "1",
+        "round": "1",
+        "tick": "0",
+        "score": "1",
+        "gold": "8",
+        "grain": "7",
+        "actions": "3",
+        "selected": "0",
+        "cursor": "0",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "974",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "1e611bd805008d248d9082f9d41cd3850c7c7d36f5a4152a2a5032cf7c965fb3"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "round": "1",
+      "tick": "0",
+      "score": "1",
+      "gold": "8",
+      "grain": "7",
+      "actions": "3",
+      "selected": "6",
+      "cursor": "6",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "417",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "quota": {
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 26,
+      "pressed": [
+        0,
+        15,
+        0,
+        0,
+        15,
+        0,
+        0,
+        12,
+        0,
+        0,
+        2,
+        13,
+        0,
+        0,
+        7,
+        4,
+        4,
+        2,
+        15,
+        13,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 7,
+            "n": 5
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "1",
+            "score": "2",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "7",
+            "cursor": "7",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 7,
+            "to": 8,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "2",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 2,
+            "n": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "3",
+            "score": "3",
+            "gold": "8",
+            "grain": "4",
+            "actions": "0",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "4",
+            "score": "3",
+            "gold": "11",
+            "grain": "8",
+            "actions": "3",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 14,
+            "n": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "5",
+            "score": "3",
+            "gold": "11",
+            "grain": "7",
+            "actions": "2",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "6",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "7",
+            "score": "3",
+            "gold": "5",
+            "grain": "3",
+            "actions": "0",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "8",
+            "score": "3",
+            "gold": "8",
+            "grain": "7",
+            "actions": "3",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 13,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "9",
+            "score": "4",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "13",
+            "cursor": "13",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 13,
+            "to": 14,
+            "n": 3
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "3",
+            "tick": "10",
+            "score": "5",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "13",
+            "cursor": "14",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "3",
+        "tick": "10",
+        "score": "5",
+        "gold": "8",
+        "grain": "5",
+        "actions": "1",
+        "selected": "13",
+        "cursor": "14",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "417",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared · session only",
+      "advanced": {
+        "phase": "playing",
+        "stage": "1",
+        "round": "1",
+        "tick": "0",
+        "score": "1",
+        "gold": "8",
+        "grain": "7",
+        "actions": "3",
+        "selected": "0",
+        "cursor": "0",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "974",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "1e611bd805008d248d9082f9d41cd3850c7c7d36f5a4152a2a5032cf7c965fb3"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "round": "1",
+      "tick": "0",
+      "score": "1",
+      "gold": "8",
+      "grain": "7",
+      "actions": "3",
+      "selected": "6",
+      "cursor": "6",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "417",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "malformed": {
+    "malformed": [
+      "-1",
+      "0",
+      "3e0",
+      "3.0",
+      "11",
+      "Infinity",
+      " 5",
+      "09",
+      "{\"unlocked\":10}",
+      "1\n",
+      "+1",
+      ""
+    ],
+    "route": {
+      "emulated": "standard",
+      "inputs": {
+        "pointer": 0,
+        "keyboard": 0
+      },
+      "presses": 26,
+      "pressed": [
+        0,
+        15,
+        0,
+        0,
+        15,
+        0,
+        0,
+        12,
+        0,
+        0,
+        2,
+        13,
+        0,
+        0,
+        7,
+        4,
+        4,
+        2,
+        15,
+        13,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 7,
+            "n": 5
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "1",
+            "score": "2",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "7",
+            "cursor": "7",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 7,
+            "to": 8,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "2",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 2,
+            "n": 3
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "tick": "3",
+            "score": "3",
+            "gold": "8",
+            "grain": "4",
+            "actions": "0",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "4",
+            "score": "3",
+            "gold": "11",
+            "grain": "8",
+            "actions": "3",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 8,
+            "to": 14,
+            "n": 1
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "5",
+            "score": "3",
+            "gold": "11",
+            "grain": "7",
+            "actions": "2",
+            "selected": "8",
+            "cursor": "8",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "6",
+            "score": "3",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "recruit",
+            "at": 6
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "tick": "7",
+            "score": "3",
+            "gold": "5",
+            "grain": "3",
+            "actions": "0",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "8",
+            "score": "3",
+            "gold": "8",
+            "grain": "7",
+            "actions": "3",
+            "selected": "6",
+            "cursor": "6",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 6,
+            "to": 13,
+            "n": 4
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "tick": "9",
+            "score": "4",
+            "gold": "8",
+            "grain": "6",
+            "actions": "2",
+            "selected": "13",
+            "cursor": "13",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "from": 13,
+            "to": 14,
+            "n": 3
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "3",
+            "tick": "10",
+            "score": "5",
+            "gold": "8",
+            "grain": "5",
+            "actions": "1",
+            "selected": "13",
+            "cursor": "14",
+            "target": "-1",
+            "n": "0",
+            "skirmish": "false",
+            "seed": "417",
+            "style": "normal",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "3",
+        "tick": "10",
+        "score": "5",
+        "gold": "8",
+        "grain": "5",
+        "actions": "1",
+        "selected": "13",
+        "cursor": "14",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "417",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "progress": "· 1/10 cleared",
+      "advanced": {
+        "phase": "playing",
+        "stage": "1",
+        "round": "1",
+        "tick": "0",
+        "score": "1",
+        "gold": "8",
+        "grain": "7",
+        "actions": "3",
+        "selected": "0",
+        "cursor": "0",
+        "target": "-1",
+        "n": "0",
+        "skirmish": "false",
+        "seed": "974",
+        "style": "normal",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "1e611bd805008d248d9082f9d41cd3850c7c7d36f5a4152a2a5032cf7c965fb3"
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "1",
+      "round": "1",
+      "tick": "0",
+      "score": "1",
+      "gold": "8",
+      "grain": "7",
+      "actions": "3",
+      "selected": "0",
+      "cursor": "0",
+      "target": "-1",
+      "n": "0",
+      "skirmish": "false",
+      "seed": "974",
+      "style": "normal",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/ai.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/maps.js",
+    "dist/src/ai.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ],
+  "priorHeldOrders": {
+    "implementation": "4d6c2247eadb49a96443bbea9446f32ef12c29ea",
+    "failed": 10,
+    "corrected": "60beb7d931e27c08f5f6a516ba0894335318df16"
+  }
+}
