@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal Response — Games2</title><link rel="stylesheet" href="./style.css"></head>
+<body><nav><a href="../">← Games2 cabinet</a></nav><main><header><h1>Signal Response</h1><h2 id="stage-name">Harbor Relay</h2></header>
+<section class="bar" aria-label="Campaign"><label for="stage-choice">Mission</label><select id="stage-choice"></select><span id="progress"></span><button id="advance" hidden>Next</button></section>
+<p id="objective"></p><canvas id="field" width="640" height="360" tabindex="0" aria-label="Signal Response rail targeting game"></canvas>
+<p id="stats"></p><p id="message" aria-live="polite"></p>
+<div class="bar"><button id="start">Start</button><button id="pause" disabled>Pause</button><button id="restart" hidden>Restart</button><button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-pressed="false">Reduce motion</button></div>
+<section class="touch" aria-label="Touch controls"><div class="bar"><button data-control="left" aria-label="Aim left">◀</button><button data-control="right" aria-label="Aim right">▶</button><button data-control="up" aria-label="Aim up">▲</button><button data-control="down" aria-label="Aim down">▼</button><button data-control="fire">Pulse</button><button data-control="reload">Reload</button><button data-control="scan">Scan</button><button data-control="cover">Cover</button></div></section>
+<p>Mouse aim · left click pulse · WASD/arrows aim · J/Space pulse · R reload · E hold to scan · L hold for cover · P/Esc pause.</p>
+<p>Controller: stick/D-pad aim, south pulse, west reload, north scan, LB cover. Touch: tap/drag field to aim, use action buttons.</p>
+<p id="offline" data-state="checking">Checking offline installation…</p></main><script type="module" src="./src/app.js"></script></body></html>

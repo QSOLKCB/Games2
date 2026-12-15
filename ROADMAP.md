@@ -78,7 +78,14 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Cloudbound Rescue — seventh expedition implementation candidate
+## Signal Response — eighth expedition implementation candidate
+
+[RAIL_ENFORCERS-001 — The Clear Signal](rail-enforcers/ROADMAP.md): ten
+missions, 74 rail stops, 204 rogue machines, 93 rescue beacons and 77 neutral
+service drones. Nonlethal pulse targeting, depth ordering, scan, reload,
+shield exposure and timed cover. Dedicated polish and release review pending.
+
+## Cloudbound Rescue — seventh expedition implementation (merged PR #27)
 
 [BUBBLE_RESCUE-001 — The Floating Sanctuary](bubble-rescue/ROADMAP.md): ten
 missions, 72 roosts, 263 creatures, 61 crown wisps and 46 gust roosts.
