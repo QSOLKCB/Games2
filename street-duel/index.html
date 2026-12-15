@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-phase="ready" data-mode="arcade">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#120f29">
+  <meta name="description" content="Race the skyline in a two-player arcade duel. Master ten couriers, counters and ring techniques.">
+  <title>Rival Circuit · Games2</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <header>
+    <nav><a href="../" aria-label="Back to Games2 cabinet">‹ Cabinet</a></nav>
+    <h1>Rival Circuit<canvas width="171" height="18" id="logo" aria-hidden="true"></canvas></h1>
+    <div class="tools">
+      <button id="sound" aria-pressed="false">Sound off</button>
+      <button id="motion" aria-pressed="false">Reduce motion</button>
+      <button id="help" aria-haspopup="dialog">Guide</button>
+    </div>
+  </header>
+  <section id="panel" aria-label="Match settings">
+    <div id="modes" role="group" aria-label="Game mode">
+      <button data-mode="arcade">Arcade</button><button data-mode="versus">Versus</button><button data-mode="practice">Practice</button>
+    </div>
+    <div id="tour">
+      <label>Stage <select id="stage-choice"></select></label>
+      <span id="progress"></span>
+    </div>
+    <label id="open-court" hidden>Court <select id="venue"></select></label>
+    <label id="drill" hidden>Rival <select id="partner"></select></label>
+    <label id="player" hidden>Pad <select id="pad-seat"><option value="0">P1</option><option value="1">P2</option></select></label>
+  </section>
+  <section id="machine" aria-label="Court">
+    <div id="screen">
+      <canvas id="field" tabindex="0" width="480" height="252" aria-label="Rival Circuit match. Open Guide for controls." aria-describedby="stats"></canvas>
+      <span id="stats" class="sr"></span>
+    </div>
+    <div id="touch" hidden></div>
+  </section>
+  <section id="setup" aria-label="Team sheet">
+    <div class="line">
+      <strong id="choose">Choose your courier</strong>
+      <div id="seats" hidden><button id="choose1">P1</button><button id="choose2">P2</button></div>
+      <span id="objective"></span>
+    </div>
+    <div id="roster" role="group" aria-label="Couriers"></div>
+    <div class="line" id="details">
+      <div class="tech"><strong id="signature"></strong> <span id="tip"></span></div>
+      <div id="ratings"></div>
+    </div>
+  </section>
+  <div id="actions">
+    <strong id="result" aria-live="polite"></strong>
+    <button id="menu" hidden>Roster</button>
+    <button id="restart" hidden>Restart</button>
+    <button id="pause" hidden>Pause</button>
+    <button class="bright" id="advance" hidden></button>
+    <button class="bright" id="start">Fight</button>
+  </div>
+  <div id="lab" hidden>
+    <span id="frames"></span>
+    <button id="boxes" aria-pressed="true">Boxes on</button>
+    <button id="frame" disabled>Step 1 tick</button>
+  </div>
+  <div id="match-data" hidden></div>
+  <div id="keybar"></div>
+  <footer><span id="pad-info">Keyboard · Touch · Gamepad</span><span id="offline" role="status">Checking offline play…</span></footer>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="guide-title">Courier guide</h2>
+  <p>Carry the championship across ten courts. Win two rounds to advance. At the bell, higher remaining health as a fraction of starting health wins. A tie awards a round to both. Reopen a cleared stage to try a different courier.</p>
+  <table>
+    <tr><th>Action</th><th>P1</th><th>P2</th><th>Standard pad</th></tr>
+    <tr><td>Move / jump / low</td><td>A D W S</td><td>← → ↑ ↓</td><td>D-pad or left stick</td></tr>
+    <tr><td>Palm</td><td>F</td><td>J</td><td>Bottom</td></tr>
+    <tr><td>Kick</td><td>G</td><td>K</td><td>Left</td></tr>
+    <tr><td>Cast ring</td><td>H</td><td>L</td><td>Top</td></tr>
+    <tr><td>Counter</td><td>R</td><td>U</td><td>Right</td></tr>
+    <tr><td>Burst / Nova</td><td>T</td><td>I</td><td>Right bumper</td></tr>
+    <tr><td>Pause</td><td colspan="2">P or Esc</td><td>Menu</td></tr>
+  </table>
+  <p>Touch several pads together for directional attacks. Outside versus, either keyboard layout drives P1. With one gamepad in versus choose its seat in setup. Two pads follow connection order. Use left and right to pick a courier, then Menu to fight.</p>
+  <h3>Take the gap</h3>
+  <p>Double-tap left or right for a dash. Steer in the air and hold down to fall faster. Hold away to guard high. Add down to cover low. Both stop mid attacks. A crouch slips below level rings. Blocking a ring costs up to 1 HP and cannot finish you.</p>
+  <h3>Link a combo</h3>
+  <p>Try forward + palm, kick, then cast. On a hit, chain a palm into a heavier move, then cancel into a cast. There is no link on block. Each extra hit loses 12% damage. Five hits force a break. Strike during windup for a bonus.</p>
+  <p>Down + palm taps low. Up + palm together launches a sky hook. Forward + kick drops a heel over low guard. Down + kick sweeps. In the air, palm and kick strike high. Down + kick dives.</p>
+  <h3>Read the rings</h3>
+  <p>Cast when Ring OK appears. Press counter just before contact. Ticks 1–5 after startup reflect a ring or stun a striker. A third return absorbs the ring. Miss and you have 18 recovery ticks.</p>
+  <p>One bar buys down + cast, a fast low ring. With two bars, Burst pushes a rival away, even in stun. With all three, it launches Nova instead when free. Unspent charge carries across rounds.</p>
+  <h3>Practice</h3>
+  <p>Pick a rival and behaviour. Turn on boxes for body and contact areas. Pause and step one tick at a time. Timing is windup / active / recovery in 60ths of a second. Training restores one charge every 15 active ticks, resets after knockouts and ends after 30 simulated minutes.</p>
+</dialog>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -53,10 +53,11 @@ Strike merged (#26) with original height-aware combat. Cloudbound Rescue merged 
 Signal Response merged (#28) with original nonlethal rail targeting, rescues
 and neutral protection. Redoubt merged (#29) with destructible barricades,
 independent movement and aim, telegraphed strikes and armored cores.
-The owner selected Friction Arena to open G2-EXPEDITION-I. This tenth
-implementation candidate offers ten best-of-three tournament bouts, local
-versus and training. No new ARCADE2 imports. 23 further concepts remain
-after this candidate. The next game waits for owner review of this one.
+Friction Arena opened G2-EXPEDITION-I with the Flywheel Cup and merged
+in #30. The eleventh candidate, [Rival Circuit](../street-duel/README.md),
+adds a ten-court championship with aerial combat, directional attacks,
+counter timing and local play. No new ARCADE2 imports. 22 further concepts
+remain after this candidate. Section Nine waits for the owner review gate.
 
 The groups are dependency-informed planning, not approval to begin work.
 Review each title's local roadmap and actual donor APIs before assigning scope.

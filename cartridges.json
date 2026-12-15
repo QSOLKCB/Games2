@@ -192,6 +192,18 @@
       "artwork": "cabinet/assets/arena-fighter.svg",
       "releaseLabel": "ARENA_FIGHTER-001 · Playable preview",
       "order": 39
+    },
+    {
+      "slug": "street-duel",
+      "title": "Rival Circuit",
+      "subtitle": "Skyline Championship",
+      "description": "Dash across ten waterfront courts as one of ten animal couriers. Jump a low ring, return a high one with a counter and chain a palm into a side kick. Take on a local rival or study your timing in practice.",
+      "genre": "Technical fighter",
+      "status": "playable",
+      "directory": "street-duel",
+      "artwork": "cabinet/assets/street-duel.svg",
+      "releaseLabel": "STREET_DUEL-001 · Playable preview",
+      "order": 40
     }
   ]
 }

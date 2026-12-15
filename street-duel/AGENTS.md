@@ -1,13 +1,10 @@
-# Rival Circuit (working title) — agent rules
+# Rival Circuit engineering rules
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [implementation sequence](../docs/IMPLEMENTATION_FIRST.md), [local roadmap](ROADMAP.md), [player guide](README.md) and [preserved idea catalogue](../docs/GAME_IDEAS.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Street Fighter II` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- STREET_DUEL-001 is a single-game implementation preview. Keep dedicated polish for STREET_DUEL-002 in the Grand Polish Campaign. Release requires separate owner approval.
+- Keep the original couriers, rules, skyline, progression and audio in Games2. Do not import commercial identities, art, ROMs or music. Keep a complete offline cartridge with no external runtime services, telemetry, paid features or account requirements.
+- Review [the source closure](PROVENANCE.md) and the pinned module contracts before changes. Never edit vendored VANILLAJS. An upstream change needs its own review and immutable pin.
+- Preserve integer movement, contact ordering, bounded lifetimes and the 60 Hz simulation. Presentation and device timing cannot select winners. Use detached inspection and normal buttons for qualification routes.
+- Recheck cancellation, loss, win, restart, local play, practice, offline install, save recovery and prior cartridge identities. Follow [the executed qualification](docs/QUALIFICATION.md). Preserve the existing cabinet and CI gates.
+- Update the [roadmap](ROADMAP.md) as evidence arrives. No merge, release, tag or deployment by the implementation agent.
