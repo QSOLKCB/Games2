@@ -1,10 +1,10 @@
 {
-  "implementation": "3a39c04526074624580b3533f87d5a80674680ee",
+  "implementation": "e8541eee5fe6754ca453bad037997ee99cf90dca",
   "package": {
     "slug": "combined-arms-rts",
-    "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
-    "manifestSHA256": "0d073651092019ec9cbf1a72f84e27dba962743bd66ec0e4b9789ff83ed9477b",
-    "packageSHA256": "fc6be9db821807b1753a0438f6d642bd57d3f0f121fd73f540e6edc064393a9d",
+    "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
+    "manifestSHA256": "dc653e5ee75bae996fe411acf5d4d5a8c48b802e48864ea41f84c2a2674ddfb8",
+    "packageSHA256": "28bce8589da07a7330e43e7cf9170b57f4505fe78b0d4617352e3945bd3039ca",
     "files": 24
   },
   "runtimes": [
@@ -349,28 +349,28 @@
             }
           }
         ],
-        "wallMs": 1138.0048069999998,
+        "wallMs": 1530.599605,
         "stepMs": {
           "minimumLiveUnits": 40,
           "samples": 3314,
           "withShots": 2300,
-          "median": 0.02585999999996602,
-          "p95": 0.11597100000000182,
-          "p99": 0.2615109999999845,
-          "max": 3.075496000000001
+          "median": 0.0333899999999403,
+          "p95": 0.13186000000007425,
+          "p99": 0.32441099999982725,
+          "max": 4.576957999999998
         },
         "processBytes": {
           "before": {
-            "rss": 53792768,
-            "heapUsed": 5199816
+            "rss": 53747712,
+            "heapUsed": 5183440
           },
           "sampledPeak": {
-            "rss": 85446656,
-            "heapUsed": 20197728
+            "rss": 98222080,
+            "heapUsed": 20192648
           },
           "after": {
-            "rss": 83816448,
-            "heapUsed": 18250736
+            "rss": 98222080,
+            "heapUsed": 17750264
           },
           "samplePeriodTicks": 64
         }
@@ -395,24 +395,24 @@
           "wrecks": 32
         },
         "traceSHA256": "68aafe104ec6371feb76c2be6244b16488af42e0817787fab740edce6a0680d9",
-        "wallMs": 62077.195716,
+        "wallMs": 70303.817618,
         "processBytes": {
           "before": {
-            "rss": 83816448,
-            "heapUsed": 18258368
+            "rss": 98222080,
+            "heapUsed": 17757896
           },
           "sampledPeak": {
-            "rss": 136962048,
-            "heapUsed": 56336096
+            "rss": 145821696,
+            "heapUsed": 51726776
           },
           "after": {
-            "rss": 134795264,
-            "heapUsed": 27997520
+            "rss": 145821696,
+            "heapUsed": 33181312
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 138044
+      "processMaxRSSKiB": 142404
     },
     {
       "runtime": "Bun 1.4.5",
@@ -755,28 +755,28 @@
             }
           }
         ],
-        "wallMs": 2290.603142,
+        "wallMs": 1654.690758,
         "stepMs": {
           "minimumLiveUnits": 40,
           "samples": 3314,
           "withShots": 2300,
-          "median": 0.039669999999887295,
-          "p95": 0.12232000000005883,
-          "p99": 0.3610610000000065,
-          "max": 8.075035999999955
+          "median": 0.03086999999982254,
+          "p95": 0.09102000000000032,
+          "p99": 0.21905000000003838,
+          "max": 2.972895000000001
         },
         "processBytes": {
           "before": {
-            "rss": 40378368,
+            "rss": 38424576,
             "heapUsed": 1783808
           },
           "sampledPeak": {
-            "rss": 104443904,
-            "heapUsed": 8932731
+            "rss": 103161856,
+            "heapUsed": 8961333
           },
           "after": {
-            "rss": 84844544,
-            "heapUsed": 8932987
+            "rss": 89645056,
+            "heapUsed": 8961333
           },
           "samplePeriodTicks": 64
         }
@@ -801,24 +801,24 @@
           "wrecks": 32
         },
         "traceSHA256": "68aafe104ec6371feb76c2be6244b16488af42e0817787fab740edce6a0680d9",
-        "wallMs": 67281.873992,
+        "wallMs": 56746.147171000004,
         "processBytes": {
           "before": {
-            "rss": 84844544,
-            "heapUsed": 8932987
+            "rss": 89645056,
+            "heapUsed": 8961333
           },
           "sampledPeak": {
-            "rss": 158892032,
-            "heapUsed": 36414458
+            "rss": 157810688,
+            "heapUsed": 36574888
           },
           "after": {
-            "rss": 135589888,
-            "heapUsed": 10929312
+            "rss": 133328896,
+            "heapUsed": 13482157
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 155936
+      "processMaxRSSKiB": 154368
     }
   ],
   "desktop": [
@@ -983,7 +983,7 @@
       "rival": 0
     },
     {
-      "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
+      "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
       "viewport": {
         "width": 1280,
         "height": 850
@@ -996,7 +996,7 @@
   "touchAndSkirmish": [
     {
       "chromium": "156.0.8078.4",
-      "package": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8"
+      "package": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e"
     },
     {
       "mode": "skirmish",
@@ -1025,9 +1025,9 @@
         "sampledPeakPlayerUnits": 17,
         "JSHeapUsedSize": {
           "samples": 21,
-          "first": 5983380,
-          "peak": 11913568,
-          "last": 9997240
+          "first": 6180556,
+          "peak": 11828920,
+          "last": 11727240
         }
       }
     },
@@ -1192,7 +1192,7 @@
       "rival": 0
     },
     {
-      "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
+      "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
       "viewport": {
         "width": 390,
         "height": 844
@@ -1208,7 +1208,7 @@
     }
   ],
   "controller": [
-    "Package b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
+    "Package b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
     "{",
     "  phase: 'won',",
     "  speed: '4',",
@@ -1249,9 +1249,9 @@
     "}"
   ],
   "devices": [
-    "Start 2026-12-15T11:30:24.511Z 156.0.8078.4",
+    "Start 2026-12-15T11:34:32.005Z 156.0.8078.4",
     "Frontline Works keyboard, mouse, touch, cancellation, pad, speed, audio and 16 viewports passed",
-    "PASS 2026-12-15T11:30:37.868Z"
+    "PASS 2026-12-15T11:34:46.974Z"
   ],
   "moduleAudioProbe": {
     "chromium": "156.0.8078.4",
@@ -1292,7 +1292,7 @@
   },
   "rollover": {
     "baseline": "fe7253e4575c7765c27021d6312bf88b372dd946487d02843fac84c656006f5d",
-    "candidate": "5b03442b488f913c72b9a9f3bfb62e5f4c834fd4813af0f475f326d902a4644a",
+    "candidate": "bd2089379a4cff9791332fb8fa96640cc3cb1001ad206f0a620a3be48d04bfbf",
     "installed": [
       "arena-fighter",
       "bubble-rescue",
@@ -1346,7 +1346,7 @@
     "result": "PASS"
   },
   "cacheRecovery": {
-    "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
+    "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
     "entries": 23,
     "status": 503,
     "removed": true,

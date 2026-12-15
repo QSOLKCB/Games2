@@ -1,12 +1,12 @@
 {
   "baseline": "fe7253e4575c7765c27021d6312bf88b372dd946487d02843fac84c656006f5d",
-  "site": "5b03442b488f913c72b9a9f3bfb62e5f4c834fd4813af0f475f326d902a4644a",
+  "site": "bd2089379a4cff9791332fb8fa96640cc3cb1001ad206f0a620a3be48d04bfbf",
   "files": 497,
   "added": {
     "slug": "combined-arms-rts",
-    "version": "b05107df30d93e9316e9873ea973cef6d0e4cca6a5995f10eb58d98abb7006b8",
-    "manifestSHA256": "0d073651092019ec9cbf1a72f84e27dba962743bd66ec0e4b9789ff83ed9477b",
-    "packageSHA256": "fc6be9db821807b1753a0438f6d642bd57d3f0f121fd73f540e6edc064393a9d",
+    "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
+    "manifestSHA256": "dc653e5ee75bae996fe411acf5d4d5a8c48b802e48864ea41f84c2a2674ddfb8",
+    "packageSHA256": "28bce8589da07a7330e43e7cf9170b57f4505fe78b0d4617352e3945bd3039ca",
     "files": 24
   },
   "retained": [
