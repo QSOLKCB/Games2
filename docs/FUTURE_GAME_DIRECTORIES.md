@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains twenty-six prior previews and adds the Cipher Atlas implementation candidate. 12 rows remain unimplemented.
+The cabinet retains twenty-seven prior previews and adds the Circuit Critters implementation candidate. 11 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -31,13 +31,13 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 20 | [`scenario-foundry/`](../scenario-foundry/README.md) | Scenario Foundry | StarCraft UMS WWII and paintball modes | SCENARIO_FOUNDRY-001 merged (#39) · [roadmap](../scenario-foundry/ROADMAP.md) |
 | 21 | [`mech-rts/`](../mech-rts/README.md) | Iron Citadel | Mech RTS with base-building | MECH_RTS-001 merged (#38) · [roadmap](../mech-rts/ROADMAP.md) |
 | 22 | [`tower-defence/`](../tower-defence/README.md) | Signal Bastion | Tower defence | TOWER_DEFENCE-001 merged (#35) · [roadmap](../tower-defence/ROADMAP.md) |
-| 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas | Carmen Sandiego-style investigation | FUTURE_DETECTIVE-001 implementation candidate · [roadmap](../future-detective/ROADMAP.md) |
+| 23 | [`future-detective/`](../future-detective/README.md) | Cipher Atlas | Carmen Sandiego-style investigation | FUTURE_DETECTIVE-001 merged (#41) · [roadmap](../future-detective/ROADMAP.md) |
 | 24 | [`space-arena/`](../space-arena/README.md) | Void Circuit | Subspace: Continuum | SPACE_ARENA-001 merged (#33) · [roadmap](../space-arena/ROADMAP.md) |
 | 25 | [`star-rail/`](../star-rail/README.md) | Astrolance | Star Wars: The Arcade Game | STAR_RAIL-001 merged (#34) · [roadmap](../star-rail/ROADMAP.md) |
 | 26 | [`bridge-command/`](../bridge-command/README.md) | Deepwatch Bridge (working title) | Star Trek: Bridge Commander | Unimplemented concept |
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing (working title) | Wing Commander IV / Prophecy | Unimplemented concept |
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
-| 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters (working title) | Mario Kart | Unimplemented concept |
+| 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters | Mario Kart | KART_RACER-001 implementation candidate · [roadmap](../kart-racer/ROADMAP.md) |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay (working title) | MechWarrior | Unimplemented concept |
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista (working title) | Need for Speed II | Unimplemented concept |

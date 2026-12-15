@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Cipher Atlas — twenty-first expedition implementation candidate
+## Circuit Critters — twenty-second expedition implementation candidate
 
-[FUTURE_DETECTIVE-001 — Cipher Atlas](future-detective/ROADMAP.md) closes
+[KART_RACER-001 — Circuit Critters](kart-racer/ROADMAP.md) opens Batch IV
+with ten two-lap tracks. Pick one of six drivers, charge a drift and use
+nectar, bubbles or a breeze to reach the podium. The Orchard and Lantern
+Cups each span five races. Dedicated polish and owner release review remain
+separate.
+
+## Cipher Atlas — twenty-first expedition implementation (merged PR #41)
+
+[FUTURE_DETECTIVE-001 — Cipher Atlas](future-detective/ROADMAP.md) closed
 Batch III with ten cases in the floating city of Vela. Budget time for
 tram rides and station searches. Test a witness tip against the records,
 identify one of eight couriers and reconstruct the timeline. Dedicated

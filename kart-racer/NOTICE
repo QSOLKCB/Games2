@@ -1,0 +1,18 @@
+Circuit Critters
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Games2 owns the original drivers, tracks, items, race rules, art and music.
+The menu, installation, packaging, input, audio lifecycle and tests draw
+on Cipher Atlas at Games2 revision 4a9208c11441f7a6bfbca385229d36999dbe6044.
+Neon Apex supplies a prior example of using road-arcade in Games2.
+
+The time, math, road-arcade and chip-audio modules are unmodified Apache-2.0
+sources from QSOLKCB/VANILLAJS v3.1.0 at
+d6da91b91374d28bdd7c201d214f5618b247904c.
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+The full licence and notices accompany them under vendor/vanillajs/.
+
+VANILLAJS adapted road-local driving from QSOLKCB/Outruin at
+c9a0839fa1f8329f3eee4c7fd8637ae78cbad8c7.
+OUTRUIN — Copyright 2026 QSOL-IMC / Trent Slade and contributors.
+Original code and creative content are offered under Apache-2.0.

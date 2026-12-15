@@ -101,11 +101,18 @@ ARCADE2 and 4XGAMES. The [automatic deployment](https://github.com/QSOLKCB/Games
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/1532fae737d1b932c83873893373130eecfe85bf).
 Chromium played the deployed preview online and offline.
 
-[Cipher Atlas](../future-detective/README.md) is the twenty-first
-implementation candidate and the final game of Batch III. Ten cases
-combine rail travel, witness checks and timeline reconstruction. The
-[source record](../future-detective/PROVENANCE.md) covers VANILLAJS time
-and chip audio. Twelve concepts remain.
+[Cipher Atlas](../future-detective/README.md) closed Batch III and merged
+in #41. Ten cases combine rail travel, witness checks and timeline
+reconstruction. The [source record](../future-detective/PROVENANCE.md)
+covers VANILLAJS time and chip audio. The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49578245216)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/4a9208c11441f7a6bfbca385229d36999dbe6044).
+Chromium played the deployed preview online and offline.
+
+[Circuit Critters](../kart-racer/README.md) is the twenty-second
+implementation candidate and opens Batch IV. Ten two-lap races and two
+five-race cups feature six animal drivers, drift bursts and three items.
+The [source record](../kart-racer/PROVENANCE.md) covers VANILLAJS road
+handling, math, time and chip audio. Eleven concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

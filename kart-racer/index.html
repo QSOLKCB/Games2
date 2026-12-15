@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#242451">
+<title>Circuit Critters · The Ribbon Rally</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<header>
+  <nav><a href="../" aria-label="Back to the cabinet">‹ <span>Cabinet</span></a></nav>
+  <h1>Circuit <em>Critters</em></h1>
+  <nav><button id="sound" aria-pressed="false" aria-label="Sound">♫</button><button id="help" aria-label="How to race">?</button><button id="pause" hidden>Ⅱ Pause</button></nav>
+</header>
+<main>
+<section class="track">
+  <div class="screen">
+    <canvas id="road" width="960" height="540" tabindex="0" aria-label="Two-lap race. Steer with the arrows. Hold Space in turns to charge a drift and press X for an item."></canvas>
+    <div id="flag"><span id="serial"></span><strong id="venue"></strong></div>
+    <div id="hud" hidden>
+      <div class="row"><b id="place"></b><span id="lap"></span><span id="held"></span><span id="time"></span></div>
+      <div class="row base"><span id="speed"></span><b id="feedback"></b><span id="drift"></span></div>
+      <div id="line"></div>
+    </div>
+    <div id="pit" hidden>
+      <div><small>In the pits</small><h2>Paused</h2>
+        <button id="resume" class="go">Resume</button><button id="restart">Restart race</button><button id="exit">Leave event</button>
+      </div>
+    </div>
+  </div>
+  <div id="buttons" aria-label="Touch controls" hidden>
+    <button data-drive="left" aria-label="Steer left">◀</button><button data-drive="right" aria-label="Steer right">▶</button>
+    <button data-drive="brake">Brake</button><button data-drive="drift">Drift</button><button data-drive="item">Item</button>
+  </div>
+  <p id="tip"></p>
+</section>
+<aside>
+  <div id="menu">
+    <small>The Ribbon Rally</small>
+    <label for="stage-choice">Tour <span id="progress"></span></label>
+    <select id="stage-choice"></select>
+    <div id="garage"><h2>Pick a driver</h2>
+      <div id="drivers"></div>
+      <strong id="rider"></strong>
+    </div>
+  </div>
+  <div id="result" hidden>
+    <small id="event"></small><h2 id="finish"></h2>
+    <p id="summary"></p>
+    <ol id="scores"></ol>
+    <button class="go" id="heat" hidden></button>
+  </div>
+  <p id="objective"></p>
+  <button class="go" id="advance" hidden></button>
+  <button class="go" id="start">Race now →</button>
+  <button id="cup"></button>
+  <button id="back" hidden>Back to grid</button>
+</aside>
+</main>
+<footer><span>← → Steer · ↓ Brake · Hold Space in turns · X Item · P Pause · R Retry</span><span id="offline"></span></footer>
+<dialog aria-labelledby="instructions">
+  <button id="close">Close</button><small>Field guide</small><h2 id="instructions">How to race</h2>
+  <p>Your kart accelerates automatically. Finish two laps in the top three to unlock the next Tour race. Each race has a two-minute limit. All drivers handle alike.</p>
+  <p><b>Steer</b> into bends with ← → or A D. Brake with ↓ or S. Stay between the striped curbs. Mint strips boost you, mud slows you. Hold Space while steering through bends until the drift meter fills. Release it to sprint.</p>
+  <p><b>Boxes</b> refill one empty slot. Press X to use it. Nectar boosts, Bubble softens wheel rubs and blocks one gust or mud hit, and Breeze slows the next kart within 95 m or gives you a tailwind. Everyone can collect each box once per lap.</p>
+  <p><b>Championships</b> · C starts the selected region’s five races. Select any unlocked track from 6 onward to race the Lantern Cup. With 10, 7, 5, 3, 2 and 1 points per heat, finish on top overall to win. Rivals behind you score by distance when you finish. A timeout puts you last. Tied leaders share the cup.</p>
+  <p><b>Tour clears</b> save locally. Cups are separate, played in one sitting. Restart replays the current heat. Leaving discards the run.</p>
+  <p><b>Controls</b> · Enter confirms, P pauses, R restarts. Use the touch buttons or a standard pad. D-pad up/down selects an unlocked track, left/right picks a driver and steers, stick steers, A confirms or drifts, B brakes or returns to grid, X uses an item or starts a cup, Y retries, Start pauses or resumes. Release controls after a pause or reconnection.</p>
+</dialog>
+</body>
+</html>

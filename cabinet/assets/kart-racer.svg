@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Pip drifts the red number one kart into Clover Common with Mallow and Brin racing behind">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="sky" x2=".1" y2="1">
+      <stop stop-color="#199dfd"/><stop offset=".42" stop-color="#79eeff"/><stop offset=".75" stop-color="#fff7ba"/>
+    </linearGradient>
+    <linearGradient id="road" x2=".2" y2="1">
+      <stop stop-color="#a294bb"/><stop offset="1" stop-color="#514a88"/>
+    </linearGradient>
+    <linearGradient id="wheel" x2=".08" y2="1">
+      <stop stop-color="#8786b5"/><stop offset=".29" stop-color="#434379"/><stop offset="1" stop-color="#181832"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".26" y2="1">
+      <stop stop-color="#ffb142"/><stop offset=".3" stop-color="#ff4e34"/><stop offset="1" stop-color="#bd1947"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".13" y2="1">
+      <stop stop-color="#2143a7"/><stop offset=".5" stop-color="#37bfff"/><stop offset="1" stop-color="#7ffff1"/>
+    </linearGradient>
+    <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#ffb339"/><stop offset=".64" stop-color="#fc6238"/><stop offset="1" stop-color="#b52c42"/>
+    </linearGradient>
+    <path id="shine" d="M0 -20Q2 -3 16 0Q2 1 0 21Q-2 1 -16 0Q-2 -3 0 -20" fill="#fffedf" stroke="none"/>
+    <path id="puff" fill="#fffbe1" d="M-122 6Q-123 -8 -62 -8Q-45 -68 -7 -43Q41 -104 69 -33Q107 -29 101 -10Q124 -7 134 4Z"/>
+    <g id="tree" stroke="#205674" stroke-width="4">
+      <rect x="-7" y="-44" width="14" height="44" rx="4" fill="#be6047"/>
+      <path fill="#1ec889" d="M-30 -59C-45 -8 50 -15 34 -63Q32 -86 22 -83Q0 -117 -24 -85Z"/>
+      <path fill="#84ed61" d="M-30 -58Q-28 -86 -16 -83Q8 -114 28 -75Q24 -43 -8 -50Z" stroke="none"/>
+      <circle cx="-16" cy="-62" r="7" fill="#ff435c" stroke="none"/>
+      <circle cx="18" cy="-74" r="7" fill="#ff435c" stroke="none"/>
+    </g>
+    <g id="rim" stroke="#201c4b" stroke-width="7">
+      <rect x="-58" y="-58" width="115" height="116" rx="35" fill="url(#wheel)"/>
+      <ellipse cx="27" rx="34" ry="58" fill="#242047"/>
+      <ellipse cx="31" rx="23" ry="42" fill="#ffbe32" stroke="#878bbb"/>
+      <ellipse cx="34" rx="12" ry="23" fill="#fffad2"/>
+      <path d="M-38 -50Q-62 -17 -40 46M-16 -52Q-39 -17 -22 49M3 -49Q-16 -15 -4 46" fill="none"/>
+      <path d="M-41 -40L-31 -48M-19 -41L-12 -48" fill="none" stroke="#bdc3e0" stroke-width="5"/>
+    </g>
+    <g id="lens">
+      <rect width="90" height="64" x="-45" y="-32" rx="25" fill="#ffc23b" stroke="#222653" stroke-width="9"/>
+      <rect width="67" height="44" x="-34" y="-23" rx="16" fill="url(#glass)" stroke="#222653" stroke-width="5"/>
+      <path d="M-30 -3L-16 -19H4L-25 14Q-31 11 -30 -3M-13 15L14 -18H20L-7 15" fill="#fffdf1" stroke="none"/>
+    </g>
+    <g id="chaser" stroke="#222653" stroke-width="5">
+      <ellipse cy="60" rx="95" ry="13" fill="#383669" stroke="none"/>
+      <use href="#rim" transform="translate(53 20) scale(.55 .56)"/>
+      <use href="#rim" transform="translate(-67 33) scale(.42 -.45)"/>
+      <path d="M-68 32L-48 1Q-9 -19 40 -11L64 17L22 55L-59 58Z"/>
+      <rect x="-44" y="20" width="42" height="12" rx="6" fill="#fff2a7"/>
+      <rect x="-76" y="40" width="104" height="16" rx="7" fill="#e6edf9"/>
+      <use href="#rim" transform="translate(21 36) scale(.48 .45)"/>
+      <path d="M-36 -18C-25 -39 12 -33 14 -16" fill="none" stroke-width="10"/>
+      <circle cx="-36" cy="-10" r="10" fill="#fffcde"/>
+      <circle cx="17" cy="-13" r="10" fill="#fffcde"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V450H0Z"/>
+  <circle cx="125" cy="102" r="62" fill="#fffda5"/>
+  <use href="#puff" transform="translate(20 161) scale(1.35)"/>
+  <use href="#puff" transform="translate(231 128) scale(.74)"/>
+  <use href="#puff" transform="translate(749 100) scale(1.42)"/>
+  <path fill="#52cfc4" d="M0 230Q32 84 130 168Q192 77 279 154Q339 76 438 164Q530 24 628 128Q693 37 800 74V330H0Z"/>
+  <path fill="#adea49" d="M0 147Q57 136 135 174Q206 159 290 194Q358 147 423 163Q616 104 800 125V340L0 414Z"/>
+  <g transform="translate(30 287) rotate(-8)">
+    <use href="#tree" transform="scale(1.88)"/><use href="#tree" x="112" y="-20"/><use href="#tree" x="301" y="-36"/>
+    <use href="#tree" x="604" y="-40"/><use href="#tree" transform="translate(719 -12) scale(1.35)"/>
+  </g>
+  <path d="M820 161Q535 123 263 220L0 295V450H800Z" fill="url(#road)"/>
+  <path d="M0 247L320 204L0 317ZM0 360L198 298L0 383Z" fill="#fffadb"/>
+  <path d="M35 243L98 234L56 292L0 312V286ZM166 227L205 221L171 264L133 280ZM251 213L278 209L264 228L230 241Z" fill="#ff5173"/>
+  <path d="M0 422L302 327L0 450ZM60 329L329 256L102 335Z" fill="#fffced" opacity=".62"/>
+  <g stroke="#222653" stroke-linejoin="round" stroke-linecap="round">
+    <!-- A string of race pennants and a balloon over the orchard. -->
+    <path d="M-10 12Q168 110 347 -14" fill="none" stroke-width="5"/>
+    <path d="M-4 16L54 37L7 81ZM156 55L204 50L186 92Z" fill="#ff5372" stroke-width="3"/>
+    <path d="M62 43L104 51L70 92ZM212 49L256 37L247 81Z" fill="#ffdf4c" stroke-width="3"/>
+    <path d="M111 54L153 55L130 97ZM262 34L306 13L304 64Z" fill="#67f8ce" stroke-width="3"/>
+    <g transform="translate(684 71) rotate(12)">
+      <path d="M-8 23C-91 -65 95 -65 9 23Z" fill="#ff4c74" stroke-width="4"/>
+      <path d="M-5 22Q-34 -43 4 -42Q36 -41 4 22Z" fill="#ffeda2" stroke="none"/>
+      <rect x="-8" y="27" width="16" height="10" rx="1" fill="#fdba3b" stroke-width="3"/>
+    </g>
+    <!-- Brin and Mallow follow the slipstream. -->
+    <g transform="translate(756 198) rotate(-9) scale(.47)" stroke-width="6">
+      <path d="M-46 -54Q-66 -126 -21 -105L23 -105Q64 -120 45 -56Q33 -13 -3 -21Q-39 -14 -46 -54Z" fill="#8beb52"/>
+      <ellipse cy="-62" rx="49" ry="38" fill="#a8ee63"/>
+      <ellipse cy="-46" rx="29" ry="18" fill="#fffec0" stroke="none"/>
+      <path d="M-20 -62V-54M18 -62V-54M-11 -47Q0 -32 9 -46" fill="none" stroke-width="8"/>
+      <use href="#chaser" fill="#90df56"/>
+    </g>
+    <g transform="translate(187 226) rotate(-10)" stroke-width="6">
+      <path fill="#fffcef" d="M-29 -79Q-65 -178 -31 -158Q-18 -148 -10 -91Q14 -173 38 -151Q48 -131 16 -72Z"/>
+      <path d="M-30 -105L-39 -141M10 -102L28 -136" stroke-width="10" stroke="#ff9dbe"/>
+      <ellipse cy="-60" rx="53" ry="44" fill="#fff9eb"/>
+      <path d="M-28 -57V-50M13 -57V-50M-15 -42Q-5 -36 0 -44" stroke-width="8" fill="none"/>
+      <path d="M-46 -42H-36M20 -43H31" stroke="#ff8ab7"/>
+      <use href="#lens" transform="translate(-24 -78) scale(.46)"/>
+      <use href="#lens" transform="translate(17 -78) scale(.46)"/>
+      <use href="#chaser" fill="#ff78af"/>
+    </g>
+  </g>
+  <!-- Pip's kart cuts across the front of the pack. -->
+  <g transform="translate(446 305) rotate(-9)" stroke="#222653" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="24" cy="96" rx="260" ry="34" fill="#2f255d" opacity=".66" stroke="none"/>
+    <path d="M169 2L438 -31L280 11L437 23L246 49L324 62L172 65Z" fill="#ff7b3e" stroke="none"/>
+    <path d="M161 22L408 -16L227 32L281 35L174 52Z" fill="#fff484" stroke="none"/>
+    <use href="#rim" transform="translate(190 20) scale(1.18 1.27)"/>
+    <path d="M30 -22L183 -30L174 -66L138 -75V-93H250L244 -64L206 -57L196 -16L107 66Z" fill="url(#paint)"/>
+    <path d="M30 -89Q117 -172 204 -112Q243 -88 283 -95L245 -125L303 -129Q204 -219 44 -153Z" fill="#ffdf42"/>
+    <path d="M50 -88Q136 -185 258 -135" stroke="#ff9044" fill="none" stroke-width="13"/>
+    <path d="M-80 0Q-72 -140 2 -131Q80 -128 93 -8Z" fill="url(#paint)"/>
+    <g transform="translate(11 -152) rotate(14)">
+      <path d="M-103 -25Q-137 -118 -108 -109L-45 -65M55 -62Q132 -150 122 -70L105 -12" fill="#fff9df"/>
+      <path d="M-98 -34L-106 -87L-53 -44M62 -40L104 -85L99 -35" fill="#a73557" stroke="none"/>
+      <path d="M-110 12C-133 -111 99 -129 116 -7C135 108 -81 117 -110 12Z" fill="url(#fur)"/>
+      <path d="M-107 4L-72 11L-43 47Q-20 36 -1 44L69 2L111 -6Q129 56 27 75Q-90 93 -107 4Z" fill="#fff9dd" stroke="none"/>
+      <path d="M-88 -5Q-49 -10 -28 37L-54 57ZM1 40Q33 -14 72 -1L45 50Z" fill="#ff7b36" stroke="none"/>
+      <path d="M-107 -14Q-43 -51 110 -28" stroke-width="17" fill="none"/>
+      <use href="#lens" transform="translate(-62 -36) rotate(-10) scale(.93)"/>
+      <use href="#lens" transform="translate(32 -49) rotate(5) scale(1.08)"/>
+      <path d="M-60 9V22M29 7V20" stroke-width="17"/>
+      <path d="M-58 7V9M31 6V8" stroke="white" stroke-width="6"/>
+      <path d="M-33 38Q-16 56 3 36Q-4 78 -33 38" fill="#ff6479" stroke-width="6"/>
+      <ellipse cx="-15" cy="29" rx="11" ry="8" fill="#222653" stroke="none"/>
+      <path d="M-89 25H-79M57 18H75" stroke="#ff9488" stroke-width="13"/>
+    </g>
+    <use href="#rim" transform="translate(-161 44) scale(.93 1)"/>
+    <path d="M-153 48L-94 -23L-46 -39L104 -46L152 -30L143 43L47 91H-143Z" fill="url(#paint)"/>
+    <path d="M-114 -11Q-106 -85 -37 -79Q-2 -75 0 -8" fill="none" stroke-width="18"/>
+    <path d="M-136 57L-71 -17H-33L-82 57" fill="#fff6cb" stroke="none"/>
+    <path d="M-128 28L-125 5L-88 8L-99 28ZM-31 4H25L3 29H-40Z" fill="url(#glass)" stroke-width="6"/>
+    <path d="M-187 51L-43 59L137 10L126 58L-27 106L-192 96Z" fill="#b5c0e8"/>
+    <path d="M-179 58L-46 65L-43 78L-175 73Z" fill="#fff6dd" stroke="none"/>
+    <path d="M-103 -66Q-125 -88 -139 -65Q-159 -39 -120 -27Q-90 -22 -103 -66ZM-19 -79Q11 -102 31 -73Q39 -38 6 -34Q-23 -39 -19 -79Z" fill="#fff9d8"/>
+    <use href="#rim" transform="translate(48 57) scale(1.14 1.2)"/>
+    <ellipse cx="138" cy="-6" rx="28" ry="33" fill="#fffbcd" stroke-width="6"/>
+    <path d="M128 -16L141 -25V11M130 13H150" fill="none"/>
+    <use href="#shine" x="75" y="-240"/><use href="#shine" x="-165" y="43"/>
+    <use href="#shine" x="281" y="40"/>
+  </g>
+  <path d="M0 434L178 397L0 450ZM574 449L800 358V397ZM720 432L800 411V417Z" fill="#ffeda8"/>
+  <use href="#shine" x="754" y="315"/><use href="#shine" x="95" y="356"/>
+</svg>
