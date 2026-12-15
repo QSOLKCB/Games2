@@ -1,12 +1,12 @@
 {
   "baseline": "9b21e1b6cf363670ccc480a1cd0458fad4ec571bce63cd0046614e9730e6da49",
-  "site": "8817b986faa2fa1d0027fd05fecf62f065d11402b6756d5f39d2c475bc502061",
+  "site": "28b3b1583c9100eadc7f216d014a94f4c0eba7e07f88e26a762c61a1fab41142",
   "files": 544,
   "added": {
     "slug": "scenario-foundry",
-    "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
-    "manifestSHA256": "a918b42debaf05adfb330231b3762396a8cadb1bc30ebd3e618c847c20702f1c",
-    "packageSHA256": "4eb49f305bb4d458148b3cfbb7c32d77167682cce4c86da17ce18b5440833e9a",
+    "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
+    "manifestSHA256": "b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369",
+    "packageSHA256": "c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153",
     "files": 22
   },
   "retained": [

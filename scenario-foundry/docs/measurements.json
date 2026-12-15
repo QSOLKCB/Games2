@@ -1,10 +1,10 @@
 {
-  "implementation": "35d8449c99da523fee7bb04f694152ece97108e7",
+  "implementation": "745d61b58f0a281c4478b7080003b099fed842fb",
   "package": {
     "slug": "scenario-foundry",
-    "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
-    "manifestSHA256": "a918b42debaf05adfb330231b3762396a8cadb1bc30ebd3e618c847c20702f1c",
-    "packageSHA256": "4eb49f305bb4d458148b3cfbb7c32d77167682cce4c86da17ce18b5440833e9a",
+    "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
+    "manifestSHA256": "b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369",
+    "packageSHA256": "c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153",
     "files": 22
   },
   "runtimes": [
@@ -17,10 +17,10 @@
         "won": 131,
         "lost": 869,
         "matched": 1000,
-        "checkpoints": 33431,
-        "moves": 22115,
+        "checkpoints": 33430,
+        "moves": 22114,
         "passes": 10316,
-        "rejected": 27076,
+        "rejected": 27075,
         "goals": {
           "stamp": 400,
           "parcel": 300,
@@ -32,21 +32,21 @@
           "flood": 223,
           "hatch": 338
         },
-        "commandSHA256": "a000ae2816faea8f886ad402d0f117fb6d17e59a3fd4171e3bcfbc2e79726abe",
-        "stateSHA256": "50b300e1b345d6a0211d3d50a4cb927b4ab52f1ac206888cd41c2824b0f5faf5",
-        "wallMs": 887.9199030000001,
+        "commandSHA256": "170e1cd70787614fda49456bd88950c150fbb4ccb4ebbbdd55259b6bbe1020b4",
+        "stateSHA256": "717f7f374f3373d215674946d51036ee1418d6796b443b5cf3f9dab64cd91336",
+        "wallMs": 907.3319600000001,
         "processBytes": {
           "before": {
-            "rss": 53022720,
-            "heapUsed": 5019384
+            "rss": 53514240,
+            "heapUsed": 5002568
           },
           "sampledPeak": {
-            "rss": 69398528,
-            "heapUsed": 10125456
+            "rss": 66183168,
+            "heapUsed": 10153632
           },
           "after": {
-            "rss": 69091328,
-            "heapUsed": 9646368
+            "rss": 65839104,
+            "heapUsed": 8063392
           },
           "samplePeriodCycles": 1
         }
@@ -57,50 +57,50 @@
         "peakTick": 77,
         "stepMs": {
           "count": 2321,
-          "p50": 0.003940000000056898,
-          "p95": 0.03462000000001808,
-          "p99": 0.09127000000012231,
-          "max": 0.3655500000000984
+          "p50": 0.004059999999981301,
+          "p95": 0.043580000000019936,
+          "p99": 0.09633099999996375,
+          "max": 0.22435999999993328
         },
         "moveMs": {
           "count": 1783,
-          "p50": 0.0035900000000310683,
-          "p95": 0.00853000000006432,
-          "p99": 0.014459999999985484,
-          "max": 0.14566999999999553
+          "p50": 0.0036699999998290878,
+          "p95": 0.009629999999901884,
+          "p99": 0.01634999999998854,
+          "max": 0.15358999999989464
         },
         "passMs": {
           "count": 538,
-          "p50": 0.017500000000040927,
-          "p95": 0.0847400000000107,
-          "p99": 0.1336310000000367,
-          "max": 0.3655500000000984
+          "p50": 0.018280000000004293,
+          "p95": 0.08888999999999214,
+          "p99": 0.12163999999995667,
+          "max": 0.22435999999993328
         },
         "eventPassMs": {
           "count": 175,
-          "p50": 0.019520000000056825,
-          "p95": 0.10821999999996024,
-          "p99": 0.16007999999999356,
-          "max": 0.3655500000000984
+          "p50": 0.02062999999998283,
+          "p95": 0.10864000000003671,
+          "p99": 0.16588000000001557,
+          "max": 0.22435999999993328
         },
-        "wallMs": 134.7269859999999,
+        "wallMs": 145.20006999999998,
         "processBytes": {
           "before": {
-            "rss": 69091328,
-            "heapUsed": 9650176
+            "rss": 65839104,
+            "heapUsed": 8067200
           },
           "sampledPeak": {
-            "rss": 74665984,
-            "heapUsed": 10698768
+            "rss": 70402048,
+            "heapUsed": 10715072
           },
           "after": {
-            "rss": 72110080,
-            "heapUsed": 10155816
+            "rss": 66691072,
+            "heapUsed": 8875616
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 72916
+      "processMaxRSSKiB": 68992
     },
     {
       "runtime": "Bun 1.4.5",
@@ -111,10 +111,10 @@
         "won": 131,
         "lost": 869,
         "matched": 1000,
-        "checkpoints": 33431,
-        "moves": 22115,
+        "checkpoints": 33430,
+        "moves": 22114,
         "passes": 10316,
-        "rejected": 27076,
+        "rejected": 27075,
         "goals": {
           "stamp": 400,
           "parcel": 300,
@@ -126,21 +126,21 @@
           "flood": 223,
           "hatch": 338
         },
-        "commandSHA256": "a000ae2816faea8f886ad402d0f117fb6d17e59a3fd4171e3bcfbc2e79726abe",
-        "stateSHA256": "50b300e1b345d6a0211d3d50a4cb927b4ab52f1ac206888cd41c2824b0f5faf5",
-        "wallMs": 762.08008,
+        "commandSHA256": "170e1cd70787614fda49456bd88950c150fbb4ccb4ebbbdd55259b6bbe1020b4",
+        "stateSHA256": "717f7f374f3373d215674946d51036ee1418d6796b443b5cf3f9dab64cd91336",
+        "wallMs": 838.9072050000001,
         "processBytes": {
           "before": {
-            "rss": 36843520,
+            "rss": 36458496,
             "heapUsed": 1585152
           },
           "sampledPeak": {
-            "rss": 92868608,
-            "heapUsed": 7682048
+            "rss": 91439104,
+            "heapUsed": 7649280
           },
           "after": {
-            "rss": 67817472,
-            "heapUsed": 3186399
+            "rss": 67608576,
+            "heapUsed": 3313275
           },
           "samplePeriodCycles": 1
         }
@@ -151,55 +151,55 @@
         "peakTick": 77,
         "stepMs": {
           "count": 2321,
-          "p50": 0.0025699999999915235,
-          "p95": 0.018619999999941683,
-          "p99": 0.03138000000001284,
-          "max": 0.4667010000000573
+          "p50": 0.002690000000029613,
+          "p95": 0.01952999999991789,
+          "p99": 0.032340000000090185,
+          "max": 0.47317099999997936
         },
         "moveMs": {
           "count": 1783,
-          "p50": 0.0023099999999658394,
-          "p95": 0.00361000000009426,
-          "p99": 0.009000000000014552,
-          "max": 0.021380000000021937
+          "p50": 0.002410000000054424,
+          "p95": 0.003810000000044056,
+          "p99": 0.00668000000007396,
+          "max": 0.2750310000000127
         },
         "passMs": {
           "count": 538,
-          "p50": 0.01465999999993528,
-          "p95": 0.031010000000037508,
-          "p99": 0.0452300000000605,
-          "max": 0.4667010000000573
+          "p50": 0.015670000000000073,
+          "p95": 0.03205000000002656,
+          "p99": 0.04336000000000695,
+          "max": 0.47317099999997936
         },
         "eventPassMs": {
           "count": 175,
-          "p50": 0.01607000000001335,
-          "p95": 0.037349999999946704,
-          "p99": 0.29870999999991454,
-          "max": 0.3958709999999428
+          "p50": 0.016599999999925785,
+          "p95": 0.03440000000000509,
+          "p99": 0.04536999999993441,
+          "max": 0.057950000000005275
         },
-        "wallMs": 87.47934999999995,
+        "wallMs": 90.4619439999999,
         "processBytes": {
           "before": {
-            "rss": 67817472,
-            "heapUsed": 3186399
+            "rss": 67608576,
+            "heapUsed": 3313275
           },
           "sampledPeak": {
-            "rss": 68988928,
-            "heapUsed": 3415289
+            "rss": 68644864,
+            "heapUsed": 3526268
           },
           "after": {
-            "rss": 68988928,
-            "heapUsed": 3415289
+            "rss": 68644864,
+            "heapUsed": 3526268
           },
           "samplePeriodCycles": 1
         }
       },
-      "processMaxRSSKiB": 90692
+      "processMaxRSSKiB": 89296
     }
   ],
   "campaign": [
     {
-      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
       "mode": "campaign",
       "browser": "156.0.8078.4"
     },
@@ -314,7 +314,7 @@
       "tags": 28
     },
     {
-      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
       "offlineWins": 10,
       "idleLoss": 6,
       "restarted": true
@@ -322,7 +322,7 @@
   ],
   "touch": [
     {
-      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
       "mode": "touch",
       "browser": "156.0.8078.4"
     },
@@ -437,7 +437,7 @@
       "tags": 28
     },
     {
-      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
       "offlineWins": 10,
       "idleLoss": 6,
       "restarted": true,
@@ -449,20 +449,20 @@
     }
   ],
   "devices": [
-    "{\"version\":\"12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "{\"version\":\"8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
     "Scenario Foundry keyboard, mouse, virtual pad, touch, interruption, audio and 16 viewports passed",
     "Scenario Foundry mixed-input previews, editor labels, touch cursor and long-name counters passed",
     "PASS devices"
   ],
   "editor": [
-    "{\"version\":\"12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7\",\"mode\":\"editor\",\"browser\":\"156.0.8078.4\"}",
+    "{\"version\":\"8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d\",\"mode\":\"editor\",\"browser\":\"156.0.8078.4\"}",
     "Scenario Foundry offline workshop, invalid import, local slot, cross-profile exchange and custom victories passed",
     "PASS editor"
   ],
   "upgrade": {
     "browser": "156.0.8078.4",
     "baseline": "9b21e1b6cf363670ccc480a1cd0458fad4ec571bce63cd0046614e9730e6da49",
-    "candidate": "8817b986faa2fa1d0027fd05fecf62f065d11402b6756d5f39d2c475bc502061",
+    "candidate": "28b3b1583c9100eadc7f216d014a94f4c0eba7e07f88e26a762c61a1fab41142",
     "installed": [
       "arena-fighter",
       "bubble-rescue",

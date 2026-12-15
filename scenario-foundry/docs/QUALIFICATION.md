@@ -9,13 +9,13 @@ charts. [Play guide](../README.md) · [source and licence audit](../PROVENANCE.m
 | --- | --- |
 | Accepted Iron Citadel #38 | `e7be8f4e249ca944da08c05862e3e94b432fb370` |
 | Accepted tree | `9505eaacea4e7625c70532c780ab00472d756c3f` |
-| Implementation commit on `codex/implement-scenario-foundry` | `35d8449c99da523fee7bb04f694152ece97108e7` |
-| Implementation tree before this evidence | `a4146546bdf422b66de959aae323241c30cc6bf2` |
-| Runtime version | `12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7` |
-| Package SHA-256 | `4eb49f305bb4d458148b3cfbb7c32d77167682cce4c86da17ce18b5440833e9a` |
-| Game manifest SHA-256 | `a918b42debaf05adfb330231b3762396a8cadb1bc30ebd3e618c847c20702f1c` |
-| Site version | `8817b986faa2fa1d0027fd05fecf62f065d11402b6756d5f39d2c475bc502061` |
-| Site manifest SHA-256 | `63a9b42fee45f2efd2691bc5b20b3541bc6fad0b8665a8d325bc888215b6afef` |
+| Implementation commit on `codex/implement-scenario-foundry` | `745d61b58f0a281c4478b7080003b099fed842fb` |
+| Implementation tree before this evidence | `8dfb4145f96201d7c886e81111722f96f09ea13b` |
+| Runtime version | `8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d` |
+| Package SHA-256 | `c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153` |
+| Game manifest SHA-256 | `b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369` |
+| Site version | `28b3b1583c9100eadc7f216d014a94f4c0eba7e07f88e26a762c61a1fab41142` |
+| Site manifest SHA-256 | `ce823831c90226dd4993851dd9cfd2dd0fd8094f9a702311c1a774f7769f1155` |
 
 The evidence commit follows the implementation so these identifiers can be
 checked without a self-referential hash. Check the implementation PR for its
@@ -24,8 +24,8 @@ experiments. Dedicated polish, physical testing and release review remain open.
 
 ## Executed checks
 
-- Node 22.18.0 passed 551 repository, 28 Strike Pixel and 19 Circuit Vice
-  tests. Bun 1.4.5 passed 42 overlapping tests. The new game tests include an
+- Node 22.18.0 passed 552 repository, 28 Strike Pixel and 19 Circuit Vice
+  tests. Bun 1.4.5 passed 43 overlapping tests. The new game tests include an
   independent exhaustive walk over 1,701 opening destinations, gate timing,
   stun and hatch order, mail custody, settlement, rejected commands, 80-order
   termination, schema checks and audio lifecycle.
@@ -48,7 +48,7 @@ experiments. Dedicated polish, physical testing and release review remain open.
   fixtures, storage refusal and quota failure. A corrupt script and missing
   stylesheet gave verified 503 responses offline. Reconnecting recovered both
   exact hashes and allowed offline play again.
-- The new package contains 22 files and 147,898 bytes. An isolated rebuild
+- The new package contains 22 files and 148,185 bytes. An isolated rebuild
   reproduced its digest. Six malformed source fixtures and five damaged or
   expanded distribution fixtures failed validation. The cabinet build has
   544 files before the site manifest. Rehashing 488 files from the prior
@@ -76,15 +76,15 @@ score and six cue lanes.
 
 [Stability](../scripts/stability.mjs) compared 1,000 pairs per runtime using
 seed 7487838, half on campaign boards and half on imported variations.
-All 33,431 checkpoints matched, including 22,115 moves and 10,316 passes.
+All 33,430 checkpoints matched, including 22,114 moves and 10,316 passes.
 The 131 wins and 869 losses measure the seeded policy, with no inference
 about human difficulty. Both runtimes produced state trace SHA-256
-`50b300e1b345d6a0211d3d50a4cb927b4ab52f1ac206888cd41c2824b0f5faf5`.
+`717f7f374f3373d215674946d51036ee1418d6796b443b5cf3f9dab64cd91336`.
 
 | Local observation | Node | Bun |
 | --- | ---: | ---: |
-| p95 simulation step, 2,321 samples with 11 actors | 0.03462 ms | 0.01862 ms |
-| Peak process RSS for this run | 72,916 KiB | 90,692 KiB |
+| p95 simulation step, 2,321 samples with 11 actors | 0.04358 ms | 0.01953 ms |
+| Peak process RSS for this run | 68,992 KiB | 89,296 KiB |
 
 RSS includes the test runner and runtime. Neither figure estimates physical
 device performance. The 3–12 round reference routes target short individual
@@ -110,6 +110,16 @@ misprint. We also corrected stale touch coordinates after a no-op, missing
 piece names and clipped counters with long plate names. A [browser
 regression](../../tests/foundry-mixed.mjs) failed on the old build and passed
 ten consecutive times on the corrected build.
+
+On [the first review head](https://github.com/QSOLKCB/Games2/commit/108e1c5a6efac6aa624a4f51ab82e3b137a299fc),
+the fourth idle turn on Moth Parliament left Bear alive. During Tailwind a
+moth stopped at G7 despite the seal already being plum. It now continues to
+F7 and only a fresh capture cuts short the move. A second touch outside the
+board could also leave a pending tap armed. The global contact check now
+cancels it. Regressions failed on the earlier head and passed on the
+correction, including additional touches on both the margin and toolbar.
+The new state trace reflects the changed moth turn. We repeated both
+campaign routes, the device and recovery checks and the cabinet upgrade.
 
 The fixed 30-minute verification job now has 25 cartridges to exercise.
 On an isolated #38 archive the serial cabinet suite took 1,255.995 s.
