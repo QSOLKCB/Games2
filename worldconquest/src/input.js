@@ -12,8 +12,13 @@ export const offsets={left:[-1,0],right:[1,0],up:[0,-1],down:[0,1]};
 
 export function attach(board,guide,act) {
   let pending=null,device='',armed=false,previous=[],direction,delay=0,chord=false;
-  function cancel() {
+  let control=null;
+  function release() {
     pending=null;
+    control=null;
+  }
+  function cancel() {
+    release();
     armed=false;
     previous=[];
     chord=false;
@@ -45,9 +50,26 @@ export function attach(board,guide,act) {
     const r=board.getBoundingClientRect();
     return hit((e.clientX-r.x)*board.width/r.width,(e.clientY-r.y)*board.height/r.height);
   }
-  // A second contact can be over the toolbar or outside the playfield.
+  // A button can receive a native click after it disappears during pause
+  // and returns on resume. Require the same uninterrupted pointer gesture.
+  // Keyboard, assistive and programmatic activation have zero click count.
+  const button=e=>e.target.closest?.('button');
   window.addEventListener('pointerdown',e=>{
-    if(!e.isPrimary||pending&&e.target!==board)pending=null;
+    if(!e.isPrimary||e.button!==0){release();return;}
+    if(e.target!==board)pending=null;
+    const node=button(e);
+    control=node&&!node.disabled?{node,id:e.pointerId}:null;
+  },true);
+  window.addEventListener('pointercancel',release,true);
+  window.addEventListener('click',e=>{
+    const node=button(e);
+    if(!node)return;
+    if(e.detail>0&&(control?.node!==node||
+       (e.pointerType&&control.id!==e.pointerId))){
+      e.stopImmediatePropagation();
+      e.preventDefault();
+    }
+    release();
   },true);
   board.addEventListener('pointerdown',e=>{
     if(!e.isPrimary||pending||e.button!==0){pending=null;return;}
@@ -110,5 +132,5 @@ export function attach(board,guide,act) {
     }
     direction=move;
   }
-  return {poll,cancel,release(){pending=null;}};
+  return {poll,cancel,release};
 }

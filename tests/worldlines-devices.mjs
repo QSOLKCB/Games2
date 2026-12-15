@@ -169,6 +169,91 @@ async function desktop({page,direct}) {
   assert.equal((await read(page)).phase,'ready');
 }
 
+// Native buttons dispatch click after pointerup even if the original
+// action was hidden, resumed or replaced between pressing and releasing.
+async function heldOrders({page,context,direct}) {
+  await open(page,direct);
+  const session = await context.newCDPSession(page);
+  const touch = (type,...touchPoints) => session.send('Input.dispatchTouchEvent',{type,touchPoints});
+  const key = code => page.keyboard.press(code);
+  const failures = [];
+  await key('Enter');
+  const button = async id => {
+    const box = await page.locator('#'+id).boundingBox();
+    const x = box.x+box.width/2, y = box.y+box.height/2;
+    assert.ok(x>0 && x<page.viewportSize().width && y>0 && y<page.viewportSize().height);
+    return {x,y,id:1};
+  };
+  async function releaseCheck(label,release) {
+    const before = await read(page);
+    await release();
+    await page.clock.runFor(100);
+    const after = await read(page);
+    if (!Object.keys(before).every(k => before[k]===after[k]))
+      failures.push([label,before.tick,after.tick,before.target,after.target]);
+  }
+  try {
+    for (const device of ['mouse','touch']) {
+      const press = async id => {
+        const {x,y} = await button(id);
+        if (device==='touch') return touch('touchStart',{x,y,id:1});
+        await page.mouse.move(x,y);
+        await page.mouse.down();
+      };
+      const release = () => device==='touch' ? touch('touchEnd') : page.mouse.up();
+      for (const id of ['pass','recruit','commit']) {
+        await key('KeyR');
+        if (id==='commit') {
+          await key('ArrowRight');
+          await key('Enter');
+          await chance(page,5);
+        }
+        await press(id);
+        await key('KeyP');
+        await frozen(page);
+        await key('KeyP');
+        assert.deepEqual(await read(page),id==='commit'?preview:start);
+        await releaseCheck(device+' '+id+' after pause',release);
+      }
+
+      await key('KeyR');
+      await press('pass');
+      await key('KeyE');
+      assert.equal((await read(page)).round,2);
+      await releaseCheck(device+' pass after keyboard pass',release);
+
+      await key('KeyR');
+      await key('ArrowRight');
+      await key('Enter');
+      await press('commit');
+      await key('Minus');
+      await chance(page,4);
+      await releaseCheck(device+' commit after changing count',release);
+      // The next fresh click must still be accepted.
+      await key('KeyR');
+      await press('recruit');
+      await release();
+      spent(await read(page),true);
+    }
+    // Start on the toolbar, then touch the chart. Also test the reverse.
+    for (const first of ['pass','board']) {
+      await key('KeyR');
+      const points = [await button('pass'),await point(page,7)];
+      if (first==='board') points.reverse();
+      const [a,b] = points.map((p,i)=>({...p,id:i+1}));
+      await touch('touchStart',a);
+      await touch('touchStart',a,b);
+      assert.deepEqual(await read(page),start);
+      await releaseCheck(first+' then second contact',()=>touch('touchEnd'));
+    }
+    await key('KeyR');
+    await page.locator('#recruit').focus();
+    await key('Enter');
+    spent(await read(page),true);
+    assert.deepEqual(failures,[],'A cancelled button interaction spent an order or changed the preview');
+  } finally { await session.detach(); }
+}
+
 async function controller({page,direct}) {
   await page.addInitScript(() => {
     const pad = {index:0,id:'Worldlines test',mapping:'standard',connected:true,axes:[0,0,0,0],
@@ -398,6 +483,7 @@ async function sound({page,direct}) {
 }
 
 export async function worldlinesDevices(options) {
+  await controlled(options,heldOrders,{hasTouch:true});
   await controlled(options,desktop);
   await controlled(options,controller);
   await controlled(options,sound);
