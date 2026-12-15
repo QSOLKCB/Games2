@@ -1,6 +1,6 @@
-# Titan Relay (working title) — roadmap
+# Titan Relay — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status** · Pass 1 candidate under Expedition Omega, Batch V.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | MECH_SIM-001 | **Proposed backlog; not started** | One mission with locomotion, heat/damage rules and extraction. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | MECH_SIM-001 | **Candidate** | Ten missions with cockpit control, gait, modular frames, heat, energy, damage zones and extraction. [Immutable module audit](PROVENANCE.md) · [Verification and recovery](docs/QUALIFICATION.md) |
 | Polish | MECH_SIM-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,10 +18,16 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original vehicle-scale mech combat simulation with heat and damage zones.
 
-Provisional engine candidates: **vehicle3d, sensing, ballistics, weapon-feel, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
+Delta, Kite and Mesa use independent leg and torso control. Ten coastal
+districts combine relay links, rescues, guarded cores and extraction. A
+fixed 20 Hz simulation owns heat, charge, damage, contacts, navigation
+and movement. The chart and cockpit read the same data. See the [pilot
+guide](README.md) for loadouts and controls.
+
+The separate polish pass should assess the legibility of the dashboard,
+cab and leg coordination, close passes, light frame balance, physical
+controls, audio, accessibility and performance on representative devices.
+Repeat deployment, recovery and cabinet checks after changes.
 
 ## Acceptance and exclusions
 

@@ -78,10 +78,18 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Solstice Wing — twenty-fifth expedition implementation candidate
+## Titan Relay — twenty-sixth expedition implementation candidate
 
-[WING_SQUADRON-001 — Solstice Wing](wing-squadron/ROADMAP.md) will close
-Batch IV on acceptance. Fly ten sorties with Mica and Fenn to protect
+[MECH_SIM-001 — Titan Relay](mech-sim/ROADMAP.md) opens Batch V with
+ten districts of the Tidelock Array. Pilot Delta, Kite or Mesa across
+the flooded salt flats. Turn the cab independently of the legs, manage
+heat and charge, rescue crews and restore the tide gates. Dedicated polish
+and owner release review remain separate.
+
+## Solstice Wing — twenty-fifth expedition implementation (merged PR #45)
+
+[WING_SQUADRON-001 — Solstice Wing](wing-squadron/ROADMAP.md) closed
+Batch IV. Fly ten sorties with Mica and Fenn to protect
 the seed ferry Lark. Choose the Dawn or Dusk gate for a different second
 encounter and dispatch in each sortie. Dedicated polish and owner release
 review remain separate.

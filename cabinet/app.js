@@ -30,6 +30,7 @@ const campaigns = new Map([
   ['need4speed2', ['Meridian Grand Tour', '10 circuits', 'Compete for the Coastal and Highland League titles.', 'Four cars · slipstream · ghost trials']],
   ['bridge-command', ['The Lumen Sea', '10 sectors', 'Command Rill from First Light to the return of Sounder.', 'Four stations · orbital rescues · power routing']],
   ['wing-squadron', ['The Orchard Fleet', '10 sorties', 'Escort Lark from Glass Sunrise to Turn of the Year.', 'Free flight · wing orders · two routes per sortie']],
+  ['mech-sim', ['The Tidelock Array', '10 districts', 'Rescue crews and restore the tide gates before high water.', 'Three walker frames · cab swivel · heat management']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

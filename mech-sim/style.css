@@ -1,0 +1,104 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+:root{color-scheme:dark;--lime:#c5f774;--steel:#1c292e;--ink:#11191d;--rule:#455459;--light:#e9eee7;--muted:#b4c7c9;--gold:#ffbf58;color:var(--light);background:var(--ink);font:16px/1.35 system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;background:linear-gradient(180deg,#141d21,#101518),repeating-linear-gradient(45deg,#3f494e 0 1px,transparent 1px 8px)}
+main{margin:auto;max-width:1390px;padding:1vw 1.65vw}
+nav,header,footer,#orders,#kits{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+nav{padding-bottom:10px;border-bottom:2px solid var(--rule)}
+h1,h2{font-size:clamp(28px,3.4vw,44px);font-weight:900;letter-spacing:-.055em;line-height:1.05;margin:0}
+h1{margin-left:12px;color:var(--lime);text-transform:uppercase}
+h1::before{content:'';display:inline-block;vertical-align:baseline;width:.78em;height:.76em;transform:skew(-15deg);margin-right:.24em;background:repeating-linear-gradient(to right,var(--lime) 0 22%,transparent 22% 36%)}
+h2{margin:.24em 0 .4em;font-size:clamp(26px,2.5vw,36px)}
+a,button,select{cursor:pointer;border:1px solid #506167;box-shadow:0 2px #0b0e10;border-radius:3px;background:linear-gradient(#2d3a40,#20292e);font:bold 14px system-ui;color:var(--light);padding:7px 11px;min-height:40px;text-decoration:none;touch-action:manipulation}
+button:hover,a:hover,select:hover{border-color:var(--lime)}
+:focus-visible{outline:3px solid white;outline-offset:2px}
+button:active,button[aria-pressed=true],.on{background:var(--lime);color:#171f28;border-color:var(--lime)}
+#sound{margin-left:auto}
+header,#orders,footer{justify-content:space-between}
+header,footer{font-size:14px;color:var(--muted);padding:12px 0}
+.brand,small,h3{font:bold 14px monospace;color:var(--gold);letter-spacing:.09em;text-transform:uppercase}
+.brand span{color:var(--muted);margin-left:10px}
+header div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(328px,27%);background:#090e10;align-items:center;border-block:2px solid var(--rule)}
+#sky{display:block;width:100%;height:auto;touch-action:none;cursor:ew-resize}
+#dock,#panel{align-self:stretch;display:flex;flex-direction:column;min-width:0;justify-content:center;background:linear-gradient(140deg,#28353b,#172326);padding:clamp(15px,1.5vw,22px)}
+#dock{border-top:5px solid var(--gold)}
+p{margin:.75em 0;font-size:15px}
+#rule,#message,b{color:var(--lime)}
+#rule{border-left:2px solid var(--rule);padding-left:12px}
+#frame,#record,footer,#hint{font-size:14px;color:var(--muted)}
+#record{border-top:1px solid var(--rule);padding-top:9px}
+#kits button{flex:1;padding:5px}
+#dock button{min-height:44px;margin-bottom:4px}
+.bright{color:var(--ink);font-weight:800;background:var(--gold)}
+#advance,#start{width:100%;font-size:16px;text-transform:uppercase;letter-spacing:.05em}
+#advance:not([hidden])+#start{width:auto;background:var(--steel);color:var(--light);font-size:14px;text-transform:none}
+#panel{gap:12px;padding:12px;border-top:3px solid #c5f774}
+#orders{font-size:14px;font-weight:700}
+#goal{color:var(--lime);font-size:16px}
+time{font:bold 16px monospace;color:var(--gold)}
+#meters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px}
+#meters label{display:flex;justify-content:space-between;align-items:center;gap:2px;font-size:13px;color:var(--muted);background:linear-gradient(to right,var(--bar) var(--value),#415159 var(--value)) left bottom /100% 4px no-repeat;padding-bottom:6px}
+#meters span{font:bold 15px ui-monospace,monospace;color:#f5f7e7}
+#message{font-size:14px;min-height:3em;font-weight:650}
+#controls{display:grid;gap:6px;grid-template-columns:repeat(4,1fr);user-select:none}
+#controls button,#stick{touch-action:none;min-height:44px;font-size:14px;padding:5px 2px}
+#stick{grid-row:span 2;grid-column:span 2;display:grid;place-items:center;border:1px solid #536367;border-radius:8px;text-align:center;background:radial-gradient(circle,#374d4a 0 21%,#101a1a 22% 40%,#485554 41% 44%,#142120 45%);cursor:move;color:#daff8a}
+kbd{display:block;font-size:12px;opacity:.75}
+[data-ride=nav],[data-ride=link]{border-color:var(--lime)}
+[data-ride=pulse]{border-color:var(--gold)}
+#hint{margin:0}
+dialog{max-width:min(580px,96vw);max-height:90dvh;color:inherit;background:var(--steel);border:1px solid var(--rule);padding:18px}
+dialog::backdrop{background:#080e10de}
+#close{position:sticky;top:0;float:right;z-index:1}
+@media(max-width:980px){
+  #deck{display:flex;flex-direction:column}
+  #dock{padding:12px}
+  .brand span,#hint,kbd{display:none}
+  #panel{gap:6px;flex:none;padding:8px}
+  #meters{gap:4px 10px}
+  #meters label{font-size:12px;padding-bottom:4px}
+  #meters span{font-size:13px}
+  #controls{gap:4px;grid-template-columns:repeat(5,1fr)}
+  #stick{grid-column:auto}
+  #message{font-size:13px;min-height:2.8em}
+  nav{margin-bottom:4px;padding:0;border:none}
+  html[data-phase=playing] header{display:none}
+  html[data-phase=playing] #deck{max-height:calc(100dvh - 58px)}
+  #sky{min-height:0;object-fit:contain}
+}
+@media(max-width:710px){
+  h1{display:none}
+  nav{gap:3px}
+  .brand{font-size:13px}
+  #controls button{font-size:13px}
+  header{padding:6px 0;font-size:13px}
+  p{margin:.55em 0}
+  nav a,nav button,select{font-size:13px;padding:5px 7px;min-height:38px}
+  .brand::before{content:'Titan Relay / '}
+}
+@media(max-width:405px){
+  nav a,nav button,select{font-size:12px;padding:4px}
+  #controls button{font-size:12px}
+  #panel{padding:6px;gap:5px}
+  #orders,#goal{font-size:13px}
+}
+@media(max-height:720px) and (min-aspect-ratio:7/5){
+  main{padding:0 5px}
+  nav{margin:0 0 3px;padding:0;border:none}
+  h1,html[data-phase=playing] header,#hint,kbd{display:none}
+  nav a,nav button{padding:4px 7px;min-height:36px}
+  #deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,31%)}
+  html[data-phase=playing] #deck{max-height:none}
+  #sky{max-height:calc(100dvh - 46px);object-fit:contain}
+  #panel{padding:6px;gap:4px}
+  #orders,#goal{font-size:13px}
+  #message{min-height:2.8em;font-size:13px}
+  #meters{gap:5px}
+  #meters label{font-size:12px;padding-bottom:4px}
+  #meters span{font-size:12px}
+  #controls{grid-template-columns:repeat(4,1fr);gap:4px}
+  #controls button,#stick{min-height:40px;padding:3px;font-size:13px}
+  #stick{grid-column:span 2}
+}

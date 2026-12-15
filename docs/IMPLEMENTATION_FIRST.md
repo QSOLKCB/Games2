@@ -132,11 +132,20 @@ VANILLAJS orbital physics, time, math and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/b2b84582c9d64a35645120ead24c2f404e83273c).
 Chromium confirmed course orders and movement online and offline.
 
-[Solstice Wing](../wing-squadron/README.md) is the twenty-fifth
-implementation candidate and will close Batch IV on acceptance. Ten sorties
-offer two routes each, with free flight, wing orders and carrier encounters.
-The [source record](../wing-squadron/PROVENANCE.md) covers VANILLAJS flight,
-collision, math, time and chip audio. Eight concepts remain.
+[Solstice Wing](../wing-squadron/README.md) closed Batch IV in #45.
+Ten sorties offer two routes each, with free flight, wing orders and carrier
+encounters. The [source record](../wing-squadron/PROVENANCE.md) covers
+VANILLAJS flight, collision, math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49626686545)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/9d246aef5e26b409df73c135baeca7c0c9eef9eb).
+All 22 deployed game files were verified. Chromium confirmed movement
+online and offline.
+
+[Titan Relay](../mech-sim/README.md) opens Batch V as the twenty-sixth
+implementation candidate. Three walker frames cross ten coastal districts
+to recover crews and bring the tide gates back online. The
+[source record](../mech-sim/PROVENANCE.md) covers VANILLAJS geometry,
+collision, navigation, math, time and chip audio. Seven concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 
