@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Redoubt — Games2</title><link rel="stylesheet" href="./style.css"></head>
+<body><nav><a href="../">← Games2 cabinet</a></nav><main>
+<header><div><h1>Redoubt</h1><h2 id="stage-name">Outpost Thaw</h2></div><span class="sub">THE LAST REDOUBT</span></header>
+<section class="bar campaign" aria-label="Campaign"><label for="stage-choice">Mission</label><select id="stage-choice"></select><span id="progress"></span><button id="advance" hidden>Next</button></section>
+<p id="objective"></p><canvas id="field" width="720" height="420" tabindex="0" aria-label="Redoubt defensive gallery game"></canvas>
+<p id="stats"></p><p id="message" aria-live="polite"></p>
+<div class="bar"><button id="start">Start</button><button id="pause" disabled>Pause</button><button id="restart" hidden>Restart</button><button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-pressed="false">Reduce motion</button></div>
+<section class="touch" aria-label="Touch controls"><div class="bar"><button data-control="left" aria-label="Move left">◀ Move</button><button data-control="right" aria-label="Move right">Move ▶</button><button data-control="cover">Cover</button><button data-control="fire">Pulse</button><button data-control="reload">Reload</button></div></section>
+<p>Move: A/D · Aim: mouse or arrows · Pulse: click or J/Space · Hold L for cover · R reload · P/Esc pause.</p>
+<p>Controller: left stick/D-pad move, right stick aim, south pulse, west reload, LB cover. Touch: aim on field, hold action buttons. Duck directly behind an intact barricade or move outside the marked strike zone.</p>
+<p id="offline" data-state="checking">Checking offline installation…</p>
+</main><script type="module" src="./src/app.js"></script></body></html>

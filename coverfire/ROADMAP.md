@@ -1,6 +1,6 @@
-# Redoubt (working title) — roadmap
+# Redoubt — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status:** COVERFIRE-001 playable implementation candidate; not an individual release or owner sign-off.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,16 +10,15 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | COVERFIRE-001 | **Proposed backlog; not started** | Playable stage with cover interactions, hit feedback and score. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | COVERFIRE-001 | **Implementation candidate** | Ten missions and 63 defensive fronts, 233 machines, destructible barricades, independent aim/movement, telegraphed strikes and timed armor openings. [Evidence](PROVENANCE.md). Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
 | Polish | COVERFIRE-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
 ## Design and engineering scope
 
-A cover-first gallery shooter with original barricades and enemy patterns.
+An original cover-first gallery action game: a lateral mobile defence unit protecting industrial outposts against fictional rogue machines.
 
-Provisional engine candidates: **combat2d, projection25d, sensing, weapon-feel**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
+Pinned VANILLAJS **time, motion2d, combat2d** leaf modules for fixed ticks, bounded movement/aim and closed point contact. Game-owned barricade durability, strike warnings, armor, scoring and fronts. Projection, sensing and weapon-feel modules were not needed for this screen-space game. See [provenance](PROVENANCE.md).
 Asset generation may use CAD/Creator-Interop, but independent game worlds must
 remain owned by Games2; there is no runtime server or CDN requirement.
 
