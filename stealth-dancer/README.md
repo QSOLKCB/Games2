@@ -1,21 +1,18 @@
-# Moonline (working title)
+# Moonline — The Quiet Transmission
+Original QSOL-IMC rooftop stealth arcade game. Recover encrypted transmissions with the courier and their companion Mote. Ten original missions span 65 sectors, 65 relays, 139 sentries in three classes and 27 low trip beams. No need to defeat a sentry to finish; each relay opens its own gate. Study patrol facing and amber sight fields, crouch in marked shade, jump trip beams and command Mote to distract a nearby sentry. The pulse baton is an alternative close-range attack. A rear or distracted strike disables silently. Sentries telegraph attacks; breaking sight reduces alert. Link unbroken at a relay; movement away interrupts the download. Vitality recovers by two between sectors; Mote recharges. A quiet sector earns a score bonus; alarms are not automatic failures.
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+| Action | Keyboard | Standard gamepad |
+| --- | --- | --- |
+| Move | A/D or left/right | D-pad/stick |
+| Jump | W/Up/Space | South |
+| Crouch (hold) | S/Down | LB/down |
+| Baton | J | West |
+| Mote decoy | K | East |
+| Link (hold near relay) | E | North |
+| Pause/resume | P/Esc or Pause | On-screen Pause |
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+Touch buttons support simultaneous pointers. Mote targets the nearest active sentry within 228 units; a decoy lasts 192 ticks and recharges in 222 ticks. Keep the jump/decoy key released before triggering again. Audio is opt-in synthesized feedback; reduced-motion mode removes parallax and hit flicker. Blur/hidden-page pauses and clears inputs. Campaign unlocks use the existing versioned local key `games2.stealth-dancer.cleared.v1`; no mid-mission save or accounts.
 
-**Catalogue origin:** Shadow Dancer — reference to a genre or mechanic **only**, not a licence or authorization to reproduce any commercial game, trademark, story, assets, maps, ROM or soundtrack. This concept will use an original QSOL-IMC identity.
+Build from root: `node stealth-dancer/scripts/build.mjs`, `node stealth-dancer/scripts/verify.mjs`, `node scripts/build-site.mjs`, `node scripts/site-server.mjs`. Open /Games2/stealth-dancer/ or use the cabinet. Run `bun test tests/stealth-dancer.test.mjs` or `node --test tests/stealth-dancer.test.mjs`. Once installed the scoped verified package runs offline.
 
-## Concept
-
-An original stealthy side-scroller with companion commands and visibility-driven guards.
-
-**Candidate VANILLAJS modules to evaluate:** `sensing, tactics, sprite2d, motion2d`. Names reflect modules present in VANILLAJS main as inspected on 20 November 2026; they are *not* a tested dependency closure or a source pin for a game. Before implementation select an immutable commit, check `MODULES.json`, audit dependencies, tests and licensing, and make a self-contained offline package.
-
-## First playable slice
-
-One original mission with stealth and combat routes.
-
-**Controls, art, audio, game rules and release details are provisional.** No placeholder game should be registered as playable in `cartridges.json`.
-
-[Project roadmap](ROADMAP.md) · [Agent constraints](AGENTS.md) · [Games2 master roadmap](../ROADMAP.md) · [Original ideas](../docs/GAME_IDEAS.md)
+Original identity, characters, visuals, missions, code and audio. The historical genre reference is Shadow Dancer; no commercial content is reused. [Roadmap](ROADMAP.md) · [Provenance](PROVENANCE.md). Preview, not initial release.

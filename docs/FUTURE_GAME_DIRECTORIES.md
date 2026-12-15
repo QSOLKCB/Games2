@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains eight prior previews plus the City Reckoning implementation candidate; 30 rows remain unimplemented.
+The cabinet retains nine prior previews plus the Moonline implementation candidate; 29 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -14,10 +14,10 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 3 | [`narc/`](../narc/README.md) | Circuit Vice (working title) | NARC | NC-001 and NC-002 merged (#7 and #8) |
 | 4 | [`cyber-ninja/`](../cyber-ninja/README.md) | Blade Circuit (working title) | Ninja Warriors | [Implementation and polish milestones](../cyber-ninja/ROADMAP.md) |
 | 5 | [`shadow-raiders/`](../shadow-raiders/README.md) | Shadow Raiders | Shadow Warriors | SHADOW_RAIDERS-001 merged (#22); [roadmap](../shadow-raiders/ROADMAP.md) |
-| 6 | [`urban-vigilante/`](../urban-vigilante/README.md) | City Reckoning | The Punisher | URBAN_VIGILANTE-001 implementation candidate; [roadmap](../urban-vigilante/ROADMAP.md) |
+| 6 | [`urban-vigilante/`](../urban-vigilante/README.md) | City Reckoning | The Punisher | URBAN_VIGILANTE-001 merged (#23); [roadmap](../urban-vigilante/ROADMAP.md) |
 | 7 | [`rail-enforcers/`](../rail-enforcers/README.md) | Signal Response (working title) | Lethal Enforcers | Unimplemented concept |
 | 8 | [`bubble-rescue/`](../bubble-rescue/README.md) | Cloudbound Rescue (working title) | Snow Brothers / Bubble Bobble | Unimplemented concept |
-| 9 | [`stealth-dancer/`](../stealth-dancer/README.md) | Moonline (working title) | Shadow Dancer | Unimplemented concept |
+| 9 | [`stealth-dancer/`](../stealth-dancer/README.md) | Moonline | Shadow Dancer | STEALTH_DANCER-001 implementation candidate; [roadmap](../stealth-dancer/ROADMAP.md) |
 | 10 | [`fantasy-brawler/`](../fantasy-brawler/README.md) | Relic Road (working title) | Golden Axe | Unimplemented concept |
 | 11 | [`ninja-combat/`](../ninja-combat/README.md) | Lantern Strike (working title) | Ninja Combat | Unimplemented concept |
 | 12 | [`coverfire/`](../coverfire/README.md) | Redoubt (working title) | Cabal | Unimplemented concept |

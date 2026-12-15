@@ -78,13 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## City Reckoning — third expedition candidate
+## Moonline — fourth expedition candidate
+
+[STEALTH_DANCER-001 — The Quiet Transmission](stealth-dancer/ROADMAP.md): ten
+original rooftop stealth missions, 65 sectors, 139 sentries, 27 trip beams
+and 65 relays. Shadow concealment, companion decoys and optional combat.
+Dedicated polish deferred; initial release remains pending.
+
+## City Reckoning — third expedition implementation (merged PR #23)
 
 [URBAN_VIGILANTE-001 — The Last Broadcast](urban-vigilante/ROADMAP.md): ten urban
 missions, 75 streets, 176 fictional adversaries and 48 civilian rescues. Close
 combat, arc pulses, destructible pulse barriers, supplies, guards and dodges.
-Single-player first; local co-op remains future scope. Package/browser CI and
-owner review pending; dedicated polish deferred.
+Single-player first; local co-op remains future scope. PR #23 merged; individual
+release review and dedicated polish remain pending.
 
 ## Shadow Raiders — second expedition implementation (merged PR #22)
 
