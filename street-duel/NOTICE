@@ -1,0 +1,10 @@
+Rival Circuit
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+The couriers, face sprites, combat, environments, typography, interface,
+music and cabinet artwork are original Games2 work. Unmodified VANILLAJS
+time, combat2d, motion2d, sprite2d and chip-audio modules from v3.1.0
+d6da91b91374d28bdd7c201d214f5618b247904c are covered by the included
+vendor/vanillajs/LICENSE and NOTICE. Games2 campaign selector, scoped worker
+helper, package entry points and control-source handling derive from
+526b6bbedb5ff181ff9d5b108ae1994d4e71c5f6, adapted to this game.

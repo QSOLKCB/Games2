@@ -1,0 +1,340 @@
+{
+  "baseline": "406c4f49efbee824579ee2ede97d05604bb4827fccdcd836a91e6613bb1fbc13",
+  "site": "727aa61a1c638c6a491832d39d9ad5722ea494945ccb4dc1ab4400805dc29b69",
+  "files": 352,
+  "added": {
+    "slug": "street-duel",
+    "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+    "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+    "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
+    "files": 25
+  },
+  "retained": [
+    {
+      "slug": "arena-fighter",
+      "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+      "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+      "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
+      "files": 22
+    },
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    }
+  ],
+  "championships": [
+    {
+      "courier": "Mica",
+      "cadence": 4,
+      "matches": [
+        {
+          "name": "Ferry Lights",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1292,
+          "inputs": "aa0729c2d36c3643cf538d508e62b6304d55db8de5ee4dd386eb4fa9463bbdd9",
+          "final": "2024dd9b3f36178467f1b67f18a1c5259dcbfae517fc5b9197a2c04a65408c38"
+        },
+        {
+          "name": "Jetty Nine",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1446,
+          "inputs": "b132e5de0f90e2db298cd02ed72eef3e4ce7996b1314c25d66f85460e0e76a5e",
+          "final": "2bb749fa5f7a7a6a1da0956411b95d7a0802f211735ceff185dbf91d5f45f402"
+        },
+        {
+          "name": "Cloud Cinema",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1520,
+          "inputs": "368c92d43b1ed3b0cd85ae3dfee6d508fe0bba7ae39dc2ee0fb59c15a8ce986f",
+          "final": "57fe9978a8ee32232688ad08dad0a03bc8ceffafb9b0c20d6aab5ba80a71b53d"
+        },
+        {
+          "name": "Copper Yard",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2289,
+          "inputs": "cb30be255a112b37647fa542d727f928d30a64bb42d07dc4291b02bf264b4422",
+          "final": "f8e407204a6f05f3dc6d93b85daaf19bb5eeaf731a1abb7728b48d387265ea9b"
+        },
+        {
+          "name": "Lantern Arcade",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2018,
+          "inputs": "c330c4d2dfc3ea6499aa3f430f0754eff28d0e33e03569ffaecd6b0ae8f0213a",
+          "final": "b8e1d80b37f20b859ff16d1ccc28b8e986c02fd53871bd18480f0ad244e2e87f"
+        },
+        {
+          "name": "Mirror Lake",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1650,
+          "inputs": "e5700fe5c759029b138ee4d06064d76f721cae92faef1bc62f00686992ea523f",
+          "final": "65f9bd87433300bdf0af919f1c1bd7efdc4d04531924fea30b16e7398c5fe62e"
+        },
+        {
+          "name": "Pulse Garden",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1490,
+          "inputs": "d6f9166e79c01002ca643cdcd83bdc185b15d0b75a47975740c88faa80b8c4b2",
+          "final": "7d97d0bd5970cade12424b0e5ebcd461e0971f008e2080e0f29316fa9d716346"
+        },
+        {
+          "name": "Express Line",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2153,
+          "inputs": "e6e5f673f7f0d0133972f2e06e635334fdb4d7d79ccc70301f0db90c1c9d6064",
+          "final": "00fa2884e4aae898b48d2ae6fd001fe10ed8f879667be3b534580ddbb981871f"
+        },
+        {
+          "name": "Solar Steps",
+          "score": [
+            2,
+            1
+          ],
+          "ticks": 3185,
+          "inputs": "833ad1c0693b4442e4e04619b0d75d1f227bb18481e4871d652702dc593770b1",
+          "final": "0785bb6f27db9a64c3d3663b214214a3bcf291a9ef528fafccc0e5576bcbbbff"
+        },
+        {
+          "name": "Midnight Crown",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2214,
+          "inputs": "ceece769a30abbb8360654d25dc884974ab78b179ce34e01bc59460b014e34da",
+          "final": "ab7c819d3aceb2cf3b38a31e02c1bc0b5a84553b66fe2371df79082c4d9f075f"
+        }
+      ]
+    },
+    {
+      "courier": "Tama",
+      "cadence": 6,
+      "matches": [
+        {
+          "name": "Ferry Lights",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1465,
+          "inputs": "7bc858690a4165e29ae207da69dc0eb20bcbd22d8e934f95c28f86076a7af236",
+          "final": "77753c382ee55b7be4e5eb5c283395ce283ed465a8fc7150a7c75aa4958ece85"
+        },
+        {
+          "name": "Jetty Nine",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1419,
+          "inputs": "413a36f426d6b3465417a019f563527d38ca8430b45d6aa574408cd1d901bd4d",
+          "final": "ce942534ed78055b452a0148354cebd4a5acb5b3e9fb29e936c1d166bfb5511e"
+        },
+        {
+          "name": "Cloud Cinema",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1527,
+          "inputs": "5391dcd40d03b1055d19f13de990f5c9544d71a904bbec59bce2c4a0e6091b87",
+          "final": "2b9e2f72da23fcf49d0974240ebb0d8ebf4c1856525898401ed3800479951143"
+        },
+        {
+          "name": "Copper Yard",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1957,
+          "inputs": "0b798be9ea9ee5e9158fd411314fcf6b47a82f8686ca1b474fa333eb11a8cb85",
+          "final": "7b68280ab41c30e24441c6011dabd6299dd7a1acc6b9465e80269024ffe3e17e"
+        },
+        {
+          "name": "Lantern Arcade",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1750,
+          "inputs": "cd700bd9a72225f9d61820810203e7491b117e52a917494c5fd7f6e5637cf1b5",
+          "final": "5588fc905ea74e273a7c753828c70d0195d5e6950bbebfa0d0c942e60e2b050a"
+        },
+        {
+          "name": "Mirror Lake",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1743,
+          "inputs": "7c491644ce73a51d7f5de08b277f941b02d3a3aec4fca5260bbf88e667461e7f",
+          "final": "2e482d13768995863f172a8c4df911304708b2d92d1b0d8c28368600085b3862"
+        },
+        {
+          "name": "Pulse Garden",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1557,
+          "inputs": "02719ffbed4b0788ef110b060204daaf9437ae8e4055062b7e0f230d4a342b36",
+          "final": "00da9db516f0dfa115b0307e275860de75290d0fd64b7931184b0ccbd237bf3a"
+        },
+        {
+          "name": "Express Line",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 1860,
+          "inputs": "c45cd275e3e89d8848688cad94502b46c9c5ca93fab022b0bc6f41c460f8c658",
+          "final": "265acfa3b90c9c43ccc3cc9a20234ef336e40af53f2e4f5846e0e60f37534258"
+        },
+        {
+          "name": "Solar Steps",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2275,
+          "inputs": "9270a7ef3522d405510a16e28667ab631b6b5007468011b527677d8b9492b4d0",
+          "final": "17bd30e7e7b0fabacfdbdd2a87f8e17a531ec6a536bda8364745ca574ef39c3d"
+        },
+        {
+          "name": "Midnight Crown",
+          "score": [
+            2,
+            0
+          ],
+          "ticks": 2187,
+          "inputs": "4406a9841b0512c60bd46b127e20364d5ac6c72408bcd2ef7e47dfdaf2eb9a36",
+          "final": "2b4ca2145271f4afa8fa4a48e29c5467177d4d5852a0cf4766c1938fc6bdd3b6"
+        }
+      ]
+    }
+  ]
+}

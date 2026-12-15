@@ -78,12 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Friction Arena — tenth expedition implementation candidate
+## Rival Circuit — eleventh expedition implementation candidate
+
+[STREET_DUEL-001 — Rival Circuit](street-duel/ROADMAP.md) continues Batch I
+with ten couriers, aerial and directional fighting, ring paths and counters.
+The Skyline Championship spans ten courts. Local versus and practice use
+the same rules. Owner review pending. Dedicated polish and release review
+remain separate.
+
+## Friction Arena — tenth expedition implementation (merged PR #30)
 
 [ARENA_FIGHTER-001 — Friction Arena](arena-fighter/ROADMAP.md) opens Batch I
 of the combat expedition. Ten original mechanical athletes compete for the
 Flywheel Cup across ten best-of-three bouts. Local versus and frame-step
-training share the same deterministic combat rules. Owner review pending.
+training share the same deterministic combat rules.
 Dedicated polish remains deferred to the Grand Polish Campaign.
 
 ## Redoubt — ninth expedition implementation (merged PR #29)

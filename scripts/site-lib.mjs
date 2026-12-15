@@ -32,7 +32,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "squadcommand",
   "star-command-rts",
   "star-rail",
-  "street-duel",
   "survival-frontier",
   "tacticalresponse",
   "tower-defence",
