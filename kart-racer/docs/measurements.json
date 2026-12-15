@@ -1,0 +1,839 @@
+{
+  "implementation": "843b47a358e3f2aaa0390eeb9ee664ed42f9db01",
+  "package": {
+    "slug": "kart-racer",
+    "version": "2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5",
+    "manifestSHA256": "255b68f1dfd4144bcde692f80f48951dbccbc115e1d079827d8ff5ffef389d76",
+    "packageSHA256": "67b3de37d1293a0c8e8fb31eaa66d7f7ae948249a6f3677b96536750245fc2fb",
+    "files": 21
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 1262572116,
+        "matched": 1000,
+        "ticksPerPass": 2811792,
+        "decisions": 302405,
+        "won": 693,
+        "lost": 307,
+        "expired": 20,
+        "checkpoints": 48345,
+        "rejected": 10000,
+        "cups": 200,
+        "drivers": [
+          170,
+          170,
+          170,
+          170,
+          160,
+          160
+        ],
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "events": {
+          "bump": 4722,
+          "lost": 307,
+          "pickup": 5879,
+          "boost": 9007,
+          "lap": 990,
+          "hit": 2095,
+          "drift": 6980,
+          "shield": 3052,
+          "breeze": 1913,
+          "won": 693
+        },
+        "peak": {
+          "tick": 7200,
+          "pickups": 13,
+          "boosts": 42,
+          "speed": 62,
+          "drift": 90
+        },
+        "commandSHA256": "e75611e207d80a82485d58224503f6fd9ee98a6467bbe6911c3e2004138d3e5e",
+        "stateSHA256": "2438a62eaedf58cfe7f80415b7ec6dd8fecd580224883dc90cec4474b6ac5fc2",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 6,
+          "stepMs": {
+            "count": 95241,
+            "p50": 0.0029300000005605398,
+            "p95": 0.003319999999803258,
+            "p99": 0.0050800000008166535,
+            "max": 0.13621000000057393
+          },
+          "packMs": {
+            "count": 7204,
+            "p50": 0.002849999998943531,
+            "p95": 0.0033100000000558794,
+            "p99": 0.005170000000362052,
+            "max": 0.08971999999994296
+          }
+        },
+        "wallMs": 16017.789117,
+        "processBytes": {
+          "before": {
+            "rss": 47321088,
+            "heapUsed": 5502832
+          },
+          "sampledPeak": {
+            "rss": 105783296,
+            "heapUsed": 30153080
+          },
+          "after": {
+            "rss": 105988096,
+            "heapUsed": 16916360
+          },
+          "samplePeriodTicks": 300
+        }
+      },
+      "processMaxRSSKiB": 103504
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 1262572116,
+        "matched": 1000,
+        "ticksPerPass": 2811792,
+        "decisions": 302405,
+        "won": 693,
+        "lost": 307,
+        "expired": 20,
+        "checkpoints": 48345,
+        "rejected": 10000,
+        "cups": 200,
+        "drivers": [
+          170,
+          170,
+          170,
+          170,
+          160,
+          160
+        ],
+        "stages": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "events": {
+          "bump": 4722,
+          "lost": 307,
+          "pickup": 5879,
+          "boost": 9007,
+          "lap": 990,
+          "hit": 2095,
+          "drift": 6980,
+          "shield": 3052,
+          "breeze": 1913,
+          "won": 693
+        },
+        "peak": {
+          "tick": 7200,
+          "pickups": 13,
+          "boosts": 42,
+          "speed": 62,
+          "drift": 90
+        },
+        "commandSHA256": "e75611e207d80a82485d58224503f6fd9ee98a6467bbe6911c3e2004138d3e5e",
+        "stateSHA256": "2438a62eaedf58cfe7f80415b7ec6dd8fecd580224883dc90cec4474b6ac5fc2",
+        "dense": {
+          "stages": [
+            8,
+            9
+          ],
+          "pairs": 200,
+          "periodTicks": 6,
+          "stepMs": {
+            "count": 95241,
+            "p50": 0.0028599999996004044,
+            "p95": 0.0037599999996018596,
+            "p99": 0.0056899999999586726,
+            "max": 0.5213400000011461
+          },
+          "packMs": {
+            "count": 7204,
+            "p50": 0.0027300000001559965,
+            "p95": 0.003949999999917964,
+            "p99": 0.006059999999706633,
+            "max": 0.3426709999985178
+          }
+        },
+        "wallMs": 16060.971283,
+        "processBytes": {
+          "before": {
+            "rss": 35835904,
+            "heapUsed": 1504256
+          },
+          "sampledPeak": {
+            "rss": 70770688,
+            "heapUsed": 8157715
+          },
+          "after": {
+            "rss": 71958528,
+            "heapUsed": 8157715
+          },
+          "samplePeriodTicks": 300
+        }
+      },
+      "processMaxRSSKiB": 70272
+    }
+  ],
+  "campaign": {
+    "mode": "keyboard",
+    "version": "2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5",
+    "tour": [
+      [
+        "Clover Common",
+        1433,
+        1,
+        18
+      ],
+      [
+        "Apricot Quay",
+        1686,
+        1,
+        20
+      ],
+      [
+        "Honeycomb Hill",
+        1798,
+        1,
+        19
+      ],
+      [
+        "Lily Lagoon",
+        1720,
+        1,
+        26
+      ],
+      [
+        "Kiteworks",
+        1928,
+        1,
+        23
+      ],
+      [
+        "Maple Mill",
+        2117,
+        3,
+        21
+      ],
+      [
+        "Glacier Bells",
+        2130,
+        3,
+        24
+      ],
+      [
+        "Cactus Carnival",
+        2499,
+        1,
+        28
+      ],
+      [
+        "Glowcap Grove",
+        2852,
+        3,
+        25
+      ],
+      [
+        "Starlight Summit",
+        3170,
+        2,
+        34
+      ]
+    ],
+    "audit": {
+      "keys": 1014,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "lantern": "Lantern Cup won, returned to selected track, Tour preserved",
+  "touch": {
+    "mode": "touch",
+    "version": "2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5",
+    "tour": [
+      [
+        "Clover Common",
+        1433,
+        1,
+        18
+      ],
+      [
+        "Apricot Quay",
+        1686,
+        1,
+        20
+      ],
+      [
+        "Honeycomb Hill",
+        1798,
+        1,
+        19
+      ],
+      [
+        "Lily Lagoon",
+        1720,
+        1,
+        26
+      ],
+      [
+        "Kiteworks",
+        1928,
+        1,
+        23
+      ],
+      [
+        "Maple Mill",
+        2117,
+        3,
+        21
+      ],
+      [
+        "Glacier Bells",
+        2130,
+        3,
+        24
+      ],
+      [
+        "Cactus Carnival",
+        2499,
+        1,
+        28
+      ],
+      [
+        "Glowcap Grove",
+        2852,
+        3,
+        25
+      ],
+      [
+        "Starlight Summit",
+        3170,
+        2,
+        34
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 1681,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "pad": {
+    "mode": "pad",
+    "version": "2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5",
+    "tour": [
+      [
+        "Clover Common",
+        1434,
+        1,
+        18
+      ],
+      [
+        "Apricot Quay",
+        1689,
+        1,
+        20
+      ],
+      [
+        "Honeycomb Hill",
+        1798,
+        1,
+        19
+      ],
+      [
+        "Lily Lagoon",
+        1721,
+        1,
+        26
+      ],
+      [
+        "Kiteworks",
+        1928,
+        1,
+        22
+      ],
+      [
+        "Maple Mill",
+        1976,
+        1,
+        22
+      ],
+      [
+        "Glacier Bells",
+        2128,
+        3,
+        23
+      ],
+      [
+        "Cactus Carnival",
+        2576,
+        1,
+        28
+      ],
+      [
+        "Glowcap Grove",
+        2766,
+        3,
+        30
+      ],
+      [
+        "Starlight Summit",
+        3040,
+        1,
+        35
+      ]
+    ],
+    "audit": {
+      "keys": 0,
+      "touches": 0,
+      "mouse": 0
+    },
+    "offline": true
+  },
+  "devices": [
+    "{\"version\":\"2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Circuit Critters grid, race, guide, pit and results passed at 16 viewports",
+    "PASS devices"
+  ],
+  "cup": [
+    "{\"version\":\"2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5\",\"mode\":\"cup\",\"browser\":\"156.0.8078.4\"}",
+    "PASS cup"
+  ],
+  "lifecycle": [
+    "{\"version\":\"2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5\",\"mode\":\"lifecycle\",\"browser\":\"156.0.8078.4\"}",
+    "Offline loss, restart, Web Audio, blur, analog, held buttons, pagehide and reconnect passed 2843",
+    "Touch multitap, cancellation and held brake passed",
+    "PASS lifecycle"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "8ee6f79453fb3d5d0c366166cba96954c3cc0d51f3ede60642fd8ece05c2d1eb",
+    "candidate": "8723da90d7377f352c03381d2db4ef670f8f09f35f8cdc5eaf7048423cd54df8",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "future-detective",
+      "kart-racer",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante",
+      "worldconquest"
+    ],
+    "result": "PASS",
+    "race": {
+      "stage": "0",
+      "tick": "22",
+      "phase": "playing",
+      "place": "6",
+      "driver": "0",
+      "lap": "1",
+      "distance": "1.6116842275720047",
+      "speed": "8.396539785888152",
+      "offset": "0.25068637647181546",
+      "lateral": "1.5416802464744155",
+      "item": "",
+      "boosts": "0",
+      "drift": "0",
+      "guard": "0",
+      "mode": "tour",
+      "ready": "true"
+    }
+  },
+  "recovery": {
+    "picker": {
+      "blocked": [
+        0,
+        3
+      ],
+      "selected": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "missing-worker": {
+      "initialStatus": 404,
+      "played": {
+        "stage": "0",
+        "tick": "1433",
+        "phase": "won",
+        "place": "1",
+        "driver": "0",
+        "lap": "2",
+        "distance": "1300",
+        "speed": "60.36214702386952",
+        "offset": "-0.6245019085275085",
+        "lateral": "3.711434281046442e-11",
+        "item": "",
+        "boosts": "18",
+        "drift": "0",
+        "guard": "14",
+        "mode": "tour",
+        "ready": "true"
+      },
+      "next": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "cache": {
+      "entries": 20,
+      "corruptHash": "d472ea142147e52db5475f6aacbcbe9fed3b545310c3392c22a2e042e34a93f3",
+      "misses": [
+        {
+          "path": "src/tracks.js",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        },
+        {
+          "path": "style.css",
+          "status": 503,
+          "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+          "absent": true
+        }
+      ],
+      "restored": [
+        {
+          "path": "src/tracks.js",
+          "cached": "4807becbf8d227df1c62e2305473372581458f171387e78bbf0c7cc0b74a055b",
+          "served": "4807becbf8d227df1c62e2305473372581458f171387e78bbf0c7cc0b74a055b"
+        },
+        {
+          "path": "style.css",
+          "cached": "cc54712e74ca0350eb82e4427f8927fca44c83c2bdf74a60cf6329a1395919d4",
+          "served": "cc54712e74ca0350eb82e4427f8927fca44c83c2bdf74a60cf6329a1395919d4"
+        }
+      ],
+      "played": {
+        "stage": "0",
+        "tick": "1433",
+        "phase": "won",
+        "place": "1",
+        "driver": "0",
+        "lap": "2",
+        "distance": "1300",
+        "speed": "60.36214702386952",
+        "offset": "-0.6245019085275085",
+        "lateral": "3.711434281046442e-11",
+        "item": "",
+        "boosts": "18",
+        "drift": "0",
+        "guard": "14",
+        "mode": "tour",
+        "ready": "true"
+      },
+      "savedProgressPreserved": true
+    },
+    "blocked": {
+      "played": {
+        "stage": "0",
+        "tick": "1433",
+        "phase": "won",
+        "place": "1",
+        "driver": "0",
+        "lap": "2",
+        "distance": "1300",
+        "speed": "60.36214702386952",
+        "offset": "-0.6245019085275085",
+        "lateral": "3.711434281046442e-11",
+        "item": "",
+        "boosts": "18",
+        "drift": "0",
+        "guard": "14",
+        "mode": "tour",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "quota": {
+      "played": {
+        "stage": "0",
+        "tick": "1433",
+        "phase": "won",
+        "place": "1",
+        "driver": "0",
+        "lap": "2",
+        "distance": "1300",
+        "speed": "60.36214702386952",
+        "offset": "-0.6245019085275085",
+        "lateral": "3.711434281046442e-11",
+        "item": "",
+        "boosts": "18",
+        "drift": "0",
+        "guard": "14",
+        "mode": "tour",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared · session only",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "0",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "malformed": {
+      "malformed": [
+        "-1",
+        "0",
+        "3e0",
+        "3.0",
+        "11",
+        "Infinity",
+        " 5",
+        "09",
+        "{\"unlocked\":10}",
+        "1\n",
+        "+1",
+        ""
+      ],
+      "played": {
+        "stage": "0",
+        "tick": "1433",
+        "phase": "won",
+        "place": "1",
+        "driver": "0",
+        "lap": "2",
+        "distance": "1300",
+        "speed": "60.36214702386952",
+        "offset": "-0.6245019085275085",
+        "lateral": "3.711434281046442e-11",
+        "item": "",
+        "boosts": "18",
+        "drift": "0",
+        "guard": "14",
+        "mode": "tour",
+        "ready": "true"
+      },
+      "line": "· 1/10 cleared",
+      "advanced": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      },
+      "afterReload": {
+        "stage": "1",
+        "tick": "0",
+        "phase": "grid",
+        "place": "6",
+        "driver": "0",
+        "lap": "1",
+        "distance": "0",
+        "speed": "0",
+        "offset": "0",
+        "lateral": "0",
+        "item": "",
+        "boosts": "0",
+        "drift": "0",
+        "guard": "0",
+        "mode": "tour",
+        "ready": "true",
+        "online": false
+      }
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/main.js",
+    "vendor/vanillajs/modules/math/index.js",
+    "vendor/vanillajs/modules/road-arcade/index.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/tracks.js",
+    "dist/src/main.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ]
+}
