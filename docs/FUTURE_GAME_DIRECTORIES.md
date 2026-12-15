@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-one prior previews and adds the Titan Relay implementation candidate. 7 rows remain unimplemented.
+The cabinet retains thirty-two prior previews and adds the Forge Frontier implementation candidate. 6 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -24,7 +24,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena | Mortal Kombat | ARENA_FIGHTER-001 merged #30 · [roadmap](../arena-fighter/ROADMAP.md) |
 | 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit | Street Fighter II | STREET_DUEL-001 merged #31 · [roadmap](../street-duel/ROADMAP.md) |
 | 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [PINBALL-001 playable candidate](../pinball/ROADMAP.md) |
-| 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier (working title) | Minecraft-style sandbox | Unimplemented concept |
+| 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier | Minecraft-style sandbox | VOXEL_SANDBOX-001 implementation candidate · [roadmap](../voxel-sandbox/ROADMAP.md) |
 | 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland (working title) | Survival games | Unimplemented concept |
 | 18 | [`star-command-rts/`](../star-command-rts/README.md) | Stellar Command | StarCraft RTS | STAR_COMMAND_RTS-001 merged (#36) · [roadmap](../star-command-rts/ROADMAP.md) |
 | 19 | [`combined-arms-rts/`](../combined-arms-rts/README.md) | Frontline Works | Command & Conquer RTS | COMBINED_ARMS_RTS-001 merged (#37) · [roadmap](../combined-arms-rts/ROADMAP.md) |
@@ -38,7 +38,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 27 | [`wing-squadron/`](../wing-squadron/README.md) | Solstice Wing | Wing Commander IV / Prophecy | WING_SQUADRON-001 merged (#45) · [roadmap](../wing-squadron/ROADMAP.md) |
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters | Mario Kart | KART_RACER-001 merged (#42) · [roadmap](../kart-racer/ROADMAP.md) |
-| 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay | MechWarrior | MECH_SIM-001 implementation candidate · [roadmap](../mech-sim/ROADMAP.md) |
+| 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay | MechWarrior | MECH_SIM-001 merged (#46) · [roadmap](../mech-sim/ROADMAP.md) |
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista | Need for Speed II | NEED4SPEED2-001 merged (#43) · [roadmap](../need4speed2/ROADMAP.md) |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines | Risk | WORLDCONQUEST-001 merged (#40) · [roadmap](../worldconquest/ROADMAP.md) |

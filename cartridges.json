@@ -384,6 +384,18 @@
       "artwork": "cabinet/assets/mech-sim.svg",
       "releaseLabel": "MECH_SIM-001 · Playable preview",
       "order": 55
+    },
+    {
+      "slug": "voxel-sandbox",
+      "title": "Forge Frontier",
+      "subtitle": "Sunworks",
+      "description": "Dig through floating islands for amber, tide and rose. Forge conductors and light every receiver before your charge runs out. Build freely in the creative workshop and exchange saved worlds offline.",
+      "genre": "Voxel sandbox",
+      "status": "playable",
+      "directory": "voxel-sandbox",
+      "artwork": "cabinet/assets/voxel-sandbox.svg",
+      "releaseLabel": "VOXEL_SANDBOX-001 · Playable preview",
+      "order": 56
     }
   ]
 }

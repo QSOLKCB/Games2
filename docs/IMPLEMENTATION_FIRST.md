@@ -141,11 +141,18 @@ passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/9d246aef
 All 22 deployed game files were verified. Chromium confirmed movement
 online and offline.
 
-[Titan Relay](../mech-sim/README.md) opens Batch V as the twenty-sixth
-implementation candidate. Three walker frames cross ten coastal districts
-to recover crews and bring the tide gates back online. The
-[source record](../mech-sim/PROVENANCE.md) covers VANILLAJS geometry,
-collision, navigation, math, time and chip audio. Seven concepts remain.
+[Titan Relay](../mech-sim/README.md) opened Batch V in #46. Three walker
+frames cross ten coastal districts to recover crews and bring the tide
+gates back online. The [source record](../mech-sim/PROVENANCE.md) covers
+VANILLAJS geometry, collision, navigation, math, time and chip audio.
+The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49639106721)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/2528a2875cfd2223ce300f262d321d5a255c9146).
+
+[Forge Frontier](../voxel-sandbox/README.md) is the twenty-seventh
+implementation candidate. Its ten Sunworks charts pair excavation and
+crafting with power routing. The creative workshop saves local worlds and
+supports offline file transfer. The [source record](../voxel-sandbox/PROVENANCE.md)
+covers VANILLAJS terrain, math, time and chip audio. Six concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

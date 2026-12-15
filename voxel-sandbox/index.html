@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14272b">
+<title>Forge Frontier · Sunworks</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a><h1>Forge Frontier</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button><button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>Sunworks <span>· Construction guild</span></b>
+  <div><label for="stage-choice">Chart </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Isometric terrain. Select a column on the current level."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small>
+        <h2 id="name"></h2>
+        <p id="story"></p>
+        <p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="score"></p>
+      </div>
+      <div class="line"><button id="start" class="gold">Begin</button><button id="advance" hidden></button><button id="back" hidden>Charts</button></div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Work suspended</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="gold">Resume</button><button id="restart">Restart</button><button id="exit">Charts</button></div>
+    </section>
+    <section id="studio">
+      <small id="world-label">Creative workshop</small>
+      <div class="line" id="new-world">
+        <label>Seed <input id="seed" type="number" min="1" max="999999" value="6174"></label>
+        <button id="creative">New world</button>
+      </div>
+      <div class="line">
+        <select id="slot" aria-label="Local world">
+          <option value="1">Slot 1</option><option value="2">Slot 2</option><option value="3">Slot 3</option>
+        </select>
+        <button id="load">Load</button>
+        <button id="restore">Import</button><input type="file" id="file" accept=".json" hidden>
+        <button id="save" hidden>Save</button><button id="export" hidden>Export</button>
+      </div>
+      <p id="storage" role="status"></p>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <b id="charge"></b><span id="goals"></span>
+      <span id="cell"></span><span id="item"></span>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <button data-op="turn" title="T · rotate clockwise">Rotate</button>
+      <button data-op="up" aria-label="Up">↑</button>
+      <button data-op="raise" title="E · raise one level">Lv +</button>
+      <button data-op="prev" title="Z · previous block">‹ Mat</button>
+      <button data-op="cycle" title="X · next block">Mat ›</button>
+      <button data-op="left" aria-label="Left">←</button>
+      <button data-op="down" aria-label="Down">↓</button>
+      <button data-op="right" aria-label="Right">→</button>
+      <button data-op="lower" title="Q · lower one level">Lv −</button>
+      <button data-op="slice" title="V · full or cutaway view">Slice</button>
+      <button data-op="scan" title="F · find ore">Scan</button>
+      <button data-op="dig" title="Space · remove block">Dig</button>
+      <button data-op="craft" title="C · forge a pair">Craft</button>
+      <button data-op="next" title="G · next blueprint">Plan</button>
+      <button data-op="build" title="B · place one block" class="gold">Build</button>
+    </div>
+    <div id="satchel" aria-label="Materials"></div>
+  </div>
+</section>
+<footer><span id="objective"></span> <span id="offline" role="status"></span></footer>
+</main>
+<dialog aria-labelledby="manual">
+  <button id="close">Close</button>
+  <h2 id="manual">Guild handbook</h2>
+  <p>Connect the sun core to every receiver with forged blocks that share faces. Match every outlined socket too. The score rewards unused charge. Each successful dig, craft or build costs one. Looking around is free.</p>
+  <h3>First delivery</h3>
+  <p>Start at the yellow vein. Dig once and Craft a pair of brass blocks. Press Plan then Build twice, once per plate. Plan selects the next socket and its required material. If the socket contains rock, dig it out.</p>
+  <p>Scan jumps to the nearest missing ingredient. Dig, then scan again if more are needed. Each craft yields two blocks. Mining an installed block returns it intact.</p>
+  <p>Brass needs amber. Prism needs tide and shale. Coil needs amber and tide. Flare needs rose, amber and tide. All four conduct. A line can turn, branch and hang in midair. The dark gaps in later lines have no blueprint. Fill them with any conductor.</p>
+  <h3>Survey</h3>
+  <p>Select a column on the current level by tapping the diamond plane, or move with arrows or WASD. Coordinates are east, south, then level. At the initial angle Right adds east and Down adds south. Rotate to see behind tall blocks. Slice hides everything above the current level. The foundation and terminals are fixed.</p>
+  <p>Q / E lower and raise the level. T rotates, V toggles the slice. Z / X cycle materials, 1–9 select Moss through Flare. F scans, Space digs, C crafts, G finds the plan and B builds. P pauses. Enter starts, continues or resumes. R restarts from pause or results.</p>
+  <h3>Standard controller</h3>
+  <p>D-pad or left stick moves. Bumpers change levels and triggers cycle materials. A digs, B builds, X crafts and Y locates the next socket. Back scans, left stick click rotates, right stick click slices. Start pauses or resumes. In menus use Up / Down for charts, A to begin or continue, B for charts and Y to restart.</p>
+  <h3>Creative worlds</h3>
+  <p>Choose a seed from 1 to 999999. You have unlimited blocks and no score. Plan becomes Top and jumps to the surface. Pause to save to one of three local slots or export a world file. Import opens an independent copy. Only Save writes a slot. Save or export before leaving or reloading. Campaign progress is separate.</p>
+</dialog>
+</body>
+</html>
