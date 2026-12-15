@@ -10,6 +10,7 @@ Pick Pip, Mallow, Brin, Quill, Taffy or Bay and take the start line with five ri
 
 | Action | Keys | Standard pad | Touch or mouse |
 | --- | --- | --- | --- |
+| Select unlocked track | Focus track menu, then ↑ ↓ | D-pad up / down | Track menu |
 | Pick a driver | Left / Right | D-pad left / right | Portrait |
 | Start, resume or continue | Enter | A or Start | Labelled buttons |
 | Steer | ← → or A D | Left stick or D-pad | ◀ ▶ |

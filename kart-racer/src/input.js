@@ -96,6 +96,8 @@ export function attach(act,phase) {
     else if(edge(0)&&phase()!=='racing')action='enter';
     else if(edge(2)&&phase()==='grid')action='cup';
     else if(edge(1)&&phase()!=='racing')action='grid';
+    else if(edge(12)&&phase()==='grid')action='previousTrack';
+    else if(edge(13)&&phase()==='grid')action='nextTrack';
     else if(edge(14))action='left';
     else if(edge(15))action='right';
     if(edge(2)&&phase()==='racing')queued=true;

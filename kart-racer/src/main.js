@@ -77,6 +77,8 @@ function action(name){
   if(name==='suspend'){pause();return;}
   if(guide.open)return;
   if(name==='grid'&&s.phase!=='racing')grid(cup?.entry??s.stage);
+  else if(name==='previousTrack'&&s.phase==='grid')grid(s.stage-1);
+  else if(name==='nextTrack'&&s.phase==='grid')grid(s.stage+1);
   else if(name==='retry'&&s.phase!=='grid')start();
   else if(name==='pause'){
     if(s.phase==='racing')pause();

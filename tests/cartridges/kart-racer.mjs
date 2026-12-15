@@ -233,6 +233,45 @@ export async function playCup(options){
 export async function lifecycle(options){
   await controlled(options,async({page,context,direct,artifacts})=>{
     await install(page,context,direct);
+    // Returning player with five Tour clears on the ordinary launch URL.
+    await page.evaluate(k=>localStorage.setItem(k,'5'),key);
+    await page.goto(direct);
+    await page.reload();
+    await ready(page);
+    assert.equal((await read(page)).stage,'0');
+    await setPad(page);
+    await page.clock.runFor(48);
+    await padPress(page,12);
+    assert.equal((await read(page)).stage,'0');
+    for(let i=1;i<=5;i++){
+      await padPress(page,13);
+      assert.equal((await read(page)).stage,String(i),'D-pad must select an unlocked race');
+    }
+    await padPress(page,13);
+    assert.equal((await read(page)).stage,'5','locked race');
+    await padPress(page,12);
+    assert.equal((await read(page)).stage,'4');
+    await padPress(page,13);
+    await picture(page,artifacts,'pad-return');
+    await padPress(page,2);
+    const cup=await read(page);
+    assert.equal(cup.phase,'playing');
+    assert.equal(cup.mode,'cup');
+    assert.equal(cup.stage,'5');
+    await padPress(page,9);
+    await padPress(page,1);
+    assert.equal((await read(page)).phase,'grid');
+    await padPress(page,0);
+    const tour=await read(page);
+    assert.equal(tour.phase,'playing');
+    assert.equal(tour.mode,'tour');
+    assert.equal(tour.stage,'5');
+    assert.equal(await saved(page),'5');
+    await verifyOffline(page);
+    console.log('Returning pad player selected unlocked tracks and entered Lantern and Tour offline');
+  });
+  await controlled(options,async({page,context,direct,artifacts})=>{
+    await install(page,context,direct);
     const key=code=>page.keyboard.press(code);
     const frames=ms=>page.clock.runFor(ms);
     await page.locator('#sound').click();
