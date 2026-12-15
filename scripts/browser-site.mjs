@@ -132,12 +132,12 @@ try{
     const {play}=await import('../tests/cartridges/'+slug+'.mjs');
     await check(slug+' cabinet launch, play, recovery and offline restart',()=>play({browser,url,artifacts}));
   }
-  await check('campaign buttons open saved briefings for all thirteen cartridges',async()=>{
+  await check('campaign buttons open saved briefings for all fourteen cartridges',async()=>{
     const c=await browser.newContext({reducedMotion:'reduce'}),page=await c.newPage();
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(url);await cabinet(page);
     assert.equal(await page.locator('#campaign-link').textContent(),'Start campaign');
-    assert.equal(await page.locator('#campaign-count').textContent(),'13 campaigns · 130 stages');
+    assert.equal(await page.locator('#campaign-count').textContent(),'14 campaigns · 140 stages');
     await page.evaluate(slugs=>{
       for(const slug of slugs)localStorage.setItem('games2.'+slug+'.cleared.v1','3');
     },verified.games);

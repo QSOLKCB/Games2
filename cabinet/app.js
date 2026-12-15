@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['rail-enforcers', ['The Clear Signal', '10 missions', 'Secure 74 stops, disable 204 rogue machines and scan 93 rescue beacons.', 'Nonlethal pulse · target discrimination · timed cover']],
   ['bubble-rescue', ['The Floating Sanctuary', '10 missions', 'Rescue 263 sky creatures across 72 roosts.', 'Capsules · carry creatures to safety · one-way ledges']],
   ['ninja-combat', ['The Dawn Accord', '10 missions', 'Relight 79 lanterns and defeat 31 wardens across the chain.', 'Airborne strikes · disc throwing and timed reflections']],
   ['fantasy-brawler', ['Crown of Echoes', '10 trials', 'Recover 68 seals and defeat 20 Colossi across the pilgrimage.', 'Solo or two-player local co-op · rune magic and revives']],

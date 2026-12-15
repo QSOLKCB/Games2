@@ -156,6 +156,18 @@
       "artwork": "cabinet/assets/bubble-rescue.svg",
       "releaseLabel": "BUBBLE_RESCUE-001 · Playable preview",
       "order": 36
+    },
+    {
+      "slug": "rail-enforcers",
+      "title": "Signal Response",
+      "subtitle": "The Clear Signal",
+      "description": "Secure the transit network through ten missions and 74 rail stops. Disable 204 rogue machines with nonlethal pulses, scan 93 rescue beacons, protect 77 neutral service drones, reload and take cover against telegraphed pulses.",
+      "genre": "Arcade rail targeting",
+      "status": "playable",
+      "directory": "rail-enforcers",
+      "artwork": "cabinet/assets/rail-enforcers.svg",
+      "releaseLabel": "RAIL_ENFORCERS-001 · Playable preview",
+      "order": 37
     }
   ]
 }

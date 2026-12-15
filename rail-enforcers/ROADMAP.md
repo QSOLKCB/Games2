@@ -1,6 +1,6 @@
-# Signal Response (working title) — roadmap
+# Signal Response — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status:** RAIL_ENFORCERS-001 playable implementation candidate; not an individual release or owner sign-off.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | RAIL_ENFORCERS-001 | **Proposed backlog; not started** | A scoring stage with hostile, neutral and rescue targets and accuracy feedback. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | RAIL_ENFORCERS-001 | **Implementation candidate** | Ten missions, 74 rail stops, 204 rogue machines, 93 rescues, 77 neutral service drones, depth-aware aim, reload, scan, cover and accuracy. [Evidence](PROVENANCE.md). Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
 | Polish | RAIL_ENFORCERS-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,8 +18,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original rail/gallery action game with clear target discrimination and non-lethal mechanics.
 
-Provisional engine candidates: **combat2d, sprite2d, sensing, weapon-feel**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
+Pinned VANILLAJS **time, motion2d, combat2d** leaf modules for fixed ticks, bounded aim and point contact. Game-owned screen-depth ordering, targeting, score, timing and rescue rules. See [provenance](PROVENANCE.md).
 Asset generation may use CAD/Creator-Interop, but independent game worlds must
 remain owned by Games2; there is no runtime server or CDN requirement.
 
