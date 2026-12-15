@@ -78,10 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Frontline Works — seventeenth expedition implementation candidate
+## Iron Citadel — eighteenth expedition implementation candidate
+
+[MECH_RTS-001 — Iron Citadel](mech-rts/ROADMAP.md) opens Batch III with ten
+sky islands. Combine a frame, tool and module to build a mech. Link forward
+workshops to your Keep, then split your squad between bells as heat tides
+cross the islands. Dedicated polish and owner release review remain separate.
+
+## Frontline Works — seventeenth expedition implementation (merged PR #37)
 
 [COMBINED_ARMS_RTS-001 — Frontline Works](combined-arms-rts/ROADMAP.md)
-is the final Batch II candidate. Control the power grid, haul ore and
+closed Batch II. Control the power grid, haul ore and
 manufacture steel to reopen a rail valley across ten districts. Mobile Rigs
 establish forward Depots while Tenders repair and resupply the column.
 Dedicated polish and owner release review remain separate.

@@ -1,0 +1,13 @@
+Iron Citadel
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Games2 owns the original maps, rules, artwork, interface and music.
+The campaign menu, cabinet entry, offline installer, packaging, controller
+and drag cancellation, Web Audio lifecycle and stereo mixing draw on
+Frontline Works at Games2 commit 33d984cb6fae6e02ba3887df63734836d92b2a53.
+
+The navigation, time and chip-audio modules come from VANILLAJS v3.1.0 at
+d6da91b91374d28bdd7c201d214f5618b247904c.
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+The original Apache-2.0 licence and notices accompany the unmodified source
+under vendor/vanillajs/.

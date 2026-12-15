@@ -72,11 +72,17 @@ doctrines, ten sectors and skirmishes against up to three rival colonies.
 Its [donor review](../star-command-rts/PROVENANCE.md) found no qualified
 ARCADE2 RTS handoff.
 
-[Frontline Works](../combined-arms-rts/README.md) is the seventeenth
-implementation candidate and the last game in Batch II. Ten districts
-connect ore transport, steel production, power, forward bases and rail service.
-The [donor assessment](../combined-arms-rts/PROVENANCE.md) records the
-VANILLAJS pins and ARCADE2 review. Sixteen concepts remain.
+[Frontline Works](../combined-arms-rts/README.md) closed Batch II in #37.
+Ten districts connect ore transport, steel production, power, forward bases
+and rail service. The [donor assessment](../combined-arms-rts/PROVENANCE.md)
+records the VANILLAJS pins and ARCADE2 review. The [automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49533638276)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/33d984cb6fae6e02ba3887df63734836d92b2a53).
+Chromium played the deployed preview online and offline.
+
+[Iron Citadel](../mech-rts/README.md) opens Batch III as the eighteenth
+implementation candidate. Its ten islands combine mech design, linked
+workshops and timed bell contests. The [source record](../mech-rts/PROVENANCE.md)
+covers VANILLAJS navigation, time and chip audio. Fifteen concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

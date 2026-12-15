@@ -1,13 +1,8 @@
-# Iron Citadel (working title) — agent rules
+# Iron Citadel engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [repository policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [ideas](../docs/GAME_IDEAS.md), [donors](../docs/DONOR_CATALOGUE.md), [game guide](README.md) and [roadmap](ROADMAP.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Mech RTS with base-building` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- Keep MECH_RTS-001 within the original game and necessary cabinet integration. Apply the owner's conditional Omega implementation merge gate. Recheck the exact head, reviews, protections and CI. Verify main and the automatic Pages preview before continuing. Leave MECH_RTS-002 and release review separate.
+- Retain deterministic ten-tick simulation, resource accounting, assembly reservations, legal formation destinations and finite battle limits. Use the same order validator for both fleets. Protect production exits and update paths after construction or destruction.
+- Keep the campaign, visuals, game rules and progression inside Games2. Preserve the [audited module closure](PROVENANCE.md), notices and licence. Do not silently modify an upstream or import an unqualified lab. No external runtime imports, tracking, paid features or copied commercial content.
+- Maintain independent, scoped offline installation. Check focus, interrupts, held input, reconnect, blocked saves, pause, restart, settlement and campaign unlocks with packaged gameplay. Repeat the [qualification](docs/QUALIFICATION.md) and compare all previous cabinet packages. Record real results and limitations. No manual deployment or release.

@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Jade Atlas raises a golden arc as Swift leaps between cloud islands to meet a coral Spire">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="sky" x2=".17" y2="1">
+      <stop stop-color="#6e4482"/><stop offset=".3" stop-color="#ef6584"/>
+      <stop offset=".55" stop-color="#ff985b"/><stop offset=".74" stop-color="#ffe19a"/><stop offset="1" stop-color="#e87983"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fffbd8"/><stop offset=".63" stop-color="#ffca68"/>
+      <stop offset="1" stop-color="#f87d43" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jade" x1=".23" y1="0" x2=".5" y2="1">
+      <stop stop-color="#48edc3"/><stop offset=".55" stop-color="#20bda2"/><stop offset="1" stop-color="#16818d"/>
+    </linearGradient>
+    <linearGradient id="shadow" x2=".2" y2=".9">
+      <stop stop-color="#275872"/><stop offset="1" stop-color="#242c52"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1=".7" x2=".45" y2="1">
+      <stop stop-color="#ffffe7"/><stop offset=".48" stop-color="#fff1c8"/><stop offset="1" stop-color="#d09b86"/>
+    </linearGradient>
+    <linearGradient id="coral" x2=".3" y2="1">
+      <stop stop-color="#ffca5e"/><stop offset=".25" stop-color="#ff7250"/><stop offset=".75" stop-color="#e53952"/><stop offset="1" stop-color="#9f2958"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffffad"/><stop offset=".28" stop-color="#ffe849" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff6735" stop-opacity="0"/>
+    </radialGradient>
+    <g id="mesa">
+      <path fill="#674073" d="m0 35 32-7L57 3l9 9L90-15l26 41 24 4 12 10-16 12-5 25-15-7-23 43-17-35-11 13-7-25-10 6-9-21-26-3z"/>
+      <path fill="#e4747a" d="m0 35 32-7L57 3l-7 20 16-11L90-15 73 21l41 4 38 15-43-8-17 3-38-4-20 9z"/>
+      <path fill="#a25b80" d="m10 38 21 2 4 10-17-3zm34 3 13 5-10 19zm19 4 27 2-8 21-9-5-6 17zm35-1 31-3-10 21-7-4-19 45z"/>
+    </g>
+    <g id="cloud">
+      <path fill="#ffe8a9" d="M0 21q13-12 48-12 14-15 45-8 12-18 41-12 17-14 34-6 30-8 43 16 23-5 42 13 32-2 47 7l49 6-218 12-59-4-31 3-89-2 80-9Z"/>
+      <path fill="#ffb777" d="M21 25q33-13 56-6 16-12 44-7 39-20 64 0 25-6 51 7l62 3-49 6-34-4-156 5Z"/>
+    </g>
+    <g id="bolt">
+      <circle r="5.5" fill="#22213e"/><circle cx="1" cy="-1" r="3.2" fill="#aec8c2"/>
+      <path d="M-1 1 3-3" stroke="#555673" stroke-width="2"/>
+    </g>
+    <g id="joint">
+      <circle r="24" fill="#534c6a" stroke="#201d38" stroke-width="6"/>
+      <path d="M-20 1A20 20 0 0 1 19-7L7-12-6-11Z" fill="#c08d8a"/>
+      <circle r="14" fill="#211e39"/>
+      <path d="M-8-3 0-9 9-4 9 4 0 9-8 4Z" fill="#887996"/>
+    </g>
+  </defs>
+
+  <!-- A cloud sea in the last light -->
+  <path fill="url(#sky)" d="M0 0H800V450H0Z"/>
+  <circle cx="593" cy="137" r="258" fill="url(#sun)"/>
+  <circle cx="593" cy="137" r="114" fill="#fffbcc"/>
+  <path fill="#ffe48d" d="M492 188h201l-41 44-34 18-42 1-50-24z"/>
+  <path fill="#ffe797" d="m357 141 271-33-111 20-1 5zm160 16 201-29-40 16-134 16z"/>
+  <path fill="#ffdf95" opacity=".65" d="M-21 120 439 22 264 75ZM370 58 583 8l-91 27zm259 22 176-42v24zM-12 168l83-32 191-31Z"/>
+  <g opacity=".75">
+    <use href="#mesa" transform="translate(353 52) scale(.55)"/><use href="#mesa" transform="translate(33 29) scale(.4)"/>
+    <use href="#mesa" transform="translate(412 205) scale(.86)"/><use href="#mesa" transform="translate(708 -4) scale(.8)"/>
+    <use href="#cloud" transform="translate(718 88) scale(.71)"/>
+    <use href="#cloud" transform="translate(265 181) scale(.88)"/>
+    <use href="#cloud" transform="translate(531 274) scale(1.48)"/>
+    <use href="#cloud" transform="translate(199 374) scale(1.4)"/>
+    <use href="#cloud" transform="translate(469 424) scale(.88)"/>
+  </g>
+  <path fill="#854376" d="m439 38 11 2 2 3 7-8 16-5-15 7-8 10-5-5zm45 23 9 3 8-9 11-3-11 6-8 9-6-4zm-25 3 4 1 5-5 5-1-5 3-5 6z"/>
+  <!-- The far bastion -->
+  <g transform="translate(493 179)" fill="#bb586b">
+    <use href="#mesa" transform="translate(-18 22) scale(.99)"/>
+    <path d="M10 57V20l8-7 8 5v11l9-4V-4l9-12 8 5 8-7 10 12v21l7 4V6l7-9 9 9v15l11-5v9l5 1v21L50 57Z"/>
+    <path d="m13 21 7-6-1 15-6 7zm27-23 7-9-1 34-6 5zm40 9 5-7-1 15-4 3z" fill="#ff9767"/>
+    <path d="M53-10v-29" stroke="#87466c" stroke-width="2"/>
+    <path d="m53-38-18-3-16 5 9 1-12 4 17-1 20 4z"/>
+  </g>
+  <!-- Rival shelf, roots splintering into the sunset -->
+  <path fill="#292041" d="m589 241 21-9 27 1 17-13 42-1 21-29 16 3 26-37 17 14 36-18v302H688l-20-85-25-21-9-49-17 2-15-40z"/>
+  <path fill="#684161" d="m590 240 64-19 62 4 52-38 38-5-13 50-22 24-34-2-29 11-24-4-34 19-25-9Z"/>
+  <path fill="#fd855b" d="m588 241 26-11 25 1 15-12 42-1 21-30 15 3 27-39 18 14 23-13v40l-85 34-36-1-26 10-28 1-14 6z"/>
+  <path fill="#aa4c68" d="m697 218 21-29 5 11 37-47 15 15-24 35zM611 247l20 8 5 25-17-4zm49-6 22 2-10 40-4 30-14-30zm53-8 29-8-20 19-7 34zm68-31 19-6v42l-16 34-16-24Z"/>
+  <path fill="#463058" d="m648 284 27 21-4 34-11-10zm35-1 42-33-7 41-12 67-18-33zm39 36 11-45 30-15-7 72-22 64zm35 63 17-70 26-21v147z"/>
+  <path fill="#754667" d="m615 309 9-5 8 11-5 15zm12 31 7-4 4 12-3 6zm60 37 12-6 13 17-8 25z"/>
+  <path fill="#fc9463" d="m615 309 9-5-5 11zm72 68 12-6-6 23zm-50-159 10-15-3 11 12-7-15 14zm130-53-2-17 13 13 6-17 3 19z"/>
+  <!-- A coral Spire balances on the crag -->
+  <g stroke="#3d2142" stroke-width="4.6" stroke-linejoin="round">
+    <path fill="#672950" d="m692 132-25 36 5 26-28 16-5 11 45-2 13-37 20-32z"/>
+    <path fill="url(#coral)" d="m695 145-4 32-14 17-10-9-4-25 18-27z"/>
+    <path fill="#ffb34d" stroke="none" d="m665 160 16-24-4 22 7 11-15 5z"/>
+    <path fill="#e94946" d="m674 195 13 7-5 14-43 5 6-13z"/>
+    <path fill="#ffb769" stroke="none" d="m642 218 5-9 26-11 6 2z"/>
+    <path fill="#512448" d="m697 136 36-7 17 22-4 21 19 11-23 13-18-17-5-12-23-12z"/>
+    <path fill="url(#coral)" d="m707 149 23-25 25 23-8 14-28 2z"/>
+    <path fill="#ff9d58" d="m723 175 21-13 17 12 6 9-23 14-14-6z"/>
+    <path fill="#eb4244" d="m697 85 40-51-8 50 19-10-12 45-20 26-29-2-32-37z"/>
+    <path fill="#ffbd63" stroke="none" d="m698 90 35-48-13 39-13 19zm11 11 33-18-18 20-15 7z"/>
+    <path fill="url(#coral)" d="m675 109 42-13-6 46-25 4-12-18z"/>
+    <path fill="#ffc977" stroke="none" d="m680 110 29-9-12 13-15 9z"/>
+    <path fill="url(#coral)" d="m694 94 20 2-6 21-28 16-7-21z"/>
+    <path fill="#ffbb5b" d="m677 53 15 13 16-29 1 48-16 19-22 2-9-20z"/>
+    <path fill="url(#coral)" d="m660 69 20-24 17 22-2 20-15 9-23-11z"/>
+    <path fill="#ffdc83" stroke="none" d="m660 69 20-24 5 11-12 10z"/>
+    <ellipse cx="671" cy="78" rx="14" ry="14" fill="#241939"/>
+    <circle cx="669" cy="77" r="7.5" fill="#ffbc49" stroke="none"/>
+    <circle cx="668" cy="76" r="4" fill="#fffbc0" stroke="none"/>
+    <path d="m680 116-13 27-24-7-13-15 14-8 27 9z" fill="#ba2f51"/>
+    <path d="m654 114-8 30-41-5-7-18 14-11z" fill="#622b59"/>
+    <path d="m648 114-4 14-39-6 5-9zm-5 21v7l-36-5-5-8z" fill="#ff7f57" stroke="none"/>
+    <ellipse cx="606" cy="128" rx="8" ry="14" fill="#ec57d9"/>
+    <ellipse cx="605" cy="128" rx="3" ry="8" fill="#fff2e6" stroke="none"/>
+  </g>
+  <path fill="#fff1ad" d="m543 85 124-10-1 5z"/>
+  <path fill="#fff" opacity=".8" d="m793 115-78 21 59-23zm-51 26 43-14-31 16z"/>
+  <!-- Atlas. The far pauldron, elbow and charged Arc -->
+  <g stroke="#211c37" stroke-width="7" stroke-linejoin="round">
+    <path fill="#22465f" d="m287 155 13-42 78-5 62 54-24 74-49 15-51-38z"/>
+    <path fill="url(#jade)" d="m292 142 25-52 49-11 44 13 37 43-5 30-33 23-57-4z"/>
+    <path fill="#c8ffd6" stroke="none" d="m315 100 49-18 45 13 32 40-41-28z"/>
+    <path fill="#117587" stroke="none" d="m344 118 53 9 14 31 33-21-4 27-31 20-64-13z"/>
+    <path fill="url(#ceramic)" d="m374 81 33 10 36 39-4 15-12 2-32-41-33-23z"/>
+    <path fill="#18878b" d="m347 188 54-14 21-12 26 36 6 56-46 22-38-10z"/>
+    <path fill="#39d1b8" stroke="none" d="m431 181 13 19 3 35-37 24-19 1 25-30z"/>
+    <path fill="url(#shadow)" d="m406 195 30-11 49-13 21 26-9 39-38 10-33-17z"/>
+    <path fill="url(#jade)" d="m427 184 17-26 29-1 22 18-11 45-30 8-27-7z"/>
+    <path fill="#8effd2" stroke="none" d="m433 182 14-21h25l11 11-25-2z"/>
+    <path fill="#184465" d="m456 218 15-46 30 5 5 20-15 30z"/>
+    <path fill="#ff9935" d="m476 181 7-34 46-19 16 4-18 26-23 8-5 24z"/>
+    <path fill="#fff6ae" stroke="none" d="m486 151 40-19 11 2-36 18-6 23-13 3z"/>
+    <path fill="#fd9629" d="m474 199 21 1 3 15 32 14 5 13-39-4-23-19z"/>
+    <path fill="#ffdf64" stroke="none" d="m478 205 16 11 32 14 4 8-32-9-17-14z"/>
+  </g>
+  <use href="#joint" transform="translate(465 190) scale(.68)"/>
+  <circle cx="541" cy="180" r="69" fill="url(#glow)"/>
+  <path d="m515 144 37-15-14 48 32-13-49 66 12-42-27 10 24-50z" fill="#ffef60" stroke="#d05e30" stroke-width="4" stroke-linejoin="round"/>
+  <path fill="#fffbea" d="m545 134-20 51 29-10-31 51 10-38-22 6z"/>
+  <path fill="#fff6bc" d="m560 149 16-45-24 42zm3 48 27-4-19 9zm-48 12-5 29 11-31zm-7-72 2-20-9 8z"/>
+
+  <!-- Rear veil and the load-bearing frame -->
+  <g stroke="#211c37" stroke-width="8" stroke-linejoin="round">
+    <path fill="#2b8eae" d="M82 199-21 106l9-64 58-42 159 88-1 86Z"/>
+    <path fill="#8ef5ef" stroke="none" d="M-11 50 46 6l116 66-95-31-46 17-3 49Z"/>
+    <path fill="#d7ffff" stroke="none" d="m-6 48 52-42 52 34-48-17-30 21z"/>
+    <path fill="#174361" d="m41 82 53-56 127 69-28 117-94 10z"/>
+    <path fill="#2ba595" stroke="none" d="m70 59 26-28 93 53-91-27-43 17z"/>
+    <path fill="#0d697a" d="m75 83 34-18 62 26-9 17-74-3z"/>
+    <path fill="#383152" d="m249 136 102 20 59 56-18 80-32 56-37 71-74 38H50L22 341Z"/>
+    <path fill="#71607a" d="m256 320 81 7-31 44-75 15-15-17z"/>
+    <path fill="#433859" d="m305 378 42-76 30-2 19 61-40 88-86 12z"/>
+    <path fill="#1e6e82" d="m244 450 62-75 52-27 48 11 28 65-64 55Z"/>
+    <path fill="#24ad9b" stroke="none" d="m256 450 53-72 49-25 44 11-55 15-47 68z"/>
+    <path fill="#f2d4ac" d="m331 398 74-28 22 28-42 62-67 9z"/>
+    <use href="#joint" transform="translate(373 423) scale(1.23)" stroke="none"/>
+    <path d="m193 387 90-27 31-33m-107 82 84-30 37-39" fill="none"/>
+    <path fill="url(#shadow)" d="m119 234 42-119 97-13 99 27 59 75-36 91-77 54-96-25Z"/>
+    <path fill="url(#jade)" d="m189 148 96 56 20 5 79-60 27 46-21 40-85 32-72-16-46-55z"/>
+    <path fill="#8ff9d1" stroke="none" d="m193 161 90 46 22 7 79-60 16 28-77 45-64-1z"/>
+    <path fill="#15808a" stroke="none" d="m204 200 75 43 110-21-82 41-71-16z"/>
+    <path fill="url(#ceramic)" d="m180 215 92 36 37-1 96-50-7 39-49 76-47 23-64-14-37-38Z"/>
+    <path fill="#ae8890" stroke="none" d="m200 237 63 27 21 50 19 19-64-15-32-38z"/>
+    <path fill="#fff6cf" stroke="none" d="m307 254 90-44-33 51-41 20-22 35z"/>
+    <path fill="#20233e" d="m245 249 55 12 75-35-25 47-49 27-37-11z"/>
+    <path fill="#ef6739" stroke="none" d="m264 264 38 7 54-27-12 22-42 24-29-8z"/>
+    <path fill="#ffec77" stroke="none" d="m278 269 23 3 40-19-15 18-25 13z"/>
+    <path fill="#25233e" d="m191 165-31-45 39-41 106-1 54 34-4 49-54 45-56-9Z"/>
+    <path fill="#53728a" stroke="none" d="m191 153 21-61 109 19 20 26-77 32z"/>
+  </g>
+  <!-- Ivory crown, sun visor and jaw -->
+  <g stroke="#211c37" stroke-width="7.5" stroke-linejoin="round">
+    <path fill="#27243f" d="M176 82 225 42l86-6 52 31 7 48-25 50-37 28-63-24-46-15Z"/>
+    <path fill="#29546b" d="m240 126 42 8 78-20-13 48-43 24-47-13z"/>
+    <path fill="url(#jade)" d="m258 128 31 11 72-16-21 39-35 15-44-11z"/>
+    <path fill="#0e6178" stroke="none" d="m263 133 39 17 46-11-21 21-22 14-39-11z"/>
+    <path fill="#faf2c5" d="m296 136 23 2 20-6-5 23-28 14-12-9z"/>
+    <path d="m309 147 17-5m-16 13 12-4" stroke-width="4.5"/>
+    <path fill="#16182f" d="m233 96 64-23 72 8 1 32-25 16-43 8-44-13-25 9z"/>
+    <path fill="#e86a32" stroke="none" d="m269 105 84-7-10 21-37 9-22-4z"/>
+    <path fill="#ffdc5e" stroke="none" d="m277 108 78-12-14 20-38 7z"/>
+    <path fill="#fffee2" stroke="none" d="m296 109 52-11-17 13-24 5z"/>
+    <path fill="url(#ceramic)" d="m169 85 30-45 62-25 64 10 32 26 29 39-89 7-42 19-33 27-43-12z"/>
+    <path fill="#93a7af" stroke="none" d="m174 86 33-24 58-5 29 37-46 20-30 24-34-9z"/>
+    <path fill="#fff9d8" stroke="none" d="m203 43 55-23 57 9 36 27 23 29-69-13-46-18z"/>
+    <path fill="url(#jade)" d="m214 32 45-17 43 7 41 43-18 29-31 3-33-43z"/>
+    <path fill="#a1fdd4" stroke="none" d="m223 33 39-13 39 7 23 21-57-14z"/>
+    <path fill="#175975" stroke="none" d="m296 88 40-21-13 23-27 4z"/>
+    <path fill="#26304f" d="m182 87 35-16 34 15 7 42-35 27-35-16z"/>
+    <use href="#joint" transform="translate(221 110) scale(1.22)" stroke="none"/>
+    <path fill="#c1f3cf" d="m169 87 25-13 10 63-18 2-14-16z"/>
+    <path fill="#ffc267" stroke="none" d="m328 40 24 16 25 30-22-4z"/>
+    <path fill="none" stroke-width="3" d="m304 29 13 4 11 13m-40 41 6-9 14-2m38 5 13-3"/>
+  </g>
+  <ellipse cx="339" cy="109" rx="63" ry="24" fill="url(#glow)" opacity=".88"/>
+  <path fill="#fffdd5" d="m292 119 195-43-83 24-64 10z"/>
+  <path fill="#fffde5" d="m320 130 9-20-19-1 20-4 4-23 3 20 22-3-22 9z"/>
+  <!-- Leading arm, enamelled shoulder and guild seal -->
+  <g stroke="#201c38" stroke-width="8" stroke-linejoin="round">
+    <path fill="#1d2647" d="m-18 203 169-17 64 77-18 62-40 41L1 378Z"/>
+    <path fill="#147485" d="m-3 273 115-45 99 14 16 57-47 35-67 9L0 312Z"/>
+    <path d="M43 280 79 258l82 21-26 36z" fill="#423953"/>
+    <use href="#joint" transform="translate(168 292) scale(1.85)" stroke="none"/>
+    <path fill="url(#jade)" d="m-28 128 95-58 82-2 72 39 37 77-28 61-69 31-153-13-26-25Z"/>
+    <path fill="#09728a" stroke="none" d="M-8 174 84 111l122 8 43 67-33 43-58 24-121-19-45-32z"/>
+    <path fill="#144662" stroke="none" d="M-6 196 51 223l101 10 100-45-23 54-69 31L6 258Z"/>
+    <path fill="#39d6b0" d="m9 144 56-52 57 3 55 15 26 74-70 42-84-18Z"/>
+    <path fill="#28bba6" stroke="none" d="m42 151 46 19 99-39 11 52-67 37-79-16Z"/>
+    <path fill="#b0ffda" stroke="none" d="m-6 121 73-46 80-3 63 35-54-15-86 4-54 44z"/>
+    <path fill="url(#ceramic)" d="m163 85 54 26 33 64-29 13-30-59-65-32Z"/>
+    <path fill="#fdf5cd" d="m48 141 39-31 57 11 12 39-38 43-53-16Z" stroke-width="6"/>
+    <path fill="#126878" stroke="none" d="m66 146 28-22 39 8 6 24-26 31-34-11z"/>
+    <path fill="#eaffcd" stroke="none" d="m96 129 13 18 25-2-19 12 1 23-13-17-23 2 18-14z"/>
+    <path fill="#b7e1c4" stroke="none" d="m8 229 65 9-5 11-69-9z"/>
+    <path fill="#122a45" stroke="none" d="m25 230 8 1-4 11-8-1zm15 2 8 1-4 11-8-1zm15 3 7 1-4 10-7-1z"/>
+    <path fill="#134965" d="m-25 316 116-27 101 39 42 56-7 98-250 2z"/>
+    <path fill="url(#jade)" d="m-28 321 110-21 116 38 32 51-60 58-147 13-50-17z"/>
+    <path fill="#0c687c" stroke="none" d="m-8 389 89-32 100 11 19 38-41 43L0 458Z"/>
+    <path fill="#99f9d5" stroke="none" d="m-4 321 85-17 105 34-103-14-43 12z"/>
+    <path fill="url(#ceramic)" d="m-21 343 87-7 31 8-43 28-75 21z"/>
+    <path fill="#192d4e" d="m94 395 50-22 45 15-9 26-45 29-55-12z"/>
+    <path d="m115 395-9 35m30-46-10 48m29-49-11 43" stroke="#506782" stroke-width="7"/>
+    <path fill="#353253" d="m218 373 48-7 50 56 18 44-151 2 5-57z"/>
+    <path fill="#bb8591" stroke-width="5" d="m220 389 34-7 17 16-35 20zm44 54 16-29 17 12 8 25z"/>
+  </g>
+  <use href="#bolt" x="39" y="182"/><use href="#bolt" x="153" y="205"/>
+  <use href="#bolt" x="173" y="145"/><use href="#bolt" x="218" y="216"/>
+  <use href="#bolt" x="75" y="398"/><use href="#bolt" x="187" y="359"/>
+  <path fill="#fff4c5" d="m160 191 26-19-13 14zm23 2 11-10-3 6zM29 211l26-6-11 6zM40 393l39-18-21 16zM20 414l44-25-33 23z"/>
+  <!-- Wind and ion wakes spiral up to the leaping Swift -->
+  <path fill="#ff7439" d="m264 452 205-100-97 29 153-74 30 39-144 68 32-26z"/>
+  <path fill="#ffd446" d="m185 463 316-115-36 4 75-43 13 38-178 85 57-39z"/>
+  <path fill="#ffffc9" d="m304 440 231-118-65 41 54-9-124 65 58-43z"/>
+  <path fill="#fffee7" d="m197 449 211-105-74 46zm149-63 147-93-22 22zM52 462l284-97-101 40z"/>
+  <g stroke="#291f40" stroke-width="5" stroke-linejoin="round">
+    <path fill="#196679" d="m542 334-15 23-28 3-11 22 24-4 12-7 17-1 24-21z"/>
+    <path fill="#41ceae" stroke="none" d="m529 360 18-19 1 10-15 16h-15z"/>
+    <path fill="#f6fcd5" d="m497 357 13 8-18 26-13 2 4-19z"/>
+    <path fill="#216c82" d="m553 342 31-19 15 11-10 26 14 2 12 11-30 4-13-12-1-15-11 4z"/>
+    <path fill="#36dfaf" d="m566 324 27-1 7 11-5 14-20-2-15 9-9-13z"/>
+    <path fill="#f7fdd9" d="m585 356 17 4 13 13-23 2-13-10z"/>
+    <path fill="#1b8d92" d="m518 333-22-5-11-15 31-9 25-7 20 15-17 16z"/>
+    <path fill="#262141" d="m487 308 19-6 5 28-20 4-9-12z"/>
+    <path fill="#ffdd4b" stroke="none" d="m486 313 6 14-33 16 17-17-20-3z"/>
+    <path fill="#fffecc" stroke="none" d="m483 318 3 6-18 7z"/>
+    <path fill="url(#jade)" d="m515 316 39-33 29-1 21 19-29 36-30 10-23-8z"/>
+    <path fill="#eaf6d3" d="m555 314 31-23-8 22-20 19z"/>
+    <path fill="#2a2947" d="m555 283 22-22 35 7 9 14-20 18-21-1z"/>
+    <path fill="#74ffda" stroke="none" d="m580 282 32-6-12 13-15 2z"/>
+    <path fill="url(#jade)" d="m526 264 44-11 28-2 32 15-21 4-36 8-14 13z"/>
+    <path fill="#adffcd" stroke="none" d="m533 264 58-10 25 9-40-2-27 8z"/>
+    <path fill="#11a59b" d="m528 287-48-22 58 1 23 15-9 11z"/>
+    <path fill="#f8f8d3" stroke="none" d="m496 269 40 2 15 11z"/>
+    <path fill="#157885" d="m528 304 17 9-4 11 19 1 1 16-32 4-10-13z"/>
+    <path fill="#39d8ae" d="m506 289 32-9 23 12-21 23-41 1 21-15z"/>
+    <path fill="#9cffe3" stroke="none" d="m513 289 25-6 16 9-20-2-10 6z"/>
+    <path fill="#e6fbcd" stroke="none" d="m511 313 24-15 14 2-12 12z"/>
+    <path fill="#292041" d="m583 311 15-18 20 5 6 11-11 9-15-5-14 13-8-4z"/>
+    <path fill="#f5b54e" d="m609 306 1-12 26-10-6 13-11 4 2 11 14 5-14 6-10-8z"/>
+  </g>
+  <path fill="#fff07b" d="m625 315 7-15 19-13-9 12 11-1-17 15 5-10z"/>
+  <path fill="#d0fffe" d="m591 286 73-22-23 10z"/>
+  <path fill="#322346" d="m598 455 83-33-9-15 49-21 15-22 27-5 17-29 29-9v134z"/>
+  <path fill="#774165" d="m688 450 50-45 22 14 40-58v55l-20 36zm-50-7 49-23 51-43-7 25z"/>
+  <path fill="#fa8956" d="m680 418 17-16 20-13 18-28 28-6 17-28 22-10v14l-31 23-2 16-29-1-15 20z"/>
+  <path fill="#ffce5e" d="m753 355 20-37-2 20 17-37-5 39zM7 417l88-32-68 31zm172-84 73-27-51 28zm329 92 48-29-26 23zm120-43 22-15-6 11zM27 77 58 53 45 74Z"/>
+  <path fill="#fffcc2" d="m269 333 19-11-6 10zm25-38 17-16-7 16zm57 34 22-17-9 13zm-235 12 43-14-23 13zm246 91 64-32-21 17zm208-26 25-8-11 9zm147-87 25-14-10 12zm-83-223 25-18-11 14Z"/>
+</svg>

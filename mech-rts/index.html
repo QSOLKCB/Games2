@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#241b39">
+<title>Iron Citadel · The Long Peal</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <svg viewBox="0 0 64 58" class="crest" aria-hidden="true"><path fill="#7ce4c4" d="M0 3l21 10 11 21 11-21L64 3l-9 22-23 29L9 25z"/><path fill="#ffca77" d="M32 1l7 11-7 12-7-12zM0 22l24 31-17-12zM64 22L40 53l17-12z"/></svg>
+  <div><h1>Iron Citadel</h1><span class="subtitle">The Long Peal</span></div>
+  <nav>
+    <button id="sound" aria-pressed="false">♫ Sound</button>
+    <button id="help">Guide</button>
+    <a href="../">Cabinet ↗</a>
+  </nav>
+</header>
+<section id="stage">
+  <div id="arena">
+    <div id="staff">
+      <span class="jade">Jade <strong id="us">0</strong></span>
+      <div><b id="island"></b><span id="beat"></span></div>
+      <span class="coral"><strong id="them">0</strong> Coral</span>
+      <div class="bar"><div id="ring"></div></div>
+    </div>
+    <div class="viewport">
+      <canvas id="board" width="1140" height="630" tabindex="0" aria-label="Sky island. Arrow keys move the cursor. Enter selects a machine or confirms a destination."></canvas>
+      <div id="pause-panel" hidden><strong>Flight suspended</strong><button id="resume">Resume</button></div>
+    </div>
+    <div id="orders"><span id="message" role="status"></span><span id="time"></span></div>
+    <div class="strip">
+      <div id="transport">
+        <button id="pause">Pause</button><button id="speed" aria-label="Change speed">1×</button>
+        <button id="restart">Restart</button><button id="back">Islands</button>
+      </div>
+      <span id="offline">Checking offline</span>
+    </div>
+  </div>
+  <aside>
+    <section id="brief">
+      <div class="label">Island chart <span id="progress"></span></div>
+      <div class="banner"><canvas id="portrait" width="300" height="144" aria-hidden="true"></canvas></div>
+      <h2 id="title"></h2>
+      <p id="story"></p>
+      <label>Island<select id="stage-choice"></select></label>
+      <label>Journey<select id="mode"><option value="campaign">Campaign</option><option value="skirmish">Skirmish</option></select></label>
+      <div id="options" hidden>
+        <label>Rival<select id="style"><option value="weaver">Weaver</option><option value="lancer">Lancer</option><option value="warden">Warden</option></select></label>
+        <label>Glass<select id="stock"><option>120</option><option selected>180</option><option>260</option></select></label>
+      </div>
+      <div id="launch"><button id="advance" class="primary" hidden>Next</button><button id="start" class="primary">Launch</button></div>
+    </section>
+    <p id="objective"></p>
+    <section id="controls" hidden>
+      <div class="line"><strong id="glass"></strong><strong id="pop"></strong></div>
+      <div class="label">Squad <button id="clear" aria-label="Clear selection">×</button></div>
+      <div id="roster"></div>
+      <div class="line thirds"><button id="rally">All</button><button id="march">March</button><button id="rush">Rush</button></div>
+      <div class="line thirds"><button id="hold">Hold</button><button id="vent">Vent 15</button><button id="assign">Assign</button></div>
+      <div class="line"><button id="wing0">Wing 1</button><button id="wing1">Wing 2</button></div>
+      <div class="label">Citadel</div>
+      <div class="line" id="structures"></div>
+      <div class="label">Workshop <button id="factory">Keep</button></div>
+      <div id="designer">
+        <canvas id="model" width="90" height="92" aria-label="Machine design"></canvas>
+        <div><button id="frame"></button><button id="kit"></button><button id="mod"></button></div>
+      </div>
+      <small id="stats"></small>
+      <div class="line"><button id="train" class="primary">Assemble</button><button id="refit">Refit</button></div>
+      <div class="line"><small id="job"></small><button id="cancel">Undo job</button></div>
+    </section>
+  </aside>
+</section>
+<footer><span>Arrows + Enter to command · A selects all · P pauses</span><span>01 &nbsp; / &nbsp; THE BELL FLEET</span></footer>
+</main>
+<dialog id="guide">
+<form method="dialog"><button>Close</button></form>
+<h2>Flight manual</h2>
+<p>You conduct the jade machines. Select <b>All</b>, then <b>March</b> and tap a gold bell. At each ring the side with more active machines in its marked square wins a note. Ties earn nothing. Protect your Keep. Win before the island sinks.</p>
+<p>Moving lights change every two rings. Harmony adds a bonus note for holding at least two bells. In a breach, reach the note target to lower the rival shield, then march on its Keep. A fallen Keep ends any match. A simultaneous fall loses the island.</p>
+<h3>Command</h3>
+<p>Tap a machine or drag a box. Repeated taps cycle shared positions. Shift adds to a selection. Tap open ground to march or right-click a destination. March fights on the move. Rush saves fire until arrival. Hold stops movement. Select machines, press Assign and choose a wing to save a group. Tap the wing again to recall it.</p>
+<p>Orange bars show heat. At 100 heat a machine locks for 2.2 seconds and cannot score. Mint moss speeds cooling. Marked tide lanes add 55 heat after the bell. Vent clears all selected machines for 15 glass, with a nine-second recovery.</p>
+<h3>Construction</h3>
+<p>Pick a structure and tap a highlighted site within four cells of your linked network. Your Keep provides two glass per second. Each Tap on a violet vent adds three. Bays assemble twice as fast. Prisms defend and Aegis repairs. A broken link pauses work until restored.</p>
+<h3>Workshop</h3>
+<p>Tap the workshop name to cycle production sites. Cycle the three design buttons to choose a frame, tool and module. Swift moves fast, Atlas is armoured, Spire has extra reach. Arc fires quickly, Beam reaches farther, Mend restores allies. Veil adds a shield, Jets speed travel and Sink sheds heat.</p>
+<p>Assemble pays upfront. Undo job refunds unused work on the last order. Refit one machine within two cells of a linked Keep or Bay, using its original frame and a new tool or module.</p>
+<h3>Shortcuts</h3>
+<p>A selects all. M / E / H march, rush and hold. 1 / 2 recall wings, Shift saves. V vents. T / B / S / D place a Tap, Bay, Prism or Aegis. Z / C / N cycle the design. W changes workshop. Q assembles, U refits and X cancels a job. Esc clears. F changes speed, P pauses and R restarts.</p>
+<p>Standard pad uses the stick or D-pad to aim, A to confirm, X to select all, B to clear, Start to pause and Y to restart. Bumpers choose a button, right trigger activates it, left trigger changes speed and Select vents. Release controls after an interruption.</p>
+</dialog>
+</body>
+</html>

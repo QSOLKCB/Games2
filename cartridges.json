@@ -276,6 +276,18 @@
       "artwork": "cabinet/assets/combined-arms-rts.svg",
       "releaseLabel": "COMBINED_ARMS_RTS-001 · Playable preview",
       "order": 46
+    },
+    {
+      "slug": "mech-rts",
+      "title": "Iron Citadel",
+      "subtitle": "The Long Peal",
+      "description": "Lead the jade machines across ten sky islands. Tap crystal vents, extend your Keep and refit your squad before each bell rings. Hold the gold squares to earn notes while heat tides sweep the bridges.",
+      "genre": "Mech RTS",
+      "status": "playable",
+      "directory": "mech-rts",
+      "artwork": "cabinet/assets/mech-rts.svg",
+      "releaseLabel": "MECH_RTS-001 · Playable preview",
+      "order": 47
     }
   ]
 }

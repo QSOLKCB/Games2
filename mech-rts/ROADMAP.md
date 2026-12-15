@@ -1,38 +1,19 @@
-# Iron Citadel (working title) — roadmap
+# Iron Citadel roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The [original mech RTS proposal](../docs/GAME_IDEAS.md) opens the Tactical Systems batch after [Frontline Works #37](https://github.com/QSOLKCB/Games2/pull/37). Accepted main `33d984cb6fae6e02ba3887df63734836d92b2a53` matched the previous reviewed tree. [Schedule](../docs/IMPLEMENTATION_FIRST.md) · [Play guide](README.md) · [Policy](AGENTS.md)
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Status | Evidence and remaining work |
+| --- | --- | --- |
+| MECH_RTS-001 · Implementation | Candidate | [PR](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+MECH_RTS-001), [tests and package](docs/QUALIFICATION.md), [provenance](PROVENANCE.md), Omega gate below |
+| MECH_RTS-002 · Polish | Deferred until collection implementation finishes | Separate reviewed PR for balance, presentation, onboarding, mobile interaction, accessibility, audio and performance |
+| Initial release review | Pending owner approval | Both passes merged, qualifying CI and deployed play, final limitations, human owner playthrough from the cabinet, explicit approval |
 
-**Inspiration reference:** Mech RTS with base-building. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Implementation gate
 
-## Implementation → Polish → Release Review
+Ten floating islands combine frame design, heat and cooling, formation controls, linked production, real-time bell scoring and two shield breaches. Skirmish supports three opening budgets and three rival policies. The campaign stores completed islands.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | MECH_RTS-001 | **Proposed backlog; not started** | One economy loop, mech squads and a defended base. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | MECH_RTS-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+The owner authorises the implementation merge only for one game and its integration after automated tests, packaged play, offline and package verification, all retained packages unchanged, recorded results and limitations, resolved substantive findings and green exact-head CI. Check the current main base, head identity, mergeability, protections and required approvals again. Confirm the merged tree, automatic main workflow and deployed preview.
 
-## Design and engineering scope
+## Later review
 
-An original combined arms and mech construction strategy game.
-
-Provisional engine candidates: **navigation, tactics, sensing, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+Observe how players discover heat lock, changing bell locations and shield objectives. Measure small-screen accuracy, stack selection and the cost of simultaneous machine movement on physical devices. Test the sound mix with human listeners. Check skirmish openings and whether the long-range loadouts dominate. Recheck package recovery, inputs and the whole cabinet after any changes. Keep dedicated polish and initial release decisions outside this expedition.

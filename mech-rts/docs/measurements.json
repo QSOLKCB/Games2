@@ -1,0 +1,1743 @@
+{
+  "implementation": "12dbb42b6c68bbcc2f21600c4b76b4f505de6341",
+  "package": {
+    "slug": "mech-rts",
+    "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+    "manifestSHA256": "bab2477ebd7b2d657c9c7b0a36d74e2ddb6424fe6e59d370a9bbe0fe29d4f978",
+    "packageSHA256": "ec61f01b6a475f8bd36470cfdd075e3628d542197f7aaedc698dc79154a6f9fb",
+    "files": 23
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "rate": 10,
+      "limits": {
+        "frames": 12,
+        "bases": 10,
+        "queue": 3,
+        "fx": 80,
+        "glass": 999
+      },
+      "battles": {
+        "matches": [
+          {
+            "island": "Dawn Anvil",
+            "style": "weaver",
+            "launch": 440,
+            "phase": "lost",
+            "ticks": 540,
+            "samples": 126,
+            "exchanges": 29,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Dawn Anvil",
+            "style": "lancer",
+            "launch": 440,
+            "phase": "lost",
+            "ticks": 540,
+            "samples": 109,
+            "exchanges": 17,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ribbon Pass",
+            "style": "weaver",
+            "launch": 500,
+            "phase": "lost",
+            "ticks": 720,
+            "samples": 141,
+            "exchanges": 9,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ribbon Pass",
+            "style": "lancer",
+            "launch": 500,
+            "phase": "lost",
+            "ticks": 720,
+            "samples": 162,
+            "exchanges": 11,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 9,
+              "glass": 136
+            }
+          },
+          {
+            "island": "The Long Choir",
+            "style": "weaver",
+            "launch": 362,
+            "phase": "lost",
+            "ticks": 480,
+            "samples": 33,
+            "exchanges": 5,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 10,
+              "glass": 136
+            }
+          },
+          {
+            "island": "The Long Choir",
+            "style": "lancer",
+            "launch": 362,
+            "phase": "lost",
+            "ticks": 960,
+            "samples": 26,
+            "exchanges": 10,
+            "peaks": {
+              "live": 18,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 12,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Clapper Gate",
+            "style": "weaver",
+            "launch": 380,
+            "phase": "lost",
+            "ticks": 1910,
+            "samples": 42,
+            "exchanges": 7,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 346
+            }
+          },
+          {
+            "island": "Clapper Gate",
+            "style": "lancer",
+            "launch": 380,
+            "phase": "lost",
+            "ticks": 600,
+            "samples": 48,
+            "exchanges": 12,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 14,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ember Stair",
+            "style": "weaver",
+            "launch": 495,
+            "phase": "won",
+            "ticks": 1360,
+            "samples": 119,
+            "exchanges": 24,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 10,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ember Stair",
+            "style": "lancer",
+            "launch": 495,
+            "phase": "lost",
+            "ticks": 800,
+            "samples": 106,
+            "exchanges": 15,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Vesper Split",
+            "style": "weaver",
+            "launch": 430,
+            "phase": "lost",
+            "ticks": 480,
+            "samples": 132,
+            "exchanges": 29,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 9,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Vesper Split",
+            "style": "lancer",
+            "launch": 430,
+            "phase": "won",
+            "ticks": 1760,
+            "samples": 165,
+            "exchanges": 30,
+            "peaks": {
+              "live": 22,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 11,
+              "glass": 329
+            }
+          },
+          {
+            "island": "Still Kiln",
+            "style": "weaver",
+            "launch": 570,
+            "phase": "lost",
+            "ticks": 770,
+            "samples": 279,
+            "exchanges": 33,
+            "peaks": {
+              "live": 23,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 15,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Still Kiln",
+            "style": "lancer",
+            "launch": 570,
+            "phase": "lost",
+            "ticks": 770,
+            "samples": 284,
+            "exchanges": 38,
+            "peaks": {
+              "live": 23,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 14,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Coral Crown",
+            "style": "weaver",
+            "launch": 425,
+            "phase": "lost",
+            "ticks": 2390,
+            "samples": 94,
+            "exchanges": 17,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Coral Crown",
+            "style": "lancer",
+            "launch": 425,
+            "phase": "lost",
+            "ticks": 830,
+            "samples": 87,
+            "exchanges": 19,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 10,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Ninefold Sky",
+            "style": "weaver",
+            "launch": 510,
+            "phase": "won",
+            "ticks": 1400,
+            "samples": 105,
+            "exchanges": 15,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Ninefold Sky",
+            "style": "lancer",
+            "launch": 510,
+            "phase": "lost",
+            "ticks": 910,
+            "samples": 192,
+            "exchanges": 25,
+            "peaks": {
+              "live": 22,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 11,
+              "glass": 171
+            }
+          },
+          {
+            "island": "The Last Peal",
+            "style": "weaver",
+            "launch": 445,
+            "phase": "lost",
+            "ticks": 490,
+            "samples": 155,
+            "exchanges": 19,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 12,
+              "glass": 171
+            }
+          },
+          {
+            "island": "The Last Peal",
+            "style": "lancer",
+            "launch": 445,
+            "phase": "lost",
+            "ticks": 1120,
+            "samples": 113,
+            "exchanges": 21,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          }
+        ],
+        "stock": 260,
+        "minimumLive": 18,
+        "stepMs": {
+          "samples": 2518,
+          "p50": 0.006049999999987676,
+          "p95": 0.01859999999999218,
+          "p99": 0.06043999999999983,
+          "max": 0.39476099999995995
+        },
+        "exchangeStepMs": {
+          "samples": 385,
+          "p50": 0.006439999999997781,
+          "p95": 0.025430000000000064,
+          "p99": 0.11770999999998821,
+          "max": 0.30628999999999706
+        },
+        "wallMs": 257.205327,
+        "processBytes": {
+          "before": {
+            "rss": 52371456,
+            "heapUsed": 5131096
+          },
+          "sampledPeak": {
+            "rss": 72736768,
+            "heapUsed": 8914144
+          },
+          "after": {
+            "rss": 65900544,
+            "heapUsed": 7175312
+          },
+          "samplePeriodTicks": 50
+        }
+      },
+      "stability": {
+        "cycles": 1000,
+        "seed": 6409633,
+        "campaign": 500,
+        "skirmish": 500,
+        "won": 411,
+        "lost": 589,
+        "ticksPerPass": 790771,
+        "matchedReplays": 1000,
+        "checkpoints": 10490,
+        "accepted": {
+          "select": 1000,
+          "assign": 24235,
+          "train": 12946,
+          "cancel": 2820,
+          "build": 1641,
+          "march": 18614,
+          "hold": 2751,
+          "rush": 4621,
+          "vent": 1568,
+          "refit": 499
+        },
+        "refused": 18650,
+        "peaks": {
+          "live": 14,
+          "reservedPerSide": 12,
+          "basesPerSide": 7,
+          "queue": 3,
+          "fx": 13,
+          "glass": 551
+        },
+        "traceSHA256": "d3f7279853df76f897a3489daca15ec4b7db3b5ba1f6c273bba077d3824c4dc1",
+        "wallMs": 6122.285126,
+        "processBytes": {
+          "before": {
+            "rss": 65900544,
+            "heapUsed": 7179016
+          },
+          "sampledPeak": {
+            "rss": 103424000,
+            "heapUsed": 27794736
+          },
+          "after": {
+            "rss": 103424000,
+            "heapUsed": 12870592
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 102044
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "rate": 10,
+      "limits": {
+        "frames": 12,
+        "bases": 10,
+        "queue": 3,
+        "fx": 80,
+        "glass": 999
+      },
+      "battles": {
+        "matches": [
+          {
+            "island": "Dawn Anvil",
+            "style": "weaver",
+            "launch": 440,
+            "phase": "lost",
+            "ticks": 540,
+            "samples": 126,
+            "exchanges": 29,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Dawn Anvil",
+            "style": "lancer",
+            "launch": 440,
+            "phase": "lost",
+            "ticks": 540,
+            "samples": 109,
+            "exchanges": 17,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ribbon Pass",
+            "style": "weaver",
+            "launch": 500,
+            "phase": "lost",
+            "ticks": 720,
+            "samples": 141,
+            "exchanges": 9,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ribbon Pass",
+            "style": "lancer",
+            "launch": 500,
+            "phase": "lost",
+            "ticks": 720,
+            "samples": 162,
+            "exchanges": 11,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 9,
+              "glass": 136
+            }
+          },
+          {
+            "island": "The Long Choir",
+            "style": "weaver",
+            "launch": 362,
+            "phase": "lost",
+            "ticks": 480,
+            "samples": 33,
+            "exchanges": 5,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 10,
+              "glass": 136
+            }
+          },
+          {
+            "island": "The Long Choir",
+            "style": "lancer",
+            "launch": 362,
+            "phase": "lost",
+            "ticks": 960,
+            "samples": 26,
+            "exchanges": 10,
+            "peaks": {
+              "live": 18,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 12,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Clapper Gate",
+            "style": "weaver",
+            "launch": 380,
+            "phase": "lost",
+            "ticks": 1910,
+            "samples": 42,
+            "exchanges": 7,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 346
+            }
+          },
+          {
+            "island": "Clapper Gate",
+            "style": "lancer",
+            "launch": 380,
+            "phase": "lost",
+            "ticks": 600,
+            "samples": 48,
+            "exchanges": 12,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 14,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ember Stair",
+            "style": "weaver",
+            "launch": 495,
+            "phase": "won",
+            "ticks": 1360,
+            "samples": 119,
+            "exchanges": 24,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 10,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Ember Stair",
+            "style": "lancer",
+            "launch": 495,
+            "phase": "lost",
+            "ticks": 800,
+            "samples": 106,
+            "exchanges": 15,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 11,
+              "basesPerSide": 4,
+              "queue": 2,
+              "fx": 11,
+              "glass": 136
+            }
+          },
+          {
+            "island": "Vesper Split",
+            "style": "weaver",
+            "launch": 430,
+            "phase": "lost",
+            "ticks": 480,
+            "samples": 132,
+            "exchanges": 29,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 9,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Vesper Split",
+            "style": "lancer",
+            "launch": 430,
+            "phase": "won",
+            "ticks": 1760,
+            "samples": 165,
+            "exchanges": 30,
+            "peaks": {
+              "live": 22,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 11,
+              "glass": 329
+            }
+          },
+          {
+            "island": "Still Kiln",
+            "style": "weaver",
+            "launch": 570,
+            "phase": "lost",
+            "ticks": 770,
+            "samples": 279,
+            "exchanges": 33,
+            "peaks": {
+              "live": 23,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 15,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Still Kiln",
+            "style": "lancer",
+            "launch": 570,
+            "phase": "lost",
+            "ticks": 770,
+            "samples": 284,
+            "exchanges": 38,
+            "peaks": {
+              "live": 23,
+              "reservedPerSide": 12,
+              "basesPerSide": 5,
+              "queue": 2,
+              "fx": 14,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Coral Crown",
+            "style": "weaver",
+            "launch": 425,
+            "phase": "lost",
+            "ticks": 2390,
+            "samples": 94,
+            "exchanges": 17,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Coral Crown",
+            "style": "lancer",
+            "launch": 425,
+            "phase": "lost",
+            "ticks": 830,
+            "samples": 87,
+            "exchanges": 19,
+            "peaks": {
+              "live": 19,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 10,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Ninefold Sky",
+            "style": "weaver",
+            "launch": 510,
+            "phase": "won",
+            "ticks": 1400,
+            "samples": 105,
+            "exchanges": 15,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          },
+          {
+            "island": "Ninefold Sky",
+            "style": "lancer",
+            "launch": 510,
+            "phase": "lost",
+            "ticks": 910,
+            "samples": 192,
+            "exchanges": 25,
+            "peaks": {
+              "live": 22,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 11,
+              "glass": 171
+            }
+          },
+          {
+            "island": "The Last Peal",
+            "style": "weaver",
+            "launch": 445,
+            "phase": "lost",
+            "ticks": 490,
+            "samples": 155,
+            "exchanges": 19,
+            "peaks": {
+              "live": 21,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 12,
+              "glass": 171
+            }
+          },
+          {
+            "island": "The Last Peal",
+            "style": "lancer",
+            "launch": 445,
+            "phase": "lost",
+            "ticks": 1120,
+            "samples": 113,
+            "exchanges": 21,
+            "peaks": {
+              "live": 20,
+              "reservedPerSide": 12,
+              "basesPerSide": 6,
+              "queue": 2,
+              "fx": 13,
+              "glass": 171
+            }
+          }
+        ],
+        "stock": 260,
+        "minimumLive": 18,
+        "stepMs": {
+          "samples": 2518,
+          "p50": 0.005660000000005994,
+          "p95": 0.01821999999999946,
+          "p99": 0.054020000000008395,
+          "max": 0.13823000000000008
+        },
+        "exchangeStepMs": {
+          "samples": 385,
+          "p50": 0.006249999999994316,
+          "p95": 0.01856100000000538,
+          "p99": 0.05456000000000927,
+          "max": 0.12655000000000172
+        },
+        "wallMs": 242.96034400000002,
+        "processBytes": {
+          "before": {
+            "rss": 38969344,
+            "heapUsed": 1618944
+          },
+          "sampledPeak": {
+            "rss": 76226560,
+            "heapUsed": 8614912
+          },
+          "after": {
+            "rss": 76488704,
+            "heapUsed": 2708639
+          },
+          "samplePeriodTicks": 50
+        }
+      },
+      "stability": {
+        "cycles": 1000,
+        "seed": 6409633,
+        "campaign": 500,
+        "skirmish": 500,
+        "won": 411,
+        "lost": 589,
+        "ticksPerPass": 790771,
+        "matchedReplays": 1000,
+        "checkpoints": 10490,
+        "accepted": {
+          "select": 1000,
+          "assign": 24235,
+          "train": 12946,
+          "cancel": 2820,
+          "build": 1641,
+          "march": 18614,
+          "hold": 2751,
+          "rush": 4621,
+          "vent": 1568,
+          "refit": 499
+        },
+        "refused": 18650,
+        "peaks": {
+          "live": 14,
+          "reservedPerSide": 12,
+          "basesPerSide": 7,
+          "queue": 3,
+          "fx": 13,
+          "glass": 551
+        },
+        "traceSHA256": "d3f7279853df76f897a3489daca15ec4b7db3b5ba1f6c273bba077d3824c4dc1",
+        "wallMs": 8752.427184,
+        "processBytes": {
+          "before": {
+            "rss": 76488704,
+            "heapUsed": 2708639
+          },
+          "sampledPeak": {
+            "rss": 100917248,
+            "heapUsed": 16726851
+          },
+          "after": {
+            "rss": 89726976,
+            "heapUsed": 8207812
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 98552
+    }
+  ],
+  "campaign": [
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "mode": "campaign",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 1,
+      "phase": "won",
+      "tick": 540,
+      "orders": 15,
+      "notes": 6,
+      "glass": 36,
+      "spent": 558,
+      "kills": 6,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 2,
+      "phase": "won",
+      "tick": 810,
+      "orders": 24,
+      "notes": 8,
+      "glass": 51,
+      "spent": 759,
+      "kills": 10,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 3,
+      "phase": "won",
+      "tick": 1040,
+      "orders": 29,
+      "notes": 12,
+      "glass": 46,
+      "spent": 948,
+      "kills": 13,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 4,
+      "phase": "won",
+      "tick": 587,
+      "orders": 23,
+      "notes": 5,
+      "glass": 23,
+      "spent": 603,
+      "kills": 10,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 5,
+      "phase": "won",
+      "tick": 800,
+      "orders": 26,
+      "notes": 10,
+      "glass": 69,
+      "spent": 733,
+      "kills": 14,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 6,
+      "phase": "won",
+      "tick": 1440,
+      "orders": 27,
+      "notes": 18,
+      "glass": 443,
+      "spent": 880,
+      "kills": 22,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 7,
+      "phase": "won",
+      "tick": 840,
+      "orders": 22,
+      "notes": 11,
+      "glass": 67,
+      "spent": 776,
+      "kills": 15,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 8,
+      "phase": "won",
+      "tick": 868,
+      "orders": 25,
+      "notes": 9,
+      "glass": 87,
+      "spent": 772,
+      "kills": 17,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 9,
+      "phase": "won",
+      "tick": 1260,
+      "orders": 39,
+      "notes": 12,
+      "glass": 98,
+      "spent": 1081,
+      "kills": 21,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "keyboard/mouse",
+      "stage": 10,
+      "phase": "won",
+      "tick": 1260,
+      "orders": 36,
+      "notes": 23,
+      "glass": 61,
+      "spent": 1118,
+      "kills": 23,
+      "rival": 7
+    },
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "viewport": {
+        "width": 1280,
+        "height": 850
+      },
+      "offlineWins": 10,
+      "idleLossAt": 490,
+      "restarted": true
+    }
+  ],
+  "touch": [
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "mode": "touch",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 1,
+      "phase": "won",
+      "tick": 540,
+      "orders": 15,
+      "notes": 6,
+      "glass": 36,
+      "spent": 558,
+      "kills": 6,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 2,
+      "phase": "won",
+      "tick": 810,
+      "orders": 24,
+      "notes": 8,
+      "glass": 51,
+      "spent": 759,
+      "kills": 10,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 3,
+      "phase": "won",
+      "tick": 1040,
+      "orders": 29,
+      "notes": 12,
+      "glass": 46,
+      "spent": 948,
+      "kills": 13,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 4,
+      "phase": "won",
+      "tick": 587,
+      "orders": 23,
+      "notes": 5,
+      "glass": 23,
+      "spent": 603,
+      "kills": 10,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 5,
+      "phase": "won",
+      "tick": 800,
+      "orders": 26,
+      "notes": 10,
+      "glass": 69,
+      "spent": 733,
+      "kills": 14,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 6,
+      "phase": "won",
+      "tick": 1440,
+      "orders": 27,
+      "notes": 18,
+      "glass": 443,
+      "spent": 880,
+      "kills": 22,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 7,
+      "phase": "won",
+      "tick": 840,
+      "orders": 22,
+      "notes": 11,
+      "glass": 67,
+      "spent": 776,
+      "kills": 15,
+      "rival": 0
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 8,
+      "phase": "won",
+      "tick": 868,
+      "orders": 25,
+      "notes": 9,
+      "glass": 87,
+      "spent": 772,
+      "kills": 17,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 9,
+      "phase": "won",
+      "tick": 1260,
+      "orders": 39,
+      "notes": 12,
+      "glass": 98,
+      "spent": 1081,
+      "kills": 21,
+      "rival": 2
+    },
+    {
+      "game": "Iron Citadel",
+      "offline": true,
+      "input": "touch",
+      "stage": 10,
+      "phase": "won",
+      "tick": 1260,
+      "orders": 36,
+      "notes": 23,
+      "glass": 61,
+      "spent": 1118,
+      "kills": 23,
+      "rival": 7
+    },
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "events": {
+        "touch": 933,
+        "other": 0,
+        "keyboard": 0
+      },
+      "offlineWins": 10,
+      "idleLossAt": 490,
+      "restarted": true
+    }
+  ],
+  "skirmish": [
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "browser": "156.0.8078.4",
+      "style": "weaver",
+      "stock": 180,
+      "phase": "lost",
+      "tick": 810,
+      "orders": 21,
+      "notes": [
+        0,
+        6
+      ],
+      "progress": null,
+      "heap": {
+        "period": 30,
+        "samples": 27,
+        "peak": 8375648,
+        "last": 4660100
+      }
+    },
+    {
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "browser": "156.0.8078.4",
+      "style": "warden",
+      "stock": 180,
+      "phase": "won",
+      "tick": 810,
+      "orders": 21,
+      "notes": [
+        6,
+        1
+      ],
+      "progress": null,
+      "heap": {
+        "period": 30,
+        "samples": 27,
+        "peak": 7497148,
+        "last": 4936360
+      }
+    }
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "bd2089379a4cff9791332fb8fa96640cc3cb1001ad206f0a620a3be48d04bfbf",
+    "candidate": "9b21e1b6cf363670ccc480a1cd0458fad4ec571bce63cd0046614e9730e6da49",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "result": "PASS"
+  },
+  "audio": {
+    "chromium": "156.0.8078.4",
+    "result": {
+      "firstMission": {
+        "triggerMs": 112.80000001192093,
+        "peak": 0.07666267454624176,
+        "state": "running"
+      },
+      "lastMission": {
+        "triggerMs": 66.90000000596046,
+        "peak": 0.0725058764219284,
+        "state": "running"
+      },
+      "commands": {
+        "triggerMs": 16.099999994039536,
+        "peak": 0.08144500851631165,
+        "state": "running"
+      },
+      "pause": {
+        "triggerMs": 0,
+        "peak": 0,
+        "state": "running"
+      },
+      "result": {
+        "triggerMs": 9.700000017881393,
+        "peak": 0.05573272705078125,
+        "state": "running"
+      },
+      "mute": {
+        "triggerMs": 0,
+        "peak": 0,
+        "state": "running"
+      },
+      "sampleRate": 48000
+    },
+    "errors": []
+  },
+  "devices": [
+    "Start 2026-12-15T12:33:56.184Z 156.0.8078.4 \"225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3\"",
+    "Iron Citadel keyboard, mouse, touch, pad, interruption, audio and 16 viewports passed",
+    "PASS 2026-12-15T12:34:02.489Z 6.304498324s"
+  ],
+  "controller": {
+    "emulated": "standard",
+    "inputs": {
+      "pointer": 0,
+      "keyboard": 0
+    },
+    "pressed": [
+      0,
+      2,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      0,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      7,
+      5,
+      5,
+      7,
+      7,
+      5,
+      7,
+      7,
+      6,
+      6,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      7,
+      0,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      7,
+      0,
+      0
+    ],
+    "commands": [
+      {
+        "name": "first march",
+        "phase": "playing",
+        "stage": "0",
+        "tick": "3",
+        "speed": "1",
+        "selected": "2",
+        "glass": "180",
+        "notes": "0",
+        "rival": "0",
+        "units": "2",
+        "queue": "0",
+        "workshop": "1",
+        "beat": "0",
+        "hp": "860",
+        "bases": "1",
+        "heat": "0",
+        "ready": "true",
+        "online": false
+      },
+      {
+        "name": "two Atlas frames",
+        "phase": "playing",
+        "stage": "0",
+        "tick": "12",
+        "speed": "1",
+        "selected": "2",
+        "glass": "22",
+        "notes": "0",
+        "rival": "0",
+        "units": "2",
+        "queue": "2",
+        "workshop": "1",
+        "beat": "0",
+        "hp": "860",
+        "bases": "1",
+        "heat": "0",
+        "ready": "true",
+        "online": false
+      },
+      {
+        "name": "rally and march",
+        "phase": "playing",
+        "stage": "0",
+        "tick": "109",
+        "speed": "4",
+        "selected": "3",
+        "glass": "40",
+        "notes": "1",
+        "rival": "0",
+        "units": "3",
+        "queue": "1",
+        "workshop": "1",
+        "beat": "1",
+        "hp": "860",
+        "bases": "1",
+        "heat": "0",
+        "ready": "true",
+        "online": false
+      },
+      {
+        "name": "rally and march",
+        "phase": "playing",
+        "stage": "0",
+        "tick": "202",
+        "speed": "4",
+        "selected": "4",
+        "glass": "60",
+        "notes": "2",
+        "rival": "0",
+        "units": "4",
+        "queue": "0",
+        "workshop": "1",
+        "beat": "2",
+        "hp": "860",
+        "bases": "1",
+        "heat": "157",
+        "ready": "true",
+        "online": false
+      }
+    ],
+    "win": {
+      "phase": "won",
+      "stage": "0",
+      "tick": "540",
+      "speed": "4",
+      "selected": "2",
+      "glass": "128",
+      "notes": "6",
+      "rival": "0",
+      "units": "2",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "6",
+      "hp": "860",
+      "bases": "1",
+      "heat": "78",
+      "ready": "true",
+      "online": false
+    },
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "tick": "0",
+      "speed": "1",
+      "selected": "0",
+      "glass": "180",
+      "notes": "0",
+      "rival": "0",
+      "units": "2",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "0",
+      "hp": "860",
+      "bases": "1",
+      "heat": "0",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "cache": {
+    "entries": 22,
+    "corruptHash": "12fd3ad631c480915796ad717307c7c69c6144e479a72913432e3a15041544d0",
+    "misses": [
+      {
+        "path": "src/maps.js",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      },
+      {
+        "path": "style.css",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      }
+    ],
+    "restored": [
+      {
+        "path": "src/maps.js",
+        "cached": "adecbbe0ae61ec901fcdfd5a270c0a19f3d11df2dceece0b1f3c2d3dae03690c",
+        "served": "adecbbe0ae61ec901fcdfd5a270c0a19f3d11df2dceece0b1f3c2d3dae03690c"
+      },
+      {
+        "path": "style.css",
+        "cached": "b0d5cbb3285310648d1d7d5ea5dfe82c58b329b8c10a3b091d38fdc593d747f9",
+        "served": "b0d5cbb3285310648d1d7d5ea5dfe82c58b329b8c10a3b091d38fdc593d747f9"
+      }
+    ],
+    "played": {
+      "phase": "playing",
+      "stage": "0",
+      "tick": "48",
+      "speed": "4",
+      "selected": "0",
+      "glass": "140",
+      "notes": "0",
+      "rival": "0",
+      "units": "3",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "0",
+      "hp": "860",
+      "bases": "1",
+      "heat": "0",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "blocked": {
+    "win": {
+      "orders": 15,
+      "state": {
+        "phase": "won",
+        "stage": "0",
+        "tick": "540",
+        "speed": "4",
+        "selected": "0",
+        "glass": "36",
+        "notes": "6",
+        "rival": "0",
+        "units": "5",
+        "queue": "1",
+        "workshop": "11",
+        "beat": "6",
+        "hp": "860",
+        "bases": "4",
+        "heat": "10",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "progress": "· 1/10 cleared · session only",
+    "advanced": true,
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "tick": "0",
+      "speed": "1",
+      "selected": "0",
+      "glass": "180",
+      "notes": "0",
+      "rival": "0",
+      "units": "2",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "0",
+      "hp": "860",
+      "bases": "1",
+      "heat": "0",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "quota": {
+    "win": {
+      "orders": 15,
+      "state": {
+        "phase": "won",
+        "stage": "0",
+        "tick": "540",
+        "speed": "4",
+        "selected": "0",
+        "glass": "36",
+        "notes": "6",
+        "rival": "0",
+        "units": "5",
+        "queue": "1",
+        "workshop": "11",
+        "beat": "6",
+        "hp": "860",
+        "bases": "4",
+        "heat": "10",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "progress": "· 1/10 cleared · session only",
+    "advanced": true,
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "tick": "0",
+      "speed": "1",
+      "selected": "0",
+      "glass": "180",
+      "notes": "0",
+      "rival": "0",
+      "units": "2",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "0",
+      "hp": "860",
+      "bases": "1",
+      "heat": "0",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "malformed": {
+    "malformed": [
+      "-1",
+      "0",
+      "3e0",
+      "3.0",
+      "11",
+      "Infinity",
+      " 5",
+      "09",
+      "{\"unlocked\":10}",
+      "1\n",
+      "+1",
+      ""
+    ],
+    "win": {
+      "orders": 15,
+      "state": {
+        "phase": "won",
+        "stage": "0",
+        "tick": "540",
+        "speed": "4",
+        "selected": "0",
+        "glass": "36",
+        "notes": "6",
+        "rival": "0",
+        "units": "5",
+        "queue": "1",
+        "workshop": "11",
+        "beat": "6",
+        "hp": "860",
+        "bases": "4",
+        "heat": "10",
+        "ready": "true",
+        "online": false
+      }
+    },
+    "progress": "· 1/10 cleared",
+    "advanced": true,
+    "afterReload": {
+      "phase": "ready",
+      "stage": "1",
+      "tick": "0",
+      "speed": "1",
+      "selected": "0",
+      "glass": "180",
+      "notes": "0",
+      "rival": "0",
+      "units": "2",
+      "queue": "0",
+      "workshop": "1",
+      "beat": "0",
+      "hp": "860",
+      "bases": "1",
+      "heat": "0",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "rejectedPackages": [
+    "expanded",
+    "omitted",
+    "damaged",
+    "forged"
+  ]
+}
