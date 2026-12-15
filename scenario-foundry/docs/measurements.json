@@ -1,0 +1,2318 @@
+{
+  "implementation": "35d8449c99da523fee7bb04f694152ece97108e7",
+  "package": {
+    "slug": "scenario-foundry",
+    "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+    "manifestSHA256": "a918b42debaf05adfb330231b3762396a8cadb1bc30ebd3e618c847c20702f1c",
+    "packageSHA256": "4eb49f305bb4d458148b3cfbb7c32d77167682cce4c86da17ce18b5440833e9a",
+    "files": 22
+  },
+  "runtimes": [
+    {
+      "runtime": "Node 22.18.0",
+      "stability": {
+        "seed": 7487838,
+        "campaign": 500,
+        "custom": 500,
+        "won": 131,
+        "lost": 869,
+        "matched": 1000,
+        "checkpoints": 33431,
+        "moves": 22115,
+        "passes": 10316,
+        "rejected": 27076,
+        "goals": {
+          "stamp": 400,
+          "parcel": 300,
+          "hold": 300
+        },
+        "events": {
+          "calm": 164,
+          "gust": 275,
+          "flood": 223,
+          "hatch": 338
+        },
+        "commandSHA256": "a000ae2816faea8f886ad402d0f117fb6d17e59a3fd4171e3bcfbc2e79726abe",
+        "stateSHA256": "50b300e1b345d6a0211d3d50a4cb927b4ab52f1ac206888cd41c2824b0f5faf5",
+        "wallMs": 887.9199030000001,
+        "processBytes": {
+          "before": {
+            "rss": 53022720,
+            "heapUsed": 5019384
+          },
+          "sampledPeak": {
+            "rss": 69398528,
+            "heapUsed": 10125456
+          },
+          "after": {
+            "rss": 69091328,
+            "heapUsed": 9646368
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "dense": {
+        "cycles": 200,
+        "actors": 11,
+        "peakTick": 77,
+        "stepMs": {
+          "count": 2321,
+          "p50": 0.003940000000056898,
+          "p95": 0.03462000000001808,
+          "p99": 0.09127000000012231,
+          "max": 0.3655500000000984
+        },
+        "moveMs": {
+          "count": 1783,
+          "p50": 0.0035900000000310683,
+          "p95": 0.00853000000006432,
+          "p99": 0.014459999999985484,
+          "max": 0.14566999999999553
+        },
+        "passMs": {
+          "count": 538,
+          "p50": 0.017500000000040927,
+          "p95": 0.0847400000000107,
+          "p99": 0.1336310000000367,
+          "max": 0.3655500000000984
+        },
+        "eventPassMs": {
+          "count": 175,
+          "p50": 0.019520000000056825,
+          "p95": 0.10821999999996024,
+          "p99": 0.16007999999999356,
+          "max": 0.3655500000000984
+        },
+        "wallMs": 134.7269859999999,
+        "processBytes": {
+          "before": {
+            "rss": 69091328,
+            "heapUsed": 9650176
+          },
+          "sampledPeak": {
+            "rss": 74665984,
+            "heapUsed": 10698768
+          },
+          "after": {
+            "rss": 72110080,
+            "heapUsed": 10155816
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 72916
+    },
+    {
+      "runtime": "Bun 1.4.5",
+      "stability": {
+        "seed": 7487838,
+        "campaign": 500,
+        "custom": 500,
+        "won": 131,
+        "lost": 869,
+        "matched": 1000,
+        "checkpoints": 33431,
+        "moves": 22115,
+        "passes": 10316,
+        "rejected": 27076,
+        "goals": {
+          "stamp": 400,
+          "parcel": 300,
+          "hold": 300
+        },
+        "events": {
+          "calm": 164,
+          "gust": 275,
+          "flood": 223,
+          "hatch": 338
+        },
+        "commandSHA256": "a000ae2816faea8f886ad402d0f117fb6d17e59a3fd4171e3bcfbc2e79726abe",
+        "stateSHA256": "50b300e1b345d6a0211d3d50a4cb927b4ab52f1ac206888cd41c2824b0f5faf5",
+        "wallMs": 762.08008,
+        "processBytes": {
+          "before": {
+            "rss": 36843520,
+            "heapUsed": 1585152
+          },
+          "sampledPeak": {
+            "rss": 92868608,
+            "heapUsed": 7682048
+          },
+          "after": {
+            "rss": 67817472,
+            "heapUsed": 3186399
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "dense": {
+        "cycles": 200,
+        "actors": 11,
+        "peakTick": 77,
+        "stepMs": {
+          "count": 2321,
+          "p50": 0.0025699999999915235,
+          "p95": 0.018619999999941683,
+          "p99": 0.03138000000001284,
+          "max": 0.4667010000000573
+        },
+        "moveMs": {
+          "count": 1783,
+          "p50": 0.0023099999999658394,
+          "p95": 0.00361000000009426,
+          "p99": 0.009000000000014552,
+          "max": 0.021380000000021937
+        },
+        "passMs": {
+          "count": 538,
+          "p50": 0.01465999999993528,
+          "p95": 0.031010000000037508,
+          "p99": 0.0452300000000605,
+          "max": 0.4667010000000573
+        },
+        "eventPassMs": {
+          "count": 175,
+          "p50": 0.01607000000001335,
+          "p95": 0.037349999999946704,
+          "p99": 0.29870999999991454,
+          "max": 0.3958709999999428
+        },
+        "wallMs": 87.47934999999995,
+        "processBytes": {
+          "before": {
+            "rss": 67817472,
+            "heapUsed": 3186399
+          },
+          "sampledPeak": {
+            "rss": 68988928,
+            "heapUsed": 3415289
+          },
+          "after": {
+            "rss": 68988928,
+            "heapUsed": 3415289
+          },
+          "samplePeriodCycles": 1
+        }
+      },
+      "processMaxRSSKiB": 90692
+    }
+  ],
+  "campaign": [
+    {
+      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "mode": "campaign",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 1,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 4,
+      "tick": 11,
+      "score": 4,
+      "tags": 3
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 2,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 6,
+      "tick": 22,
+      "score": 5,
+      "tags": 11
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 3,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 9,
+      "score": 3,
+      "tags": 2
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 4,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 27,
+      "score": 2,
+      "tags": 12
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 5,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 8,
+      "tick": 30,
+      "score": 6,
+      "tags": 14
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 6,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 21,
+      "score": 4,
+      "tags": 19
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 7,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 10,
+      "tick": 38,
+      "score": 3,
+      "tags": 10
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 8,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 6,
+      "tick": 22,
+      "score": 8,
+      "tags": 7
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 9,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 28,
+      "score": 5,
+      "tags": 26
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 10,
+      "input": "keyboard/mouse",
+      "offline": true,
+      "phase": "won",
+      "round": 12,
+      "tick": 47,
+      "score": 4,
+      "tags": 28
+    },
+    {
+      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "offlineWins": 10,
+      "idleLoss": 6,
+      "restarted": true
+    }
+  ],
+  "touch": [
+    {
+      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "mode": "touch",
+      "browser": "156.0.8078.4"
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 1,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 4,
+      "tick": 11,
+      "score": 4,
+      "tags": 3
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 2,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 6,
+      "tick": 22,
+      "score": 5,
+      "tags": 11
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 3,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 3,
+      "tick": 9,
+      "score": 3,
+      "tags": 2
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 4,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 27,
+      "score": 2,
+      "tags": 12
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 5,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 8,
+      "tick": 30,
+      "score": 6,
+      "tags": 14
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 6,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 21,
+      "score": 4,
+      "tags": 19
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 7,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 10,
+      "tick": 38,
+      "score": 3,
+      "tags": 10
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 8,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 6,
+      "tick": 22,
+      "score": 8,
+      "tags": 7
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 9,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 7,
+      "tick": 28,
+      "score": 5,
+      "tags": 26
+    },
+    {
+      "game": "Scenario Foundry",
+      "stage": 10,
+      "input": "touch",
+      "offline": true,
+      "phase": "won",
+      "round": 12,
+      "tick": 47,
+      "score": 4,
+      "tags": 28
+    },
+    {
+      "version": "12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7",
+      "offlineWins": 10,
+      "idleLoss": 6,
+      "restarted": true,
+      "audit": {
+        "touch": 333,
+        "other": 0,
+        "keyboard": 0
+      }
+    }
+  ],
+  "devices": [
+    "{\"version\":\"12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7\",\"mode\":\"devices\",\"browser\":\"156.0.8078.4\"}",
+    "Scenario Foundry keyboard, mouse, virtual pad, touch, interruption, audio and 16 viewports passed",
+    "Scenario Foundry mixed-input previews, editor labels, touch cursor and long-name counters passed",
+    "PASS devices"
+  ],
+  "editor": [
+    "{\"version\":\"12f6649fb3caffdfb9f2c0b30ea5700ab1b759ac6a99f2941e48a43707480fb7\",\"mode\":\"editor\",\"browser\":\"156.0.8078.4\"}",
+    "Scenario Foundry offline workshop, invalid import, local slot, cross-profile exchange and custom victories passed",
+    "PASS editor"
+  ],
+  "upgrade": {
+    "browser": "156.0.8078.4",
+    "baseline": "9b21e1b6cf363670ccc480a1cd0458fad4ec571bce63cd0046614e9730e6da49",
+    "candidate": "8817b986faa2fa1d0027fd05fecf62f065d11402b6756d5f39d2c475bc502061",
+    "installed": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "restored": [
+      "arena-fighter",
+      "bubble-rescue",
+      "combined-arms-rts",
+      "coverfire",
+      "cyber-ninja",
+      "fantasy-brawler",
+      "mech-rts",
+      "narc",
+      "neon-apex",
+      "ninja-combat",
+      "pinball",
+      "platformer",
+      "rail-enforcers",
+      "scenario-foundry",
+      "shadow-raiders",
+      "space-arena",
+      "squadcommand",
+      "star-command-rts",
+      "star-rail",
+      "starward-signal",
+      "stealth-dancer",
+      "street-duel",
+      "strikepixel",
+      "tower-defence",
+      "urban-vigilante"
+    ],
+    "result": "PASS"
+  },
+  "controller": {
+    "emulated": "standard",
+    "inputs": {
+      "pointer": 0,
+      "keyboard": 0
+    },
+    "presses": 33,
+    "pressed": [
+      0,
+      15,
+      15,
+      15,
+      0,
+      15,
+      15,
+      0,
+      2,
+      1,
+      13,
+      0,
+      15,
+      0,
+      2,
+      14,
+      12,
+      12,
+      0,
+      15,
+      15,
+      0,
+      2,
+      1,
+      15,
+      15,
+      0,
+      15,
+      15,
+      15,
+      15,
+      0,
+      0
+    ],
+    "orders": 11,
+    "commands": [
+      {
+        "command": {
+          "type": "move",
+          "role": "H",
+          "cell": 31
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "1",
+          "score": "1",
+          "tick": "1",
+          "custom": "false",
+          "selected": "S",
+          "cursor": "46",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "S",
+          "cell": 48
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "1",
+          "score": "1",
+          "tick": "2",
+          "custom": "false",
+          "selected": "",
+          "cursor": "48",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "pass"
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "score": "1",
+          "tick": "3",
+          "custom": "false",
+          "selected": "H",
+          "cursor": "31",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "S",
+          "cell": 57
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "score": "1",
+          "tick": "4",
+          "custom": "false",
+          "selected": "H",
+          "cursor": "31",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "H",
+          "cell": 32
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "2",
+          "score": "1",
+          "tick": "5",
+          "custom": "false",
+          "selected": "",
+          "cursor": "32",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "pass"
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "3",
+          "score": "1",
+          "tick": "6",
+          "custom": "false",
+          "selected": "H",
+          "cursor": "32",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "H",
+          "cell": 13
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "3",
+          "score": "2",
+          "tick": "7",
+          "custom": "false",
+          "selected": "S",
+          "cursor": "57",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "S",
+          "cell": 59
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "3",
+          "score": "2",
+          "tick": "8",
+          "custom": "false",
+          "selected": "",
+          "cursor": "59",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "pass"
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "4",
+          "score": "2",
+          "tick": "9",
+          "custom": "false",
+          "selected": "H",
+          "cursor": "13",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "S",
+          "cell": 61
+        },
+        "browser": {
+          "phase": "playing",
+          "stage": "0",
+          "round": "4",
+          "score": "3",
+          "tick": "10",
+          "custom": "false",
+          "selected": "H",
+          "cursor": "13",
+          "ready": "true",
+          "online": false
+        }
+      },
+      {
+        "command": {
+          "type": "move",
+          "role": "H",
+          "cell": 17
+        },
+        "browser": {
+          "phase": "won",
+          "stage": "0",
+          "round": "4",
+          "score": "4",
+          "tick": "11",
+          "custom": "false",
+          "selected": "",
+          "cursor": "17",
+          "ready": "true",
+          "online": false
+        }
+      }
+    ],
+    "win": {
+      "phase": "won",
+      "stage": "0",
+      "round": "4",
+      "score": "4",
+      "tick": "11",
+      "custom": "false",
+      "selected": "",
+      "cursor": "17",
+      "ready": "true",
+      "online": false
+    },
+    "stateSHA256": "203c421533983dcff5b639d4e1424d33919573f4696c8fef66209f55bfd28878",
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "H",
+      "cursor": "19",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "cache": {
+    "entries": 21,
+    "corruptHash": "529e705b350647caadbba605fb3470059cf9e5ae80f50e575fa50f245da0109e",
+    "misses": [
+      {
+        "path": "src/scenarios.js",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      },
+      {
+        "path": "style.css",
+        "status": 503,
+        "reason": "Cartridge: verified offline file unavailable. Reconnect and reload to repair the installation.",
+        "absent": true
+      }
+    ],
+    "restored": [
+      {
+        "path": "src/scenarios.js",
+        "cached": "d734704a2be42d029766a5dc0e72928b569783cc372ba00b731bc3156d15f674",
+        "served": "d734704a2be42d029766a5dc0e72928b569783cc372ba00b731bc3156d15f674"
+      },
+      {
+        "path": "style.css",
+        "cached": "25d8b32014f6e8dfaf6c22b833a1e7422a2cc42a3e45ce29c4cf4af5da451b33",
+        "served": "25d8b32014f6e8dfaf6c22b833a1e7422a2cc42a3e45ce29c4cf4af5da451b33"
+      }
+    ],
+    "played": {
+      "phase": "playing",
+      "stage": "0",
+      "round": "1",
+      "score": "1",
+      "tick": "1",
+      "custom": "false",
+      "selected": "S",
+      "cursor": "46",
+      "ready": "true",
+      "online": false
+    },
+    "savedCampaignAndPlatePreserved": true
+  },
+  "blocked": {
+    "editor": {
+      "malformedPlates": [],
+      "saveResult": "Could not save here. Export a copy instead.",
+      "loadResult": "Draft unchanged. Storage unavailable.",
+      "practice": {
+        "orders": 11,
+        "commands": [
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 31
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "1",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "46",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 48
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "2",
+              "custom": "true",
+              "selected": "",
+              "cursor": "48",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "3",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 57
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "4",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 32
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "5",
+              "custom": "true",
+              "selected": "",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "1",
+              "tick": "6",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 13
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "7",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "57",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 59
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "8",
+              "custom": "true",
+              "selected": "",
+              "cursor": "59",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "2",
+              "tick": "9",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 61
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "3",
+              "tick": "10",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 17
+            },
+            "browser": {
+              "phase": "won",
+              "stage": "0",
+              "round": "4",
+              "score": "4",
+              "tick": "11",
+              "custom": "true",
+              "selected": "",
+              "cursor": "17",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "stage": "0",
+          "round": "4",
+          "score": "4",
+          "tick": "11",
+          "custom": "true",
+          "selected": "",
+          "cursor": "17",
+          "ready": "true",
+          "online": false
+        },
+        "stateSHA256": "3f9fd99accb5fbd6f6ddb68c0878ed0ec5201ea80b443eecc11b94087627d428"
+      },
+      "exportHash": "26a8350623a5b68b8e0570d11a532dfcb096502bfcd211cb2843acfc3e41b9e7",
+      "campaignCredit": false
+    },
+    "route": {
+      "orders": 11,
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 31
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "1",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "46",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 48
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "2",
+            "custom": "false",
+            "selected": "",
+            "cursor": "48",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "3",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 57
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "4",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 32
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "5",
+            "custom": "false",
+            "selected": "",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "1",
+            "tick": "6",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 13
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "7",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "57",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 59
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "8",
+            "custom": "false",
+            "selected": "",
+            "cursor": "59",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "2",
+            "tick": "9",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 61
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "3",
+            "tick": "10",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 17
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "4",
+            "score": "4",
+            "tick": "11",
+            "custom": "false",
+            "selected": "",
+            "cursor": "17",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "4",
+        "score": "4",
+        "tick": "11",
+        "custom": "false",
+        "selected": "",
+        "cursor": "17",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "203c421533983dcff5b639d4e1424d33919573f4696c8fef66209f55bfd28878"
+    },
+    "progress": "· 1/10 cleared · session only",
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "H",
+      "cursor": "19",
+      "ready": "true",
+      "online": false
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "",
+      "cursor": "28",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "quota": {
+    "editor": {
+      "malformedPlates": [],
+      "saveResult": "Could not save here. Export a copy instead.",
+      "loadResult": "Saved plate restored.",
+      "practice": {
+        "orders": 11,
+        "commands": [
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 31
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "1",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "46",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 48
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "2",
+              "custom": "true",
+              "selected": "",
+              "cursor": "48",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "3",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 57
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "4",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 32
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "5",
+              "custom": "true",
+              "selected": "",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "1",
+              "tick": "6",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 13
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "7",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "57",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 59
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "8",
+              "custom": "true",
+              "selected": "",
+              "cursor": "59",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "2",
+              "tick": "9",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 61
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "3",
+              "tick": "10",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 17
+            },
+            "browser": {
+              "phase": "won",
+              "stage": "0",
+              "round": "4",
+              "score": "4",
+              "tick": "11",
+              "custom": "true",
+              "selected": "",
+              "cursor": "17",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "stage": "0",
+          "round": "4",
+          "score": "4",
+          "tick": "11",
+          "custom": "true",
+          "selected": "",
+          "cursor": "17",
+          "ready": "true",
+          "online": false
+        },
+        "stateSHA256": "3f9fd99accb5fbd6f6ddb68c0878ed0ec5201ea80b443eecc11b94087627d428"
+      },
+      "exportHash": "26a8350623a5b68b8e0570d11a532dfcb096502bfcd211cb2843acfc3e41b9e7",
+      "campaignCredit": false
+    },
+    "route": {
+      "orders": 11,
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 31
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "1",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "46",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 48
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "2",
+            "custom": "false",
+            "selected": "",
+            "cursor": "48",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "3",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 57
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "4",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 32
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "5",
+            "custom": "false",
+            "selected": "",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "1",
+            "tick": "6",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 13
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "7",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "57",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 59
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "8",
+            "custom": "false",
+            "selected": "",
+            "cursor": "59",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "2",
+            "tick": "9",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 61
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "3",
+            "tick": "10",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 17
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "4",
+            "score": "4",
+            "tick": "11",
+            "custom": "false",
+            "selected": "",
+            "cursor": "17",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "4",
+        "score": "4",
+        "tick": "11",
+        "custom": "false",
+        "selected": "",
+        "cursor": "17",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "203c421533983dcff5b639d4e1424d33919573f4696c8fef66209f55bfd28878"
+    },
+    "progress": "· 1/10 cleared · session only",
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "H",
+      "cursor": "19",
+      "ready": "true",
+      "online": false
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "0",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "",
+      "cursor": "28",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "malformed": {
+    "malformed": [
+      "-1",
+      "0",
+      "3e0",
+      "3.0",
+      "11",
+      "Infinity",
+      " 5",
+      "09",
+      "{\"unlocked\":10}",
+      "1\n",
+      "+1",
+      ""
+    ],
+    "editor": {
+      "malformedPlates": [
+        {
+          "label": "malformed",
+          "status": "Draft unchanged. Check the JSON syntax."
+        },
+        {
+          "label": "duplicate",
+          "status": "Draft unchanged. Remove duplicate fields."
+        },
+        {
+          "label": "future",
+          "status": "Draft unchanged. Only version 1 is supported."
+        },
+        {
+          "label": "empty",
+          "status": "Draft unchanged. Place one to three different printers."
+        },
+        {
+          "label": "oversized",
+          "status": "Draft unchanged. Import a scenario of at most 1,024 characters."
+        },
+        {
+          "label": "nondata",
+          "status": "Draft unchanged. Use the eight Tide Press fields."
+        }
+      ],
+      "saveResult": "Saved in this browser’s plate slot.",
+      "loadResult": "Saved plate restored.",
+      "practice": {
+        "orders": 11,
+        "commands": [
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 31
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "1",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "46",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 48
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "1",
+              "score": "1",
+              "tick": "2",
+              "custom": "true",
+              "selected": "",
+              "cursor": "48",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "3",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 57
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "4",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "31",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 32
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "2",
+              "score": "1",
+              "tick": "5",
+              "custom": "true",
+              "selected": "",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "1",
+              "tick": "6",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "32",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 13
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "7",
+              "custom": "true",
+              "selected": "S",
+              "cursor": "57",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 59
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "3",
+              "score": "2",
+              "tick": "8",
+              "custom": "true",
+              "selected": "",
+              "cursor": "59",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "pass"
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "2",
+              "tick": "9",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "S",
+              "cell": 61
+            },
+            "browser": {
+              "phase": "playing",
+              "stage": "0",
+              "round": "4",
+              "score": "3",
+              "tick": "10",
+              "custom": "true",
+              "selected": "H",
+              "cursor": "13",
+              "ready": "true",
+              "online": false
+            }
+          },
+          {
+            "command": {
+              "type": "move",
+              "role": "H",
+              "cell": 17
+            },
+            "browser": {
+              "phase": "won",
+              "stage": "0",
+              "round": "4",
+              "score": "4",
+              "tick": "11",
+              "custom": "true",
+              "selected": "",
+              "cursor": "17",
+              "ready": "true",
+              "online": false
+            }
+          }
+        ],
+        "win": {
+          "phase": "won",
+          "stage": "0",
+          "round": "4",
+          "score": "4",
+          "tick": "11",
+          "custom": "true",
+          "selected": "",
+          "cursor": "17",
+          "ready": "true",
+          "online": false
+        },
+        "stateSHA256": "3f9fd99accb5fbd6f6ddb68c0878ed0ec5201ea80b443eecc11b94087627d428"
+      },
+      "exportHash": "26a8350623a5b68b8e0570d11a532dfcb096502bfcd211cb2843acfc3e41b9e7",
+      "campaignCredit": false
+    },
+    "route": {
+      "orders": 11,
+      "commands": [
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 31
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "1",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "46",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 48
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "1",
+            "score": "1",
+            "tick": "2",
+            "custom": "false",
+            "selected": "",
+            "cursor": "48",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "3",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 57
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "4",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "31",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 32
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "2",
+            "score": "1",
+            "tick": "5",
+            "custom": "false",
+            "selected": "",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "1",
+            "tick": "6",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "32",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 13
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "7",
+            "custom": "false",
+            "selected": "S",
+            "cursor": "57",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 59
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "3",
+            "score": "2",
+            "tick": "8",
+            "custom": "false",
+            "selected": "",
+            "cursor": "59",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "pass"
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "2",
+            "tick": "9",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "S",
+            "cell": 61
+          },
+          "browser": {
+            "phase": "playing",
+            "stage": "0",
+            "round": "4",
+            "score": "3",
+            "tick": "10",
+            "custom": "false",
+            "selected": "H",
+            "cursor": "13",
+            "ready": "true",
+            "online": false
+          }
+        },
+        {
+          "command": {
+            "type": "move",
+            "role": "H",
+            "cell": 17
+          },
+          "browser": {
+            "phase": "won",
+            "stage": "0",
+            "round": "4",
+            "score": "4",
+            "tick": "11",
+            "custom": "false",
+            "selected": "",
+            "cursor": "17",
+            "ready": "true",
+            "online": false
+          }
+        }
+      ],
+      "win": {
+        "phase": "won",
+        "stage": "0",
+        "round": "4",
+        "score": "4",
+        "tick": "11",
+        "custom": "false",
+        "selected": "",
+        "cursor": "17",
+        "ready": "true",
+        "online": false
+      },
+      "stateSHA256": "203c421533983dcff5b639d4e1424d33919573f4696c8fef66209f55bfd28878"
+    },
+    "progress": "· 1/10 cleared",
+    "advanced": {
+      "phase": "playing",
+      "stage": "1",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "H",
+      "cursor": "19",
+      "ready": "true",
+      "online": false
+    },
+    "afterReload": {
+      "phase": "ready",
+      "stage": "1",
+      "round": "1",
+      "score": "0",
+      "tick": "0",
+      "custom": "false",
+      "selected": "",
+      "cursor": "19",
+      "ready": "true",
+      "online": false
+    }
+  },
+  "rejectedMutations": [
+    "src/stowaway.js",
+    "src/game.js",
+    "src/format.js",
+    "vendor/vanillajs/modules/time/index.js",
+    "vendor/vanillajs/modules/chip-audio/index.js",
+    "vendor/vanillajs/ENGINE_PIN.json",
+    "dist/src/missing.js",
+    "dist/src/scenarios.js",
+    "dist/src/format.js",
+    "dist/manifest.json",
+    "dist/service-worker.js"
+  ]
+}
