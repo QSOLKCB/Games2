@@ -204,6 +204,18 @@
       "artwork": "cabinet/assets/street-duel.svg",
       "releaseLabel": "STREET_DUEL-001 · Playable preview",
       "order": 40
+    },
+    {
+      "slug": "squadcommand",
+      "title": "Section Nine",
+      "subtitle": "Sunwake Rescue",
+      "description": "Command four rescue bots across ten tidal islands. Scout the channels, split up to hold distant switches and guide a skiff through the ice. Recover stranded chicks, salvage parts and get your crew back to the launch.",
+      "genre": "Tactical squad action",
+      "status": "playable",
+      "directory": "squadcommand",
+      "artwork": "cabinet/assets/squadcommand.svg",
+      "releaseLabel": "SQUADCOMMAND-001 · Playable preview",
+      "order": 41
     }
   ]
 }

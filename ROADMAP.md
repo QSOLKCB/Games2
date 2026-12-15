@@ -78,13 +78,20 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Rival Circuit — eleventh expedition implementation candidate
+## Section Nine — twelfth expedition implementation candidate
+
+[SQUADCOMMAND-001 — Section Nine](squadcommand/ROADMAP.md) continues Batch I
+after Rival Circuit. Direct four rescue bots across ten islands. Split the
+crew for linked switches, guide skiffs and defend buoys. Spend salvaged
+parts on individual refits. Owner review pending. Dedicated polish and
+release review remain separate.
+
+## Rival Circuit — eleventh expedition implementation (merged PR #31)
 
 [STREET_DUEL-001 — Rival Circuit](street-duel/ROADMAP.md) continues Batch I
 with ten couriers, aerial and directional fighting, ring paths and counters.
 The Skyline Championship spans ten courts. Local versus and practice use
-the same rules. Owner review pending. Dedicated polish and release review
-remain separate.
+the same rules. Dedicated polish and release review remain separate.
 
 ## Friction Arena — tenth expedition implementation (merged PR #30)
 

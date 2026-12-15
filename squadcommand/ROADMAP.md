@@ -1,38 +1,23 @@
-# Section Nine (working title) — roadmap
+# Section Nine roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The owner selected Section Nine for Batch I of the Cartridge Expedition. The [original concept](../docs/GAME_IDEAS.md) remains preserved. Only its high-level squad command genre informs this game.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Stage | State | Evidence and gates |
+| --- | --- | --- |
+| SQUADCOMMAND-001 · Implementation | Candidate for owner review after [Rival Circuit #31](https://github.com/QSOLKCB/Games2/pull/31) | [Source audit](PROVENANCE.md), [player guide](README.md), [qualification](docs/QUALIFICATION.md). Track the review in [Games2 pull requests](https://github.com/QSOLKCB/Games2/pulls?q=is%3Apr+SQUADCOMMAND-001). |
+| SQUADCOMMAND-002 · Dedicated polish | Deferred to the Grand Polish Campaign after implementation merge | Separate PR, regression results, owner review and accepted preview verification |
+| Initial release review | Pending | Both merges, successful required checks at the reviewed revision, verified deployed preview, recorded limitations, owner cabinet playthrough and explicit release approval |
 
-**Inspiration reference:** Cannon Fodder. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+## Scope
 
-## Implementation → Polish → Release Review
+Four rescuers keep independent orders, damage, powers, ranks and refits. Ten islands combine reconnaissance, rescues, simultaneous links, defence, skiff escort and extraction under time pressure. Movement uses deterministic routes and formation slots. All levels, characters, effects, synthesized cues and music are original. Keyboard, pointer, touch and standard gamepad commands use one command boundary.
 
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | SQUADCOMMAND-001 | **Proposed backlog; not started** | One squad mission with cover, losses and extraction. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | SQUADCOMMAND-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
+## After implementation
 
-## Design and engineering scope
+- Review campaign pressure, cover legibility, focus feedback and decisions about spending parts with human players.
+- Evaluate formation crossings, portrait and landscape touch targeting, assistive controls, real controllers, readability and crew animation at small scales.
+- Review soundtrack transitions, mix, art, effects, frame budgets and battery use on physical devices.
+- Repeat chartered routes, recovery, deployment update, offline, package-identity and cabinet tests. Fix critical defects when discovered.
+- Record the implementation merge, dedicated polish review, CI and live preview evidence before requesting a release decision.
 
-An original top-down command shooter where squad survival matters.
-
-Provisional engine candidates: **tactics, sensing, navigation, combat2d**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Games2 roadmap](../ROADMAP.md) · [Implementation sequence](../docs/IMPLEMENTATION_FIRST.md) · [Review process](../docs/DEVELOPMENT_PROCESS.md)
