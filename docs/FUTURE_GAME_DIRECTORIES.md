@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains ten prior previews plus the Relic Road implementation candidate; 28 rows remain unimplemented.
+The cabinet retains eleven prior previews plus the Lantern Strike implementation candidate; 27 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -18,8 +18,8 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 7 | [`rail-enforcers/`](../rail-enforcers/README.md) | Signal Response (working title) | Lethal Enforcers | Unimplemented concept |
 | 8 | [`bubble-rescue/`](../bubble-rescue/README.md) | Cloudbound Rescue (working title) | Snow Brothers / Bubble Bobble | Unimplemented concept |
 | 9 | [`stealth-dancer/`](../stealth-dancer/README.md) | Moonline | Shadow Dancer | STEALTH_DANCER-001 merged (#24); [roadmap](../stealth-dancer/ROADMAP.md) |
-| 10 | [`fantasy-brawler/`](../fantasy-brawler/README.md) | Relic Road | Golden Axe | FANTASY_BRAWLER-001 implementation candidate; [roadmap](../fantasy-brawler/ROADMAP.md) |
-| 11 | [`ninja-combat/`](../ninja-combat/README.md) | Lantern Strike (working title) | Ninja Combat | Unimplemented concept |
+| 10 | [`fantasy-brawler/`](../fantasy-brawler/README.md) | Relic Road | Golden Axe | FANTASY_BRAWLER-001 merged (#25); [roadmap](../fantasy-brawler/ROADMAP.md) |
+| 11 | [`ninja-combat/`](../ninja-combat/README.md) | Lantern Strike | Ninja Combat | NINJA_COMBAT-001 implementation candidate; [roadmap](../ninja-combat/ROADMAP.md) |
 | 12 | [`coverfire/`](../coverfire/README.md) | Redoubt (working title) | Cabal | Unimplemented concept |
 | 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena (working title) | Mortal Kombat | Unimplemented concept |
 | 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit (working title) | Street Fighter II | Unimplemented concept |

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#112435"/><stop offset="1" stop-color="#496b76"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#eda35b" stop-opacity="0"/></radialGradient></defs>
+<rect width="640" height="360" fill="url(#sky)"/><circle cx="504" cy="100" r="51" fill="#f6ca88"/>
+<path d="M0 250V180L70 135 144 180V250L225 172 290 142 360 182V250L445 184 516 144 640 185V360H0Z" fill="#213746"/><path d="M0 220H640V360H0Z" fill="#263e4a"/><path d="M0 270H640M0 330H640M65 220L100 360M275 220L300 360M475 220L500 360" stroke="#688992" stroke-width="2"/>
+<path d="M0 212L62 173 125 212M430 216L505 175 580 216" stroke="#172732" stroke-width="12" fill="none"/>
+<circle cx="470" cy="232" r="93" fill="url(#glow)"/><path d="M470 288V188" stroke="#182d39" stroke-width="8"/><path d="M441 210L470 189 499 210Z" fill="#142a37"/><rect x="447" y="211" width="46" height="47" rx="4" fill="#ffcc7a"/><path d="M462 212V257M478 212V257" stroke="#af743d" stroke-width="3"/><path d="M442 260H498" stroke="#172c39" stroke-width="8"/>
+<ellipse cx="234" cy="301" rx="46" ry="9" fill="#11222e" opacity=".7"/>
+<path d="M242 174L265 190 254 224 283 237 271 251 235 232 205 258 188 241 222 217 211 196Z" fill="#79d5d0"/><path d="M219 185L170 201 208 226 239 206Z" fill="#287485"/><circle cx="239" cy="165" r="21" fill="#112836"/><path d="M240 163H257" stroke="#ffe0a0" stroke-width="5"/><path d="M260 193L297 178 334 152" stroke="#e7f0d4" stroke-width="7" fill="none"/><path d="M265 187L314 127 345 144 302 190Z" fill="#b2f3ec" opacity=".25"/>
+<path d="M362 175L392 150 424 175 392 200Z" fill="#95d1d7"/><path d="M372 175L392 160 412 175 392 190Z" fill="#1b4052"/><circle cx="392" cy="175" r="8" fill="#ffe4a0"/><ellipse cx="328" cy="210" rx="12" ry="5" fill="#c5fff0"/><path d="M292 210H316" stroke="#70cbd2" stroke-width="3"/>
+<text x="28" y="63" fill="#ffce84" font-family="serif" font-weight="bold" font-size="53">LANTERN STRIKE</text><text x="30" y="96" fill="#c1e2df" font-family="monospace" font-size="20">THE DAWN ACCORD</text>
+</svg>

@@ -132,6 +132,18 @@
       "artwork": "cabinet/assets/fantasy-brawler.svg",
       "releaseLabel": "FANTASY_BRAWLER-001 · Playable preview",
       "order": 34
+    },
+    {
+      "slug": "ninja-combat",
+      "title": "Lantern Strike",
+      "subtitle": "The Dawn Accord",
+      "description": "Restore the lantern chain across ten missions and 79 arenas. Leap over low beams, slash airborne sentinels, throw finite discs, reflect hostile bolts and defeat 31 wardens.",
+      "genre": "Airborne arcade action",
+      "status": "playable",
+      "directory": "ninja-combat",
+      "artwork": "cabinet/assets/ninja-combat.svg",
+      "releaseLabel": "NINJA_COMBAT-001 · Playable preview",
+      "order": 35
     }
   ]
 }

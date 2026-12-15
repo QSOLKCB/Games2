@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lantern Strike — Games2</title><link rel="stylesheet" href="./style.css"></head>
+<body><nav><a href="../">← Games2 cabinet</a></nav><main><header><h1>Lantern Strike</h1><h2 id="stage-name">Paper Lantern Wharf</h2></header>
+<section class="bar" aria-label="Campaign"><label for="stage-choice">Mission</label><select id="stage-choice"></select><span id="progress"></span><button id="advance" hidden>Next</button></section>
+<p id="objective"></p><canvas id="field" width="640" height="360" tabindex="0" aria-label="Lantern Strike action game"></canvas>
+<p id="stats"></p><p id="message" aria-live="polite"></p>
+<div class="bar"><button id="start">Start</button><button id="pause" disabled>Pause</button><button id="restart" hidden>Restart</button><button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-pressed="false">Reduce motion</button></div>
+<section class="touch" aria-label="Touch controls"><div class="bar"><button data-control="left" aria-label="Move left">◀</button><button data-control="right" aria-label="Move right">▶</button><button data-control="up" aria-label="Move up">▲</button><button data-control="down" aria-label="Move down">▼</button><button data-control="jump">Jump</button><button data-control="slash">Slash</button><button data-control="throw">Throw</button><button data-control="guard">Guard</button><button data-control="light">Light</button></div></section>
+<p>WASD / arrows move · Space jump · J slash · K throw · L guard · E hold to light · P/Esc pause.</p>
+<p>Controller: D-pad/stick, south jump, west slash, east throw, LB guard, north light. Touch supports simultaneous actions.</p>
+<p id="offline" data-state="checking">Checking offline installation…</p></main><script type="module" src="./src/app.js"></script></body></html>
