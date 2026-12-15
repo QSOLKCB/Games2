@@ -8,10 +8,10 @@ Implementation review for the third game in G2-EXPEDITION-I. Local checks ran on
 | --- | --- |
 | Base site | `727aa61a1c638c6a491832d39d9ad5722ea494945ccb4dc1ab4400805dc29b69` |
 | Base site manifest SHA-256 | `0807931d9fb7a47f40ac61d4b1347f823852d9d194eb1f0210d5938f4d30b711` |
-| Section Nine offline worker version | `0f4ceadc8c1cd53694fe82bf6446119e6acac54fd7503d3ca92875f0acbe52fa` |
-| Section Nine manifest SHA-256 | `7cef00aced1d7d008a69be6759ab587dcd2260c3ec892050c15a84b6fccd9c76` |
-| Section Nine package SHA-256 | `26395bbc0996ffa3c8081e76c3e9ef9a124dc28a952bc393a0fbb43eef6651c9` |
-| Complete site | `9e8b622cbb091daeaf856422434e323854f5efda859df0188b91b2d67dad0844` |
+| Section Nine offline worker version | `f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86` |
+| Section Nine manifest SHA-256 | `20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda` |
+| Section Nine package SHA-256 | `fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074` |
+| Complete site | `12bef92e1b35ab0b7eb164d5f0e3d0312b313ca3824af35c550adce6e6200a2c` |
 | Cabinet | 18 playable previews, 180 stages, 379 files |
 | Preserved | All 17 accepted game records identical, including every earlier worker version, file count and manifest and package SHA-256 |
 
@@ -50,8 +50,10 @@ Each run starts with a new crew. The [commander](../../tests/section-driver.mjs)
 | Loss and cancellation | Blur during key hold and drag cleared both input sources. Paused state stayed fixed. Opening the guide paused play. A real timeout gave no credit and retry restored the fresh state. |
 | Touch and controller | Touch cancel, magnified aim, two-member orders, pause and restart. Standard gamepad emulation covered neutral, axes, buttons, held pause and disconnect. |
 | Audio and storage | Actual stereo Web Audio buffers, music, cues, pause, restart and mute. Invalid crew record preserved, invalid progress ignored. Unavailable storage still allowed a win and next mission in memory. |
-| Viewports | Six touch viewport checks from 320×568 to 896×414. Extra skiff checks on earned mission five at 320×568, 375×568, 390×844 and 568×320. A separate layout sweep used the completed crew log as a fixture to inspect all ten mission starts at 27 sizes. All 270 checks passed. |
+| Viewports | Six touch viewport checks from 320×568 to 896×414. Extra skiff checks on earned mission five at 320×568, 375×568, 390×844, 568×320, 320×480, 540×541, 768×580 and 768×691. The wider font check additionally hit-tests every order, crew button, speed, pause and restart at 375×568. See the separate layout sweeps below. |
 | Runtime loading | The controlled suites asserted no page exceptions and no requests outside the serving origin. |
+
+Three separate local offline runs exercised an entire first island and entry into the second using a single input type from deployment onward. Keyboard and emulated phone touch at 320×568 took 947 ticks each. An emulated standard controller took 1,049 ticks. Each run used two movement commands, gathered the chick, returned all four rescuers and recorded the win.
 
 ## Findings and corrections
 
@@ -60,7 +62,17 @@ Each run starts with a new crew. The [commander](../../tests/section-driver.mjs)
 - One preview caught a syntax error in the field notes. Corrected the source, checked syntax and repeated the browser gates. A fast touch drag also suppressed the next native button click on Chromium 156. The trace showed pointer release over Pause and no click. The canvas now consumes the map gesture. Pause is explicitly asserted after a real drag.
 - A 220-case inspection of the first layout found the bottom 3.55 pixels of Follow skiff below the 320×568 viewport. Reduced compact portrait spacing and added the earned-mission check. The workshop now uses singular counts for one part or one return. The extra assertion after the fifth mission checks the earned one-part balance. The receipt above uses the corrected package.
 
-A Chromium 141 rerun of the intermediate portrait correction ended with process status 143 after the ninth win and no logged assertion failure. It is excluded from the passing runs.
+Two Chromium 141 campaign processes ended with status 143 after the ninth win, one while qualifying the first portrait change and one while testing the hosted correction. Neither log recorded an assertion failure. Three concurrent local cabinet runs using Chromium 156 also returned 143 before reaching the end of the suite. They recorded no browser assertion failure. The source of the terminations is undetermined. All five interrupted runs are excluded from the results. The separate direct and device suites passed. Only a complete offline campaign rerun counts as a ten-mission pass.
+
+A supplementary local experiment used emulated taps for all campaign commands, crew selection, refits and advancement with the wider fallback at 375×568. Its first run earned eight wins before a separate process termination with status 143. The touch escort capture shows the skiff in motion on mission five. This optional driver was separate from the committed keyboard and mouse gate.
+
+### Hosted skiff regression
+
+[The first PR check](https://github.com/QSOLKCB/Games2/actions/runs/49486083851/job/152341030243) failed on [18c9cc6](https://github.com/QSOLKCB/Games2/commit/18c9cc6b95c3e4a9af283ebc21c63196e5867ce7). After four offline wins the skiff button at 375×568 existed, extended below the viewport and failed its bottom hit test. I reproduced the exact assertion locally with the original package, intact campaign test and a Linux font configuration that made DejaVu Sans the fallback. The runner log did not report the actual font family.
+
+In the reproduction the available board width was 321.66 CSS pixels. The layout used the 375-pixel viewport when deciding if the controls could fit. With Trebuchet MS the button ended at 557.20 pixels. With DejaVu Sans the title and Patch count wrapped, pushing its bottom to 582.05. The compact controls now respond to the width of the board. Short landscape windows use side controls. The corrected button ends at 543.72 with both fonts. All original assertions remain.
+
+Separate layout experiments used a saved crew fixture for navigation. All ten mission starts passed at 67 sizes from small phones to 1920×1080, first with the local fonts and again with the Linux fallback, 1,340 checks altogether. A further 72 skiff cases passed across nine viewport sizes and eight font settings. These fixture counts are separate from earned campaign wins. The [compact screenshot](section-skiff-compact.jpg) waits for the new map's first animation frame and checks full state equality at tick zero.
 
 ### Starward Signal on accepted main
 
@@ -70,13 +82,13 @@ The unmodified [touch assertion](../../tests/cartridges/starward-signal.mjs#L56)
 
 Real Chromium 156 frames captured at the assembled game URL, outside the runtime. [SHA-256 inventory](screenshots.sha256).
 
-[Briefing](section-briefing.jpg) · [Touch magnifier](section-lens.jpg) · [Skiff escort](section-mission-5.jpg) · [Three simultaneous switches](section-mission-9.jpg) · [Beacon defence](section-mission-10.jpg) · [Workshop](section-workshop.jpg) · [Timeout](section-tide.jpg) · [Campaign victory](section-return.jpg)
+[Briefing](section-briefing.jpg) · [Touch magnifier](section-lens.jpg) · [Compact skiff controls](section-skiff-compact.jpg) · [Touch escort in progress](section-touch-escort.jpg) · [Skiff escort](section-mission-5.jpg) · [Three simultaneous switches](section-mission-9.jpg) · [Beacon defence](section-mission-10.jpg) · [Workshop](section-workshop.jpg) · [Timeout](section-tide.jpg) · [Campaign victory](section-return.jpg)
 
 ## Collection gates
 
 Node 22.18.0 passed 233 root tests, 28 Strike Pixel tests and 19 Circuit Vice tests, 280 total. Bun 1.4.5 passed 40 overlapping tests including all 22 Section Nine checks. The trust policy covered two workflows. Provenance, source inventories and the independent build and site validators passed.
 
-Chromium 156 passed all 27 cabinet checks in 584.087 seconds, plus 14 separate Strike Pixel checks and 12 Circuit Vice checks. The full collection verified again after browser play. Repeating the receipt command on the working build reproduced the clean build’s 18 game records, route reports and stress digest byte for byte.
+Chromium 156 passed all 27 cabinet checks in 573.189 seconds, plus 14 separate Strike Pixel checks and 12 Circuit Vice checks. The full collection verified again after browser play. Repeating the receipt command on the working build reproduced the clean build’s 18 game records, route reports and stress digest byte for byte.
 
 Four disposable copies failed verification as intended. They contained an extra file, a missing campaign selector, a changed mission module and a forged manifest digest respectively. The untouched package verified before and after the exercise. In an isolated browser cache I replaced the local chart module with bad bytes. The offline worker refused it with HTTP 503 and removed the entry. Reconnecting restored the original SHA-256 `9319ae0e235cd90b470159dd90b7f6134118a76083670f1416b10444653e8a37`. Reloading offline and clicking the first rogue disabled it on tick 64.
 
@@ -85,6 +97,8 @@ In a separate byte comparison, all 326 files of the 17 earlier cartridges matche
 A separate local cabinet playthrough verified the served site manifest and all Section Nine file hashes. It disabled a rogue on tick 64 both online and offline with a real mouse click on the assembled chart.
 
 I also served the 16, 17 and 18 game builds successively at one loopback origin in Chromium 156. Each time I opened the new game from the cabinet in the same browser profile and waited for offline installation. The three worker scopes and cache names remained independent. With the server stopped and networking off, I reopened all three direct URLs in reverse order. Section Nine disabled a rogue at tick 64, Rival Circuit registered damage at tick 55 and Friction Arena registered damage at tick 54. No page exceptions were observed.
+
+A local update check used both actual PR builds under one origin. I earned Shell Key in 899 ticks on the first build, bought Kite's first refit and paused Root Channel at tick 11. Presenting the new worker with the previous stylesheet failed installation and kept the earlier cache. With the correct stylesheet restored, the idle menu reloaded once. The paused state stayed identical and resumed offline through tick 22. Reopening offline retained mission two and the purchased refit. No page exceptions were observed.
 
 ## Reproduce the qualification
 

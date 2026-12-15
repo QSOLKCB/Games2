@@ -125,7 +125,9 @@ export async function playCampaign(options) {
       if (stage === 4) {
         // On an earned skiff mission the extra escort order needs its own row.
         const original = page.viewportSize();
-        for (const [width, height] of [[320, 568], [375, 568], [390, 844], [568, 320]]) {
+        const sizes = [[320, 568], [375, 568], [390, 844], [568, 320],
+          [320, 480], [540, 541], [768, 580], [768, 691]];
+        for (const [width, height] of sizes) {
           await page.setViewportSize({width, height});
           const bounds = await page.locator('#tow').evaluate(el => {
             const box = el.getBoundingClientRect();
@@ -134,6 +136,27 @@ export async function playCampaign(options) {
           });
           assert.deepEqual(bounds, [true, true, true], 'escort order at ' + width + '×' + height);
         }
+        // Reproduce the hosted runner's wide fallback even when the first
+        // choice desktop font is installed. Keep all native checks above.
+        await page.setViewportSize({width: 375, height: 568});
+        const fallback = await page.addStyleTag({content: ':root { font-family: "DejaVu Sans", monospace; }'});
+        const missed = await page.evaluate(() => {
+          const issues = [];
+          for (const el of document.querySelectorAll('#crew button, .commands button, #pause, #restart, #rate')) {
+            const r = el.getBoundingClientRect();
+            const hit = document.elementFromPoint(r.left + r.width / 2, r.bottom - 3);
+            if (!r.width || !r.height || r.left < 0 || r.top < 0 || r.right > innerWidth ||
+                r.bottom > innerHeight || !el.contains(hit)) issues.push([el.id, r.right, r.bottom]);
+          }
+          return issues;
+        });
+        assert.deepEqual(missed, [], 'every order reachable with wider fallback at 375×568');
+        // Let the first animation frame paint Snowcap Tow after advancing.
+        // The simulation must still be at the start of the mission.
+        await page.clock.runFor(16);
+        compare(s, await read(page));
+        await picture(page, artifacts, 'skiff-compact');
+        await fallback.evaluate(el => el.remove());
         await page.setViewportSize(original);
       }
       let captured = false, last = 0;

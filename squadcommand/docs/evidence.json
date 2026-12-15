@@ -1,12 +1,12 @@
 {
   "baseline": "727aa61a1c638c6a491832d39d9ad5722ea494945ccb4dc1ab4400805dc29b69",
-  "site": "9e8b622cbb091daeaf856422434e323854f5efda859df0188b91b2d67dad0844",
+  "site": "12bef92e1b35ab0b7eb164d5f0e3d0312b313ca3824af35c550adce6e6200a2c",
   "files": 379,
   "added": {
     "slug": "squadcommand",
-    "version": "0f4ceadc8c1cd53694fe82bf6446119e6acac54fd7503d3ca92875f0acbe52fa",
-    "manifestSHA256": "7cef00aced1d7d008a69be6759ab587dcd2260c3ec892050c15a84b6fccd9c76",
-    "packageSHA256": "26395bbc0996ffa3c8081e76c3e9ef9a124dc28a952bc393a0fbb43eef6651c9",
+    "version": "f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86",
+    "manifestSHA256": "20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda",
+    "packageSHA256": "fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074",
     "files": 26
   },
   "retained": [
