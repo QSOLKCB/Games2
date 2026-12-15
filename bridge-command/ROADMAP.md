@@ -1,6 +1,6 @@
-# Deepwatch Bridge (working title) — roadmap
+# Deepwatch Bridge — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status** · Pass 1 candidate under Expedition Omega, Batch IV.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | BRIDGE_COMMAND-001 | **Proposed backlog; not started** | One bridge tactical encounter with orders, damage and debrief. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | BRIDGE_COMMAND-001 | **Candidate** | Ten sectors with crew orders, power, navigation, exploration, combat, damage and debrief. [Source audit](PROVENANCE.md) · [Verification and recovery](docs/QUALIFICATION.md) |
 | Polish | BRIDGE_COMMAND-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,10 +18,16 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original space-vessel command simulation with stations and crew orders.
 
-Provisional engine candidates: **flight, orbital-physics, sensing, tactics, narrative**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
+Four stations share a fixed eight-cell reactor. The rescue ship follows
+plotted courses and orbiting rendezvous points through ten sectors. Each
+sector combines navigation, science, salvage or escort tasks and a crossing.
+The 20 Hz simulation uses unmodified VANILLAJS time, math, orbital-physics
+and chip-audio modules. The [guide](README.md) covers command and progress.
+
+The separate polish pass should assess the legibility of crowded charts,
+timing on the final two watches, station feedback, gamepad layouts, physical
+audio, accessibility and rendering on representative devices. Repeat the
+existing recovery, campaign and cabinet checks after any change.
 
 ## Acceptance and exclusions
 
