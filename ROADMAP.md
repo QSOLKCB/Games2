@@ -78,7 +78,14 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Relic Road — fifth expedition candidate
+## Lantern Strike — sixth expedition implementation candidate
+
+[NINJA_COMBAT-001 — The Dawn Accord](ninja-combat/ROADMAP.md): ten original
+missions, 79 arenas, 181 adversaries and 31 wardens. Height-aware melee and
+swept projectiles, reflective guards, low beams and recoverable lantern gates.
+Dedicated polish and release review pending.
+
+## Relic Road — fifth expedition implementation (merged PR #25)
 
 [FANTASY_BRAWLER-001 — The Crown of Echoes](fantasy-brawler/ROADMAP.md): ten
 original mythic melee trials, 68 arenas and seals, 160 guardians including

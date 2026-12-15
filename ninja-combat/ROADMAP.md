@@ -1,6 +1,6 @@
-# Lantern Strike (working title) — roadmap
+# Lantern Strike — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status:** NINJA_COMBAT-001 playable implementation candidate; not an individual release or owner sign-off.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | NINJA_COMBAT-001 | **Proposed backlog; not started** | A stage proving ranged-to-melee transitions and coherent damage. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | NINJA_COMBAT-001 | **Implementation candidate** | A stage proving ranged-to-melee transitions and coherent damage. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
 | Polish | NINJA_COMBAT-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,8 +18,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original arcade action game with throwing, jumping and close-range mechanics.
 
-Provisional engine candidates: **combat2d, sprite2d, motion2d**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
+Pinned VANILLAJS **time, motion2d, combat2d** leaf modules; the swept-contact helper resolves planar projectile intersections. All height rules, wards, damage, lanterns and progression are game-owned. See [provenance](PROVENANCE.md).
 Asset generation may use CAD/Creator-Interop, but independent game worlds must
 remain owned by Games2; there is no runtime server or CDN requirement.
 
