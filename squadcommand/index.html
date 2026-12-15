@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102b39">
+  <title>Section Nine · Games2</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <svg class="library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-badge" viewBox="0 0 48 48">
+      <path fill="#ffb941" stroke="none" d="M24 1 45 10v18L24 47 3 28V10Z"/>
+      <path fill="#143443" stroke="none" d="M24 6 41 13v13L24 41 7 26V13Z"/>
+      <path stroke="#fff7d8" stroke-width="4" d="M10 24h7m14 0h7M24 10v6m0 14v6"/>
+      <circle cx="24" cy="23" r="10" fill="#ff744a" stroke="#fff7d8" stroke-width="3"/>
+      <circle cx="24" cy="23" r="4" fill="#163343" stroke="none"/>
+    </symbol>
+    <symbol id="i-guide" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9h4l5-5v16l-5-5H4ZM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5"/><path d="M10 1h4m-2 7v5l3 2"/></symbol>
+    <symbol id="i-all" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M6 20v-3a6 5 0 0 1 12 0v3zM6 6Q1 9 6 12q-5 1-5 6h2M18 6q5 3 0 6 5 1 5 6h-2"/></symbol>
+    <symbol id="i-form" viewBox="0 0 24 24"><path d="m2 18 10-6 10 6m-20-7 10-6 10 6"/></symbol>
+    <symbol id="i-boost" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-13h-7Z"/></symbol>
+    <symbol id="i-patch" viewBox="0 0 24 24"><path d="M3 5h18v16H3zm5 0V2h8v3m-4 4v8m-4-4h8"/></symbol>
+    <symbol id="i-parts" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5z"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+  </svg>
+  <main>
+    <header>
+      <svg class="badge" aria-hidden="true"><use href="#i-badge"/></svg>
+      <h1>Section <span>Nine</span></h1>
+      <div id="offline" data-state="waiting" role="status">Checking offline</div>
+      <nav>
+        <button id="sound" aria-label="Sound" aria-pressed="false"><svg><use href="#i-volume"/></svg><span>Sound off</span></button>
+        <button id="guide" aria-label="Field guide"><svg><use href="#i-guide"/></svg><span>Field guide</span></button>
+        <a href="../" aria-label="Return to cabinet">Cabinet <b>↗</b></a>
+      </nav>
+    </header>
+
+    <section class="map" aria-label="Island chart">
+      <canvas id="field" width="1500" height="900" tabindex="0" aria-label="Tactical chart. Move the cursor with arrows and confirm with Space. M moves directly."></canvas>
+      <div id="report" hidden>
+        <div>
+          <small id="report-tag"></small>
+          <h2 id="result"></h2>
+          <p id="return"></p>
+          <button id="report-action" class="primary"></button>
+        </div>
+      </div>
+    </section>
+    <section id="crew" aria-label="Select crew"></section>
+    <aside>
+      <section class="briefing">
+        <div class="overline"><span>Mission <span id="progress"></span></span>
+          <time><svg><use href="#i-time"/></svg><span id="clock"></span></time>
+        </div>
+        <select id="stage-choice" aria-label="Choose mission"></select>
+        <div id="route" aria-label="Route"></div>
+        <div class="task">
+          <span id="objective"></span>
+          <span id="percent"></span>
+        </div>
+        <div class="meter"><i id="work"></i></div>
+      </section>
+      <section class="story">
+        <p id="brief"></p>
+        <span id="status"></span>
+        <div class="radio">
+          <canvas id="portrait" width="120" height="120"></canvas>
+          <div><b id="speaker"></b><p id="note"></p></div>
+        </div>
+      </section>
+      <section class="launch" aria-label="Mission controls">
+        <button class="primary" id="start">Deploy crew <b>▶</b></button>
+        <button class="primary" id="advance" hidden></button>
+        <button id="pause" hidden>Pause</button>
+        <button id="restart" hidden>Restart</button>
+        <button id="rate" aria-pressed="false" title="Toggle half speed (V)">1×</button>
+      </section>
+      <section class="commands" aria-label="Crew orders">
+        <div class="overline"><span>Orders</span><span id="selection"></span></div>
+        <div class="buttons">
+          <button id="all" title="Select everyone (Q)"><svg><use href="#i-all"/></svg>All</button>
+          <button id="multi" title="Toggle a selection with each tap" aria-pressed="false"><strong>±</strong>Pick</button>
+          <button id="form" title="Cycle formation for next move (F)"><svg><use href="#i-form"/></svg><span>Wedge</span></button>
+          <button id="boost" title="Activate selected abilities (B)"><svg><use href="#i-boost"/></svg>Boost</button>
+          <button id="patch" title="Repair or revive selected crew (C)"><svg><use href="#i-patch"/></svg><span>Patch</span></button>
+          <button id="stop" title="Stop selected crew (X)"><svg><use href="#i-stop"/></svg>Stop</button>
+        </div>
+        <button id="tow" hidden>Follow skiff</button>
+      </section>
+      <section class="workshop">
+        <button id="refit"><svg><use href="#i-parts"/></svg><span id="bank"></span><span id="shop">Refit crew →</span></button>
+        <small id="save"></small>
+      </section>
+    </aside>
+    <footer><span id="hint"></span><span id="region"></span></footer>
+  </main>
+
+  <dialog id="manual" aria-labelledby="guide-title">
+    <form method="dialog"><button aria-label="Close guide">×</button></form>
+    <h2 id="guide-title">Field guide</h2>
+    <h3>Command the rescue</h3>
+    <p>Click or tap ground to move. Click a red machine to pursue it together and deal 50% more damage. The crew also fires automatically. A right-click always moves. Dark rocks block pulses, water blocks paths and brown silt halves speed.</p>
+    <p>Select a rescuer on the chart or their card. Drag a selection box with the mouse, or hold Shift. On touch, slide to aim with the magnifier and release to confirm. Turn on <b>± Pick</b> to toggle more members. <b>All</b> regroups the selection. Formations take effect on the next move.</p>
+    <h3>Read the island</h3>
+    <p>Follow the yellow pennant. Stop inside its ring to work. Split up to hold all linked switches together. Use <b>Follow skiff</b> to send a team with the boat. Keep the buoy staffed and clear nearby rogues. A Crab’s red pool bursts after its ring closes.</p>
+    <p>A rescued chick rides with its carrier. If they go down, pick it up again at SOS. Finish with all live crew and chicks at the blue launch. Each field task restores 18 hull to active crew.</p>
+    <h3>Crew and stores</h3>
+    <p>Stop on shield reeds for half damage. A patch restores 48 hull to every selected member, even offline bots. The gold case adds one patch. Each first clear earns two parts, plus one each for a full return and the case. Replay for missed rewards. Three distinct returns earn a rank.</p>
+    <p><b>Boost</b> activates ready crew for seven seconds. Pip moves and surveys faster. Sol shields allies inside the blue dome. Kite fires three times as often. Mint repairs everyone nearby instead of one patient. Each recharges in 22 seconds.</p>
+    <h3>Keyboard</h3>
+    <p>Use arrows or WASD to aim, Space to interact and M to move. Select with 1–4, Shift and Q for all. F cycles formation, B boosts, C patches, X stops and T follows the boat. V changes speed. P pauses, R restarts.</p>
+    <h3>Standard gamepad</h3>
+    <p>Left stick or D-pad moves the cursor. A confirms, B selects all, bumpers cycle crew. X boosts, Y patches. Left trigger cycles formation, right trigger moves. Stick clicks tow or slow down. View stops the team. Start pauses or deploys.</p>
+  </dialog>
+  <dialog id="yard" aria-labelledby="yard-title">
+    <form method="dialog"><button aria-label="Close workshop">×</button></form>
+    <h2 id="yard-title">Crew workshop</h2>
+    <p id="stores"></p>
+    <div id="upgrades"></div>
+    <p>Each refit adds eight hull and one pulse power. Three different mission returns add a rank, five hull and one power. Refit between missions.</p>
+  </dialog>
+</body>
+</html>

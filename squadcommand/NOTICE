@@ -1,0 +1,9 @@
+Section Nine
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Original rescue campaign, crew, machines, command rules, handling, interface,
+island art, score, effects and cabinet illustration by Games2.
+Unmodified VANILLAJS navigation, time, combat2d and chip-audio modules from
+v3.1.0 d6da91b91374d28bdd7c201d214f5618b247904c are covered by the included
+vendor/vanillajs/LICENSE and NOTICE. Games2 campaign selector, offline helper
+and package scripts adapted from Games2 at 0a4c5864d1b31a504f2c537c5882f90668737d4d.

@@ -18,6 +18,7 @@ let insertionTimer = null;
 
 const campaignLink = byId('campaign-link');
 const campaigns = new Map([
+  ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],
   ['arena-fighter', ['Flywheel Cup', '10 bouts', 'Take two rounds from each of ten rivals in changing arenas.', 'Guard heat · throws · signature moves']],
   ['coverfire', ['The Last Redoubt', '10 missions', 'Secure 63 defensive fronts and disable 233 rogue machines.', 'Destructible barricades · relocation · timed shield exposure']],

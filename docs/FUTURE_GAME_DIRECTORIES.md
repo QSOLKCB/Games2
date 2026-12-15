@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains sixteen prior previews and adds the Rival Circuit implementation candidate. 22 rows remain unimplemented.
+The cabinet retains seventeen prior previews and adds the Section Nine implementation candidate. 21 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -22,7 +22,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 11 | [`ninja-combat/`](../ninja-combat/README.md) | Lantern Strike | Ninja Combat | NINJA_COMBAT-001 merged (#26); [roadmap](../ninja-combat/ROADMAP.md) |
 | 12 | [`coverfire/`](../coverfire/README.md) | Redoubt | Cabal | COVERFIRE-001 merged (#29); [roadmap](../coverfire/ROADMAP.md) |
 | 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena | Mortal Kombat | ARENA_FIGHTER-001 merged #30 · [roadmap](../arena-fighter/ROADMAP.md) |
-| 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit | Street Fighter II | STREET_DUEL-001 implementation candidate · [roadmap](../street-duel/ROADMAP.md) |
+| 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit | Street Fighter II | STREET_DUEL-001 merged #31 · [roadmap](../street-duel/ROADMAP.md) |
 | 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [PINBALL-001 playable candidate](../pinball/ROADMAP.md) |
 | 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier (working title) | Minecraft-style sandbox | Unimplemented concept |
 | 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland (working title) | Survival games | Unimplemented concept |
@@ -42,7 +42,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista (working title) | Need for Speed II | Unimplemented concept |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines (working title) | Risk | Unimplemented concept |
-| 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine (working title) | Cannon Fodder | Unimplemented concept |
+| 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 implementation candidate · [roadmap](../squadcommand/ROADMAP.md) |
 | 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol (working title) | SWAT 4 | Unimplemented concept |
 | 36 | [`boomer/`](../boomer/README.md) | Rift Blast (working title) | QwakeTF / boomer shooters | Unimplemented concept |
 

@@ -1,13 +1,10 @@
-# Section Nine (working title) — agent rules
+# Section Nine engineering rules
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [player guide](README.md), [local roadmap](ROADMAP.md), [preserved ideas](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Cannon Fodder` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
-
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+- SQUADCOMMAND-001 is one original game. Keep SQUADCOMMAND-002 for the Grand Polish Campaign and release for a separate owner decision.
+- Keep the independent crew, integer movement, mission rules, 30 Hz simulation and progression in Games2. Preserve bounded path searches, order validation, gesture cancellation, the scoped worker and existing progress keys.
+- Review [provenance](PROVENANCE.md) and the pinned contracts before adopting changes. Never patch a vendored module in place. Upstream development requires separate review and a new immutable pin.
+- No commercial identities, copied levels, ripped art, recordings, network services, analytics or paid features.
+- Requalify the campaign using ordinary orders. Check real packaged input, restart, loss, persistence, offline operation and all accepted package identities. Maintain [the qualification record](docs/QUALIFICATION.md) and the [three-stage roadmap](ROADMAP.md).
+- Do not merge, tag, deploy or release on the owner's behalf.
