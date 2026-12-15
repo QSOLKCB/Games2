@@ -43,6 +43,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Cipher Atlas](future-detective/README.md) | Ride night trams across Vela, test witness accounts and reconstruct the missing hour in ten cases |
 | [Circuit Critters](kart-racer/README.md) | Race six animal drivers on ten two-lap tracks and chase the Orchard and Lantern Cups |
 | [Apex Vista](need4speed2/README.md) | Race four cars across ten scenic circuits, compete for two league titles and challenge your own ghost in time trials |
+| [Deepwatch Bridge](bridge-command/README.md) | Command four officers, intercept drifting ferries and protect civilian ships across ten sectors of the Lumen Sea |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -160,8 +161,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Circuit Critters (#21–#42)
-merged. Apex Vista is the twenty-third implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Apex Vista (#21–#43)
+merged. Deepwatch Bridge is the twenty-fourth implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

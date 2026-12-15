@@ -14,7 +14,6 @@ export const digestRows=rows=>sha256(JSON.stringify(rows));
 // This static list is reviewed code, not a directory auto-discovery mechanism.
 export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "boomer",
-  "bridge-command",
   "cyber-fps",
   "cyber-ninja",
   "futureshock",

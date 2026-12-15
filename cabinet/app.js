@@ -28,6 +28,7 @@ const campaigns = new Map([
   ['future-detective', ['The Missing Hour', '10 cases', 'Trace a lost hour through the floating city of Vela.', 'Six stations · eight couriers · timeline puzzles']],
   ['kart-racer', ['The Ribbon Rally', '10 tracks', 'Race two laps from Clover Common to Starlight Summit.', 'Six drivers · drift bursts · two cups']],
   ['need4speed2', ['Meridian Grand Tour', '10 circuits', 'Compete for the Coastal and Highland League titles.', 'Four cars · slipstream · ghost trials']],
+  ['bridge-command', ['The Lumen Sea', '10 sectors', 'Command Rill from First Light to the return of Sounder.', 'Four stations · orbital rescues · power routing']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

@@ -1,0 +1,17 @@
+Deepwatch Bridge
+Copyright 2026 QSOL-IMC and Games2 contributors. Apache-2.0.
+
+Games2 owns the original crew, missions, station rules, art and music.
+The menu, packaging, installation, audio lifecycle and tests draw on
+Apex Vista at Games2 revision b5320f08071954f5be2813da2c433e9c690294f8.
+
+The time, math, orbital-physics and chip-audio modules are unmodified
+Apache-2.0 sources from QSOLKCB/VANILLAJS v3.1.0 at
+d6da91b91374d28bdd7c201d214f5618b247904c.
+Copyright 2026 QSOL–IMC / Trent Slade and contributors.
+The full licence and notices accompany them under vendor/vanillajs/.
+
+VANILLAJS independently implements Newtonian central-mass dynamics,
+referencing the gravitational constant and model documented in
+QSOLKCB/UFF at 596cd732df61587aa1a9801cad1ec13483b1347f
+(uff/constants.py and docs/MODELS.md section 3, Apache-2.0).

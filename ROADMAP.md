@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Apex Vista — twenty-third expedition implementation candidate
+## Deepwatch Bridge — twenty-fourth expedition implementation candidate
 
-[NEED4SPEED2-001 — Apex Vista](need4speed2/ROADMAP.md) continues Batch IV
+[BRIDGE_COMMAND-001 — Deepwatch Bridge](bridge-command/ROADMAP.md) continues
+Batch IV with ten sectors of the Lumen Sea. Command the rescue ship Rill,
+intercept drifting ferries and share power between four officers as they
+escort civilian ships and investigate the missing Sounder. Dedicated polish
+and owner release review remain separate.
+
+## Apex Vista — twenty-third expedition implementation (merged PR #43)
+
+[NEED4SPEED2-001 — Apex Vista](need4speed2/ROADMAP.md) continued Batch IV
 with ten scenic circuits and four cars. Use the slipstream to pass rivals
 in the Coastal and Highland Leagues. Compare sector times with your best
 ghost in solo trials. Dedicated polish and owner release review remain

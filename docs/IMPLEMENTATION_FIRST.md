@@ -116,11 +116,19 @@ covers VANILLAJS road handling, math, time and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/318341a4fdf388014dd6fbf5cb704a83260240c7).
 Chromium played the deployed preview online and offline.
 
-[Apex Vista](../need4speed2/README.md) is the twenty-third implementation
-candidate. Ten scenic circuits support four cars, two league titles and
-time trials against a local ghost. The [source record](../need4speed2/PROVENANCE.md)
-covers VANILLAJS road geometry, handling and vehicle audio. Ten concepts
-remain.
+[Apex Vista](../need4speed2/README.md) merged in #43. Ten scenic circuits
+support four cars, two league titles and time trials against a local ghost.
+The [source record](../need4speed2/PROVENANCE.md) covers VANILLAJS road
+geometry, handling and vehicle audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49602153353)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/b5320f08071954f5be2813da2c433e9c690294f8).
+Chromium played the deployed preview online and offline.
+
+[Deepwatch Bridge](../bridge-command/README.md) is the twenty-fourth
+implementation candidate. Its ten sectors combine crew orders, power
+routing, orbital rescues and civilian escorts. The
+[source record](../bridge-command/PROVENANCE.md) covers VANILLAJS orbital
+physics, time, math and chip audio. Nine concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

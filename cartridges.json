@@ -348,6 +348,18 @@
       "artwork": "cabinet/assets/need4speed2.svg",
       "releaseLabel": "NEED4SPEED2-001 · Playable preview",
       "order": 52
+    },
+    {
+      "slug": "bridge-command",
+      "title": "Deepwatch Bridge",
+      "subtitle": "The Lumen Sea",
+      "description": "Command the rescue ship Rill through ten sectors of the Lumen Sea. Plot intercepts with drifting ferries, route power to four duty stations and protect the convoy while your crew traces a missing signal.",
+      "genre": "Space command",
+      "status": "playable",
+      "directory": "bridge-command",
+      "artwork": "cabinet/assets/bridge-command.svg",
+      "releaseLabel": "BRIDGE_COMMAND-001 · Playable preview",
+      "order": 53
     }
   ]
 }

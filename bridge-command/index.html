@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070f23">
+<title>Deepwatch Bridge · The Lumen Sea</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="2"><circle cx="22" cy="22" r="17"/><path d="M0 22h11m22 0h11M22 0v9m0 26v9"/></g><path d="m22 8 9 24-9-6-9 6z" fill="#ffcf63"/></svg>
+    <h1>Deepwatch Bridge</h1>
+  </div>
+  <nav>
+    <a href="../" aria-label="Back to cabinet">‹ <span>Cabinet</span></a>
+    <button id="sound" aria-label="Sound" aria-pressed="false">♫</button>
+    <button id="help" aria-label="Bridge manual">?</button>
+    <button id="pause" hidden>Pause</button>
+  </nav>
+</header>
+<main>
+  <section>
+    <div id="deck">
+      <div id="sector"><small id="number"></small><h2 id="name"></h2></div>
+      <b id="timer"></b>
+    </div>
+    <div class="meters" id="meters" hidden>
+      <div>Hull <b id="hull"></b><i></i></div>
+      <div>Shield <b id="shield"></b><i></i></div>
+      <div>Charge <b id="charge"></b><i></i></div>
+    </div>
+    <div class="pane">
+      <canvas width="960" height="540" id="chart" tabindex="0" aria-label="Tactical chart. Gold is your objective. Select Course to follow."></canvas>
+      <div id="pit" hidden>
+        <div><small>Time suspended</small><h2>Paused</h2>
+          <button class="primary" id="resume">Resume</button>
+          <button id="restart">Restart</button>
+          <button id="exit">Briefing</button>
+        </div>
+      </div>
+    </div>
+    <div id="mission">
+      <div class="line"><b id="orders"></b><b id="readout"></b></div>
+      <div id="bar"><i></i></div>
+      <div id="hint"></div>
+    </div>
+    <div id="message" role="status"></div>
+    <div id="route" aria-label="Planned route"></div>
+    <div id="tools" hidden>
+      <button data-do="goal">Objective <kbd>G</kbd></button>
+      <button data-do="next">Next site <kbd>N</kbd></button>
+      <button data-do="lock">Lock <kbd>L</kbd></button>
+      <span id="contact"></span>
+    </div>
+    <p id="info"></p>
+  </section>
+
+  <aside>
+    <div id="brief">
+      <label for="stage-choice">The Lumen Sea <span id="progress"></span></label>
+      <select id="stage-choice"></select>
+      <div id="detail">
+        <small id="chapter">Captain’s orders</small>
+        <p id="briefing"></p>
+        <div id="results" hidden></div>
+        <div id="tip"></div>
+      </div>
+      <p id="objective"></p>
+      <div id="watch"></div>
+      <p id="record"></p>
+      <button class="primary" id="advance" hidden></button>
+      <button class="primary" id="start">Take command</button>
+      <button id="back" hidden>Return to briefing</button>
+    </div>
+    <div id="crew" hidden>
+      <div class="line"><small>Duty stations</small><span>8 cells · + to reroute</span></div>
+      <div id="stations"></div>
+      <div id="telemetry"></div>
+    </div>
+  </aside>
+</main>
+<footer>
+  <span>Q Course · E Task · Space Pulse · D Ward · H Repair · 1–4 Power · P Pause</span>
+  <span id="offline"></span>
+</footer>
+<dialog aria-labelledby="title">
+  <button id="close">Close</button>
+  <small>Rescue vessel · Rill</small><h2 id="title">Bridge manual</h2>
+  <p>Choose <b>Course</b> to follow the selected site. When you reach the gold objective, order Mira’s task. Keep the link powered, in range and clear of any required blockade. Work resumes when conditions return. Each completed task selects the next destination. Order Course again to move.</p>
+  <p><b>Eno · Helm</b> Q tracks a site, W brakes. More power increases speed. Tap a site to select, a drone to lock, or empty space to plot a detour. G selects your objective again. N cycles sites. Shoals slow the ship. A rescue load reduces speed until transfer at a haven.</p>
+  <p><b>Mira · Science</b> E starts the current task. Extra power speeds the link. Samples surge at 50%. Escorts need protection until complete. F investigates an optional Echo within 165 km, refills charge and adds 450 points. Relays also refill charge.</p>
+  <p><b>Kel · Tactical</b> Space sends one Pulse for 10 charge to the locked drone if in range, otherwise the nearest. L cycles locks. Tactical power improves range, strength and cooldown. D raises a Ward for 24 charge. It protects the ship and linked ark within 110 km for four seconds. Clear drones within 195 km of a sealed objective.</p>
+  <p><b>Uma · Engineering</b> H spends 24 charge to repair hull and shield. Extra power improves repair and regeneration. Storms inflict damage. Rifts drain charge. A Ward stops both. Havens restore 25 hull. A lost hull, destroyed escort or missed crossing ends the mission.</p>
+  <p><b>Power</b> Press 1–4 or a station’s + button to take one cell from the strongest other station. Ties draw from the first in crew order. Each station needs one cell and holds up to four. Press 0 for two per station.</p>
+  <p><b>Keyboard</b> Enter confirms, B returns from pause or debrief. P or Escape pauses, R restarts. With the chart focused, Space sends a pulse. Tab to use buttons and the sector selector.</p>
+  <p><b>Standard pad</b> Choose a sector with D-pad up/down. A confirms and orders Course. X starts a task, Y repairs, B raises a Ward or returns from pause or results. RT sends Pulse, LT investigates. LB selects objective, RB cycles sites. Click left stick to stop, right to balance. D-pad up, right, down and left power Helm, Science, Tactical and Engineering. Select cycles locks. Start pauses or resumes. Release controls between screens and after reconnecting.</p>
+  <p>Each watch starts with a fresh ship. Cleared sectors, best scores and discoveries stay in this browser. If storage fails, leave this tab open to keep session progress. The cabinet needs a connection. Bookmark this page once Offline ready appears.</p>
+</dialog>
+</body>
+</html>
