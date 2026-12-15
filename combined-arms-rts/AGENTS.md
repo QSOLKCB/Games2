@@ -1,13 +1,14 @@
-# Frontline Works (working title) — agent rules
+# Frontline Works engineering policy
 
-Read and follow [Games2/AGENTS.md](../AGENTS.md), [the Games2 development process](../docs/DEVELOPMENT_PROCESS.md), [this game's roadmap](ROADMAP.md) and [the entire preserved ideas catalogue](../docs/GAME_IDEAS.md).
+Read the [Games2 policy](../AGENTS.md), [development process](../docs/DEVELOPMENT_PROCESS.md), [implementation schedule](../docs/IMPLEMENTATION_FIRST.md), [play guide](README.md), [local roadmap](ROADMAP.md), [original ideas](../docs/GAME_IDEAS.md) and [donor catalogue](../docs/DONOR_CATALOGUE.md).
 
-- This is **documentation-only scaffolding**. Do not claim implementation, testing, packaging, a playable cartridge, release or completed engine integration.
-- Implement only this original game in its first implementation PR. Its polish requires a separate PR and owner review.
-- Do not import trademarked names, ripped sprites, ROMs, maps, music or commercial source. The reference `Command & Conquer RTS` is conceptual.
-- Use audited, immutable VANILLAJS source at an explicitly recorded commit. Keep game rules, level art, player state and progression in Games2.
-- No CDN, runtime network dependencies, telemetry, accounts, payments, advertising or pay-to-win.
-- Explicit fixed-step simulation and input/focus cancellation. Test true gameplay, full offline build and real browser start/restart.
-- Avoid modifying the cabinet allowlist until the game has a runnable, verified package. Publishing and merging require owner authorization.
+- Scope COMBINED_ARMS_RTS-001 to this original cartridge and its cabinet integration. Apply the owner's conditional Omega implementation authority only after the [merge gate](ROADMAP.md#implementation) is satisfied. Check the exact PR head again at merge and respect repository approvals and protections. Verify the resulting main tree, CI, automatic Pages workflow and deployed game. No manual deployment, tag or release.
+- Reserve COMBINED_ARMS_RTS-002 for a separate polish PR after implementation merge. Owner release review requires both merged passes and explicit approval.
+- Preserve the fixed 12 Hz simulation and [numerical limits](src/rules.js). Keep input, rendering and audio separate from the authoritative state. Replaying the same commands at the same ticks must reproduce economy, routing, visibility, damage and single settlement.
+- Route both sides through the [same command checks](src/game.js). Invalid orders must leave accepted state intact. Reconcile ore from seams through storage, transport, mills and spills. Account for steel spent on construction, queues, service and dispatch, including salvage and unfinished refunds. Reserve space for refunds before adding steel. Power loss stalls work without erasing it.
+- Keep the [spatial rules](src/spatial.js) bounded. Validate the whole footprint, protect roads, bridges, stations and docks, and preserve connectivity. Recalculate affected routes on building edits. Remove destroyed entities from selection, assignments and targeting. Rival orders must respect sight, supply and production.
+- Preserve cancellation on focus loss, neutral controller recovery, reduced motion, per-game cache scope and versioned local progress. Skirmishes must leave campaign progress intact.
+- Keep maps, rules, original art and music in Games2. Preserve the [engine pin, donor review and notices](PROVENANCE.md) and review upstream changes separately. No commercial game replicas or imported commercial assets, external runtime dependencies, telemetry, accounts, advertising or payments.
+- Repeat [qualification](docs/QUALIFICATION.md) with meaningful Node and Bun tests, the [stability run](scripts/stability.mjs), campaign routes, packaged Chromium play, offline installation, SHA-256 verification and full cabinet regression. Preserve previous package identities and document failures and recovery. Distinguish automated device emulation from physical testing.
 
-**Owner priority:** Backlog, subject to explicit owner reprioritisation.
+[Accepted predecessor](https://github.com/QSOLKCB/Games2/pull/36) · [Integration contract](../docs/ENGINE_INTEGRATION.md) · [Deployment policy](../docs/DEPLOYMENT.md)

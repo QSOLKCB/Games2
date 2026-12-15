@@ -78,13 +78,21 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Stellar Command — sixteenth expedition implementation candidate
+## Frontline Works — seventeenth expedition implementation candidate
+
+[COMBINED_ARMS_RTS-001 — Frontline Works](combined-arms-rts/ROADMAP.md)
+is the final Batch II candidate. Control the power grid, haul ore and
+manufacture steel to reopen a rail valley across ten districts. Mobile Rigs
+establish forward Depots while Tenders repair and resupply the column.
+Dedicated polish and owner release review remain separate.
+
+## Stellar Command — sixteenth expedition implementation (merged PR #36)
 
 [STAR_COMMAND_RTS-001 — Stellar Command](star-command-rts/ROADMAP.md) takes
 the Tide Union and Lumen Pact to ten alien sectors. Build a colony, transport
 crystal and research new technology while rival colonies compete for uplinks.
-Skirmishes support up to three AI rivals. The implementation awaits owner
-review. Dedicated polish and release review remain separate.
+Skirmishes support up to three AI rivals. Dedicated polish and release review
+remain separate.
 
 ## Signal Bastion — fifteenth expedition implementation (merged PR #35)
 

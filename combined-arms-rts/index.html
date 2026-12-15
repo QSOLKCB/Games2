@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-phase="ready">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#182b31">
+<title>Frontline Works · The Copper March</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <svg class="logo" viewBox="0 0 54 50" aria-hidden="true"><path fill="#ffbd34" d="M0 0h54v39L27 50 0 39Z"/><path fill="#192932" d="M6 34V21l11-8v8l11-8v8l8-5V7h8l2 27z"/><path stroke="#ffbd34" stroke-width="4" d="M11 27h6m5 0h6m6 0h6"/></svg>
+  <h1>Frontline Works</h1>
+  <span class="edition">The Copper March</span>
+  <nav>
+    <button id="sound" aria-pressed="false" aria-label="Toggle sound" title="Sound"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9z"/><path id="waves" d="m16 9 6 6m0-6-6 6"/></svg><span>Sound</span></button>
+    <button id="help" aria-label="Field guide"><svg viewBox="0 0 24 24"><path d="M3 4l9 2 9-2v15l-9 2-9-2zM12 6v15"/></svg><span>Guide</span></button>
+    <a href="../" aria-label="Cabinet"><svg viewBox="0 0 24 24"><path d="M4 12h16M11 5l-7 7 7 7"/></svg><span>Cabinet</span></a>
+  </nav>
+</header>
+<section id="desk">
+  <div id="supply">
+    <div class="place"><span id="sector"></span><strong id="planet"></strong></div>
+    <div id="meters">
+      <span title="Available rolled steel"><i class="beam"></i>Steel <b id="steel"></b></span>
+      <span title="Ore delivered to Works or a Depot"><i class="stone"></i>Ore <b id="ore"></b></span>
+      <span title="Power demand and supply" id="power-meter"><i class="bolt"></i>Grid <b id="grid"></b></span>
+      <span title="Units including jobs in production">Team <b id="count"></b></span>
+    </div>
+  </div>
+  <div id="field">
+    <canvas id="board" width="1152" height="704" tabindex="0" aria-label="District map. Arrows move the cursor. Enter selects or confirms. Open the guide for all shortcuts."></canvas>
+    <div id="curtain" hidden><b>Shift paused</b><button id="resume">Resume</button></div>
+    <div id="mapbar"><span id="terrain"></span><span id="time"></span></div>
+  </div>
+  <aside>
+    <section id="brief">
+      <div class="label">Dispatch <span id="progress"></span></div>
+      <h2 id="title"></h2>
+      <p id="story"></p>
+      <div class="setup-fields">
+        <label>Operation<select id="mode"><option value="campaign">Campaign</option><option value="skirmish">Skirmish</option></select></label>
+        <label>District<select id="stage-choice"></select></label>
+      </div>
+      <div id="setup" hidden>
+        <label>Rival<select id="style"><option value="builder">Constructor</option><option value="column">Convoy</option><option value="raider">Courier</option></select></label>
+        <label>Steel<select id="stock"><option>170</option><option selected>260</option><option>420</option></select></label>
+        <label>Start<select id="opening"><option value="standard">Standard</option><option value="motor">Motor pool</option><option value="convoy">Convoy</option></select></label>
+      </div>
+      <div id="contract"><div class="label">Shift order</div><b id="objective"></b><p id="hint"></p></div>
+      <button id="start" class="primary">Begin shift</button>
+      <button id="advance" hidden></button>
+    </section>
+    <section id="control" hidden>
+      <div id="target">
+        <div class="label" id="opponent"></div>
+        <b id="mission"></b>
+        <div id="scores"><span id="you"></span><span id="red"></span></div>
+      </div>
+      <div class="row" id="groups">
+        <button id="rally" title="Field team (A)">Team</button>
+        <button id="workers" title="Construction rigs (Q)">Rigs</button>
+        <button id="trucks" title="Haulers (D)">Trucks</button>
+        <button id="home" title="Works (W)">Works</button>
+        <button id="clear" title="Cancel order or selection" aria-label="Clear selection">×</button>
+      </div>
+      <div id="sheet"><canvas id="portrait" width="64" height="64" aria-hidden="true"></canvas><div><b id="selected"></b><p id="detail"></p></div></div>
+      <div id="actions" hidden></div>
+      <div id="factory" hidden></div>
+      <div id="jobs" hidden><span id="job"></span><button id="cancel">Cancel last</button></div>
+      <button id="power" hidden></button>
+      <p id="advice"></p>
+      <div class="label">Rig construction · steel</div>
+      <div id="buildings"></div>
+    </section>
+  </aside>
+  <section id="bar">
+    <p id="message" role="status"></p>
+    <div class="row" id="buttons">
+      <button id="speed" title="Change speed (F)">1×</button>
+      <button id="pause" title="Pause (P)">Pause</button>
+      <button id="restart" title="Restart (R)">Restart</button>
+      <button id="back">Districts</button>
+    </div>
+  </section>
+</section>
+<footer><span>Drag to select · Tap to order · Esc to clear</span><span id="offline">Checking installation</span></footer>
+</main>
+<dialog id="guide">
+  <form method="dialog"><button>Close</button></form>
+  <h2>Shift handbook</h2>
+  <h3>First train</h3>
+  <p>Your blue Works starts in the west. Select <b>Team</b>, choose <b>Advance</b> and tap the first striped station on the central road. Keep a crew, crawler, scout or Lobber within two tiles. A contested station stops dispatch. Each train takes 10 seconds and costs 10 steel. A powered Depot within five tiles halves the time.</p>
+  <p>Outpost contracts need both a powered Depot and an occupied station. Forge contracts count total steel rolled, even if spent. Destroy the opposing Works to win any district. Finish before the shift clock runs out. Keep your own Works standing.</p>
+  <h3>Supply line</h3>
+  <p>Drills extract ore. Trucks run automatically, carrying 20 to the Works or a powered Depot. Select Trucks and Haul to put them back on duty. The shared yard holds 160 ore. Each powered Mill rolls five ore into five steel every 1.5 seconds. Select a building to see its queue or turn power off. The oldest active loads take priority. Add a Turbine for eight grid points.</p>
+  <p>Select Rigs and tap a destination to move the builders. Choose a structure and tap its upper-left corner within five tiles of a rig. Keep the whole 2×2 site visible. Drills require a copper seam. Roads, bridges, stations and access routes must stay clear. Pick a building to train units. Cancel last refunds unfinished work.</p>
+  <h3>Field service</h3>
+  <p>Rigs and Tenders automatically patch nearby vehicles and structures, refill supplies and recover steel from wrecks. Each service costs one steel. Return spent units to the Works or a powered Depot for the same support. A Garage builds Crawlers, Tenders and Lobbers. Scouts reveal distant tiles. Redoubts defend a fixed area.</p>
+  <p>Roads speed travel. Mud, woods and ruins slow it. Woods and ruins reduce damage. Ridges and thick woods hide activity. Drag to select several units. Shift adds to a group. Tap an enemy to engage. Move travels without fighting. Advance stops for hostile contacts. Guard holds position and Patrol returns along a route.</p>
+  <h3>Controls</h3>
+  <p>Arrows move the cursor, Enter confirms, Esc clears. A team · Q rigs · D trucks · W Works · M move · E advance · T patrol · G guard · H haul · 1–4 train · X cancel · L power · F speed · P pause · R restart. B Garage · V Depot · S Redoubt · U Turbine · J Drill · I Mill.</p>
+  <p>Standard controller · D-pad or stick moves. A confirms. B clears. X selects Team, Back selects Rigs, Y restarts. Bumpers highlight a button and right trigger uses it. Left trigger cycles speed. Start pauses. Centre the stick and release buttons after reconnecting.</p>
+</dialog>
+</body>
+</html>

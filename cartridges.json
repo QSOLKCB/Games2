@@ -264,6 +264,18 @@
       "artwork": "cabinet/assets/star-command-rts.svg",
       "releaseLabel": "STAR_COMMAND_RTS-001 · Playable preview",
       "order": 45
+    },
+    {
+      "slug": "combined-arms-rts",
+      "title": "Frontline Works",
+      "subtitle": "The Copper March",
+      "description": "Reopen a flooded rail valley before Red Foundry beats you to the last stop. Haul ore, power the mills and roll steel to keep seven unit types supplied across ten districts. Pick a rival strategy and starting convoy for skirmishes.",
+      "genre": "Logistics RTS",
+      "status": "playable",
+      "directory": "combined-arms-rts",
+      "artwork": "cabinet/assets/combined-arms-rts.svg",
+      "releaseLabel": "COMBINED_ARMS_RTS-001 · Playable preview",
+      "order": 46
     }
   ]
 }
