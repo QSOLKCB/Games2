@@ -21,7 +21,6 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "futureshock",
   "immersive-fps",
   "kart-racer",
-  "mech-rts",
   "mech-sim",
   "narc",
   "need4speed2",
