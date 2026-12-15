@@ -336,6 +336,18 @@
       "artwork": "cabinet/assets/kart-racer.svg",
       "releaseLabel": "KART_RACER-001 · Playable preview",
       "order": 51
+    },
+    {
+      "slug": "need4speed2",
+      "title": "Apex Vista",
+      "subtitle": "Meridian Grand Tour",
+      "description": "Race from Azure Strand to Crown Divide across ten scenic circuits. Pick one of four cars, catch a slipstream and brake for the summit bends. Chase two league titles or race your best time in a ghost trial.",
+      "genre": "Circuit racing",
+      "status": "playable",
+      "directory": "need4speed2",
+      "artwork": "cabinet/assets/need4speed2.svg",
+      "releaseLabel": "NEED4SPEED2-001 · Playable preview",
+      "order": 52
     }
   ]
 }

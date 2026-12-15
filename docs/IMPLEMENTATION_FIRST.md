@@ -108,11 +108,19 @@ covers VANILLAJS time and chip audio. The [automatic deployment](https://github.
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/4a9208c11441f7a6bfbca385229d36999dbe6044).
 Chromium played the deployed preview online and offline.
 
-[Circuit Critters](../kart-racer/README.md) is the twenty-second
-implementation candidate and opens Batch IV. Ten two-lap races and two
-five-race cups feature six animal drivers, drift bursts and three items.
-The [source record](../kart-racer/PROVENANCE.md) covers VANILLAJS road
-handling, math, time and chip audio. Eleven concepts remain.
+[Circuit Critters](../kart-racer/README.md) opened Batch IV and merged in
+#42. Ten two-lap races and two five-race cups feature six animal drivers,
+drift bursts and three items. The [source record](../kart-racer/PROVENANCE.md)
+covers VANILLAJS road handling, math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49589844530)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/318341a4fdf388014dd6fbf5cb704a83260240c7).
+Chromium played the deployed preview online and offline.
+
+[Apex Vista](../need4speed2/README.md) is the twenty-third implementation
+candidate. Ten scenic circuits support four cars, two league titles and
+time trials against a local ghost. The [source record](../need4speed2/PROVENANCE.md)
+covers VANILLAJS road geometry, handling and vehicle audio. Ten concepts
+remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

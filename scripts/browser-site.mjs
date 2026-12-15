@@ -134,7 +134,7 @@ try{
   // Slugs outside this opt-in list always take the serial path.
   const cartridges=verified.games.filter(slug=>!['strikepixel','narc'].includes(slug));
   const independent=['squadcommand','star-rail','tower-defence','combined-arms-rts',
-    'star-command-rts','mech-rts','arena-fighter','street-duel','space-arena','scenario-foundry','worldconquest','future-detective','kart-racer'];
+    'star-command-rts','mech-rts','arena-fighter','street-duel','space-arena','scenario-foundry','worldconquest','future-detective','kart-racer','need4speed2'];
   const queue=independent.filter(slug=>cartridges.includes(slug));
   const complete=[];
   async function exercise(slug,instance) {
@@ -168,12 +168,12 @@ try{
   }
   for(const slug of cartridges.filter(slug=>!independent.includes(slug)))await exercise(slug,browser);
   assert.deepEqual(complete.sort(),cartridges.slice().sort());
-  await check('campaign buttons open saved briefings for all twenty-eight cartridges',async()=>{
+  await check('campaign buttons open saved briefings for all twenty-nine cartridges',async()=>{
     const c=await browser.newContext({reducedMotion:'reduce'}),page=await c.newPage();
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(url);await cabinet(page);
     assert.equal(await page.locator('#campaign-link').textContent(),'Start campaign');
-    assert.equal(await page.locator('#campaign-count').textContent(),'28 campaigns · 280 stages');
+    assert.equal(await page.locator('#campaign-count').textContent(),'29 campaigns · 290 stages');
     await page.evaluate(slugs=>{
       for(const slug of slugs)localStorage.setItem('games2.'+slug+'.cleared.v1','3');
     },verified.games);

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111820">
+<title>Apex Vista · Meridian Grand Tour</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<header>
+  <div class="wordmark">
+    <svg viewBox="0 0 70 42" aria-hidden="true"><path fill="#ff653a" d="M0 39 27 3h12L13 39zm19 0 24-32 6 10-17 22z"/><path fill="#f7f3ec" d="M37 39 52 20 65 39z"/></svg>
+    <h1>Apex Vista</h1>
+  </div>
+  <nav>
+    <a href="../" aria-label="Back to cabinet">‹ <span>Cabinet</span></a>
+    <button id="sound" aria-label="Sound" aria-pressed="false">♫</button>
+    <button id="camera" aria-label="Switch camera" aria-pressed="false">Chase</button>
+    <button id="help" aria-label="Driving manual">?</button>
+    <button id="pause" hidden>Ⅱ</button>
+  </nav>
+</header>
+<main>
+  <section>
+    <div class="screen">
+      <canvas width="960" height="540" id="road" tabindex="0" aria-label="Scenic circuit. Up for throttle, left and right to steer, down to brake."></canvas>
+      <div id="flag"><small id="location"></small><h2 id="venue"></h2></div>
+      <canvas id="chart" width="300" height="200" aria-label="Circuit map with car positions"></canvas>
+      <div id="hud" hidden>
+        <div class="line"><strong id="place"></strong><span id="lap"></span><strong id="timer"></strong></div>
+        <div id="warning"></div>
+        <div id="cluster"><b id="gear"></b><strong id="speed"></strong> km/h<i id="rpm"></i></div>
+        <div id="turn"></div>
+        <div id="pace"></div>
+        <div id="bar"></div>
+      </div>
+      <div id="pit" hidden>
+        <div><small>Clock stopped</small><h2>Paused</h2>
+          <button class="primary" id="resume">Resume</button>
+          <button id="restart">Restart</button>
+          <button id="exit">Garage</button>
+        </div>
+      </div>
+    </div>
+    <div id="buttons" hidden>
+      <button data-drive="left" aria-label="Left">◀</button><button data-drive="right" aria-label="Right">▶</button>
+      <button data-drive="brake">Brake</button><button data-drive="gas">Gas</button>
+    </div>
+    <div id="course">
+      <div class="data"><span id="distance"></span><span id="weather"></span><span id="pb"></span></div>
+      <p id="tip"></p>
+      <div class="league"><strong id="league"></strong><span id="points"></span></div>
+      <div id="rounds"></div>
+    </div>
+  </section>
+  <aside>
+    <div id="garage">
+      <label for="stage-choice">Meridian Grand Tour <span id="progress"></span></label>
+      <select id="stage-choice"></select>
+      <div class="model">
+        <button id="prev" aria-label="Previous car">‹</button>
+        <canvas id="car" width="480" height="200" aria-label="Car preview"></canvas>
+        <button id="next" aria-label="Next car">›</button>
+      </div>
+      <div id="paint"></div>
+      <h2 id="name"></h2><p id="type"></p>
+      <div id="specs"></div>
+    </div>
+    <div id="result" hidden>
+      <small id="event"></small><h2 id="heading"></h2>
+      <strong id="finish"></strong>
+      <p id="reason"></p>
+      <div id="sectors"></div>
+      <p id="status" role="status"></p>
+    </div>
+    <p id="objective"></p>
+    <button class="primary" id="advance" hidden></button>
+    <button id="start" class="primary">Race for points →</button>
+    <button id="trial">Time trial</button>
+    <button id="back" hidden>Return to garage</button>
+  </aside>
+</main>
+<footer><span>↑ Gas &nbsp; ↓ Brake &nbsp; ← → Steer &nbsp; C Camera &nbsp; P Pause &nbsp; R Retry</span><span id="offline"></span></footer>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Meridian Grand Tour</small><h2 id="guide">Driving manual</h2>
+  <p><b>Hold ↑ or W to accelerate.</b> Steer with ← → or A D. Brake with ↓, Space or S. The arrow shows the approaching bend and a suggested speed in km/h. Brake before turn-in. Skidding reduces grip until the tyres recover. The shoulder and barriers cost speed.</p>
+  <p>Stay within 4–39 metres of the car ahead on its line to build a slipstream. Pull out to pass while the extra speed lasts. The map shows your car in orange. Use C to switch between chase and hood cameras.</p>
+  <p><b>Championships</b> · Take a podium within two minutes to unlock the next race. Best finishes score 10, 7 or 5 points. Earn 34 points and finish on the podium in all five races to win a league. Replay to improve your score.</p>
+  <p><b>Time trials</b> · T starts a solo run. Complete two laps within par. Your fastest finish on each track sets a local ghost, even if you missed par. It cannot collide or give you a slipstream. A negative split difference means you are ahead. Trials never unlock races or earn points.</p>
+  <p>Enter starts, continues or resumes. P pauses, R retries. Tap the on-screen controls or use a standard pad. D-pad up/down chooses a circuit. Left/right chooses a car and steers. The left stick also steers. Tap A to start or confirm. Release, then hold A or right trigger to accelerate, B or left trigger brakes. X starts a trial, shoulders switch view, Y retries, Start pauses or resumes, B returns to the garage from pause or results. Release controls after pausing or reconnecting.</p>
+  <p>Completed races and personal bests stay in this browser. If storage is blocked, keep this tab open. Enable music with the note button.</p>
+</dialog>
+</body>
+</html>

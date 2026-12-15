@@ -1,0 +1,51 @@
+{
+  "repository": "QSOLKCB/VANILLAJS",
+  "release": "v3.1.0",
+  "commit": "d6da91b91374d28bdd7c201d214f5618b247904c",
+  "license": "Apache-2.0",
+  "modules": [
+    {
+      "path": "modules/time/index.js",
+      "depends": [],
+      "blob": "60c1532aaaac36beceb3e81f1a935c59478976b2"
+    },
+    {
+      "path": "modules/math/index.js",
+      "depends": [],
+      "blob": "45e5fc4d6c6daa472a89fa59c80e6fd70b2c1455"
+    },
+    {
+      "path": "modules/road-arcade/index.js",
+      "depends": [
+        "math"
+      ],
+      "blob": "48dea1329eabcfe5a24f7931ca3c1c26a83ac231"
+    },
+    {
+      "path": "modules/chip-audio/index.js",
+      "depends": [],
+      "blob": "4b7f219deaf273fa7178558a3bb214bb003d8b6d"
+    },
+    {
+      "path": "modules/terrain/index.js",
+      "depends": [
+        "math"
+      ],
+      "blob": "bf717a82272c69e16f58875d009da7b6567edbd2"
+    },
+    {
+      "path": "modules/scenic3d/index.js",
+      "depends": [
+        "math",
+        "terrain"
+      ],
+      "blob": "1eaeb9ba5cf08aea3d3a4a21cc56dbd79f48d3f8"
+    },
+    {
+      "path": "modules/vehicle-audio/index.js",
+      "depends": [],
+      "blob": "dbed558a9a85e6cd6a21a09417e1535b47ad61cd"
+    }
+  ],
+  "localChanges": []
+}

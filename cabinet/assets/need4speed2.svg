@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A vermilion Kestrel sweeps around a cliff above the sunlit coast of Azure Strand">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="sky" x2=".09" y2="1">
+      <stop stop-color="#216e9a"/><stop offset=".38" stop-color="#69ced8"/>
+      <stop offset=".8" stop-color="#fff0bd"/><stop offset="1" stop-color="#ffa45e"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".06" y2="1">
+      <stop stop-color="#60eee3"/><stop offset=".53" stop-color="#0e9dbc"/><stop offset="1" stop-color="#22608e"/>
+    </linearGradient>
+    <linearGradient id="tarmac" x2=".1" y2="1">
+      <stop stop-color="#26304b"/><stop offset=".55" stop-color="#475673"/><stop offset="1" stop-color="#192a45"/>
+    </linearGradient>
+    <linearGradient id="enamel" x1=".25" y1="0" x2=".42" y2=".92">
+      <stop stop-color="#ffdf92"/><stop offset=".21" stop-color="#ff8435"/><stop offset=".48" stop-color="#ff4826"/>
+      <stop offset=".75" stop-color="#db222d"/><stop offset="1" stop-color="#671637"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".44" y1="0" x2=".32" y2="1">
+      <stop stop-color="#377d9d"/><stop offset=".33" stop-color="#90ccdc"/><stop offset=".61" stop-color="#ffe0a0"/><stop offset="1" stop-color="#103956"/>
+    </linearGradient>
+    <linearGradient id="alloy" x2=".75" y2=".6">
+      <stop stop-color="#f4ffff"/><stop offset=".35" stop-color="#7c98a5"/><stop offset=".65" stop-color="#f2e9da"/><stop offset=".81" stop-color="#516179"/><stop offset="1" stop-color="#c5ebec"/>
+    </linearGradient>
+    <g id="spoke">
+      <path d="M-7 -3L-2 -48L9 -49L12 -38L5 -31L3 -2Z" fill="url(#alloy)"/>
+      <path d="M-2 -10L1 -44L6 -44Z" fill="#28395a"/>
+    </g>
+    <g id="wheel">
+      <ellipse cx="17" cy="1" rx="50" ry="65" fill="#080e20"/>
+      <ellipse rx="49" ry="65" fill="#141d33"/>
+      <ellipse rx="39" ry="53" fill="url(#alloy)"/>
+      <ellipse rx="36" ry="49" fill="#0b1225"/>
+      <g transform="scale(.72 1)">
+        <circle r="31" fill="#324159"/>
+        <circle r="25" stroke="#798294" stroke-width="2" fill="none"/>
+        <path d="M22 -19L34 -20L41 -7L35 15L25 19L17 7Z" fill="#ff9336"/>
+        <use href="#spoke"/>
+        <use href="#spoke" transform="rotate(72)"/>
+        <use href="#spoke" transform="rotate(144)"/>
+        <use href="#spoke" transform="rotate(216)"/>
+        <use href="#spoke" transform="rotate(288)"/>
+        <circle r="11" fill="#7695a6"/><circle r="8" fill="#162540"/>
+      </g>
+      <path d="M-43 -17Q-18 -85 26 -45Q-7 -82 -37 -42Z" fill="#354664"/>
+    </g>
+    <g id="house">
+      <path fill="#fff1c4" d="M0 3L16 -11L45 1V46H0Z"/>
+      <path fill="#e89467" d="M29 2L45 -1V46H29Z"/>
+      <path fill="#a93d34" d="M-7 3L15 -14L39 -11L51 4L25 1L15 -6L0 4Z"/>
+      <path fill="#245e7b" d="M6 9H12V19H6ZM17 9H23V19H17ZM8 29H17V45H8Z"/>
+    </g>
+    <g id="palm">
+      <path d="M-1 4Q12 -64 1 -148Q21 -81 14 6Z" fill="#282c3c"/>
+      <path d="M1 -134Q54 -188 103 -157L52 -155L67 -148L14 -136Q73 -143 74 -88L45 -112L47 -103L6 -136Q-37 -132 -67 -76L-58 -107L-74 -95Q-71 -132 -13 -140Q-45 -163 -98 -143Q-55 -187 -5 -147Q-39 -174 -24 -197L4 -161L7 -151Q23 -190 67 -199L51 -179L39 -182Z" fill="#13495a"/>
+      <path d="M9 -138L82 -161L49 -149ZM-70 -149L-47 -164L-2 -143Z" fill="#34887a"/>
+    </g>
+  </defs>
+  <!-- A bay built up in bands of sunlit cut paper. -->
+  <path d="M0 0H800V203H0Z" fill="url(#sky)"/>
+  <circle cx="571" cy="105" r="84" fill="#ffdd9299"/>
+  <circle cx="571" cy="105" r="66" fill="#fff3ce"/>
+  <path d="M0 65L168 55L213 34L296 30L333 42L451 39L373 52L94 76ZM347 98L588 78L667 81L571 92ZM574 44L733 32L812 8L800 38Z" fill="#fffbdf" opacity=".69"/>
+  <path d="M8 162L183 117L248 53L303 96L342 86L363 111L399 108L482 174L641 150L741 49L800 119V207H0Z" fill="#7099a3"/>
+  <path d="M146 175L249 53L216 114L253 98L221 169ZM290 158L342 86L345 139L363 111L361 147L432 185Z" fill="#ffe1ac"/>
+  <path d="M0 120L81 90L113 60L183 98L284 166L399 196H0ZM609 173L689 139L744 105L800 104V197H536Z" fill="#275a76"/>
+  <path d="M0 166L170 145L263 186L418 189L481 198L0 212ZM590 191L735 154L773 124L800 117V215H547Z" fill="#d08354"/>
+  <path fill="url(#water)" d="M0 192H800V297H0Z"/>
+  <path d="M0 209L198 198H302L77 215ZM596 194H636L691 201L565 203ZM623 215L800 211V214L566 224ZM696 233L800 226V231Z" fill="#fff0ba"/>
+  <g transform="translate(676 191) scale(.47)"><use href="#house"/><use href="#house" x="38" y="-18"/><use href="#house" x="63" y="2"/></g>
+  <path d="M0 134L67 103L89 132L130 121L272 221L0 280Z" fill="#145460"/>
+  <use href="#house" x="28" y="139"/><use href="#house" x="106" y="142"/>
+  <use href="#house" x="61" y="153"/><use href="#house" x="151" y="171"/>
+  <use href="#house" x="83" y="180"/>
+  <path d="M0 206L113 189L225 207L295 233L0 243Z" fill="#b06044"/>
+  <use href="#palm" transform="translate(75 217) rotate(-6) scale(1.15)"/>
+  <use href="#palm" transform="translate(159 213) rotate(10) scale(.72)"/>
+  <use href="#palm" transform="translate(746 268) rotate(-7) scale(1.42)"/>
+  <path d="M0 218L800 253V450H0Z" fill="url(#tarmac)"/>
+  <path d="M0 210L800 244V251L0 216ZM0 225L800 263V266L0 228Z" fill="#fff2b6"/>
+  <path d="M0 217L800 251V261L0 225Z" fill="#202b43"/>
+  <path d="M0 336L239 365L0 352ZM0 374L440 450H342L0 383ZM490 307L800 295V301Z" fill="#f3d693"/>
+  <path d="M0 305L186 310L0 311ZM318 432L800 400V409ZM0 395L171 430L0 403Z" fill="#abb8d2"/>
+  <!-- The Kestrel uses the fastback glass, intakes and five-spoke rims from the garage. -->
+  <g transform="translate(0 -9)">
+    <path d="M32 324L473 291L778 344L603 413L356 406Z" fill="#07152b" opacity=".68"/>
+    <path d="M98 310L716 318L654 371L449 390L114 331Z" fill="#081127"/>
+    <ellipse cx="480" cy="319" rx="75" ry="81" fill="#0b1425"/>
+    <use href="#wheel" transform="translate(658 324) scale(.91 .93)"/>
+    <use href="#wheel" transform="translate(181 296) scale(.87 .91)"/>
+    <use href="#wheel" transform="translate(476 333) scale(1.08 1.08)"/>
+    <path d="M82 247L114 210L199 190Q300 127 365 134Q420 136 459 169L531 215L636 231L709 263L744 316L746 356L549 379Q566 264 491 249Q412 241 409 359L238 335Q251 245 190 233Q133 225 128 321L80 305Z" fill="url(#enamel)" stroke="#7d2635" stroke-width="3"/>
+    <path d="M107 215L196 190Q329 100 431 151Q355 123 242 185L203 201Z" fill="#ffdfa0"/>
+    <path d="M196 201Q289 133 359 145L432 219L218 209Z" fill="#0e2038"/>
+    <path d="M226 197Q290 150 340 151L391 208L290 187Z" fill="#234660"/>
+    <path d="M258 187L319 155L346 156L335 165Z" fill="#729eac"/>
+    <path d="M375 146L412 151Q436 154 544 220L449 220Z" fill="#0b203b"/>
+    <path d="M388 152L416 156L526 215L453 212Z" fill="url(#glass)"/>
+    <path d="M388 153L424 161L517 213L479 211Z" fill="#fef6c650"/>
+    <path d="M490 213L520 203L536 204L544 214L525 220Z" fill="#9e2935"/>
+    <path d="M80 246L176 214L420 232L443 226L482 234L410 253L217 237L164 229Z" fill="#ff9041"/>
+    <path d="M92 238L172 215L409 235L218 227Z" fill="#fff2b2"/>
+    <path d="M79 253L121 256L122 269L80 263Z" fill="#62193c"/>
+    <path d="M84 249L119 257L84 256Z" fill="#ffe199"/>
+    <path d="M221 237L331 255L284 319L253 330Q258 281 221 237Z" fill="#891a35"/>
+    <path d="M240 249L319 259L266 305L260 272Z" fill="#14152b"/>
+    <path d="M290 316L417 256L396 330L291 327L341 276Z" fill="#ff7034"/>
+    <path d="M261 328L396 337L406 307L400 355Z" fill="#7c1e38"/>
+    <path d="M239 328L414 352L412 367L234 339Z" fill="#16162a"/>
+    <path d="M228 244L250 244L251 250L227 249Z" fill="#311c34"/>
+    <path d="M373 208L375 196L403 193L424 205L417 220L395 222Z" fill="#141c31"/>
+    <path d="M375 203L377 197L404 195L421 205Z" fill="#ff933f"/>
+    <path d="M444 222L541 218L641 233L700 260L606 252L566 236Z" fill="#ff9950"/>
+    <path d="M453 221L537 220L638 232L595 233L566 226Z" fill="#ffedbb"/>
+    <path d="M481 229L536 229L589 252L525 239Z" fill="#d6382c"/>
+    <path d="M499 242L625 276L714 267L690 280L608 296L574 280Z" fill="#ab1d32"/>
+    <path d="M513 244L598 270L616 295L554 279ZM682 279L707 257L725 278L702 285Z" fill="#111a33"/>
+    <path d="M539 257L595 274L604 286L564 277ZM692 278L708 265L717 274L706 279Z" fill="#d0fdff"/>
+    <path d="M531 250L591 267L568 264ZM697 266L708 259L708 263Z" fill="#fffbee"/>
+    <path d="M561 299L618 310L642 301L698 298L717 303L737 293L742 343L566 360Z" fill="#101428"/>
+    <path d="M572 309L605 316L587 342ZM709 309L734 302L719 335Z" fill="#4d5272"/>
+    <path d="M619 335L640 312L689 311L706 336L694 339L632 342Z" fill="#080f21"/>
+    <path d="M555 350L744 339L738 350L567 367Z" fill="#f84725"/>
+    <path d="M554 366L752 347L758 357L554 385L542 385Z" fill="#0e162a"/>
+    <path d="M559 364L714 348L618 362Z" fill="#ffe3a2"/>
+    <path d="M452 249Q525 240 549 302Q535 244 484 242Z" fill="#ffb469"/>
+  </g>
+  <path d="M0 268L148 294L0 281ZM36 400L365 450H302ZM635 450L800 410V427Z" fill="#ffb164"/>
+  <path d="M0 294L151 311L0 298ZM608 410L800 372V378ZM8 415L85 429L0 421Z" fill="#fff3cd"/>
+</svg>

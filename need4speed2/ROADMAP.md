@@ -1,6 +1,6 @@
-# Apex Vista (working title) — roadmap
+# Apex Vista — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+**Status** · Pass 1 candidate under Expedition Omega, Batch IV.
 
 Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
 
@@ -10,7 +10,7 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 | Pass | Identifier | Status | Evidence gate |
 | --- | --- | --- | --- |
-| Implementation | NEED4SPEED2-001 | **Proposed backlog; not started** | One scenic circuit, laps, AI and camera mode. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
+| Implementation | NEED4SPEED2-001 | **Candidate** | Ten scenic circuits, AI races, two camera modes, championships and personal time trials. [Engine pin and audit](PROVENANCE.md) · [Gameplay, offline packaging and recovery](docs/QUALIFICATION.md) |
 | Polish | NEED4SPEED2-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
 | Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
 
@@ -18,10 +18,11 @@ Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focuse
 
 An original scenic arcade road racer with responsive handling and high visual readability.
 
-Provisional engine candidates: **road-arcade, vehicle3d, scenic3d, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
+Seven unmodified VANILLAJS v3.1.0 modules supply timing, math, road dynamics,
+scenic sampling, terrain and two audio engines. Games2 owns the courses,
+opponents, camera projection, artwork, scoring, replay and music. Four cars
+share a bounded 60 Hz model on banked, closed circuits. Time trials replay a
+validated input history for up to 7,200 ticks. See the [player guide](README.md).
 
 ## Acceptance and exclusions
 
