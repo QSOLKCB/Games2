@@ -53,11 +53,32 @@ async function padPress(page,button){
 
 const keys={left:'ArrowLeft',right:'ArrowRight',drift:'Space',item:'KeyX',brake:'ArrowDown'};
 const buttons={left:14,right:15,drift:0,item:2,brake:1};
+const sessions=new WeakMap();
+async function offlineTouches(page){
+  // The auxiliary input session also holds network settings. Keep one
+  // per disposable page, explicitly offline through the final reload.
+  if(!sessions.has(page)){
+    const session=await page.context().newCDPSession(page);
+    await session.send('Network.emulateNetworkConditions',{
+      offline:true,latency:0,downloadThroughput:-1,uploadThroughput:-1,
+    });
+    sessions.set(page,session);
+  }
+  return sessions.get(page);
+}
+async function verifyOffline(page){
+  assert.equal(await page.evaluate(()=>navigator.onLine),false);
+  // This request is outside the game worker. Even an HTTP 404 fails.
+  assert.equal(await page.evaluate(async()=>{
+    try{await fetch('/kart-unscoped-probe',{cache:'no-store'});return true;}
+    catch{return false;}
+  }),false);
+}
 async function driver(page,mode){
   let held=[];
   let session,points;
   if(mode==='touch'){
-    session=await page.context().newCDPSession(page);
+    session=await offlineTouches(page);
     points=await page.evaluate(()=>Object.fromEntries([...document.querySelectorAll('[data-drive]')].map((el,id)=>{
       const r=el.getBoundingClientRect();
       return [el.dataset.drive,{x:r.x+r.width/2,y:r.y+r.height/2,id}];
@@ -80,9 +101,6 @@ async function driver(page,mode){
     }
     held=next;
   };
-  // Chromium may report online on the next navigation if an auxiliary
-  // input session is still attached. Keep it scoped to this one race.
-  send.close=async()=>session?.detach();
   return send;
 }
 async function confirm(page,mode,id){
@@ -117,7 +135,6 @@ export async function race(page,mode='keyboard',artifacts,alreadyStarted=false){
     }
   }
   await send([]);
-  await send.close();
   if(mode==='pad')await page.clock.runFor(36); // Let a neutral poll re-arm after settlement.
   assert.equal(data.phase,'won',JSON.stringify(data));
   assert.equal(data.lap,'2');
@@ -149,7 +166,7 @@ export async function playCampaign(options,mode='keyboard'){
       assert.equal(initial.phase,'grid');
       const result=await race(page,mode,artifacts);
       assert.equal(+result.driver,driver);
-      assert.equal(await page.evaluate(()=>navigator.onLine),false);
+      await verifyOffline(page);
       assert.equal(await saved(page),String(stage+1));
       const {tick,place,boosts}=result;
       tour.push([t.name,+tick,+place,+boosts]);
@@ -166,7 +183,7 @@ export async function playCampaign(options,mode='keyboard'){
     assert.equal(await saved(page),'10');
     assert.match(await page.locator('#progress').textContent(),/Complete/);
     assert.equal(await page.locator('#stage-choice option:disabled').count(),0);
-    assert.equal(await page.evaluate(()=>navigator.onLine),false);
+    await verifyOffline(page);
     console.log(JSON.stringify({mode,version,tour,audit,offline:true}));
     if(mode==='keyboard'){
       await page.selectOption('#stage-choice','7');
@@ -306,7 +323,6 @@ export async function lifecycle(options){
     assert.equal(+(await read(page)).speed,0);
     await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
     await send([]);
-    await send.close();
     await page.locator('#resume').tap();
     await page.clock.runFor(550);
     assert.ok(+(await read(page)).speed>6);
@@ -314,6 +330,7 @@ export async function lifecycle(options){
     await page.locator('#exit').tap();
     assert.equal((await read(page)).phase,'grid');
     assert.equal(await saved(page),null);
+    await verifyOffline(page);
     console.log('Touch multitap, cancellation and held brake passed');
   },{hasTouch:true,viewport:{width:390,height:844}});
 }
