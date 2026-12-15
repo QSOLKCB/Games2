@@ -8,14 +8,14 @@
 | --- | --- |
 | Accepted #41 | `4a9208c11441f7a6bfbca385229d36999dbe6044` |
 | Accepted tree | `e5b45da68a72213b554a445881a7ea99cf53ca9f` |
-| Tested implementation | `843b47a358e3f2aaa0390eeb9ee664ed42f9db01` |
-| Implementation tree | `7cbb31404f8ef079720aa9df5676f7ac2af26d96` |
-| Runtime version | `2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5` |
-| Package SHA-256 | `67b3de37d1293a0c8e8fb31eaa66d7f7ae948249a6f3677b96536750245fc2fb` |
-| Manifest SHA-256 | `255b68f1dfd4144bcde692f80f48951dbccbc115e1d079827d8ff5ffef389d76` |
-| Cabinet version | `8723da90d7377f352c03381d2db4ef670f8f09f35f8cdc5eaf7048423cd54df8` |
+| Tested implementation | `eff4def8018a506ca0067815d3704888d7892d9f` |
+| Implementation tree | `4228972c5938d9393b1c7690ad1a982fec4f9b4c` |
+| Runtime version | `90b99a425a0f98eab69fc3f7e478b450f0114904babe9e2956c9738e4c71aa70` |
+| Package SHA-256 | `97d26f1e5d59df3a6adf57e918d49e7e42431fc0da08a444fe5a1f5e0d17b940` |
+| Manifest SHA-256 | `6fcbb098241106af2c7b6c19c2809e253432688ee97c5337692eec470dde0676` |
+| Cabinet version | `0da60314b562ae9ca412cbb8bb6ba486dfef75eccddb891df4eb93acf6f7b417` |
 
-The documentation commit adds evidence outside the 21 runtime files (148,227 bytes). The PR records the final head, tree and subsequent cabinet, hosted and review status. The full site contains 609 indexed files across 28 games and the cabinet. Byte and hash comparison preserved all 551 files of the previous 27 packages and every old package record.
+The documentation commit adds evidence outside the 21 runtime files (148,534 bytes). The PR records the final head, tree and subsequent cabinet, hosted and review status. The full site contains 609 indexed files across 28 games and the cabinet. Byte and hash comparison preserved all 551 files of the previous 27 packages and every old package record.
 
 ## Simulation checks
 
@@ -40,6 +40,14 @@ Chromium 156.0.8078.4 and Playwright 1.64.0 used isolated contexts with controll
 - Checked the grid, race, help, pause menu and results at 16 viewport sizes. Tested locked track selection, 12 malformed saves, denied storage, quota failure, missing worker with recovery, detection and restoration of corrupt and evicted assets. Thirteen independent source and package mutations were rejected. A cabinet upgrade kept all earlier worker scopes, cache names and saved test clears intact. All 28 games opened at their expected briefings after the server stopped and the browser went offline. The new race responded to steering.
 - Early build `1f11fc9c` spent Nectar on a cancelled pre-tick touch and clipped controls on four short viewports. The corrected package queues quick taps on release, restores the race viewport and passed both regressions. Simulation validation now rejects a hidden steering field and a sparse scorecard before mutation.
 - A first virtual-pad test tried to advance without a neutral poll. The corrected test releases the buttons before confirming. In a separate touch trial Chromium changed its reported network state after a navigation or detachment of a secondary input session. Reproduced with an isolated probe. The test keeps that session explicitly offline through the final reload and checks both the browser flag and a request outside worker scope after each race.
+
+## Returning player correction
+
+On PR head `38acb9d`, an isolated profile with five saved clears opened the standard URL at Clover Common. D-pad down left the track at index 0. Reproduced in packaged Chromium. The previous full gamepad Tour had used the results screen to move forward, missing this route.
+
+The corrected package uses D-pad up and down on the grid and checks each selection against the Tour unlocks. Starting from the same five-clear fixture, the new regression verified the first and last available boundaries, selection in both directions, entry into Lantern at Maple Mill, a return to the grid, then Tour entry at Maple Mill with the five clears intact. The [returning player screen](kart-pad-return.jpg) shows the selection. This fixture is separate from the full Tours starting at zero.
+
+The simulation, track data, driving plan, stability script and associated tests are byte-identical to the measured revision. Their SHA-256 digests were compared before retaining the paired replay and timing results. Browser trials, regression tests, build and upgrade verification use the corrected package.
 
 ## Reproduction
 

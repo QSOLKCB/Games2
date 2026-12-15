@@ -1,12 +1,12 @@
 {
   "baseline": "8ee6f79453fb3d5d0c366166cba96954c3cc0d51f3ede60642fd8ece05c2d1eb",
-  "site": "8723da90d7377f352c03381d2db4ef670f8f09f35f8cdc5eaf7048423cd54df8",
+  "site": "0da60314b562ae9ca412cbb8bb6ba486dfef75eccddb891df4eb93acf6f7b417",
   "files": 609,
   "added": {
     "slug": "kart-racer",
-    "version": "2ff6c8490ac7fe43f6649fb5b2f3af2b53698b6d307eef92dbee6e2713225ff5",
-    "manifestSHA256": "255b68f1dfd4144bcde692f80f48951dbccbc115e1d079827d8ff5ffef389d76",
-    "packageSHA256": "67b3de37d1293a0c8e8fb31eaa66d7f7ae948249a6f3677b96536750245fc2fb",
+    "version": "90b99a425a0f98eab69fc3f7e478b450f0114904babe9e2956c9738e4c71aa70",
+    "manifestSHA256": "6fcbb098241106af2c7b6c19c2809e253432688ee97c5337692eec470dde0676",
+    "packageSHA256": "97d26f1e5d59df3a6adf57e918d49e7e42431fc0da08a444fe5a1f5e0d17b940",
     "files": 21
   },
   "retained": [
