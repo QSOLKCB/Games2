@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101427"/><stop offset="1" stop-color="#334c64"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#sky)"/>
+<circle cx="519" cy="87" r="65" fill="#c7dde8"/><circle cx="542" cy="69" r="65" fill="#171e34"/>
+<path d="M0 249V172H39V122H88V199H126V159H166V249M181 249V118H229V97H277V249M294 249V162H349V199H388V133H456V250M477 249V156H516V194H580V113H640V249" fill="#1b2d42"/>
+<path d="M46 150h13v19H46zM202 132h13v19h-13zM243 158h13v19h-13zM308 193h13v19h-13zM406 158h13v19h-13zM600 141h13v19h-13z" fill="#588d9c"/>
+<path d="M0 278H640V360H0Z" fill="#182537"/><path d="M0 278H640M0 310H640" stroke="#6b879e" stroke-width="4"/>
+<path d="M45 278V191H174V278M460 278V203H579V278" fill="#101a2c" stroke="#3e586c" stroke-width="3"/>
+<path d="M375 230L193 193 193 273Z" fill="#dcbf8350"/>
+<rect x="365" y="208" width="23" height="41" fill="#c7a4dc"/><rect x="369" y="192" width="19" height="17" fill="#2d3c53"/><rect x="368" y="197" width="8" height="5" fill="#f5d398"/><path d="M371 248L364 278M382 248L390 278" stroke="#486379" stroke-width="9"/>
+<path d="M245 220L269 207 289 218 277 245 295 275H276L259 251 244 275H227L244 239Z" fill="#8cdbd1"/>
+<circle cx="268" cy="200" r="15" fill="#294958"/><rect x="275" y="195" width="11" height="5" fill="#c6ffee"/>
+<path d="M280 222L306 232M247 220L230 239" stroke="#8cdbd1" stroke-width="8" stroke-linecap="round"/>
+<circle cx="213" cy="204" r="13" fill="#193947" stroke="#85dcd4" stroke-width="3"/><circle cx="213" cy="204" r="6" fill="#b9fff2"/><path d="M191 204H235" stroke="#85dcd4" stroke-width="2"/>
+<text x="31" y="67" font-size="57" font-family="monospace" font-weight="bold" letter-spacing="4" fill="#b2f1e8">MOONLINE</text>
+<text x="33" y="97" font-size="18" font-family="monospace" fill="#becfe7">THE QUIET TRANSMISSION</text>
+</svg>

@@ -23,6 +23,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Spiral Spring](platformer/README.md) | Ten two-district routes with relay coils, patrols, checkpoints and hidden gems |
 | [Shadow Raiders](shadow-raiders/README.md) | Ten martial arts raids across 71 districts with 156 enemies |
 | [City Reckoning](urban-vigilante/README.md) | Ten urban missions across 75 streets with 48 civilian shelters |
+| [Moonline](stealth-dancer/README.md) | Ten stealth missions across 65 rooftop sectors, 65 encrypted relays and Mote decoys |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -141,7 +142,7 @@ can be opened directly offline.
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
 33 original backlog concepts. Spiral Spring (#21) and Shadow Raiders (#22) merged;
-City Reckoning is the third implementation candidate. The target remains 39 titles, not 39 releases.
+City Reckoning (#23) merged; Moonline is the fourth implementation candidate. The target remains 39 titles, not 39 releases.
 No new game is authorised or published by the schedule alone.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.

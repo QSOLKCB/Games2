@@ -108,6 +108,18 @@
       "artwork": "cabinet/assets/urban-vigilante.svg",
       "releaseLabel": "URBAN_VIGILANTE-001 · Playable preview",
       "order": 32
+    },
+    {
+      "slug": "stealth-dancer",
+      "title": "Moonline",
+      "subtitle": "The Quiet Transmission",
+      "description": "Cross 65 night rooftop sectors in ten original missions. Crouch in shade, jump trip beams, direct Mote to distract sentries, or use a pulse baton. Download each relay and escape without fighting if you can.",
+      "genre": "Stealth side-scroller",
+      "status": "playable",
+      "directory": "stealth-dancer",
+      "artwork": "cabinet/assets/stealth-dancer.svg",
+      "releaseLabel": "STEALTH_DANCER-001 · Playable preview",
+      "order": 33
     }
   ]
 }
