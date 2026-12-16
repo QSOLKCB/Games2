@@ -2,15 +2,15 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-four prior previews and adds the Chime Deep implementation candidate. 4 rows remain unimplemented.
+The cabinet retains thirty-five prior previews and adds the Prism Debt implementation candidate. 3 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 
 | # | Directory | Original working identity | Catalogue source | Current status |
 | --- | --- | --- | --- | --- |
-| 1 | [`immersive-fps/`](../immersive-fps/README.md) | Chime Deep | System Shock | IMMERSIVE_FPS-001 implementation candidate · [roadmap](../immersive-fps/ROADMAP.md) |
-| 2 | [`cyber-fps/`](../cyber-fps/README.md) | Corporate dystopia FPS | Syndicate (2012) | Unimplemented concept |
+| 1 | [`immersive-fps/`](../immersive-fps/README.md) | Chime Deep | System Shock | IMMERSIVE_FPS-001 merged (#49) · [roadmap](../immersive-fps/ROADMAP.md) |
+| 2 | [`cyber-fps/`](../cyber-fps/README.md) | Prism Debt | Syndicate (2012) | CYBER_FPS-001 implementation candidate · [roadmap](../cyber-fps/ROADMAP.md) |
 | 3 | [`narc/`](../narc/README.md) | Circuit Vice (working title) | NARC | NC-001 and NC-002 merged (#7 and #8) |
 | 4 | [`cyber-ninja/`](../cyber-ninja/README.md) | Blade Circuit (working title) | Ninja Warriors | [Implementation and polish milestones](../cyber-ninja/ROADMAP.md) |
 | 5 | [`shadow-raiders/`](../shadow-raiders/README.md) | Shadow Raiders | Shadow Warriors | SHADOW_RAIDERS-001 merged (#22); [roadmap](../shadow-raiders/ROADMAP.md) |

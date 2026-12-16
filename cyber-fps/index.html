@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171333">
+<title>Prism Debt · Borrowed Sun</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <h1>Prism Debt</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>Borrowed Sun <span> // Night courier</span></b>
+  <div><label for="stage-choice">Rooftop </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Rooftop in first person. Press to fire and drag sideways to steer."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small><h2 id="name"></h2>
+        <p id="story"></p><p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="score"></p>
+      </div>
+      <div class="line">
+        <button id="start" class="primary">Start run</button><button id="advance" hidden></button>
+        <button id="back" hidden>Rooftops</button>
+      </div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Run paused</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="primary">Resume</button>
+        <button id="restart">Restart</button><button id="exit">Rooftops</button></div>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <div><b id="timer"></b><b id="tint"></b><span id="prisms"></span></div>
+      <div><span id="vitals"></span><span id="ability"></span></div>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <div class="group">
+        <button data-ride="port" title="A">Slide L</button>
+        <button data-ride="up" title="W / ↑">Run</button>
+        <button data-ride="starboard" title="D">Slide R</button>
+        <button data-ride="left" title="Q / ←">↶ Turn</button>
+        <button data-ride="down" title="S / ↓">Back</button>
+        <button data-ride="right" title="E / →">Turn ↷</button>
+      </div>
+      <div class="group">
+        <button data-ride="shift" class="primary" title="F">Shift</button>
+        <button data-ride="fire" title="Space">Fire</button>
+        <button data-ride="map" title="M">Map</button>
+        <button data-ride="lure" title="C">Echo</button>
+        <button data-ride="slow" title="X">Slow</button>
+      </div>
+    </div>
+    <p id="keys">WASD move · ← → turn · Space fire · F shift · X slow · C echo · Hold M for map</p>
+  </div>
+</section>
+<footer><span id="objective"></span><span id="offline" role="status">Checking offline copy</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Field notes / 01</small>
+  <h2 id="guide">Take back the morning</h2>
+  <p>Bring every diamond of daylight to the violet lift before time runs out. White crosses repair up to 35 HP. The lift also needs any Crown drones on this roof dispersed. Earn bonus points for leaving other machines intact.</p>
+  <h3>Mint and gold</h3>
+  <p>Shift toggles the color you can walk and fire through. Step completely clear of a curtain before changing. Match a diamond and stay within 1.6 m for 0.75 seconds to take it. Pink toll gates vanish when you’ve collected the number shown. Hold Map to see the roof from above. Time keeps moving.</p>
+  <h3>The city clock</h3>
+  <p>Hold Fire and face a drone. Eyes guard lanes. Skates patrol back and forth. Choirs cast fans of sparks. Crowns send paired flashes. Watch the charge, change channels or slide away. Your pulse is free and reaches 26 m.</p>
+  <p>Echo costs 30 energy and projects a double where you stand for five seconds. Move away to draw fire from your path. Slow costs 50 and gives you three seconds while drones and sparks move at quarter speed. Energy returns at five per second.</p>
+  <h3>Mouse, keys or touch</h3>
+  <p>Hold the view to fire. Drag sideways from your press to turn. Hold buttons to move, turn or fire. Tap Shift, Echo or Slow once. W/S run and back up, A/D slide, Q/E turn. Arrows run and turn. Space fires, F shifts, C casts Echo, X slows, M shows the map. P or Escape pauses. Enter begins, advances or resumes. R retries from pause or results.</p>
+  <h3>Standard controller</h3>
+  <p>Move with the left stick, turn with the right stick or use the D-pad to run and turn. Bumpers slide. A or right trigger fires, B shifts, X casts Echo and Y slows. Left trigger or Back shows the map. Start pauses.</p>
+  <p>Use Up and Down to select a district. A begins or continues, Y retries and B returns to the list from pause or results. Release the pad to neutral after reconnecting. Sound and guide use the buttons above the view. Clears and best scores save locally after each win.</p>
+</dialog>
+</body>
+</html>
