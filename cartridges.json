@@ -420,6 +420,18 @@
       "artwork": "cabinet/assets/immersive-fps.svg",
       "releaseLabel": "IMMERSIVE_FPS-001 · Playable preview",
       "order": 58
+    },
+    {
+      "slug": "cyber-fps",
+      "title": "Prism Debt",
+      "subtitle": "Borrowed Sun",
+      "description": "Vanta rents the sunrise by the minute. Run the rooftops of ten districts to take it back. Shift between mint and gold to cross light curtains, cast an echo to fool the drones and carry each share of daylight to the violet lift.",
+      "genre": "Cyberpunk first-person action",
+      "status": "playable",
+      "directory": "cyber-fps",
+      "artwork": "cabinet/assets/cyber-fps.svg",
+      "releaseLabel": "CYBER_FPS-001 · Playable preview",
+      "order": 59
     }
   ]
 }

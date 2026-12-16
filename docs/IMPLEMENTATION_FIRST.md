@@ -164,11 +164,20 @@ covers VANILLAJS navigation, math, time and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/e3ce4837b0663557ee8d52b8b7cccbf843accb0d).
 Chromium verified the deployed game online and offline.
 
-[Chime Deep](../immersive-fps/README.md) is the twenty-ninth implementation
-candidate and closes Batch V. Its ten submerged decks combine first-person
+[Chime Deep](../immersive-fps/README.md) merged in #49 to close Batch V.
+Its ten submerged decks combine first-person
 exploration, machines that act on each beat and linked pitch puzzles.
 The [source record](../immersive-fps/PROVENANCE.md) covers VANILLAJS math,
-time and chip audio. Four concepts remain.
+time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49673951644)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/6e8cd4b6fa520818d9577b49d82e1f931d5eb846).
+Chromium verified the deployed game online and offline.
+
+[Prism Debt](../cyber-fps/README.md) is the thirtieth implementation
+candidate and opens Batch VI. Its ten rooftop districts combine light
+curtains, decoys and timed runs to recover the city's daylight. The
+[source record](../cyber-fps/PROVENANCE.md) covers VANILLAJS collision,
+math, time and chip audio. Three concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

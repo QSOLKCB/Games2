@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Chime Deep — twenty-ninth expedition implementation candidate
+## Prism Debt — thirtieth expedition implementation candidate
 
-[IMMERSIVE_FPS-001 — Chime Deep](immersive-fps/ROADMAP.md) closes Batch V.
+[CYBER_FPS-001 — Prism Debt](cyber-fps/ROADMAP.md) opens Batch VI.
+Vanta rents the sunrise by the minute. Cross ten rooftop districts to
+recover 42 prisms of daylight. Match light curtains, cast decoys and slow
+the patrols while the lease clock keeps running. Dedicated polish and
+owner release review remain separate.
+
+## Chime Deep — twenty-ninth expedition implementation (merged PR #49)
+
+[IMMERSIVE_FPS-001 — Chime Deep](immersive-fps/ROADMAP.md) closed Batch V.
 Dive through ten decks of the Listening Station. Recover the voices of the
 night shift, pulse machines in time with their charges and tune linked
 dials to open pitch seals. Dedicated polish and owner release review
