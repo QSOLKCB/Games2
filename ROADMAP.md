@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Sentinel Wastes — thirty-first expedition implementation candidate
+## Entry Protocol — thirty-second expedition implementation candidate
 
-[FUTURESHOCK-001 — Sentinel Wastes](futureshock/ROADMAP.md) continues
+[TACTICALRESPONSE-001 — Entry Protocol](tacticalresponse/ROADMAP.md) continues
+Batch VI. Direct Pip and Lune through ten trials at the Lantern School.
+Match the puppets' requests for Star or Moon light and record each scene
+before the chorus breaks your focus. Dedicated polish and owner release
+review remain separate.
+
+## Sentinel Wastes — thirty-first expedition implementation (merged PR #51)
+
+[FUTURESHOCK-001 — Sentinel Wastes](futureshock/ROADMAP.md) continued
 Batch VI. Skim over the dunes of ten basins, scan for silver Mirrors
 and clear the guardians of 33 rain engines. Shelter at a restored
 engine when a squall hits or spend charge to protect the skimmer.

@@ -36,6 +36,7 @@ const campaigns = new Map([
   ['immersive-fps', ['The Listening Station', '10 decks', 'Recover stolen voices from Receiving Bell to The Listening Floor.', 'First-person dives · linked dials · machine encounters']],
   ['cyber-fps', ['Borrowed Sun', '10 districts', 'Return 42 prisms of daylight from Morning Lease to Common Light.', 'Rooftop runs · light curtains · decoys and slow motion']],
   ['futureshock', ['The Rain Engines', '10 basins', 'Restore 33 engines from Brass Horizon to A Sea of Sky.', 'Skimmer flight · machine patrols · sudden squalls']],
+  ['tacticalresponse', ['The Lantern Trials', '10 trials', 'Record 35 scenes from House Lights to Closing Night.', 'Two robot helpers · light puzzles · 79 puppets']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

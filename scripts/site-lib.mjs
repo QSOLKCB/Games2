@@ -16,8 +16,7 @@ export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "boomer",
   "cyber-ninja",
   "narc",
-  "pinball",
-  "tacticalresponse"
+  "pinball"
 ]);
 const plannedGameSet=new Set(PLANNED_GAME_DIRECTORIES);
 const plannedFiles=['AGENTS.md','README.md','ROADMAP.md'];

@@ -1,0 +1,395 @@
+{
+  "baseline": "f9c94bd14d168150a7fd0e842b38c10fd5b2af7b7223a927c2b93321c399cf45",
+  "site": "2992fd66c7bf73c2423626f75d38c4aba58a4a34cc94984a5523bab9f3f4ceb9",
+  "files": 844,
+  "added": {
+    "slug": "tacticalresponse",
+    "version": "581bc62a6123759e0c48ee202a6c055de4319b2528955f6e324398a9099069ba",
+    "manifestSHA256": "801923b9cefe130398602b0bb1b8326d3041eafaeb4d7db29f933d4c4ce4d716",
+    "packageSHA256": "17d5dfec9663a0728836a45d1cd2a30c2dc3c88605ca7284be0edd43cc0e982c",
+    "files": 24
+  },
+  "retained": [
+    {
+      "slug": "arena-fighter",
+      "version": "d827c71588d05bb22da9921c03fdc4f39e41f88f6c23080de38ab3d7136b0c5e",
+      "manifestSHA256": "d8b54e10e2a8b7800ff3ab6e018b0a33d5cba3320d9d93d5fb9c11f6e8946178",
+      "packageSHA256": "5567feb2aff96816a34643802cc20f3dba2bd5002ba50117e54a8ea049fb42be",
+      "files": 22
+    },
+    {
+      "slug": "bridge-command",
+      "version": "ff6df6cd58d2e844f942b0d1412fa187916aba0efebaa44ce48a19865d6c9afb",
+      "manifestSHA256": "cd32684b55009d6988c7bf1d3d6f34ede57e0e54ec8425f586ec02e7471a69f5",
+      "packageSHA256": "c99c4f519e1cbfc1c454e00e2b7e7edc9828d60840a4686379b42615d0e73394",
+      "files": 21
+    },
+    {
+      "slug": "bubble-rescue",
+      "version": "ece5093c452f986c026431759d99f7938ee564dbdd44bd53f614e94c96c2d73b",
+      "manifestSHA256": "a9e2a3a081374a6bc1903b20513f90826e9fcab10b97fddbbebf775933391cec",
+      "packageSHA256": "87a5cbf56120dd85cb7d7ed109d6b7f605cec7c87cfd4635d2ba80a5b623a3f3",
+      "files": 16
+    },
+    {
+      "slug": "combined-arms-rts",
+      "version": "b027daa7c910b038f568e921c6d7632e167e20bbc85c7bc7adac795946ad561e",
+      "manifestSHA256": "dc653e5ee75bae996fe411acf5d4d5a8c48b802e48864ea41f84c2a2674ddfb8",
+      "packageSHA256": "28bce8589da07a7330e43e7cf9170b57f4505fe78b0d4617352e3945bd3039ca",
+      "files": 24
+    },
+    {
+      "slug": "coverfire",
+      "version": "e4f22d4e0000f938395ffd6fd68ddef5495a1b54785ee733c4f5bf7ebefd849a",
+      "manifestSHA256": "6d7480bd7a6c824c7f0e2f89a07314805922b7301ffcf0628b5aa4ca18885081",
+      "packageSHA256": "b698aba36ea77aa67446da0727ecea032b3d053126222e012cd681cbfb245e84",
+      "files": 16
+    },
+    {
+      "slug": "cyber-fps",
+      "version": "7646b93cc590592be7f33bca7fea5c0659f9dc4e3f13407c3b5b81c8eee4fed6",
+      "manifestSHA256": "817c4012bb2db224c291b55ae8b2adc397439e95c2f7b028d0dc06063147cb4e",
+      "packageSHA256": "2cc4ea004e30c9b073b1fe96d1ae51f3f3c3de71e240e038d89dbb48ac07f438",
+      "files": 22
+    },
+    {
+      "slug": "cyber-ninja",
+      "version": "8c6fd9205c473732aea57023ea2e7248398c68ba3ea8a1f0a00ae6aa33e8401d",
+      "manifestSHA256": "8f3dc503b506dd521a0fb7aacf26e33c4c3ed82d694cd032adf795a1ece46f79",
+      "packageSHA256": "218723efc5dfea900970469327ab61e25cc6c289ab7fa78b106be647445f058f",
+      "files": 17
+    },
+    {
+      "slug": "fantasy-brawler",
+      "version": "deed2a853c0a9da41d079d7a4bda040d1997b94a53479a0c421b944472d20300",
+      "manifestSHA256": "3fe9586ea1d7bdf230435eeefc6bd2cd517d75f3ad2cfa41bbe61f166212b9be",
+      "packageSHA256": "e4d4bd4b74f8efc7674d9a4b0aab638d59816f67f4853817d4f2065a6363b5b9",
+      "files": 15
+    },
+    {
+      "slug": "future-detective",
+      "version": "33227a046c7aed2a504a9734b349791816fcff52986d5d7165cf6087172468e7",
+      "manifestSHA256": "0949ac1e934b2197f251439d4219a2baf4033a1a4c68f913a78cd9298572d7c7",
+      "packageSHA256": "6d8b3f0267eeca1e681fa26d964690b89d7f00680df368b154916e7ff56aea03",
+      "files": 20
+    },
+    {
+      "slug": "futureshock",
+      "version": "3c00421ce1aa47c6d1fb6877e05016b549defc30113a1168665e37db38477b15",
+      "manifestSHA256": "eed57a5e84dadc8789ac6c645af745f9a1632bfc19033338bad82b783eb3ef88",
+      "packageSHA256": "9c6acdfe5ffe90b0c5048d8da02a8f974e34dc0aa2a422450071574a01ab2279",
+      "files": 23
+    },
+    {
+      "slug": "immersive-fps",
+      "version": "3b19abe2838b5991e4bc0880d2b7d49e81d9a3719d6776df9eeb0c8c6977edf4",
+      "manifestSHA256": "a4301069923ed31a8a138f3f4663adf8597d08993a13815d1cb373843bab2f72",
+      "packageSHA256": "ae6a11f3515751d7338e6ba2efa453ce5c760ab0cd10061608000c2f40d4d9b8",
+      "files": 21
+    },
+    {
+      "slug": "kart-racer",
+      "version": "90b99a425a0f98eab69fc3f7e478b450f0114904babe9e2956c9738e4c71aa70",
+      "manifestSHA256": "6fcbb098241106af2c7b6c19c2809e253432688ee97c5337692eec470dde0676",
+      "packageSHA256": "97d26f1e5d59df3a6adf57e918d49e7e42431fc0da08a444fe5a1f5e0d17b940",
+      "files": 21
+    },
+    {
+      "slug": "mech-rts",
+      "version": "225c5b098137061e9d054c1506dbcb835fb40ffddcb9fb42d000c48f9edc88d3",
+      "manifestSHA256": "bab2477ebd7b2d657c9c7b0a36d74e2ddb6424fe6e59d370a9bbe0fe29d4f978",
+      "packageSHA256": "ec61f01b6a475f8bd36470cfdd075e3628d542197f7aaedc698dc79154a6f9fb",
+      "files": 23
+    },
+    {
+      "slug": "mech-sim",
+      "version": "b63b80c0376c1a3967967be033def07a10c180716d79f2638559c069e8e00bab",
+      "manifestSHA256": "8bb8d0375023c83f4957d71e6db1f745c1bec537a43fa90f61c1e7c4d531c0be",
+      "packageSHA256": "5651909d21f6cd4388f1a098aab5c9cbfd0aa23f264869288b910c13e15ae7d5",
+      "files": 23
+    },
+    {
+      "slug": "narc",
+      "version": "c4fc1719134d6ffc0236052991e580ce97aa924059252fcca197db20033b4d2b",
+      "manifestSHA256": "f561e8123bdd8959444f546934c4f3c552174531196bc34e356f4e1f1b584b16",
+      "packageSHA256": "e0451c044d2c23f5469c0c0414f046d96bf7628ea4f367438590923c3e6d76ea",
+      "files": 26
+    },
+    {
+      "slug": "need4speed2",
+      "version": "657496e6257d6945224a6cafbb0af0357640d339198bdd29a1f67c6ed4da3f06",
+      "manifestSHA256": "339f84f3f7607b309204447c204be54f80a2c8ab785cbc49e1125cfd3793df2c",
+      "packageSHA256": "69b07c746ebbaa1d4c096b6d3e95f9b0ca028ddf796f59f88fe73fc9c4ccb13e",
+      "files": 25
+    },
+    {
+      "slug": "neon-apex",
+      "version": "bfe5ffed9e088638b11578b37e4b58444eb6725835e6925a8c6a3eeb58a309fe",
+      "manifestSHA256": "7e7271d4973688ec310cf4f5927045c8d238df997fe9eb250458d6a182b9ae99",
+      "packageSHA256": "db8b1c74e7da65c20b1a37f6043bd287d87dee87decde533b355d5aa90a13bda",
+      "files": 18
+    },
+    {
+      "slug": "ninja-combat",
+      "version": "14e46d34b4537d6f79e13274aea5a0e5df0ce69dabcc43a2e57bf866a5f92abf",
+      "manifestSHA256": "3bd980241b755a84348eac829f741646fcf359d71aee4a9e9c0a4c69fcac63fb",
+      "packageSHA256": "984893e1aad1d752899848867307e7ed42339c5a2a7529d5779fdae43b45febc",
+      "files": 16
+    },
+    {
+      "slug": "pinball",
+      "version": "3e8ded69a120dc4f0033b41a76b1a3b9999357ba769d5139d8df60b29c0ca468",
+      "manifestSHA256": "15ac5993e3cb67ad6b9ab874711d6a058ce7dcb12526ddd77b89a7154257a8aa",
+      "packageSHA256": "6d4b09753718885a39ee3ffbcf79772ead5d9b486d94ff3fd6a1500f66322d1c",
+      "files": 17
+    },
+    {
+      "slug": "platformer",
+      "version": "a3710a29e22f132951a4ee9e855341b33143b402e3386e112000980ab8e2ad73",
+      "manifestSHA256": "2a4c6b8034954cff27fdff4e74d527afec70dbba3dfc896e11c2dab801eb3e06",
+      "packageSHA256": "3e9e9289a8dacff597e9b71774a80808a9794022dac090e6f567efcfb6d22891",
+      "files": 15
+    },
+    {
+      "slug": "rail-enforcers",
+      "version": "ef7e331eb891c5f83bda50ae4a23879efe58dd6494a2e5e7d0d8a7f167b1afae",
+      "manifestSHA256": "4b803e676881b7bd4191d7667c8000160a8eead38517295432b9fad031bfaab4",
+      "packageSHA256": "19a7c8b99be323bdc1d25ab0b8a0efc7467aba33baf50b1a734884e7c05951f2",
+      "files": 16
+    },
+    {
+      "slug": "scenario-foundry",
+      "version": "8d4f8bb107fa2018fc76637a1998fbd68aea19568e4100f4a78dd327fc3b8c3d",
+      "manifestSHA256": "b443ee4e12dc20a2adc9500965ebc48ef1766481294ad9840d01bd4204bf7369",
+      "packageSHA256": "c18f54b5fe318c4baecea2d14338516274ce46f1b0c605effe4ebd3147a75153",
+      "files": 22
+    },
+    {
+      "slug": "shadow-raiders",
+      "version": "f67785ac16b6a9d86c1d6e229aed0c3cffb83a7cbd48b3e235f01bbf9600946b",
+      "manifestSHA256": "4947d959c05aa860c9bf2b02457c2ab5cdbb5deb417d0a3d43997cfedc2f4d87",
+      "packageSHA256": "23023fe772e2fa2b88bf0773a0b189693e7cc2abcaec4751bac467470f6107d1",
+      "files": 15
+    },
+    {
+      "slug": "space-arena",
+      "version": "66f9c42ab49827e4dd52902c2f2ccabb2f0321ec8132ef52e2c27c70806d8baf",
+      "manifestSHA256": "29f1763ff65cd882b6b1ddf0353cef53afec9939767e737e429841aaa0be9d23",
+      "packageSHA256": "ed3cae79bc5997200261186a6ba29e814cc0c02d7a076858b6087614467955cc",
+      "files": 22
+    },
+    {
+      "slug": "squadcommand",
+      "version": "f70a8ad234de7f90328f37c6d3cc72e7ee647bf6716d328afada10523d8dce86",
+      "manifestSHA256": "20ac02873992c152fe28645a8f96a5aa84643e23e84a6b24ace2ab0ec643dcda",
+      "packageSHA256": "fa5f76be40590c5cdf5639fd439e9f2ac9cfe0d10c92e35970e657d74e018074",
+      "files": 26
+    },
+    {
+      "slug": "star-command-rts",
+      "version": "973b986958d5248d2a127a116d9afdc4583ce3be81520db5fb9e3288dadd0b13",
+      "manifestSHA256": "7b82d39f987a94125d32e11c795dc67ab87d2dc80244d97ecf711e66a6381552",
+      "packageSHA256": "ab286f6723507eb584fc341183e525fe1ad8236f6c059d6f4a00de9806fa008b",
+      "files": 24
+    },
+    {
+      "slug": "star-rail",
+      "version": "0e40c8dda062d6e85586076a6d321b097683312f4d3db74f1dbf411af000e99c",
+      "manifestSHA256": "5eb9b827cf7ad5bb179f8c7902362914d64c1a5dd34257a0fea8ce1cc3a59ccd",
+      "packageSHA256": "1ae9746d3997124f4bffebb42c5f283bd552bd70e4e7531838175020e9a52d46",
+      "files": 21
+    },
+    {
+      "slug": "starward-signal",
+      "version": "77f39ffae88b16731f843fc0e5f287270ad4a4b7595ec757aa9ef9615ecb85bf",
+      "manifestSHA256": "ca95694bbab76f7fd8f1aa8c8315f8f016b8ef6cdb93e171ca3766c98822d9dc",
+      "packageSHA256": "55c60168da7a816cd495405b7dda0016ecdd2489ef3c6f27b870d37cd19459ce",
+      "files": 17
+    },
+    {
+      "slug": "stealth-dancer",
+      "version": "0d07ef44e7ca518d254014791403b432fd65b0bb2bfa4c27e96496832199ee2b",
+      "manifestSHA256": "f9925085f81bb3812847e905a1f43a59092bf679748a9b17d14c3fc6d4cc3607",
+      "packageSHA256": "ec375228307bf97468a28718bdfb48335bbbd54796e2db90dd5db14826df8a38",
+      "files": 15
+    },
+    {
+      "slug": "street-duel",
+      "version": "380266337095668f441913502a6078fe344ba5befafe8956c690a3478bcd1339",
+      "manifestSHA256": "199dc7fe8735966710a345440f5bdabde6ba93111aceba260b8c4777e4c1606d",
+      "packageSHA256": "862b2963a6f138a4c21a98f021e7260d5d4a73686ca22260b5d79c6809372973",
+      "files": 25
+    },
+    {
+      "slug": "strikepixel",
+      "version": "06ad9f328722501ac175175ab13f582d5302b42d964d4d2671b3d4323fe42227",
+      "manifestSHA256": "d3024d02ed89a2af0a4eba73781b95c170b8af61ad34587592ff1b4e4d5ffd9e",
+      "packageSHA256": "077ce53e55d5317dfdbd2d83cc3deaa404d08fccfa92cc3db8da770d68559ce5",
+      "files": 45
+    },
+    {
+      "slug": "survival-frontier",
+      "version": "044f16c8314a96973154bada201020e7764c90c59df998bbfe063b3bf5fa69d6",
+      "manifestSHA256": "89bc618ecbbb96b8bfcab3407d1fe8cf521635a40aa21235a8eb520fc199ed3e",
+      "packageSHA256": "e9fd06f0bbcd0c996dc4ce2138facba430a025002dd2961b1786867ea88ab288",
+      "files": 22
+    },
+    {
+      "slug": "tower-defence",
+      "version": "1421c6ff70651b599144a95b4d37c774905bd80316a11ebf050a334764c03982",
+      "manifestSHA256": "21f75486c377f7c747a6c6ed93c40957ece6ca6e45aa95fe33cf0cb7a1c55296",
+      "packageSHA256": "b31883eaf82c4bae57aede5b63d309b3da37494bd22081c227fe9f4d50ac9772",
+      "files": 22
+    },
+    {
+      "slug": "urban-vigilante",
+      "version": "f4a5a6db19473bfd59499c6779104e345e23f2b8f76325a2e1e709b7d5cb7801",
+      "manifestSHA256": "e5c4d44ec8870c47c22805333e521bbeb69b3c0e5754cc4c47c60c1d548a6f04",
+      "packageSHA256": "adbb27052e16f1a44eb3103bb1a29c3e85e4a4d1f8d3e2c759ce6a68240d8726",
+      "files": 15
+    },
+    {
+      "slug": "voxel-sandbox",
+      "version": "a8ccc2be870439dcd24c35f69c853eb27740d5fd3aa88b644819b4795547b9f7",
+      "manifestSHA256": "9a69ad02b382dd5943f9cfc1492fc13926f8506b25bf9d23dec459054cc147f0",
+      "packageSHA256": "fb648631a67f0069ca9a3036586f110a08b727472f313a2ca6c36216216cf3cd",
+      "files": 22
+    },
+    {
+      "slug": "wing-squadron",
+      "version": "4d3dc7db971c033ca3346a4c2d0a7b9dbb926df72df8039c9c72d514031d906a",
+      "manifestSHA256": "1d5bb37c04db1fa05508d5852a6ea83a66e56c71a38962b12d46b43fa8bc91a3",
+      "packageSHA256": "7bdbe42705abe60e731c1909401019d8d1048f0222ab210b2733fdfdc278d0a5",
+      "files": 22
+    },
+    {
+      "slug": "worldconquest",
+      "version": "6322edb6aede7bdce4cd99e6c6e5dd4e607377c7a6396c873d50c459ece4fd65",
+      "manifestSHA256": "68077770791d1c5b3bd11c8ef7c97d40b762a028d4f9c76da89aab350ab98d9f",
+      "packageSHA256": "93eea19dfcd5df6373f85c10ff01bf486f4c0a6abba09614235a06b41edb15cd",
+      "files": 21
+    }
+  ],
+  "campaign": [
+    {
+      "name": "House Lights",
+      "tick": 182,
+      "score": 4918,
+      "hp": 100,
+      "films": 2,
+      "calmed": 2,
+      "orders": 4,
+      "misses": 0,
+      "inputSHA256": "2ae52fbf55c1dfe433e3691fb7168cfccac438c0f838e15481872a05c47c9fdf",
+      "stateSHA256": "dc4d77ba017d180ad9b52c8043c0b00b98f46fba25ce87d9b9fc278b2f588748"
+    },
+    {
+      "name": "Paper Moon",
+      "tick": 262,
+      "score": 6238,
+      "hp": 100,
+      "films": 2,
+      "calmed": 4,
+      "orders": 4,
+      "misses": 0,
+      "inputSHA256": "05f8f8b1045c7968557e29a2c6b2d581d733105f8221922ac11f7c7dc3cdc601",
+      "stateSHA256": "55b2272ea3c1ecec99c757ee83497c7a403e4114000907e4639e1a2bda72835f"
+    },
+    {
+      "name": "The Roundabout",
+      "tick": 387,
+      "score": 8063,
+      "hp": 100,
+      "films": 3,
+      "calmed": 5,
+      "orders": 6,
+      "misses": 0,
+      "inputSHA256": "0776e4cd9bdf15c0019772e28ebdcd99a46365d27b9b6054c318382eb09170b3",
+      "stateSHA256": "65536c54d7e791e7d44ac0e990c53e576374e9cb1eb6673cb811ee71dcbbb435"
+    },
+    {
+      "name": "Velvet Weather",
+      "tick": 377,
+      "score": 9273,
+      "hp": 100,
+      "films": 3,
+      "calmed": 5,
+      "orders": 6,
+      "misses": 0,
+      "inputSHA256": "4f938d315937fa331f125e18c4c239802e9674f9bcb9ab4754b4619160c8280e",
+      "stateSHA256": "40e89fec5d4a8a34231ce84e9f73b5b47c820024332bb1d9f66d835cf5d84535"
+    },
+    {
+      "name": "Box Seats",
+      "tick": 492,
+      "score": 10808,
+      "hp": 100,
+      "films": 3,
+      "calmed": 8,
+      "orders": 6,
+      "misses": 0,
+      "inputSHA256": "6070cb95940f245327a46d8a03f1b18a269f3908b135a9e99227e5b18d8ef08f",
+      "stateSHA256": "054dbccdb5b8173a457b2121ace25c4c2d59852c971199194f192984762f31b5"
+    },
+    {
+      "name": "Clockwork Matinee",
+      "tick": 622,
+      "score": 12328,
+      "hp": 100,
+      "films": 4,
+      "calmed": 7,
+      "orders": 8,
+      "misses": 0,
+      "inputSHA256": "56c51e8fe7b98d31c98f83ea0a6c6de08f4a4661001128e69b73fd419ca42b7b",
+      "stateSHA256": "d97b9b8d681e74e291e02acad6048092dfc8847ad610bb3c0f4d5cf43c762c25"
+    },
+    {
+      "name": "The False Wing",
+      "tick": 597,
+      "score": 13853,
+      "hp": 100,
+      "films": 4,
+      "calmed": 9,
+      "orders": 8,
+      "misses": 0,
+      "inputSHA256": "16a9bcad3c6cfef3a34bd3d951200ee064f3d510bfd2fabe5895d1e9e5f6c854",
+      "stateSHA256": "379bf0acac4b348c25d453d02d582b1ec6cadf15f36f09202bc3cfa5aad17127"
+    },
+    {
+      "name": "Blue Interval",
+      "tick": 682,
+      "score": 15368,
+      "hp": 100,
+      "films": 4,
+      "calmed": 11,
+      "orders": 8,
+      "misses": 0,
+      "inputSHA256": "219120187a0e150b1216bc5349d6eb9fd5c0c1e3d3499c0a742ed5d08dde2301",
+      "stateSHA256": "9d9e7bcf27eb22095650724ca7571ff32ede0e1837d2779e51c1d97c4ae8bb4b"
+    },
+    {
+      "name": "The Copper Maze",
+      "tick": 862,
+      "score": 17288,
+      "hp": 100,
+      "films": 5,
+      "calmed": 13,
+      "orders": 10,
+      "misses": 0,
+      "inputSHA256": "2e5abadc88f88db4e291f8ddd40392bfea8834ed19dcc6764c7a4622daf686e3",
+      "stateSHA256": "44712be9f4926589e9a2bbaae86fb0b473bcd6b20e090ac8dd331d3542f3a2b9"
+    },
+    {
+      "name": "Closing Night",
+      "tick": 922,
+      "score": 18928,
+      "hp": 100,
+      "films": 5,
+      "calmed": 15,
+      "orders": 10,
+      "misses": 0,
+      "inputSHA256": "e714fe0e90e80b5c8f5097bde5d130c6669e8e15a009a978d43f448fb20f9add",
+      "stateSHA256": "f4c7e147c72db960945979e598f287ec559d3570147565534215d50129c66b5e"
+    }
+  ]
+}

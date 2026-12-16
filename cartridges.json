@@ -444,6 +444,18 @@
       "artwork": "cabinet/assets/futureshock.svg",
       "releaseLabel": "FUTURESHOCK-001 · Playable preview",
       "order": 60
+    },
+    {
+      "slug": "tacticalresponse",
+      "title": "Entry Protocol",
+      "subtitle": "The Lantern Trials",
+      "description": "A puppet show has run away with itself. Send Pip and Lune to their marks and cast Star or Moon light to calm the cast. Stand on the white seal to film each scene before the chorus breaks your focus.",
+      "genre": "First-person squad puzzles",
+      "status": "playable",
+      "directory": "tacticalresponse",
+      "artwork": "cabinet/assets/tacticalresponse.svg",
+      "releaseLabel": "TACTICALRESPONSE-001 · Playable preview",
+      "order": 61
     }
   ]
 }
