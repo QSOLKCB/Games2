@@ -78,9 +78,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Prism Debt — thirtieth expedition implementation candidate
+## Sentinel Wastes — thirty-first expedition implementation candidate
 
-[CYBER_FPS-001 — Prism Debt](cyber-fps/ROADMAP.md) opens Batch VI.
+[FUTURESHOCK-001 — Sentinel Wastes](futureshock/ROADMAP.md) continues
+Batch VI. Skim over the dunes of ten basins, scan for silver Mirrors
+and clear the guardians of 33 rain engines. Shelter at a restored
+engine when a squall hits or spend charge to protect the skimmer.
+Dedicated polish and owner release review remain separate.
+
+## Prism Debt — thirtieth expedition implementation (merged PR #50)
+
+[CYBER_FPS-001 — Prism Debt](cyber-fps/ROADMAP.md) opened Batch VI.
 Vanta rents the sunrise by the minute. Cross ten rooftop districts to
 recover 42 prisms of daylight. Match light curtains, cast decoys and slow
 the patrols while the lease clock keeps running. Dedicated polish and

@@ -173,11 +173,20 @@ time and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/6e8cd4b6fa520818d9577b49d82e1f931d5eb846).
 Chromium verified the deployed game online and offline.
 
-[Prism Debt](../cyber-fps/README.md) is the thirtieth implementation
-candidate and opens Batch VI. Its ten rooftop districts combine light
+[Prism Debt](../cyber-fps/README.md) opened Batch VI and merged in #50.
+Its ten rooftop districts combine light
 curtains, decoys and timed runs to recover the city's daylight. The
 [source record](../cyber-fps/PROVENANCE.md) covers VANILLAJS collision,
-math, time and chip audio. Three concepts remain.
+math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49682250250)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/23f29e02adc6329eb9bab871a9ec225ab5af8df4).
+Chromium verified the deployed game online and offline.
+
+[Sentinel Wastes](../futureshock/README.md) is the thirty-first
+implementation candidate. Its ten basins feature rolling terrain, 33 rain
+engines, four types of hostile machines and periodic squalls. The
+[source record](../futureshock/PROVENANCE.md) covers VANILLAJS terrain,
+collision, math, time and chip audio. Two concepts remain.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

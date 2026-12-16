@@ -50,6 +50,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Farland](survival-frontier/README.md) | Forage, build camps and rescue travelers on ten coastal routes or keep a journal through thirty days in the wild |
 | [Chime Deep](immersive-fps/README.md) | Recover stolen voices across ten submerged decks, tune the pitch seals and outlast the machines |
 | [Prism Debt](cyber-fps/README.md) | Shift between mint and gold, slip past rooftop patrols and bring 42 prisms of daylight back to ten districts |
+| [Sentinel Wastes](futureshock/README.md) | Fly a skimmer across ten dry basins, weather the squalls and restart 33 rain engines |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -167,8 +168,8 @@ can be opened directly offline.
 ## Future games
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Chime Deep (#21–#49)
-merged. Prism Debt is the thirtieth implementation candidate. The target
+33 original backlog concepts. Spiral Spring through Prism Debt (#21–#50)
+merged. Sentinel Wastes is the thirty-first implementation candidate. The target
 remains 39 playable titles. Each release requires separate owner approval.
 No new game is authorised or published by the schedule alone.
 

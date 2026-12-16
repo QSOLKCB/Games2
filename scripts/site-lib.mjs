@@ -15,7 +15,6 @@ export const digestRows=rows=>sha256(JSON.stringify(rows));
 export const PLANNED_GAME_DIRECTORIES=Object.freeze([
   "boomer",
   "cyber-ninja",
-  "futureshock",
   "narc",
   "pinball",
   "tacticalresponse"
