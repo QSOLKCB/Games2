@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Pip and Lune flank a dancing Imp in a stained glass theatre. A star lantern casts a golden ribbon of light.">
+  <!-- SPDX-License-Identifier: Apache-2.0 -->
+  <defs>
+    <linearGradient id="wall" x1=".4" x2=".45" y2="1">
+      <stop stop-color="#1c142e"/><stop offset=".54" stop-color="#145369"/>
+      <stop offset=".82" stop-color="#192947"/><stop offset="1" stop-color="#471e36"/>
+    </linearGradient>
+    <linearGradient id="velvet">
+      <stop stop-color="#340c30"/><stop offset=".17" stop-color="#be1b4b"/>
+      <stop offset=".38" stop-color="#560c2b"/><stop offset=".57" stop-color="#ec4363"/>
+      <stop offset=".77" stop-color="#8e1048"/><stop offset="1" stop-color="#400f32"/>
+    </linearGradient>
+    <linearGradient id="copper" x1=".18" x2=".9" y2="1">
+      <stop stop-color="#fffaab"/><stop offset=".35" stop-color="#ffbd41"/>
+      <stop offset=".58" stop-color="#cc6834"/><stop offset=".8" stop-color="#ffeb8a"/>
+      <stop offset="1" stop-color="#ffd361"/>
+    </linearGradient>
+    <linearGradient id="silk" x1=".15" x2=".87" y2=".41">
+      <stop stop-color="#59102e"/><stop offset=".4" stop-color="#fa134f"/>
+      <stop offset=".6" stop-color="#ff704e"/><stop offset="1" stop-color="#9a123f"/>
+    </linearGradient>
+    <linearGradient id="sea" x1=".1" x2=".75" y2=".62">
+      <stop stop-color="#95ffdc"/><stop offset=".4" stop-color="#02a7ab"/><stop offset="1" stop-color="#105069"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".4" cy=".52" r=".6">
+      <stop stop-color="#fffef2"/><stop offset=".65" stop-color="#fff0af"/><stop offset="1" stop-color="#e2846a"/>
+    </radialGradient>
+    <radialGradient id="magic">
+      <stop stop-color="#fff9c1"/><stop offset=".3" stop-color="#ffc139" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#ff5554" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="water">
+      <stop stop-color="#a8feea"/><stop offset="1" stop-color="#30fffa" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0-28 8-9 28-9 12 5 17 26 0 13-17 26-12 5-28-9-8-9Z"/>
+    <path id="spark" d="M0-19Q2-2 12 0Q2 2 0 19Q-2 2-12 0Q-2-2 0-19"/>
+    <g id="wing">
+      <path fill="#275272" stroke="#f7cf74" stroke-width="2" d="M0-238Q-92-184 0-48Q92-184 0-238Z"/>
+      <path fill="url(#sea)" stroke="#0d2039" stroke-width="7" d="M0-225Q-73-173 0-78Q73-174 0-225Z"/>
+      <path fill="#0b2b4c" d="M0-223Q-16-161 0-119Q16-161 0-223"/>
+      <path fill="#ffd665" d="M0-203-7-176 0-161 7-176Z"/>
+      <path fill="none" stroke="#9ffff2" stroke-width="1.2" d="M-26-183Q-10-130 0-120Q15-135 26-183"/>
+      <circle cy="-132" r="5" fill="#74ffe9"/>
+    </g>
+    <g id="quadrant">
+      <use href="#wing"/><use href="#wing" transform="rotate(22.5)"/>
+      <use href="#wing" transform="rotate(45)"/><use href="#wing" transform="rotate(67.5)"/>
+    </g>
+    <g id="curtain">
+      <path fill="url(#velvet)" stroke="#19112e" stroke-width="10" d="M-10-12H225Q168 172 34 213Q104 256 117 459H-10Z"/>
+      <path fill="#2d0e2e" d="M0 224Q48 269 59 455H2ZM94 0Q83 83 0 198V183Q53 90 45 0ZM167 0Q150 117 30 181Q142 58 127 0"/>
+      <path fill="none" stroke="#fb5e64" stroke-width="5" d="M128 0Q102 127 6 204M37 225Q90 297 99 422"/>
+      <path fill="none" stroke="url(#copper)" stroke-width="7" d="M-10 222Q154 174 213-10M34 219Q95 275 114 446"/>
+      <path fill="none" stroke="#ffd060" stroke-width="5" stroke-dasharray="2 10" d="M49 218Q198 136 228-7"/>
+      <path fill="url(#copper)" d="M-5 192 52 212 34 231-9 211M49 227 20 289 48 297Z"/>
+      <circle cx="39" cy="221" r="14" fill="#fcbe53" stroke="#621526" stroke-width="3"/>
+      <path fill="#104560" d="M39 210 32 222 39 231 46 222Z"/>
+    </g>
+    <g id="robot" stroke="#16132e" stroke-width="6">
+      <path fill="none" stroke-width="12" d="M-27 10-67 27M27 14 62-2M-12 29-21 62M13 29 26 60M0-38V-88"/>
+      <circle cy="-86" r="9" fill="currentColor" stroke-width="3"/>
+      <g fill="url(#copper)">
+        <ellipse cx="-27" cy="58" rx="13" ry="9"/><ellipse cx="25" cy="58" rx="13" ry="9"/>
+        <circle cx="-65" cy="26" r="12"/><circle cx="62" cy="-1" r="12"/>
+        <circle cy="20" r="33"/><ellipse cx="-50" cy="-23" rx="13" ry="22"/>
+        <ellipse cx="50" cy="-23" rx="13" ry="22"/>
+      </g>
+      <circle cy="23" r="21" fill="#17243f" stroke="currentColor" stroke-width="3"/>
+      <ellipse cy="-28" rx="52" ry="40" fill="currentColor"/>
+      <path fill="none" stroke="#ffffce" stroke-width="3" d="M-30-53Q-16-65 10-61"/>
+      <ellipse cy="-24" rx="43" ry="26" fill="#131633" stroke-width="2"/>
+      <g stroke="none" fill="currentColor">
+        <ellipse cx="-16" cy="-25" rx="8" ry="13"/><ellipse cx="17" cy="-25" rx="8" ry="13"/>
+        <circle cx="-14" cy="-30" r="3" fill="white"/><circle cx="19" cy="-30" r="3" fill="white"/>
+        <path d="M-7-14Q0-9 7-14Q0-1-7-14Z"/>
+      </g>
+    </g>
+    <g id="eye">
+      <path fill="#1e0e2a" d="M4-1Q24-37 75-28Q59-26 56-11Q30 18 4-1Z"/>
+      <ellipse cx="31" cy="-8" rx="11" ry="15" fill="#ffb734"/>
+      <ellipse cx="27" cy="-13" rx="5" ry="7" fill="white"/>
+      <path fill="#9a2a31" d="M9-27Q35-57 61-38Q36-45 9-27"/>
+      <ellipse cx="45" cy="14" rx="14" ry="7" fill="#fa756a"/>
+    </g>
+    <g id="bell">
+      <circle fill="url(#copper)" stroke="#33142f" stroke-width="4" r="17"/>
+      <circle fill="#fffed8" cx="-6" cy="-6" r="5"/>
+    </g>
+    <g id="handle">
+      <path fill="none" stroke="#131125" stroke-width="22" d="M46-35Q121-70 88 10Q81 55 102 81"/>
+      <path fill="none" stroke="url(#copper)" stroke-width="13" d="M46-35Q121-70 88 10Q81 55 102 81"/>
+      <path fill="url(#sea)" stroke="#171329" stroke-width="3" d="M74 60Q70 0 127-10Q113 45 74 60"/>
+      <path fill="url(#copper)" d="M62 69Q95 14 138 34Q103 66 62 69"/>
+    </g>
+  </defs>
+  <path fill="url(#wall)" d="M0 0H800V450H0Z"/>
+  <g transform="translate(348 202)">
+    <circle fill="#0b3040" r="251" stroke="url(#copper)" stroke-width="6"/>
+    <circle fill="none" r="244" stroke="#ffce67" stroke-width="7" stroke-dasharray="2 10"/>
+    <use href="#quadrant"/><use href="#quadrant" transform="rotate(90)"/>
+    <use href="#quadrant" transform="rotate(180)"/><use href="#quadrant" transform="rotate(270)"/>
+    <circle fill="url(#water)" r="220"/>
+    <circle fill="none" stroke="#ffe294" stroke-width="3" r="152"/>
+  </g>
+  <use href="#curtain"/><use href="#curtain" transform="translate(800) scale(-1.1 1)"/>
+  <ellipse cx="360" cy="423" rx="390" ry="44" fill="#1d142c"/>
+  <ellipse cx="360" cy="420" rx="311" ry="32" fill="#51263d" stroke="url(#copper)" stroke-width="4"/>
+  <ellipse cx="360" cy="409" rx="225" ry="19" fill="url(#magic)"/>
+  <path stroke="#fff9c7" stroke-width="1.5" d="M209 191V0M493 163V0M342 62V0" opacity=".8"/>
+  <g transform="translate(351 165) rotate(-6)" stroke-linejoin="round">
+    <path stroke="#121026" stroke-width="27" fill="none" d="M-39 82-87 107-139 11M40 78 96 74 143 10M-29 143-36 183-72 197M30 144 29 189 40 220"/>
+    <path stroke="url(#copper)" stroke-width="13" fill="none" d="M-39 82-87 107-139 11M40 78 96 74 143 10M-29 143-36 183-72 197M30 144 29 189 40 220"/>
+    <path fill="#1b1027" stroke="#ffd666" stroke-width="4" d="M-93 195Q-116 162-111 152Q-72 146-65 193Q-66 216-93 195M23 215Q68 195 95 216Q69 255 22 233Z"/>
+    <circle cx="-139" cy="11" r="22" fill="url(#moon)" stroke="#25192b" stroke-width="5"/>
+    <circle cx="143" cy="10" r="22" fill="url(#moon)" stroke="#25192b" stroke-width="5"/>
+    <use href="#bell" x="-87" y="107"/><use href="#bell" x="96" y="74"/>
+    <path fill="url(#silk)" stroke="#221027" stroke-width="8" d="M-42 39 35 38 88 138 0 166-95 144Z"/>
+    <path fill="#37132c" stroke="#f7af42" stroke-width="4" d="M0 73 31 114 0 156-31 114Z"/>
+    <use href="#spark" x="0" y="113" fill="#ffe678"/>
+    <path fill="#ffdc77" stroke="#3a172c" stroke-width="4" d="M-88 37Q-111 83-66 74Q-63 101-31 86Q0 127 29 84Q55 97 70 70Q120 64 87 28Z"/>
+    <ellipse fill="#961139" stroke="#260d2c" stroke-width="9" rx="104" ry="92"/>
+    <path fill="url(#copper)" stroke="#21102a" stroke-width="8" d="M2-65C-47-176-158-109-137-38Q-113-80-83-10Z"/>
+    <path fill="url(#silk)" stroke="#21102a" stroke-width="8" d="M0-65C48-151 166-115 145-45Q117-76 87-12Z"/>
+    <path fill="none" stroke="#ffec89" stroke-width="4" d="M16-76Q80-140 133-88M-127-79Q-83-138-24-88"/>
+    <use href="#bell" x="-137" y="-38"/><use href="#bell" x="145" y="-45"/>
+    <path fill="url(#moon)" stroke="#29142b" stroke-width="6" d="M-85-16C-90-106 84-112 83-26C84 31 37 70 0 67C-48 66-81 27-85-16Z"/>
+    <use href="#eye"/><use href="#eye" transform="scale(-1 1)"/>
+    <path fill="#2a0924" d="M0-67 12-48 0-30-12-48ZM-23 23Q0 42 21 20Q1 60-23 23"/>
+    <path fill="#e34b66" d="M-8 36Q0 32 9 34Q0 41-8 36"/>
+    <circle cy="-96" r="34" fill="#27132e" stroke="url(#copper)" stroke-width="5"/>
+    <use href="#star" y="-96" fill="#ffe06a"/>
+  </g>
+  <g transform="translate(125 328) rotate(-14) scale(1.21)">
+    <circle fill="url(#magic)" r="110"/>
+    <use href="#robot" color="#ffb833"/>
+    <use href="#star" transform="translate(0 24) scale(.58)" fill="#ffe87d"/>
+  </g>
+  <g transform="translate(599 144) rotate(12) scale(.93)">
+    <circle fill="url(#water)" r="106"/>
+    <use href="#robot" color="#50e6de"/>
+    <path fill="#8dfdff" d="M6 8A16 16 0 1 0 8 37Q-8 27 6 8Z"/>
+  </g>
+  <path fill="url(#magic)" d="M663 298Q439 119 331 359Q485 215 675 426Z"/>
+  <path fill="none" stroke="#ffe370" stroke-width="7" d="M665 348Q462 188 351 342Q313 392 432 358"/>
+  <path fill="none" stroke="#fff9d5" stroke-width="2" d="M658 389Q479 161 352 337Q271 422 472 334M695 304Q428 206 381 364"/>
+  <g fill="#fff6bb">
+    <use href="#spark" x="98" y="163"/><use href="#spark" x="160" y="194"/>
+    <use href="#spark" x="226" y="30"/><use href="#spark" x="438" y="44"/>
+    <use href="#spark" x="519" y="90"/><use href="#spark" x="682" y="199"/>
+    <use href="#spark" x="505" y="325"/><use href="#spark" x="565" y="250"/>
+    <use href="#spark" x="326" y="344"/><use href="#spark" x="449" y="367"/>
+    <use href="#star" transform="translate(477 280) rotate(15) scale(.75)"/>
+    <use href="#star" transform="translate(555 344) rotate(-24) scale(.62)"/>
+    <use href="#star" transform="translate(80 211) rotate(15) scale(.38)"/>
+  </g>
+  <g transform="translate(690 374) rotate(-16) scale(1.14)" stroke-linejoin="round">
+    <use href="#handle"/><use href="#handle" transform="scale(-1 1)"/>
+    <circle cy="-102" r="21" fill="none" stroke="#24112a" stroke-width="14"/>
+    <circle cy="-102" r="21" fill="none" stroke="url(#copper)" stroke-width="7"/>
+    <path fill="url(#magic)" stroke="#1b112c" stroke-width="8" d="M-60-46H60L55 62 0 90-55 62Z"/>
+    <path fill="url(#sea)" stroke="#181027" stroke-width="6" d="M0-95 78-46 0-30-78-46Z"/>
+    <path fill="none" stroke="url(#copper)" stroke-width="4" d="M-46-44 0-92 46-44M0-92V-41"/>
+    <path stroke="url(#copper)" stroke-width="10" d="M-51-43-44 67M52-43 44 67"/>
+    <ellipse cy="-42" rx="80" ry="11" fill="url(#copper)" stroke="#1c102d" stroke-width="4"/>
+    <ellipse cy="53" rx="71" ry="10" fill="url(#copper)" stroke="#1c102d" stroke-width="5"/>
+    <circle cy="5" r="52" fill="#291229" stroke="url(#copper)" stroke-width="5"/>
+    <circle cy="5" r="72" fill="url(#magic)"/>
+    <use href="#star" transform="translate(0 5) scale(1.38)" fill="#fff7ad" stroke="#ffe156" stroke-width="2"/>
+  </g>
+</svg>

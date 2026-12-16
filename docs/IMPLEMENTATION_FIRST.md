@@ -182,11 +182,21 @@ math, time and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/23f29e02adc6329eb9bab871a9ec225ab5af8df4).
 Chromium verified the deployed game online and offline.
 
-[Sentinel Wastes](../futureshock/README.md) is the thirty-first
-implementation candidate. Its ten basins feature rolling terrain, 33 rain
+[Sentinel Wastes](../futureshock/README.md) merged in #51.
+Its ten basins feature rolling terrain, 33 rain
 engines, four types of hostile machines and periodic squalls. The
 [source record](../futureshock/PROVENANCE.md) covers VANILLAJS terrain,
-collision, math, time and chip audio. Two concepts remain.
+collision, math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49689628179)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/06d8c9e5a68f7dc22b78c9ccace5f55649348a7c).
+Chromium verified the deployed game online and offline.
+
+[Entry Protocol](../tacticalresponse/README.md) is the thirty-second
+implementation candidate. Two robot assistants help the player settle
+79 puppets and record 35 scenes across ten trials. The
+[source record](../tacticalresponse/PROVENANCE.md) covers VANILLAJS
+navigation, interactions, collision, math, time and chip audio.
+One concept remains.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

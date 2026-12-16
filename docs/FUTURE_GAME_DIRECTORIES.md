@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-six prior previews and adds the Sentinel Wastes implementation candidate. 2 rows remain unimplemented.
+The cabinet retains thirty-seven prior previews and adds the Entry Protocol implementation candidate. One row remains unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -39,11 +39,11 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters | Mario Kart | KART_RACER-001 merged (#42) · [roadmap](../kart-racer/ROADMAP.md) |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay | MechWarrior | MECH_SIM-001 merged (#46) · [roadmap](../mech-sim/ROADMAP.md) |
-| 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes | Skynet: Future Shock | FUTURESHOCK-001 implementation candidate · [roadmap](../futureshock/ROADMAP.md) |
+| 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes | Skynet: Future Shock | FUTURESHOCK-001 merged (#51) · [roadmap](../futureshock/ROADMAP.md) |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista | Need for Speed II | NEED4SPEED2-001 merged (#43) · [roadmap](../need4speed2/ROADMAP.md) |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines | Risk | WORLDCONQUEST-001 merged (#40) · [roadmap](../worldconquest/ROADMAP.md) |
 | 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 merged in [#32](https://github.com/QSOLKCB/Games2/pull/32) · [roadmap](../squadcommand/ROADMAP.md) |
-| 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol (working title) | SWAT 4 | Unimplemented concept |
+| 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol | SWAT 4 | TACTICALRESPONSE-001 implementation candidate · [roadmap](../tacticalresponse/ROADMAP.md) |
 | 36 | [`boomer/`](../boomer/README.md) | Rift Blast (working title) | QwakeTF / boomer shooters | Unimplemented concept |
 
 ## Proposed implementation-first sequence

@@ -1,38 +1,13 @@
-# Entry Protocol (working title) — roadmap
+# Entry Protocol · The Lantern Trials
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+A squad of two toy assistants helps a student preserve an entire season of
+holographic theatre. This original take on the [room-based training concept](../docs/GAME_IDEAS.md)
+uses crew orders, symbols and a nonlethal solution in every room.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Status | Evidence and remaining gates |
+| --- | --- | --- |
+| TACTICALRESPONSE-001 · Implementation | [Implementation PR](https://github.com/QSOLKCB/Games2/pull/52) | [Ten trials](README.md), 35 rooms, 79 voices, crew routing, map, debrief, [qualification](docs/QUALIFICATION.md), [source audit](PROVENANCE.md). Check the PR for review, CI and merge state. |
+| TACTICALRESPONSE-002 · Polish | Deferred to the collection campaign | Separate PR after implementation merge. Evaluate real controllers, handset text and reach, first-time symbol changes, rehearsal time, initial draw cost, music mix, reduced motion and recovery. Rerun offline and cabinet regressions. |
+| Initial release review | Pending | Both passes reviewed and merged, green checks, verified deployed preview, documented limits, owner play through the cabinet and explicit release approval. |
 
-**Inspiration reference:** SWAT 4. The delivered title, characters, levels, art, soundtrack, code and story must be original.
-
-## Implementation → Polish → Release Review
-
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | TACTICALRESPONSE-001 | **Proposed backlog; not started** | One room-clearing mission with bounded orders and evidence. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | TACTICALRESPONSE-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
-
-## Design and engineering scope
-
-An original room-based tactical shooter focused on squad orders and non-lethal outcomes.
-
-Provisional engine candidates: **tactics, sensing, interactions, combat3d**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Game policy](AGENTS.md) · [Process](../docs/DEVELOPMENT_PROCESS.md) · [Schedule](../docs/IMPLEMENTATION_FIRST.md)

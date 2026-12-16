@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#281921">
+<title>Entry Protocol · The Lantern Trials</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <h1>Entry Protocol</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>The Lantern Trials <span> // Lantern School</span></b>
+  <div><label for="stage-choice">Trial </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Theatre in first person. Press to cast and drag sideways to steer."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small><h2 id="name"></h2>
+        <p id="story"></p><p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="review"></p><p id="score"></p>
+      </div>
+      <div class="line">
+        <button id="start" class="primary">Enter trial</button><button id="advance" hidden></button>
+        <button id="back" hidden>Trials</button>
+      </div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Trial paused</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="primary">Resume</button>
+        <button id="restart">Restart</button><button id="exit">Trials</button></div>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <div><b id="timer"></b><b id="tone"></b><span id="films"></span></div>
+      <div><span id="vitals"></span><span id="ability"></span></div>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <div class="group">
+        <button data-ride="port" title="A">Slide L</button>
+        <button data-ride="up" title="W / ↑">Walk</button>
+        <button data-ride="starboard" title="D">Slide R</button>
+        <button data-ride="left" title="Q / ←">↶ Turn</button>
+        <button data-ride="down" title="S / ↓">Back</button>
+        <button data-ride="right" title="E / →">Turn ↷</button>
+      </div>
+      <div class="group">
+        <button data-ride="pip" class="primary" title="F">Pip</button>
+        <button data-ride="fire" title="Space">Cast</button>
+        <button data-ride="map" title="M">Map</button>
+        <button data-ride="lune" title="X">Lune</button>
+        <button data-ride="swap" title="C">Swap</button>
+      </div>
+    </div>
+    <p id="keys">WASD move · ← → turn · Space cast · F Pip · X Lune · C swap · Hold M for map</p>
+  </div>
+</section>
+<footer><span id="objective"></span><span id="offline" role="status">Checking offline copy</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Field notes / 01</small>
+  <h2 id="guide">Win your lantern</h2>
+  <p>This is a simulated puppet show. Calm the voices, post both assistants and stand on the white seal for one second. Recording the scene opens its curtain. Save every film and walk to the green exit.</p>
+  <h3>Your crew</h3>
+  <p>Send Pip to the gold mark and Lune to the turquoise mark. Tap the same order to recall that robot. Pip strengthens Stars and Lune strengthens Moons. Each posted helper doubles its matching light and halves the noise of matching voices. Nearby followers restore focus. Both return after each film.</p>
+  <h3>The cast</h3>
+  <p>Face a puppet, check its symbol and press Cast. Your lantern starts on Star. Swap changes between Star and Moon. Whirls move in circles. Duets and Maestros swap their request after each correct cast. Maestros need both marks occupied. Release Cast between symbols.</p>
+  <p>A cast into empty space costs two focus. A resisted cast costs five. Voices also drain focus over time. A settled puppet returns six focus and a film returns twenty. Hold Map for the stage plan. The clock keeps running on the map. The guide pauses the trial.</p>
+  <h3>Controls</h3>
+  <p>W/S or ↑/↓ walk. A/D slide. Q/E or ←/→ turn. Space casts. F orders Pip, X orders Lune and C swaps light. Hold M for the map. Press the view to cast and drag sideways to turn. Touch buttons can be held together.</p>
+  <p>P or Escape pauses and resumes. Enter starts or continues. R retries from pause or results. Up and Down select unlocked trials. A win saves the best score and opens the next trial locally.</p>
+  <h3>Standard controller</h3>
+  <p>Move with the left stick, turn with the right or use the D-pad. Bumpers slide. A or right trigger casts. B orders Pip. Y orders Lune. X swaps light. Left trigger or Back shows Map. Start pauses or resumes.</p>
+  <p>In menus use Up and Down to choose a trial, A to enter, Y to retry or B to return from pause or results. Release the controller to neutral after connecting.</p>
+</dialog>
+</body>
+</html>
