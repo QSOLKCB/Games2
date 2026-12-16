@@ -1,14 +1,16 @@
-# Games2 Arcade 👾
+[![Games2 Arcade — v2.0.0: Expedition Omega. 39 playable games, 390 campaign stages. Offline-first.](docs/games2-banner.svg)](https://qsolkcb.github.io/Games2/)
 
-See the [cartridge registry](cartridges.json) for playable previews and the
-[portfolio register](docs/FUTURE_GAME_DIRECTORIES.md) for each game's implementation status.
-The collection's first tag is [v1.0.0](https://github.com/QSOLKCB/Games2/releases/tag/v1.0.0).
+**[Play the arcade](https://qsolkcb.github.io/Games2/) · [v2.0.0 — Expedition Omega](https://github.com/QSOLKCB/Games2/releases/tag/v2.0.0) · [Cartridge registry](cartridges.json) · [Roadmap](ROADMAP.md)**
 
 **Original QSOL-IMC browser games. Built with VANILLAJS. Owned by their creators.**
 
-Games2 is an **offline-first games monorepo**. Actual games live in separate root directories such as `/strikepixel/`. VANILLAJS is the independent engine, physics, Game Labs, editor, mods, creator tools and education project. This repository is where game-specific worlds, content, progression, modes and releases belong.
+Games2 is an **offline-first games monorepo** with **39 playable cartridges and 390 campaign stages**. The Cartridge Expedition began with six playable games and added the remaining 33 original concepts in PRs #21–#53. The entire implementation portfolio is now merged and deployed. The v2.0.0 collection release marks that milestone; individual cartridge polish and owner release review remain separate.
+
+Every game lives in its own root directory with independent controls, content, progression and packaging. Install cartridges for offline play; no mandatory accounts, ads, paid unlocks, telemetry or subscription services.
 
 **Insert cartridge. Press start. Own the game.**
+
+[Build and play locally](#start-here) · [Final qualification](#expedition-omega--complete) · [Portfolio register](docs/FUTURE_GAME_DIRECTORIES.md)
 
 ## Campaigns in the cartridge cabinet
 
@@ -69,17 +71,11 @@ the game. Keep site data to preserve your progress.
 Run `bun test tests/campaigns.test.mjs` for the campaign checks. The full
 repository suite also runs these checks with the existing Node test runner.
 
-**Strike Pixel SP-001 merged in PR #2** as a playable preview. The Cartridge
-Cabinet **merged in PR #3**, adding an original arcade launcher and a verified collection build for
-GitHub Pages. Concept cartridges are clearly labelled coming soon and cannot
-launch. No versioned game release is implied.
-
-**Deployment targets after a successful main-branch Pages deployment:**
-[Games2 Arcade](https://qsolkcb.github.io/Games2/) ·
-[Strike Pixel](https://qsolkcb.github.io/Games2/strikepixel/).
-The original cabinet audit found Pages configured for Actions but the public root
-returned 404. Confirm the current deployment before release review; PR code never
-deploys to production. See [deployment status and setup](docs/DEPLOYMENT.md).
+**Play online:** [Games2 Arcade](https://qsolkcb.github.io/Games2/) ·
+[Rift Blast](https://qsolkcb.github.io/Games2/boomer/).
+The final expedition deployment passed from reviewed main. The cabinet's registry
+contains all 39 titles as playable previews. See the [final deployment run](https://github.com/QSOLKCB/Games2/actions/runs/49704443902)
+and [deployment policy](docs/DEPLOYMENT.md). PR code never deploys to production.
 
 > This is not a product. This is INDEPENDENCE.
 >
@@ -109,7 +105,7 @@ offline cache. No npm installation is needed to build or play.
 | Adding a cartridge | [Registration, packaging and verification guide](docs/ADDING_A_CARTRIDGE.md) |
 | Reviewing infrastructure | [Deployment policy](docs/DEPLOYMENT.md) and [cabinet verification](docs/CABINET_VERIFICATION.md) |
 
-## The two-project boundary
+## Project boundaries
 
 | VANILLAJS | Games2 |
 | --- | --- |
@@ -117,6 +113,8 @@ offline cache. No npm installation is needed to build or play.
 | Physics, Game Labs, tools, mod formats, editor and tutorials | Game-specific mod packs, progression, assets, saved games and releases |
 | Separately reviewed engine PRs and releases | One game per new-game PR, followed by focused polish PRs |
 | May adopt proven reusable mechanisms after independent review | Uses a **pinned** engine revision; never a moving `main` dependency |
+
+**ARCADE2** is the independent gameplay laboratory. Its mechanisms may enter Games2 only through a qualified, reviewed handoff; engine promotions remain independently reviewed in VANILLAJS. See [ARCADE2](https://github.com/QSOLKCB/ARCADE2) and the [integration contract](docs/ENGINE_INTEGRATION.md).
 
 **Starting engine reference:** [VANILLAJS v2.5.0 — The Creator Gateway](https://github.com/QSOLKCB/VANILLAJS/releases/tag/v2.5.0), release commit `32b4fb1ca80e854297998aa00f87a8f012398b89`. Its APIs remain experimental. Strike Pixel records its exact selected modules, file digests and unchanged engine sources in [its provenance manifest](strikepixel/vendor/vanillajs/provenance.json).
 
@@ -131,13 +129,13 @@ offline cache. No npm installation is needed to build or play.
 - **Correctness before speed.** Test actual gameplay and failure paths, describe executed versus inferred results, and retain provenance.
 - **No silent publishing.** Merges, releases, deployments and irreversible operations require owner approval.
 
-## First playable game
+## Where it began — Strike Pixel
 
 ### [Strike Pixel](strikepixel/README.md) — `/strikepixel/`
 
 An original colourful block-built first-person shooter against offline bots, with snappy movement, responsive weapons and replayable arcade matches. No pay-to-win systems or premium currencies.
 
-SP-001 provides **Sunrelay Yard**, three weapons, three offline bots, score/time-limited matches and an independently served static package. Start with the [local play instructions](strikepixel/README.md), [original verification record](strikepixel/docs/VERIFICATION.md) and [next milestones](strikepixel/ROADMAP.md). The [original implementation handoff](strikepixel/CODEX_HANDOFF.md) remains available for scope review. Its implementation merged in PR #2; it is not a published release.
+SP-001 provides **Sunrelay Yard**, three weapons, three offline bots, score/time-limited matches and an independently served static package. Start with the [local play instructions](strikepixel/README.md), [original verification record](strikepixel/docs/VERIFICATION.md) and [next milestones](strikepixel/ROADMAP.md). The [original implementation handoff](strikepixel/CODEX_HANDOFF.md) remains available for scope review. Its implementation merged in PR #2. It remains a playable cartridge in the released collection; separate individual release approval is still required.
 
 Strike Pixel tracks its remaining gameplay and presentation polish in its own roadmap.
 Each additional cartridge follows its own implementation, polish and owner release review.
@@ -167,13 +165,46 @@ can be opened directly offline.
 
 [Fly Starward Signal](starward-signal/README.md) for controls and the Pelagic Array mission.
 
-## The Cartridge Expedition
+## Expedition Omega — complete
 
-The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Entry Protocol (#21–#52)
-merged. Rift Blast is the final implementation candidate. With it, this
-cabinet contains **39 playable previews and 390 campaign stages**.
-Each release requires separate owner approval.
+The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) delivered all
+33 original backlog concepts in PRs #21–#53. The final 17 implementations formed
+Expedition Omega, concluding with [Rift Blast (#53)](https://github.com/QSOLKCB/Games2/pull/53).
+The [v2.0.0 collection release](https://github.com/QSOLKCB/Games2/releases/tag/v2.0.0)
+records the completed implementation programme: **39 playable previews, 390 campaign stages, zero remaining original implementations.**
+
+The final implementation's [qualification record](https://github.com/QSOLKCB/Games2/pull/53)
+reports the following executed checks:
+
+| Qualification | Result |
+| --- | --- |
+| Node tests | 1,030 passed |
+| Overlapping Bun tests | 53 passed |
+| Local Chromium checks | 74 passed |
+| Offline installations | All 39 reopened offline |
+| Complete cabinet artifact | 868 files verified |
+| Previously accepted packages | All 38 preserved unchanged |
+| Hosted verification and automatic Pages deployment | Passed |
+
+The final merge is [`72c4b16955657b3dc6fca2e45b3345e9d4b37ce3`](https://github.com/QSOLKCB/Games2/commit/72c4b16955657b3dc6fca2e45b3345e9d4b37ce3).
+These are the reported checks for the expedition baseline, not a new qualification run.
+
+[Final PR checks](https://github.com/QSOLKCB/Games2/actions/runs/49702638421) ·
+[Main verification and Pages](https://github.com/QSOLKCB/Games2/actions/runs/49704443902) ·
+[Rift Blast qualification](boomer/docs/QUALIFICATION.md) ·
+[Full changelog](https://github.com/QSOLKCB/Games2/compare/v1.2.0...v2.0.0)
+
+### Next — the Grand Polish Campaign
+
+With the implementation queue complete, the next programme is dedicated to refining
+existing cartridges: gameplay balance, controls, graphics and animation, audio,
+HUD and accessibility, performance, recovery and offline behaviour. Physical device
+playtesting and human difficulty assessment remain outstanding where not evidenced.
+The campaign has not commenced. Each game's separate polish and owner release review
+remain governed by the [development process](docs/DEVELOPMENT_PROCESS.md).
+No individual cartridge is promoted to released status by the collection tag alone.
+
+## Original ideas and donor references
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.
 
@@ -192,6 +223,11 @@ Reusable physics, editors, audio systems and other mechanics may become VANILLAJ
 [Read the integration contract](docs/ENGINE_INTEGRATION.md) · [Read the Games2 roadmap](ROADMAP.md)
 
 ## History and licensing
+
+The collection's first tag was [v1.0.0](https://github.com/QSOLKCB/Games2/releases/tag/v1.0.0).
+Strike Pixel SP-001 and the Cartridge Cabinet merged in PRs #2 and #3,
+respectively. The collection grew through separate game implementations and reviews,
+culminating in [v2.0.0 — Expedition Omega](https://github.com/QSOLKCB/Games2/releases/tag/v2.0.0).
 
 [The exact pre-foundation README](docs/ORIGINAL_README_2026-11-16.md) is preserved unchanged, including the original informal game concepts and donor URLs. The live catalogue is deliberately easier to navigate without discarding this source.
 
