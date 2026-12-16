@@ -1,38 +1,13 @@
-# Sentinel Wastes (working title) — roadmap
+# Sentinel Wastes — roadmap
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+[Games2](../ROADMAP.md) · [Development process](../docs/DEVELOPMENT_PROCESS.md) · [Engineering policy](AGENTS.md)
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+The [preserved concept](../docs/GAME_IDEAS.md) proposed an outdoor mission with dynamic machine threats and target recognition. The Rain Engines expands it to ten basins. The pilot can choose which turbines to restore first. Each one creates a new refuge on the route. The dry fleet, salt orchard and mountain lake each have a different landscape and storm interval.
 
-**Inspiration reference:** Skynet: Future Shock. The delivered title, characters, levels, art, soundtrack, code and story must be original.
+| Stage | Status | Evidence and gates |
+| --- | --- | --- |
+| FUTURESHOCK-001 · Implementation | Candidate for [PR #51](https://github.com/QSOLKCB/Games2/pull/51) | [Ten basins](README.md), [source audit](PROVENANCE.md), [qualification](docs/QUALIFICATION.md). Verify review, exact head CI, merge, main CI, automatic Pages deployment and deployed play against the expedition ledger. |
+| FUTURESHOCK-002 · Polish | Deferred to collection campaign | A separate reviewed PR after implementation merge must assess route guidance, storm and machine readability, effects, music, input feel, difficulty, accessibility, mobile layout, device performance, offline recovery and complete browser regressions. |
+| Initial release review | Awaiting both passes and the owner's decision | Both reviewed passes merged, relevant CI passing, deployed cabinet preview verified, limitations recorded, owner playthrough and explicit release approval. |
 
-## Implementation → Polish → Release Review
-
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | FUTURESHOCK-001 | **Proposed backlog; not started** | One outdoor mission with a novel enemy and mission outcome. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | FUTURESHOCK-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
-
-## Design and engineering scope
-
-An original ruined-world FPS with dynamic threats and target recognition.
-
-Provisional engine candidates: **combat3d, sensing, tactics, terrain, world-vis**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+The skimmer follows the surface automatically. The pilot controls heading, travel and the timing of pulses. The game saves scores and campaign unlocks locally between basins.

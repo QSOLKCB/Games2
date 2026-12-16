@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2529">
+<title>Sentinel Wastes · The Rain Engines</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <h1>Sentinel Wastes</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>The Rain Engines <span> // Survey Corps</span></b>
+  <div><label for="stage-choice">Basin </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Basin in first person. Press to fire and drag sideways to steer."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small><h2 id="name"></h2>
+        <p id="story"></p><p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="score"></p>
+      </div>
+      <div class="line">
+        <button id="start" class="primary">Launch</button><button id="advance" hidden></button>
+        <button id="back" hidden>Basins</button>
+      </div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Run paused</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="primary">Resume</button>
+        <button id="restart">Restart</button><button id="exit">Basins</button></div>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <div><b id="timer"></b><b id="squall"></b><span id="engines"></span></div>
+      <div><span id="vitals"></span><span id="ability"></span></div>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <div class="group">
+        <button data-ride="port" title="A">Slide L</button>
+        <button data-ride="up" title="W / ↑">Ride</button>
+        <button data-ride="starboard" title="D">Slide R</button>
+        <button data-ride="left" title="Q / ←">↶ Turn</button>
+        <button data-ride="down" title="S / ↓">Back</button>
+        <button data-ride="right" title="E / →">Turn ↷</button>
+      </div>
+      <div class="group">
+        <button id="scan" data-ride="scan" class="primary" title="F">Scan</button>
+        <button id="coil" data-ride="fire" title="Space">Fire</button>
+        <button data-ride="map" title="M">Map</button>
+        <button data-ride="guard" title="C">Guard</button>
+        <button data-ride="boost" title="X">Boost</button>
+      </div>
+    </div>
+    <p id="keys">WASD move · ← → turn · Space fire · F scan · X boost · C guard · M map</p>
+  </div>
+</section>
+<footer><span id="objective"></span><span id="offline" role="status">Checking offline copy</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Field notes / 01</small>
+  <h2 id="guide">Make it rain</h2>
+  <p>Ride into every amber engine ring. Clear its linked machines and stay inside for two seconds. A restored engine shelters you and repairs up to 15 hull. Restart all the engines in any order, then cross the cyan arch before time runs out.</p>
+  <h3>Read the land</h3>
+  <p>Hold Map to plan a route. Time keeps moving. The skimmer rides over slopes. Hills and broken towers can hide a machine. Face a target and hold Fire. The twin pulse follows its height out to 95 m. A hot coil needs to cool completely before it fires again.</p>
+  <p>Towers stand watch. Kites orbit their posts. Titans cast three sparks. Scan to open the silver Mirrors and double pulse damage for seven seconds. Scan needs nine seconds between uses. Roaming machines have no engine link.</p>
+  <h3>Weather and charge</h3>
+  <p>A white squall lasts two seconds. Guard before it hits or shelter within 14 m of a restored ring. Guard costs 35 charge and blocks damage for three seconds. Hold Boost to double travel speed for 20 charge per second. Release Boost to regain 10 per second. Cyan pods restore 32 hull and refill charge.</p>
+  <h3>Controls</h3>
+  <p>W/S or ↑/↓ ride and reverse. A/D slide sideways. Q/E or ←/→ turn. Space fires. F scans. C raises Guard. Hold X to boost and M for the map. Hold a button to move or fire, or press the view and drag sideways to steer while firing.</p>
+  <p>P or Escape pauses and resumes. Enter starts, continues or resumes. R retries from pause or results. Wins save your best scores and open new basins locally.</p>
+  <h3>Standard controller</h3>
+  <p>Drive with the left stick and turn with the right. D-pad drives and turns. Bumpers slide. A or right trigger fires. B scans. X raises Guard. Y boosts. Back or left trigger shows Map. Start pauses or resumes.</p>
+  <p>In menus use Up and Down to select a basin, A to begin or continue, Y to retry and B to return from pause or results. Release the pad to neutral after connecting.</p>
+</dialog>
+</body>
+</html>

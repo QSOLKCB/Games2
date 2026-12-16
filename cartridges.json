@@ -432,6 +432,18 @@
       "artwork": "cabinet/assets/cyber-fps.svg",
       "releaseLabel": "CYBER_FPS-001 · Playable preview",
       "order": 59
+    },
+    {
+      "slug": "futureshock",
+      "title": "Sentinel Wastes",
+      "subtitle": "The Rain Engines",
+      "description": "The last well is down to a trickle. Pilot a skimmer through ten dry basins to bring back the rain. Scan for hidden machines, clear the engine rings and race the next squall to shelter.",
+      "genre": "First-person skimmer action",
+      "status": "playable",
+      "directory": "futureshock",
+      "artwork": "cabinet/assets/futureshock.svg",
+      "releaseLabel": "FUTURESHOCK-001 · Playable preview",
+      "order": 60
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-five prior previews and adds the Prism Debt implementation candidate. 3 rows remain unimplemented.
+The cabinet retains thirty-six prior previews and adds the Sentinel Wastes implementation candidate. 2 rows remain unimplemented.
 Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
 36-row register. All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
@@ -10,7 +10,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | # | Directory | Original working identity | Catalogue source | Current status |
 | --- | --- | --- | --- | --- |
 | 1 | [`immersive-fps/`](../immersive-fps/README.md) | Chime Deep | System Shock | IMMERSIVE_FPS-001 merged (#49) · [roadmap](../immersive-fps/ROADMAP.md) |
-| 2 | [`cyber-fps/`](../cyber-fps/README.md) | Prism Debt | Syndicate (2012) | CYBER_FPS-001 implementation candidate · [roadmap](../cyber-fps/ROADMAP.md) |
+| 2 | [`cyber-fps/`](../cyber-fps/README.md) | Prism Debt | Syndicate (2012) | CYBER_FPS-001 merged (#50) · [roadmap](../cyber-fps/ROADMAP.md) |
 | 3 | [`narc/`](../narc/README.md) | Circuit Vice (working title) | NARC | NC-001 and NC-002 merged (#7 and #8) |
 | 4 | [`cyber-ninja/`](../cyber-ninja/README.md) | Blade Circuit (working title) | Ninja Warriors | [Implementation and polish milestones](../cyber-ninja/ROADMAP.md) |
 | 5 | [`shadow-raiders/`](../shadow-raiders/README.md) | Shadow Raiders | Shadow Warriors | SHADOW_RAIDERS-001 merged (#22); [roadmap](../shadow-raiders/ROADMAP.md) |
@@ -39,7 +39,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 28 | [`platformer/`](../platformer/README.md) | Spiral Spring | Super Mario Bros. 3 | PLATFORMER-001 merged (#21); [roadmap](../platformer/ROADMAP.md) |
 | 29 | [`kart-racer/`](../kart-racer/README.md) | Circuit Critters | Mario Kart | KART_RACER-001 merged (#42) · [roadmap](../kart-racer/ROADMAP.md) |
 | 30 | [`mech-sim/`](../mech-sim/README.md) | Titan Relay | MechWarrior | MECH_SIM-001 merged (#46) · [roadmap](../mech-sim/ROADMAP.md) |
-| 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes (working title) | Skynet: Future Shock | Unimplemented concept |
+| 31 | [`futureshock/`](../futureshock/README.md) | Sentinel Wastes | Skynet: Future Shock | FUTURESHOCK-001 implementation candidate · [roadmap](../futureshock/ROADMAP.md) |
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista | Need for Speed II | NEED4SPEED2-001 merged (#43) · [roadmap](../need4speed2/ROADMAP.md) |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines | Risk | WORLDCONQUEST-001 merged (#40) · [roadmap](../worldconquest/ROADMAP.md) |
 | 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 merged in [#32](https://github.com/QSOLKCB/Games2/pull/32) · [roadmap](../squadcommand/ROADMAP.md) |
