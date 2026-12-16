@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#110e1a">
+<title>Rift Blast · The Ash Crown</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<main>
+<nav>
+  <a href="../">‹ Games2</a>
+  <h1>Rift Blast</h1>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="help">Guide</button>
+  <button id="pause" hidden>Pause</button>
+</nav>
+<header>
+  <b>The Ash Crown <span> // Eclipse cycle</span></b>
+  <div><label for="stage-choice">Keep </label><select id="stage-choice"></select> <span id="progress"></span></div>
+</header>
+<section id="deck">
+  <canvas id="sky" width="960" height="540" aria-label="Volcanic citadel in first person. Press to cast and drag sideways to steer."></canvas>
+  <section id="dock">
+    <section id="launch">
+      <div id="briefing">
+        <small id="serial"></small><h2 id="name"></h2>
+        <p id="story"></p><p id="rule"></p>
+      </div>
+      <div id="results" hidden aria-live="polite">
+        <small id="report"></small><h2 id="result"></h2>
+        <p id="reason"></p><p id="review"></p><p id="score"></p>
+      </div>
+      <div class="line">
+        <button id="start" class="primary">Enter keep</button><button id="advance" hidden></button>
+        <button id="back" hidden>Keeps</button>
+      </div>
+      <p id="record"></p>
+    </section>
+    <section id="pit" hidden>
+      <small>Keep paused</small><h2 id="recap"></h2><p id="reminder"></p>
+      <div class="line"><button id="resume" class="primary">Resume</button>
+        <button id="restart">Restart</button><button id="exit">Keeps</button></div>
+    </section>
+  </section>
+  <div id="panel" hidden>
+    <div id="meters">
+      <div><b id="timer"></b><b id="tone"></b><span id="films"></span></div>
+      <div><span id="vitals"></span><span id="ability"></span></div>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="orders">
+      <div class="group">
+        <button data-ride="port" title="A">Slide L</button>
+        <button data-ride="up" title="W / ↑">Walk</button>
+        <button data-ride="starboard" title="D">Slide R</button>
+        <button data-ride="left" title="Q / ←">↶ Turn</button>
+        <button data-ride="down" title="S / ↓">Back</button>
+        <button data-ride="right" title="E / →">Turn ↷</button>
+      </div>
+      <div class="group">
+        <button data-ride="dash" class="primary" title="F">Dash</button>
+        <button data-ride="fire" title="Space">Cast</button>
+        <button data-ride="map" title="M">Map</button>
+
+        <button data-ride="swap" title="C">Swap</button>
+      </div>
+    </div>
+    <p id="keys">WASD move · ← → turn · Space cast · F dash · C swap · Hold M for map</p>
+  </div>
+</section>
+<footer><span id="objective"></span><span id="offline" role="status">Checking offline copy</span></footer>
+</main>
+<dialog aria-labelledby="guide">
+  <button id="close">Close</button>
+  <small>Ash Crown / Field log</small>
+  <h2 id="guide">Break the eclipse</h2>
+  <p>Defeat every horned Idol and Titan and walk over each gold key. Take them all to the green rift. Your map shows the connected halls. Hidden vaults appear after you open them. Hold Map to plan your route. Time keeps running until you pause or open this guide.</p>
+  <h3>Three spells</h3>
+  <p>Face a spirit. Hold Cast to repeat. Swap cycles from Shard to Briar to Winter and back. Shard is free, fast and passes through spirits. Briar costs 20 mana and sweeps a wide fan. Winter costs 35 and bursts around the first spirit, freezing weaker survivors. With too little mana your next cast falls back to Shard.</p>
+  <p>Mana returns over time. A blue well fills it. A red heart restores 35 health. Each gold key restores 25 health and 40 mana. Cast at a glowing fracture from within five steps to open a vault. Both hidden relics refill health and mana.</p>
+  <h3>Keep moving</h3>
+  <p>Dash doubles movement and prevents damage for a quarter second. Use it to cross red lava and slip through glowing orbs. It recharges in two seconds. Hounds chase around corners, Wisps circle, and Titans send rings of orbs as they crack. Defeat spirits within three seconds of one another for a chain bonus.</p>
+  <h3>Keyboard and touch</h3>
+  <p>W/S or ↑/↓ walk. A/D slide. Q/E or ←/→ turn. Space casts. F dashes, C swaps spells. Hold M for the map. Press the view to cast, then drag sideways to turn. Touch buttons work together.</p>
+  <p>P or Escape pauses and resumes. Enter starts or continues. R retries from pause or results. Up and Down select unlocked keeps. Win to save the best score and unlock the next keep.</p>
+  <h3>Standard controller</h3>
+  <p>Move with the left stick, turn with the right or use the D-pad. Bumpers slide. A or right trigger casts. B dashes. X swaps. Left trigger or Back shows Map. Start pauses or resumes.</p>
+  <p>In menus use Up and Down to choose a keep, A to enter, Y to retry or B to return from pause or results. Release the controller to neutral after connecting.</p>
+</dialog>
+</body>
+</html>

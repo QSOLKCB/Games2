@@ -52,6 +52,7 @@ Games2 is an **offline-first games monorepo**. Actual games live in separate roo
 | [Prism Debt](cyber-fps/README.md) | Shift between mint and gold, slip past rooftop patrols and bring 42 prisms of daylight back to ten districts |
 | [Sentinel Wastes](futureshock/README.md) | Fly a skimmer across ten dry basins, weather the squalls and restart 33 rain engines |
 | [Entry Protocol](tacticalresponse/README.md) | Direct two robots and cast Star or Moon light to calm 79 puppets in ten theatre trials |
+| [Rift Blast](boomer/README.md) | Dash across lava, weave three spells and recover 60 keys across ten volcanic keeps |
 
 Select a cartridge to see its campaign and progress. **Start campaign** opens
 the first briefing. **Continue** selects the next unlocked stage. Strike Pixel
@@ -100,7 +101,7 @@ offline cache. No npm installation is needed to build or play.
 
 | Audience | Read |
 | --- | --- |
-| Player / curious creator | The arcade above, [Strike Pixel controls](strikepixel/README.md#controls) and [planned games](docs/GAME_IDEAS.md) |
+| Player / curious creator | The arcade above, [Strike Pixel controls](strikepixel/README.md#controls) and [original ideas](docs/GAME_IDEAS.md) |
 | Contributor / Codex | [Root agent policy](AGENTS.md), [mandatory development process](docs/DEVELOPMENT_PROCESS.md), then the game's own `AGENTS.md` |
 | Polishing Strike Pixel | [SP-002 and release progression](strikepixel/ROADMAP.md); [original SP-001 handoff](strikepixel/CODEX_HANDOFF.md) is historical scope evidence |
 | Maintaining the monorepo | [Games2 roadmap](ROADMAP.md), [donor catalogue](docs/DONOR_CATALOGUE.md) |
@@ -122,7 +123,7 @@ offline cache. No npm installation is needed to build or play.
 ## Monorepo rules
 
 - **Generally one new game per implementation PR.** Technical exceptions require a stated reason.
-- **Implementation-first portfolio.** After owner-qualified ARCADE2 handoff, implement the remaining games one PR per title, then polish the collection. Separate polish remains mandatory before each game's initial release review; pending polish does not block the next implementation. Release review is an approval gate, not automatically a third implementation PR. See the [mandatory process and release conditions](docs/DEVELOPMENT_PROCESS.md).
+- **Implementation-first portfolio.** The owner authorised the [expedition](docs/IMPLEMENTATION_FIRST.md) one title per PR. Any ARCADE2 adoption requires a qualified handoff. Dedicated polish and owner release review remain separate gates under the [development process](docs/DEVELOPMENT_PROCESS.md).
 - **One directory per game.** Each game owns `README.md`, `AGENTS.md` and `ROADMAP.md`, plus its code and assets. Every game roadmap visibly tracks **Implementation → Polish → Release Review**.
 - **No erased ideas.** Preserve the full [ideas catalogue](docs/GAME_IDEAS.md) and all [donor references](docs/DONOR_CATALOGUE.md). New proposals are additive.
 - **Original works only.** Historic and commercial games are inspiration, not permission to copy copyrighted characters, levels, ROMs, music, art or code.
@@ -166,13 +167,13 @@ can be opened directly offline.
 
 [Fly Starward Signal](starward-signal/README.md) for controls and the Pelagic Array mission.
 
-## Future games
+## The Cartridge Expedition
 
 The [implementation-first expedition](docs/IMPLEMENTATION_FIRST.md) schedules the
-33 original backlog concepts. Spiral Spring through Sentinel Wastes (#21–#51)
-merged. Entry Protocol is the thirty-second implementation candidate. The target
-remains 39 playable titles. Each release requires separate owner approval.
-No new game is authorised or published by the schedule alone.
+33 original backlog concepts. Spiral Spring through Entry Protocol (#21–#52)
+merged. Rift Blast is the final implementation candidate. With it, this
+cabinet contains **39 playable previews and 390 campaign stages**.
+Each release requires separate owner approval.
 
 The broader idea catalogue covers arcade run-and-gun, beat-'em-ups, fighting games, pinball, FPS, tactical shooters, racing, RTS, tower defence, strategy, investigations, survival, mech combat and spaceflight.
 

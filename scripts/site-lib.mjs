@@ -13,7 +13,6 @@ export const digestRows=rows=>sha256(JSON.stringify(rows));
 // Documentation-only root concept scaffolds, never runtime game directories.
 // This static list is reviewed code, not a directory auto-discovery mechanism.
 export const PLANNED_GAME_DIRECTORIES=Object.freeze([
-  "boomer",
   "cyber-ninja",
   "narc",
   "pinball"

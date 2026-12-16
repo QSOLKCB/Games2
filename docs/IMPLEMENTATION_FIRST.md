@@ -191,12 +191,21 @@ collision, math, time and chip audio. The
 passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/06d8c9e5a68f7dc22b78c9ccace5f55649348a7c).
 Chromium verified the deployed game online and offline.
 
-[Entry Protocol](../tacticalresponse/README.md) is the thirty-second
-implementation candidate. Two robot assistants help the player settle
+[Entry Protocol](../tacticalresponse/README.md) merged in #52.
+Two robot assistants help the player settle
 79 puppets and record 35 scenes across ten trials. The
 [source record](../tacticalresponse/PROVENANCE.md) covers VANILLAJS
-navigation, interactions, collision, math, time and chip audio.
-One concept remains.
+navigation, interactions, collision, math, time and chip audio. The
+[automatic deployment](https://github.com/QSOLKCB/Games2/actions/runs/49696272085)
+passed on the [accepted merge](https://github.com/QSOLKCB/Games2/commit/70569d64eb71f4ff89935ef3037aa6275190cea8).
+Chromium verified the deployed game online and offline.
+
+[Rift Blast](../boomer/README.md) is the thirty-third and final
+implementation candidate. Its ten keeps contain 79 courtyards, nine
+Titans and twenty hidden relics. The [source record](../boomer/PROVENANCE.md)
+covers VANILLAJS navigation, collision, math, time and chip audio.
+The candidate cabinet spans all 39 titles and 390 stages. Final
+qualification requires an accepted merge, green CI and deployment checks.
 
 ### G2-EXPEDITION-OMEGA — The Final Marathon
 

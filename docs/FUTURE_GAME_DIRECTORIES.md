@@ -2,9 +2,11 @@
 
 **Portfolio register.** Each row records the state of its game directory. The
 collection tag v1.0.0 includes Circuit Vice implementation PR #7 and polish PR #8.
-The cabinet retains thirty-seven prior previews and adds the Entry Protocol implementation candidate. One row remains unimplemented.
-Strike Pixel, Neon Apex and Starward Signal are tracked outside this historical
-36-row register. All references to existing games denote genre inspiration, never copying rights.
+The candidate cabinet retains 38 prior previews and adds Rift Blast.
+The historical 36 rows below, [Strike Pixel](../strikepixel/README.md),
+[Neon Apex](../neon-apex/README.md) and [Starward Signal](../starward-signal/README.md)
+account for all 39 entries in the [registry](../cartridges.json).
+All references to existing games denote genre inspiration, never copying rights.
 The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 
 | # | Directory | Original working identity | Catalogue source | Current status |
@@ -23,7 +25,7 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 12 | [`coverfire/`](../coverfire/README.md) | Redoubt | Cabal | COVERFIRE-001 merged (#29); [roadmap](../coverfire/ROADMAP.md) |
 | 13 | [`arena-fighter/`](../arena-fighter/README.md) | Friction Arena | Mortal Kombat | ARENA_FIGHTER-001 merged #30 · [roadmap](../arena-fighter/ROADMAP.md) |
 | 14 | [`street-duel/`](../street-duel/README.md) | Rival Circuit | Street Fighter II | STREET_DUEL-001 merged #31 · [roadmap](../street-duel/ROADMAP.md) |
-| 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [PINBALL-001 playable candidate](../pinball/ROADMAP.md) |
+| 15 | [`pinball/`](../pinball/README.md) | Orbital Pinball (working title) | Retro pinball | [Implementation and polish milestones](../pinball/ROADMAP.md) |
 | 16 | [`voxel-sandbox/`](../voxel-sandbox/README.md) | Forge Frontier | Minecraft-style sandbox | VOXEL_SANDBOX-001 merged (#47) · [roadmap](../voxel-sandbox/ROADMAP.md) |
 | 17 | [`survival-frontier/`](../survival-frontier/README.md) | Farland | Survival games | SURVIVAL_FRONTIER-001 merged (#48) · [roadmap](../survival-frontier/ROADMAP.md) |
 | 18 | [`star-command-rts/`](../star-command-rts/README.md) | Stellar Command | StarCraft RTS | STAR_COMMAND_RTS-001 merged (#36) · [roadmap](../star-command-rts/ROADMAP.md) |
@@ -43,16 +45,16 @@ The [historical source README](ORIGINAL_README_2026-11-16.md) is unchanged.
 | 32 | [`need4speed2/`](../need4speed2/README.md) | Apex Vista | Need for Speed II | NEED4SPEED2-001 merged (#43) · [roadmap](../need4speed2/ROADMAP.md) |
 | 33 | [`worldconquest/`](../worldconquest/README.md) | Worldlines | Risk | WORLDCONQUEST-001 merged (#40) · [roadmap](../worldconquest/ROADMAP.md) |
 | 34 | [`squadcommand/`](../squadcommand/README.md) | Section Nine | Cannon Fodder | SQUADCOMMAND-001 merged in [#32](https://github.com/QSOLKCB/Games2/pull/32) · [roadmap](../squadcommand/ROADMAP.md) |
-| 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol | SWAT 4 | TACTICALRESPONSE-001 implementation candidate · [roadmap](../tacticalresponse/ROADMAP.md) |
-| 36 | [`boomer/`](../boomer/README.md) | Rift Blast (working title) | QwakeTF / boomer shooters | Unimplemented concept |
+| 35 | [`tacticalresponse/`](../tacticalresponse/README.md) | Entry Protocol | SWAT 4 | TACTICALRESPONSE-001 merged (#52) · [roadmap](../tacticalresponse/ROADMAP.md) |
+| 36 | [`boomer/`](../boomer/README.md) | Rift Blast | QwakeTF / boomer shooters | BOOMER-001 implementation candidate · [roadmap](../boomer/ROADMAP.md) |
 
-## Proposed implementation-first sequence
+## Implementation-first sequence
 
-See [The Cartridge Expedition](IMPLEMENTATION_FIRST.md) for the complete proposed
-33-title queue, held pending owner-qualified ARCADE2 handoff. Implement one
-title per PR before the collection polish campaign; preserve the separate
-per-game polish and release-review gates. Existing previews and earlier merged
-polish remain intact. No automatic implementation or upstream promotion.
+See [The Cartridge Expedition](IMPLEMENTATION_FIRST.md) for the 33-title
+queue and the owner's Omega scope. The final candidate requires the same
+implementation checks as its predecessors. Earlier polish remains recorded
+against its own revision. The owner reserves collection polish and individual
+release decisions for separate review.
 
 The cabinet registry
 remains an explicit publication allowlist. New directories are neither auto-built
