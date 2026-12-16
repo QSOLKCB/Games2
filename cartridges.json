@@ -456,6 +456,18 @@
       "artwork": "cabinet/assets/tacticalresponse.svg",
       "releaseLabel": "TACTICALRESPONSE-001 · Playable preview",
       "order": 61
+    },
+    {
+      "slug": "boomer",
+      "title": "Rift Blast",
+      "subtitle": "The Ash Crown",
+      "description": "An eclipse has swallowed the coast. Dash over lava and weave three spells through ten volcanic keeps. Break the horned masks, take their gold keys and follow the glowing cracks to twenty hidden relics.",
+      "genre": "Retro fantasy first-person action",
+      "status": "playable",
+      "directory": "boomer",
+      "artwork": "cabinet/assets/boomer.svg",
+      "releaseLabel": "BOOMER-001 · Playable preview",
+      "order": 62
     }
   ]
 }

@@ -4,8 +4,9 @@ Strike Pixel and Circuit Vice are the first two cartridges. The
 [portfolio register](docs/FUTURE_GAME_DIRECTORIES.md) links each subsequent
 implementation candidate and its separate polish and release-review gates.
 [G2-PORTFOLIO-002 — The Cartridge Expedition](docs/IMPLEMENTATION_FIRST.md)
-proposes implementation-first scheduling after owner-qualified ARCADE2 handoff:
-33 remaining concepts, then a dedicated collection polish campaign.
+tracks 33 implementations beyond the original six previews. Rift Blast is
+the final candidate. The owner reserves collection polish for a separate
+programme.
 
 The [original Games2 README dated 16 November 2026](docs/ORIGINAL_README_2026-11-16.md)
 remains preserved verbatim, and [every historical game idea](docs/GAME_IDEAS.md)
@@ -27,7 +28,7 @@ planning state; it does not reinterpret game previews as releases.
 | Circuit Vice release review | **Not eligible** | Owner tests published preview and authorises release |
 | Blade Circuit, Orbital Pinball, Neon Apex, Starward Signal | **Playable previews** | Implementation and polish PRs #9–#17 merged; individual release reviews remain pending |
 | G2-CAMPAIGNS | **Merged PRs #18–#19** | Six expanded campaigns, cabinet progress and automatic offline update improvements |
-| G2-PORTFOLIO-002 | **Proposed; held for owner-qualified ARCADE2 handoff** | 33 remaining implementation PRs, followed by collection polish and individual release review |
+| G2-PORTFOLIO-002 | **32 implementations merged, Rift Blast under review** | The candidate cabinet has 39 playable previews. Dedicated polish and individual release review remain separate. |
 | G2-UPSTREAM-001 | **Not started** | After three completed games or explicit earlier owner approval, evaluate reusable components in independent VANILLAJS PRs |
 
 PRs #5 through #8 were merged. NC-002 is the separate Circuit Vice game-polish
@@ -78,9 +79,17 @@ checked exact Git blob. Future full engine uptake needs a dedicated compatibilit
 and package-provenance audit, tests and regression evidence. No CDN, third-party
 runtime packages, server requirement or silently auto-updated dependencies.
 
-## Entry Protocol — thirty-second expedition implementation candidate
+## Rift Blast — thirty-third expedition implementation candidate
 
-[TACTICALRESPONSE-001 — Entry Protocol](tacticalresponse/ROADMAP.md) continues
+[BOOMER-001 — Rift Blast](boomer/ROADMAP.md) is the final title in
+Batch VI. Chase the eclipse through 79 volcanic courtyards. Dash over
+molten stone, switch between three spells and uncover two relic vaults
+in each of ten keeps. Dedicated polish and owner release review remain
+separate.
+
+## Entry Protocol — thirty-second expedition implementation (merged PR #52)
+
+[TACTICALRESPONSE-001 — Entry Protocol](tacticalresponse/ROADMAP.md) continued
 Batch VI. Direct Pip and Lune through ten trials at the Lantern School.
 Match the puppets' requests for Star or Moon light and record each scene
 before the chorus breaks your focus. Dedicated polish and owner release
@@ -358,10 +367,10 @@ racing, voxel/survival, RTS, defence, investigation, mechs and space.
 Earlier Skynet/NFS II/Risk/Cannon Fodder/SWAT/boomer-shooter proposals are
 also retained as their own directory plans.
 
-**Next decision:** accept the ARCADE2 handoff and select the first remaining
-cartridge from the proposed action, strategy and other systems waves in
-[The Cartridge Expedition](docs/IMPLEMENTATION_FIRST.md). Existing previews
-remain available. The queue is not automatic implementation authorisation.
+**Next gate.** Verify the final implementation, its merge and automatic
+deployment, then record collection qualification under
+[The Cartridge Expedition](docs/IMPLEMENTATION_FIRST.md). The expedition
+ends there. Any new ARCADE2 handoff still needs owner qualification.
 
 ## Neon Apex
 

@@ -37,6 +37,7 @@ const campaigns = new Map([
   ['cyber-fps', ['Borrowed Sun', '10 districts', 'Return 42 prisms of daylight from Morning Lease to Common Light.', 'Rooftop runs · light curtains · decoys and slow motion']],
   ['futureshock', ['The Rain Engines', '10 basins', 'Restore 33 engines from Brass Horizon to A Sea of Sky.', 'Skimmer flight · machine patrols · sudden squalls']],
   ['tacticalresponse', ['The Lantern Trials', '10 trials', 'Record 35 scenes from House Lights to Closing Night.', 'Two robot helpers · light puzzles · 79 puppets']],
+  ['boomer', ['The Ash Crown', '10 keeps', 'Recover 60 gold keys from Coal Gate to The Ash Crown.', 'Three spells · nine Titans · 20 secret vaults']],
   ['space-arena', ['Starfall Cup', '10 arenas', 'Gather shards, hold the gold relays and outfly three aces.', 'Inertial flight · bank shots · timed reflection']],
   ['squadcommand', ['Sunwake Rescue', '10 missions', 'Command four rescuers through the island chain. Bring every chick aboard.', 'Split squads · hold switches · refit crew']],
   ['street-duel', ['Skyline Championship', '10 courts', 'Outplay ten couriers across the city. Win two rounds on each court.', 'Aerial movement · combo links · ring counters']],

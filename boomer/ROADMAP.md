@@ -1,38 +1,13 @@
-# Rift Blast (working title) — roadmap
+# Rift Blast · The Ash Crown
 
-**Status:** planning scaffold only. No game source, playable cartridge, release, network service or owner sign-off is implied.
+The [original high-speed FPS concept](../docs/GAME_IDEAS.md) closes the
+Games2 implementation queue. [The player guide](README.md) covers the
+volcanic keeps, relics and spells.
 
-Games2's [development process](../docs/DEVELOPMENT_PROCESS.md) requires a focused implementation PR, a **separate** polish PR and an owner release gate. Development cannot bypass that process.
+| Pass | Status | Evidence and remaining gates |
+| --- | --- | --- |
+| BOOMER-001 · Implementation | [Implementation PR](https://github.com/QSOLKCB/Games2/pull/53) | Ten keeps, 79 courtyards, three spells, four spirit types, 60 keys and 20 hidden relics. [Qualification](docs/QUALIFICATION.md) and [donor audit](PROVENANCE.md). See the PR for CI, review and merge status. |
+| BOOMER-002 · Polish | Deferred | Separate PR in the owner-authorized collection campaign. Test physical pads, first-time navigation and vault discovery, final Titan difficulty, contrast on small displays, motion sensitivity, music balance and frame budgets. Repeat campaign, recovery, cabinet and deployed play checks. |
+| Initial release review | Pending | Requires both passes reviewed and merged, successful CI, working deployed preview, documented limits, owner play through the cabinet and explicit approval. |
 
-**Inspiration reference:** QwakeTF / boomer shooters. The delivered title, characters, levels, art, soundtrack, code and story must be original.
-
-## Implementation → Polish → Release Review
-
-| Pass | Identifier | Status | Evidence gate |
-| --- | --- | --- | --- |
-| Implementation | BOOMER-001 | **Proposed backlog; not started** | One arena mission with traversal, key/exit and fast combat. Pin exact VANILLAJS source and module closure; test gameplay, packaging, offline browser behaviour and failure recovery |
-| Polish | BOOMER-002 | **Blocked on implementation merge** | Controls, feel, balance, original art, sound, UI/accessibility, frame budget, regression, actual play and a separately reviewed PR |
-| Release Review | Initial release | **Not eligible** | Both implementation and polish merged, green required CI, playable deployed cabinet preview, limitations documented and explicit owner approval |
-
-## Design and engineering scope
-
-An original high-speed retro FPS with distinctive levels and weapons.
-
-Provisional engine candidates: **combat3d, weapon-feel, world-vis, trajectory**. Confirm public API and numerical
-contracts and snapshot only the reviewed dependency closure at implementation.
-Asset generation may use CAD/Creator-Interop, but independent game worlds must
-remain owned by Games2; there is no runtime server or CDN requirement.
-
-## Acceptance and exclusions
-
-- Original, self-contained offline gameplay with a meaningful win/loss/restart loop.
-- Explicit tests for invalid state/imports, time and input cancellation, sprite/mesh
-  limits and browser reload (as applicable).
-- Fixed simulation ticks and clear presentation/performance budgets. Do not claim
-  cross-device parity without measurement.
-- No commercial game replica, recognisable copyrighted characters/sound, paid
-  mechanics or network multiplayer in initial scope.
-- Preserve the original ideas catalogue even if this concept changes name.
-- Concept status is never silently promoted to playable/released.
-
-[Readme](README.md) · [Monorepo policy](../AGENTS.md) · [Portfolio order](../ROADMAP.md)
+[Policy](AGENTS.md) · [Development process](../docs/DEVELOPMENT_PROCESS.md) · [Schedule](../docs/IMPLEMENTATION_FIRST.md)
